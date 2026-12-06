@@ -764,7 +764,8 @@ def main() -> None:
         return
 
     if args.test_alert:
-        send_alert("✅ AI Model Tracker test message - alerts are working.")
+        where = "GitHub (24/7 runs)" if os.environ.get("GITHUB_ACTIONS") else "your PC"
+        send_alert(f"✅ AI Model Tracker test message from {where} - alerts are working.")
         if os.environ.get("TELEGRAM_BOT_TOKEN") or os.environ.get("DISCORD_WEBHOOK_URL"):
             log("test alert sent (check Telegram/Discord)")
         return
