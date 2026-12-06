@@ -51,9 +51,8 @@ confirmed products**.
 * **🔥 hot list** (`[alerts] hot` in `config.toml`): matches such as
   `gpt-6`, `claude`, `gemini-4` or `preview` get a fire emoji and go to the top.
 * Every alert is also saved in `state/findings.log`, so you have a history.
-* **Who gets what** (`[alerts]` in `config.toml`): by default **Telegram gets only
-  🔥 lines**, so your phone buzzes only for big leaks, and **Discord gets
-  everything**. If you only use Telegram, set `telegram = "all"`.
+* **Who gets what** (`[alerts]` in `config.toml`): both Telegram and Discord get
+  everything, with 🔥 items first. Set either to `"hot"` to get only 🔥 lines there.
 * **Price/context alerts** fire only on changes of 10% or more, or a move to
   or from FREE (`min_change_pct` per source). Smaller changes are saved silently.
 * **Changing the model-name pattern** starts a fresh baseline for the code scans
@@ -78,16 +77,32 @@ confirmed products**.
 Copy-Item .env.example .env
 ```
 Open `.env` and fill in what you have. Everything is optional.
+**No API keys? That's fine.** The 6 API-key sources are switched off
+(`enabled = false`), and everything else is free.
 
-**b) Telegram alerts (recommended, they come straight to your phone):**
-1. In Telegram, message **@BotFather** → `/newbot` → copy the token into `TELEGRAM_BOT_TOKEN`.
-2. Send your new bot any message ("hi").
-3. Open `https://api.telegram.org/bot<YOUR_TOKEN>/getUpdates` in a browser and copy
-   the number after `"chat":{"id":` into `TELEGRAM_CHAT_ID`.
+**b) Telegram alerts (phone + laptop):**
+1. Install Telegram on your phone, and Telegram Desktop (or web.telegram.org) on
+   your laptop, **logged in to the same account**. Every bot message shows on both.
+2. In Telegram, message **@BotFather** → `/newbot` → pick a name → copy the token into
+   `TELEGRAM_BOT_TOKEN` in `.env`.
+3. Open your new bot and press **Start** (or send "hi").
+4. Get your chat ID:
+   ```powershell
+   python tracker.py --find-chat-id
+   ```
+   Copy the `TELEGRAM_CHAT_ID=...` line it prints into `.env`.
+5. Make sure the bot chat is **not muted** on either device.
 
-**c) Discord alerts (good for a community server):**
-Channel → Edit Channel → Integrations → Webhooks → New Webhook → Copy URL →
-paste into `DISCORD_WEBHOOK_URL`.
+**c) Discord alerts (phone + laptop):**
+1. Install Discord on both, logged in to the same account. Make your own server
+   (+ → Create My Own), or use one you own.
+2. Channel → ⚙ Edit Channel → Integrations → Webhooks → New Webhook → **Copy
+   Webhook URL** → paste into `DISCORD_WEBHOOK_URL` in `.env`.
+3. **Important:** right-click the server → Notification Settings → **All Messages**.
+   Otherwise Discord only notifies on @mentions, and webhook posts arrive silently.
+
+Both get **every** alert (`telegram = "all"`, `discord = "all"` in `config.toml`).
+Set `telegram = "hot"` if your phone buzzes too much.
 
 **d) Test it:**
 ```powershell

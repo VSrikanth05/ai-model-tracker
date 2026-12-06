@@ -10,10 +10,10 @@ max_items_per_alert = 15
 
 [alerts]
 # Who gets what: "all" = every alert, "hot" = only 🔥 lines.
-# Default: your phone (Telegram) buzzes only for big leaks, Discord gets the full feed.
-# If you only set up Telegram, change it to "all" or you'll miss non-hot items
-# (everything is always written to state/findings.log too).
-telegram = "hot"
+# Both get the full feed (🔥 items are still listed first). Telegram and Discord
+# each sync across phone + laptop, so you see everything on both.
+# Change telegram to "hot" if your phone buzzes too much.
+telegram = "all"
 discord = "all"
 
 # Anything matching one of these (regex, any case) gets a 🔥 and is listed first.
@@ -32,7 +32,8 @@ hot = [
 
 # --------------------------------------------------------------------------
 # 1) API model lists - a new model ID often appears here before the announcement.
-#    Each needs YOUR OWN key in .env. Missing key = source is skipped.
+#    Each needs YOUR OWN key in .env. All OFF for now (free mode) - the free
+#    sources below (OpenRouter, LiteLLM, Vercel, OpenCode...) cover most of this.
 # --------------------------------------------------------------------------
 [[source]]
 type = "json_list"
@@ -41,6 +42,7 @@ url = "https://api.openai.com/v1/models"
 list_key = "data"
 id_key = "id"
 key_env = "OPENAI_API_KEY"
+enabled = false   # free mode: no API key. Set to true after adding the key.
 link = "https://platform.openai.com/docs/models"
 
 [[source]]
@@ -51,6 +53,7 @@ list_key = "data"
 id_key = "id"
 label_key = "display_name"
 key_env = "ANTHROPIC_API_KEY"
+enabled = false   # free mode: no API key. Set to true after adding the key.
 auth_header = "x-api-key"
 auth_prefix = ""
 headers = { "anthropic-version" = "2023-06-01" }
@@ -63,6 +66,7 @@ list_key = "models"
 id_key = "name"
 label_key = "displayName"
 key_env = "GEMINI_API_KEY"
+enabled = false   # free mode: no API key. Set to true after adding the key.
 auth_header = "x-goog-api-key"
 auth_prefix = ""
 
@@ -73,6 +77,7 @@ url = "https://api.x.ai/v1/models"
 list_key = "data"
 id_key = "id"
 key_env = "XAI_API_KEY"
+enabled = false   # free mode: no API key. Set to true after adding the key.
 
 [[source]]
 type = "json_list"
@@ -81,6 +86,7 @@ url = "https://api.mistral.ai/v1/models"
 list_key = "data"
 id_key = "id"
 key_env = "MISTRAL_API_KEY"
+enabled = false   # free mode: no API key. Set to true after adding the key.
 
 [[source]]
 type = "json_list"
@@ -89,6 +95,7 @@ url = "https://api.deepseek.com/models"
 list_key = "data"
 id_key = "id"
 key_env = "DEEPSEEK_API_KEY"
+enabled = false   # free mode: no API key. Set to true after adding the key.
 
 # --------------------------------------------------------------------------
 # 2) OpenRouter - public, no key. Labs test "stealth"/cloaked models here.

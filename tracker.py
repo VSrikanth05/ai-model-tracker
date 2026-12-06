@@ -715,6 +715,31 @@ def run_once(cfg: dict, only: str | None = None) -> int:
     return total
 
 
+def find_chat_id() -> None:
+    """Asks Telegram which chats have messaged your bot and prints their IDs."""
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    if not token:
+        log("Put TELEGRAM_BOT_TOKEN=<token from @BotFather> in .env first.")
+        return
+    try:
+        data = get_json(f"https://api.telegram.org/bot{token}/getUpdates")
+    except Exception:
+        log("Telegram refused the token - copy it again from @BotFather.")
+        return
+    chats = {}
+    for u in data.get("result", []):
+        msg = u.get("message") or u.get("channel_post") or u.get("my_chat_member") or {}
+        chat = msg.get("chat")
+        if chat:
+            chats[chat["id"]] = chat.get("title") or chat.get("first_name") or chat.get("username") or ""
+    if not chats:
+        log("No messages yet. Open your bot in Telegram, press Start / send 'hi', then run this again.")
+        return
+    for cid, name in chats.items():
+        print(f"TELEGRAM_CHAT_ID={cid}    ({name})")
+    log("Copy that line into .env (and add it as a GitHub secret).")
+
+
 def main() -> None:
     try:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -725,12 +750,18 @@ def main() -> None:
     ap.add_argument("--loop", type=float, metavar="MINUTES", help="repeat every N minutes")
     ap.add_argument("--only", help="run only sources whose name contains this text")
     ap.add_argument("--test-alert", action="store_true", help="send a test message and exit")
+    ap.add_argument("--find-chat-id", action="store_true",
+                    help="print your Telegram chat ID (needs TELEGRAM_BOT_TOKEN in .env)")
     args = ap.parse_args()
 
     load_dotenv(ROOT / ".env")
     cfg = tomllib.loads(Path(args.config).read_text(encoding="utf-8"))
     global TIMEOUT
     TIMEOUT = cfg.get("settings", {}).get("timeout_seconds", 30)
+
+    if args.find_chat_id:
+        find_chat_id()
+        return
 
     if args.test_alert:
         send_alert("✅ AI Model Tracker test message - alerts are working.")
