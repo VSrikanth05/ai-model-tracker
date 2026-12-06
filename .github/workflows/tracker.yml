@@ -47,4 +47,6 @@ jobs:
           git config user.email "tracker-bot@users.noreply.github.com"
           git add state/
           git diff --cached --quiet || git commit -m "tracker state $(date -u +%FT%TZ)"
+          # if you pushed config changes during this run, merge them, keeping our new state
+          git pull --rebase -X theirs || true
           git push

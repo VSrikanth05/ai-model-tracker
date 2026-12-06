@@ -17,6 +17,10 @@ hot = [
   'grok-?[5-9]', 'llama-?[5-9]', 'deepseek-?(v4|r2)', 'qwen-?[4-9]', 'kimi', 'glm-?[5-9]',
   'sora', 'veo', 'imagen', 'nano.?banana',
   'preview', 'experimental', 'stealth', 'cloaked', 'alpha', 'beta',
+  # Dec 2026 codenames / rumours - update this list as new ones appear
+  'krypton', 'helium', 'gluon', 'cobalt', 'neon', 'argon', 'hydrogen', 'carbon',
+  'opus-?5\.6', 'sonnet-?5\.6', 'astra', 'grok-?4[.-]8', 'minimax-?m4', 'pixelbot',
+  '\b2m\b', '2m.context', '\bfree\b', '\breset\b', 'ai ultra',
 ]
 
 # --------------------------------------------------------------------------
@@ -90,6 +94,24 @@ list_key = "data"
 id_key = "id"
 label_key = "name"
 link = "https://openrouter.ai/models?order=newest"
+# Also alert when a known model's price or context length changes
+# (price drops, a model going FREE, 200K -> 1M context ...)
+track_fields = ["pricing.prompt", "pricing.completion", "context_length"]
+
+# --------------------------------------------------------------------------
+# 2b) npm packages - coding CLIs ship new versions (sometimes with new model
+#     names inside) before the announcement. Alerts on each new version per
+#     tag; `scan` downloads the new version and looks for model names in it.
+# --------------------------------------------------------------------------
+[[source]]
+type = "npm"
+name = "npm CLI packages"
+packages = ["@anthropic-ai/claude-code", "@openai/codex", "@google/gemini-cli"]
+# watched package -> package whose code gets scanned on a new version
+# (Claude Code's real program lives in a per-platform package)
+scan = { "@anthropic-ai/claude-code" = "@anthropic-ai/claude-code-linux-x64", "@google/gemini-cli" = "@google/gemini-cli" }
+scan_tags = ["latest", "next", "preview", "nightly"]
+max_scan_mb = 600
 
 # --------------------------------------------------------------------------
 # 3) Hugging Face - new repos from big labs (open-weight drops land here first).
@@ -100,7 +122,7 @@ name = "Hugging Face new repos"
 orgs = [
   "openai", "google", "meta-llama", "Qwen", "deepseek-ai", "mistralai",
   "moonshotai", "zai-org", "MiniMaxAI", "nvidia", "microsoft", "xai-org",
-  "black-forest-labs", "stepfun-ai", "tencent", "baidu",
+  "black-forest-labs", "stepfun-ai", "tencent", "baidu", "Amazon-FMR",
 ]
 per_org = 30
 
@@ -121,9 +143,14 @@ repos = [
   "ggml-org/llama.cpp",
   "ollama/ollama",
   "sgl-project/sglang",
+  "openai/codex",
+  "anthropics/claude-code",
+  "google-gemini/gemini-cli",
+  "openclaw/openclaw",
 ]
-keywords = '\b(gpt|o[1-9]|claude|gemini|gemma|grok|llama|qwen|deepseek|mistral|magistral|kimi|glm|minimax|phi|sora|veo)[-\s.]?v?\d|add(s|ed|ing)? (support for|new) model|new model'
+keywords = '\b(gpt|o[1-9]|claude|opus|sonnet|haiku|gemini|gemma|grok|llama|qwen|deepseek|mistral|magistral|kimi|glm|minimax|phi|sora|veo)[-\s.]?v?\d|add(s|ed|ing)? (support for|new) model|new model|ai ultra|subscription tier|\b[12]m context'
 releases = true
+pulls = true   # PRs appear while work is in progress - earlier than commits
 
 # --------------------------------------------------------------------------
 # 5) Blogs / news feeds - official announcements (to confirm a leak).
@@ -160,6 +187,26 @@ type = "page"
 name = "xAI models docs"
 url = "https://docs.x.ai/docs/models"
 only_matching = true
+
+[[source]]
+type = "page"
+name = "Claude Code changelog"
+url = "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+
+[[source]]
+type = "page"
+name = "Antigravity changelog"
+url = "https://antigravity.google/docs/changelog"
+
+[[source]]
+type = "page"
+name = "MiniMax pricing"
+url = "https://platform.minimax.io/docs/pricing/overview"
+
+[[source]]
+type = "page"
+name = "MiniMax models intro"
+url = "https://platform.minimax.io/docs/guides/models-intro"
 
 # --------------------------------------------------------------------------
 # 7) Web-app code ("bundle") - downloads the page's JavaScript and pulls out

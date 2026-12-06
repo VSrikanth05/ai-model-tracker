@@ -1,0 +1,22 @@
+[
+ "moonshotai/Kimi-Audio-7B",
+ "moonshotai/Kimi-Audio-7B-Instruct",
+ "moonshotai/Kimi-Dev-72B",
+ "moonshotai/Kimi-K2-Base",
+ "moonshotai/Kimi-K2-Instruct",
+ "moonshotai/Kimi-K2-Instruct-0905",
+ "moonshotai/Kimi-K2-Thinking",
+ "moonshotai/Kimi-K2.5",
+ "moonshotai/Kimi-K2.6",
+ "moonshotai/Kimi-K2.7-Code",
+ "moonshotai/Kimi-K3",
+ "moonshotai/Kimi-K3.1-Pro",
+ "moonshotai/Kimi-Linear-48B-A3B-Base",
+ "moonshotai/Kimi-Linear-48B-A3B-Instruct",
+ "moonshotai/Kimi-VL-A3B-Instruct",
+ "moonshotai/Kimi-VL-A3B-Thinking",
+ "moonshotai/Kimi-VL-A3B-Thinking-2506",
+ "moonshotai/MoonViT-SO-400M",
+ "moonshotai/Moonlight-16B-A3B",
+ "moonshotai/Moonlight-16B-A3B-Instruct"
+]

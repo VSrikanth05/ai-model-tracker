@@ -16,11 +16,12 @@ and have a Discord full of people watching.
 | # | Source | Why it's early | Key needed? |
 |---|--------|----------------|-------------|
 | 1 | **API model lists** (OpenAI, Anthropic, Gemini, xAI, Mistral, DeepSeek) | New model IDs often appear in `/models` hours or days before the blog post | Your own API key (free tier is fine) |
-| 2 | **OpenRouter** | Labs test "stealth"/cloaked models here under fake names | No |
-| 3 | **Hugging Face orgs** | Open-weight models (Qwen, DeepSeek, Llama…) land here first, sometimes as empty placeholders | No |
-| 4 | **GitHub repos** (SDKs, vLLM, transformers, llama.cpp, Ollama, SGLang) | Engineers add support for a model before or on launch day | No (token raises the limit) |
+| 2 | **OpenRouter**, new IDs **and price/context changes** | Labs test "stealth"/cloaked models here under fake names; you also get 💲 alerts for price drops, models going FREE, or 200K → 1M context | No |
+| 2b | **npm packages** (Claude Code, Codex, Gemini CLI) | Every new version per tag (latest/next/alpha/nightly). Claude Code and Gemini CLI are also **scanned** for model names on each new version | No |
+| 3 | **Hugging Face orgs** | Open-weight models (Qwen, DeepSeek, Llama, Amazon…) land here first, sometimes as empty placeholders | No |
+| 4 | **GitHub repos**: commits, **pull requests** and releases (SDKs, vLLM, Codex, Claude Code, Gemini CLI, OpenClaw…) | Engineers add support for a model before or on launch day; PRs show it while work is still in progress | Token needed when run on your PC (60/hour limit without) |
 | 5 | **Company blogs (RSS)** | Official announcement, which confirms a leak | No |
-| 6 | **Docs pages** (Claude models, release notes, xAI) | Model or pricing rows sometimes go up early | No |
+| 6 | **Docs and changelogs** (Claude models and release notes, Claude Code CHANGELOG, Antigravity, MiniMax, xAI) | Model or pricing rows sometimes go up early | No |
 | 7 | **Web-app code** (Gemini, AI Studio, ChatGPT, Grok) | Unreleased model names sit in the JavaScript before launch. This is the classic "spotted in code" leak | No |
 
 On the first test run, the code scan alone found names like `gpt-6-sol`,
@@ -131,6 +132,12 @@ On any always-on Linux box, add a cron line:
 | Watch another web app | copy a `type = "bundle"` block and change the `url` |
 | Watch more GitHub repos / HF orgs | add to `repos = [...]` / `orgs = [...]` |
 | A JSON API with a model list | copy a `type = "json_list"` block |
+| Alert on price / context changes for another JSON list | add `track_fields = ["pricing.prompt", ...]` |
+| Watch another npm package | add it to `packages`; to scan its code, add it to `scan` |
+| New codenames in the news | add them to `[alerts] hot` so they get 🔥 |
+
+Each Hugging Face org, GitHub repo, feed and npm package has its **own
+baseline**. Adding one later never floods you with its old items.
 
 ---
 

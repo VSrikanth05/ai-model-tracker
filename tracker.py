@@ -24,10 +24,12 @@ import argparse
 import gzip
 import hashlib
 import html
+import io
 import json
 import os
 import re
 import sys
+import tarfile
 import time
 import tomllib
 import urllib.error
@@ -118,7 +120,7 @@ def load_state(key: str):
 def save_state(key: str, data) -> None:
     STATE_DIR.mkdir(exist_ok=True)
     (STATE_DIR / f"{key}.json").write_text(
-        json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8"
+        json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n"
     )
 
 
@@ -156,7 +158,8 @@ def check_json_list(src: dict, key: str, cfg: dict) -> list[str]:
     data = get_json(src["url"], headers)
     items = data.get(src["list_key"], []) if src.get("list_key") else data
     id_key, label_key = src.get("id_key", "id"), src.get("label_key")
-    current = {}
+    track = src.get("track_fields", [])
+    current, fields_now = {}, {}
     for it in items:
         if isinstance(it, str):
             current[it] = it
@@ -164,9 +167,66 @@ def check_json_list(src: dict, key: str, cfg: dict) -> list[str]:
         mid = it.get(id_key)
         if not mid:
             continue
+        mid = str(mid)
         label = it.get(label_key) if label_key else None
-        current[str(mid)] = f"{mid} — {label}" if label and label != mid else str(mid)
-    return diff_ids(key, current)
+        text = f"{mid} — {label}" if label and label != mid else mid
+        if track:
+            vals = [_dig(it, p) for p in track]
+            fields_now[mid] = [None if v is None else str(v) for v in vals]
+            text += "  [" + ", ".join(_fmt_field(p, v) for p, v in zip(track, vals)) + "]"
+        current[mid] = text
+    out = diff_ids(key, current)
+    if track:
+        out += _field_changes(f"{key}-fields", track, fields_now)
+    return out
+
+
+def _dig(obj, path: str):
+    """_dig(item, 'pricing.prompt') -> item['pricing']['prompt']"""
+    for part in path.split("."):
+        if not isinstance(obj, dict):
+            return None
+        obj = obj.get(part)
+    return obj
+
+
+def _fmt_field(path: str, v) -> str:
+    if v is None:
+        return "?"
+    try:
+        f = float(v)
+    except (TypeError, ValueError):
+        return str(v)
+    if path.startswith("pricing."):
+        name = path.split(".")[-1]
+        if f == 0:
+            return f"{name} FREE"
+        if f < 0:
+            return f"{name} variable"
+        return f"{name} ${f * 1e6:.2f}/M"
+    if "context" in path:
+        return f"{f / 1e6:.3g}M ctx" if f >= 1e6 else f"{f / 1e3:.3g}K ctx"
+    return f"{path} {v}"
+
+
+def _field_changes(fkey: str, track: list[str], fields_now: dict) -> list[str]:
+    """Alert when a known model's price / context length changes."""
+    prev = load_state(fkey)
+    out = []
+    if prev is not None:
+        for mid, vals in fields_now.items():
+            old = prev.get(mid)
+            if old is None or old == vals:
+                continue
+            diffs = [f"{_fmt_field(p, o)} → {_fmt_field(p, n)}"
+                     for p, o, n in zip(track, old, vals) if o != n]
+            out.append(f"💲 {mid}: " + "; ".join(diffs))
+        prev.update(fields_now)
+    else:
+        prev = fields_now
+        log(f"  price/context baseline saved ({len(fields_now)} models)")
+    save_state(fkey, prev)
+    return out
 
 
 def check_huggingface(src: dict, key: str, cfg: dict) -> list[str]:
@@ -174,39 +234,117 @@ def check_huggingface(src: dict, key: str, cfg: dict) -> list[str]:
     headers = {}
     if os.environ.get("HF_TOKEN"):
         headers["Authorization"] = f"Bearer {os.environ['HF_TOKEN']}"
-    current = {}
+    out = []
     for org in src["orgs"]:
         url = (f"https://huggingface.co/api/models?author={urllib.parse.quote(org)}"
                f"&sort=createdAt&direction=-1&limit={src.get('per_org', 30)}")
         try:
-            for m in get_json(url, headers):
-                current[m["id"]] = f"{m['id']}  https://huggingface.co/{m['id']}"
+            current = {m["id"]: f"{m['id']}  https://huggingface.co/{m['id']}"
+                       for m in get_json(url, headers)}
+            # one baseline per org, so adding an org later doesn't flood you
+            out += diff_ids(f"{key}-{slug(org)}", current)
         except Exception as e:  # one bad org shouldn't kill the rest
             log(f"  ! {org}: {e}")
-    return diff_ids(key, current)
+    return out
 
 
 def check_github(src: dict, key: str, cfg: dict) -> list[str]:
-    """Commits and releases in key repos whose message mentions a model."""
+    """Commits, pull requests and releases in key repos whose title mentions a model."""
     headers = {"Accept": "application/vnd.github+json"}
     if os.environ.get("GITHUB_TOKEN"):
         headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
     kw = re.compile(src.get("keywords", "."), re.I)
-    current = {}
+    api = "https://api.github.com/repos"
+    out = []
     for repo in src["repos"]:
+        current = {}
         try:
-            for c in get_json(f"https://api.github.com/repos/{repo}/commits?per_page=50", headers):
+            for c in get_json(f"{api}/{repo}/commits?per_page=50", headers):
                 msg = c["commit"]["message"].splitlines()[0][:200]
                 if kw.search(msg):
                     current[c["sha"]] = f"[{repo}] {msg}  {c['html_url']}"
+            if src.get("pulls", True):
+                # PRs show up while they're still being worked on - earlier than commits
+                for p in get_json(f"{api}/{repo}/pulls?state=all&sort=created&direction=desc&per_page=30", headers):
+                    if kw.search(p["title"]):
+                        current[f"pr:{p['number']}"] = f"[{repo}] PR #{p['number']} {p['title'][:200]}  {p['html_url']}"
             if src.get("releases", True):
-                for r in get_json(f"https://api.github.com/repos/{repo}/releases?per_page=10", headers):
+                for r in get_json(f"{api}/{repo}/releases?per_page=10", headers):
                     title = f"{r.get('tag_name', '')} {r.get('name') or ''}".strip()
                     if kw.search(title):
                         current[f"rel:{r['id']}"] = f"[{repo}] release {title}  {r['html_url']}"
+            out += diff_ids(f"{key}-{slug(repo)}", current)
         except Exception as e:
             log(f"  ! {repo}: {e}")
-    return diff_ids(key, current)
+    return out
+
+
+def check_npm(src: dict, key: str, cfg: dict) -> list[str]:
+    """
+    npm packages (CLIs like Claude Code, Codex, Gemini CLI). Alerts on every new
+    version per dist-tag (latest / next / alpha / nightly...). With `scan`, it
+    also downloads the new version's package and pulls out model-like names,
+    so a model mentioned in the code shows up the minute the version ships.
+    """
+    tag_ignore = re.compile(src.get("tag_ignore", r"darwin|linux|win32|^release-|staging|^false$"), re.I)
+    scan_map = src.get("scan", {})
+    scan_tags = src.get("scan_tags", ["latest", "next"])
+    out = []
+    for pkg in src["packages"]:
+        try:
+            tags = get_json(f"https://registry.npmjs.org/-/package/{pkg.replace('/', '%2f')}/dist-tags")
+        except Exception as e:
+            log(f"  ! {pkg}: {e}")
+            continue
+        tags = {t: v for t, v in tags.items() if not tag_ignore.search(t)}
+        current = {f"{t}@{v}": f"{pkg} {t} → {v}  https://www.npmjs.com/package/{pkg}/v/{v}"
+                   for t, v in tags.items()}
+        tkey = f"{key}-{slug(pkg)}"
+        prev = load_state(tkey)
+        out += diff_ids(tkey, current)
+
+        scan_pkg = scan_map.get(pkg)
+        if not scan_pkg:
+            continue
+        skey = f"{key}-scan-{slug(scan_pkg)}"
+        if load_state(skey) is None:
+            versions = [tags["latest"]] if "latest" in tags else []  # first time: baseline
+        elif prev is None:
+            versions = []
+        else:
+            versions = list(dict.fromkeys(
+                v for t, v in tags.items() if t in scan_tags and f"{t}@{v}" not in prev))
+        found = {}
+        for v in versions:
+            for name in scan_npm_package(scan_pkg, v, src.get("max_scan_mb", 600)):
+                found.setdefault(name, f"{name}   (in {scan_pkg} {v} code)")
+        if found:
+            out += diff_ids(skey, found)
+    return out
+
+
+def scan_npm_package(pkg: str, version: str, max_mb: float) -> set[str]:
+    meta = get_json(f"https://registry.npmjs.org/{pkg}/{version}")
+    size = meta["dist"].get("unpackedSize", 0)
+    if size > max_mb * 1e6:
+        log(f"  {pkg} {version} is {size / 1e6:.0f} MB > max_scan_mb={max_mb}, not scanned")
+        return set()
+    log(f"  scanning {pkg} {version} ({size / 1e6:.0f} MB)…")
+    raw = http_get_bytes(meta["dist"]["tarball"])  # already un-gzipped -> .tar
+    pat = re.compile(DEFAULT_MODEL_PATTERN.encode(), re.I)
+    ignore = re.compile(DEFAULT_IGNORE, re.I)
+    names = set()
+    with tarfile.open(fileobj=io.BytesIO(raw), mode="r:*") as tf:
+        for m in tf:  # read in memory only - nothing is extracted or run
+            if not m.isfile():
+                continue
+            data = tf.extractfile(m).read()
+            for hit in pat.finditer(data):
+                n = hit.group(0).decode("latin-1").lower()
+                if not ignore.search(n):
+                    names.add(n)
+    log(f"  {len(names)} model-like names in {pkg} {version}")
+    return names
 
 
 def parse_feed(raw: bytes) -> list[tuple[str, str, str]]:
@@ -231,14 +369,15 @@ def parse_feed(raw: bytes) -> list[tuple[str, str, str]]:
 
 def check_rss(src: dict, key: str, cfg: dict) -> list[str]:
     """New posts on company blogs / news feeds."""
-    current = {}
+    out = []
     for feed in src["feeds"]:
         try:
-            for ident, title, link in parse_feed(http_get_bytes(feed)):
-                current[ident] = f"{title}  {link}"
+            current = {ident: f"{title}  {link}"
+                       for ident, title, link in parse_feed(http_get_bytes(feed))}
+            out += diff_ids(f"{key}-{slug(feed)}", current)
         except Exception as e:
             log(f"  ! {feed}: {e}")
-    return diff_ids(key, current)
+    return out
 
 
 def html_to_lines(raw: str) -> list[str]:
@@ -255,9 +394,14 @@ def html_to_lines(raw: str) -> list[str]:
     return lines
 
 
+# Lines that come and go on docs pages without meaning anything (cookie banners...)
+PAGE_NOISE = r"cookie|consent|accept all|reject all|privacy (policy|settings)|opens in new tab|^customize\b"
+
+
 def check_page(src: dict, key: str, cfg: dict) -> list[str]:
     """Docs / pricing / changelog page: alert on lines that were added."""
-    lines = html_to_lines(http_get(src["url"]))
+    noise = re.compile(src.get("ignore", PAGE_NOISE), re.I)
+    lines = [l for l in html_to_lines(http_get(src["url"])) if not noise.search(l)]
     if not lines:
         raise RuntimeError("page has no readable text (built by JavaScript?) - use type = \"bundle\" for it")
     prev = load_state(key)
@@ -326,6 +470,7 @@ CHECKERS = {
     "json_list": check_json_list,
     "huggingface": check_huggingface,
     "github": check_github,
+    "npm": check_npm,
     "rss": check_rss,
     "page": check_page,
     "bundle": check_bundle,
