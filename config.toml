@@ -1,0 +1,195 @@
+# ==========================================================================
+#  AI Model Tracker - config
+#  Add, remove or disable sources here (enabled = false).
+#  Secrets (API keys, bot tokens) go in .env - never in this file.
+# ==========================================================================
+
+[settings]
+timeout_seconds = 30
+max_items_per_alert = 15
+
+[alerts]
+# Anything matching one of these (regex, any case) gets a 🔥 and is listed first.
+hot = [
+  'gpt-?6', 'gpt-?5\.[5-9]', '\bo[5-9]\b',
+  'claude', 'opus', 'sonnet', 'haiku', 'mythos',
+  'gemini-?[3-9]', 'ultra',
+  'grok-?[5-9]', 'llama-?[5-9]', 'deepseek-?(v4|r2)', 'qwen-?[4-9]', 'kimi', 'glm-?[5-9]',
+  'sora', 'veo', 'imagen', 'nano.?banana',
+  'preview', 'experimental', 'stealth', 'cloaked', 'alpha', 'beta',
+]
+
+# --------------------------------------------------------------------------
+# 1) API model lists - a new model ID often appears here before the announcement.
+#    Each needs YOUR OWN key in .env. Missing key = source is skipped.
+# --------------------------------------------------------------------------
+[[source]]
+type = "json_list"
+name = "OpenAI API models"
+url = "https://api.openai.com/v1/models"
+list_key = "data"
+id_key = "id"
+key_env = "OPENAI_API_KEY"
+link = "https://platform.openai.com/docs/models"
+
+[[source]]
+type = "json_list"
+name = "Anthropic API models"
+url = "https://api.anthropic.com/v1/models?limit=1000"
+list_key = "data"
+id_key = "id"
+label_key = "display_name"
+key_env = "ANTHROPIC_API_KEY"
+auth_header = "x-api-key"
+auth_prefix = ""
+headers = { "anthropic-version" = "2023-06-01" }
+
+[[source]]
+type = "json_list"
+name = "Google Gemini API models"
+url = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000"
+list_key = "models"
+id_key = "name"
+label_key = "displayName"
+key_env = "GEMINI_API_KEY"
+auth_header = "x-goog-api-key"
+auth_prefix = ""
+
+[[source]]
+type = "json_list"
+name = "xAI API models"
+url = "https://api.x.ai/v1/models"
+list_key = "data"
+id_key = "id"
+key_env = "XAI_API_KEY"
+
+[[source]]
+type = "json_list"
+name = "Mistral API models"
+url = "https://api.mistral.ai/v1/models"
+list_key = "data"
+id_key = "id"
+key_env = "MISTRAL_API_KEY"
+
+[[source]]
+type = "json_list"
+name = "DeepSeek API models"
+url = "https://api.deepseek.com/models"
+list_key = "data"
+id_key = "id"
+key_env = "DEEPSEEK_API_KEY"
+
+# --------------------------------------------------------------------------
+# 2) OpenRouter - public, no key. Labs test "stealth"/cloaked models here.
+# --------------------------------------------------------------------------
+[[source]]
+type = "json_list"
+name = "OpenRouter models"
+url = "https://openrouter.ai/api/v1/models"
+list_key = "data"
+id_key = "id"
+label_key = "name"
+link = "https://openrouter.ai/models?order=newest"
+
+# --------------------------------------------------------------------------
+# 3) Hugging Face - new repos from big labs (open-weight drops land here first).
+# --------------------------------------------------------------------------
+[[source]]
+type = "huggingface"
+name = "Hugging Face new repos"
+orgs = [
+  "openai", "google", "meta-llama", "Qwen", "deepseek-ai", "mistralai",
+  "moonshotai", "zai-org", "MiniMaxAI", "nvidia", "microsoft", "xai-org",
+  "black-forest-labs", "stepfun-ai", "tencent", "baidu",
+]
+per_org = 30
+
+# --------------------------------------------------------------------------
+# 4) GitHub - engineers add support for new models to SDKs and inference
+#    engines, sometimes before launch. Only commits/releases whose title
+#    matches `keywords` are reported.
+# --------------------------------------------------------------------------
+[[source]]
+type = "github"
+name = "GitHub model commits"
+repos = [
+  "openai/openai-python",
+  "anthropics/anthropic-sdk-python",
+  "googleapis/python-genai",
+  "vllm-project/vllm",
+  "huggingface/transformers",
+  "ggml-org/llama.cpp",
+  "ollama/ollama",
+  "sgl-project/sglang",
+]
+keywords = '\b(gpt|o[1-9]|claude|gemini|gemma|grok|llama|qwen|deepseek|mistral|magistral|kimi|glm|minimax|phi|sora|veo)[-\s.]?v?\d|add(s|ed|ing)? (support for|new) model|new model'
+releases = true
+
+# --------------------------------------------------------------------------
+# 5) Blogs / news feeds - official announcements (to confirm a leak).
+# --------------------------------------------------------------------------
+[[source]]
+type = "rss"
+name = "AI company blogs"
+feeds = [
+  "https://openai.com/news/rss.xml",
+  "https://blog.google/technology/ai/rss/",
+  "https://deepmind.google/blog/rss.xml",
+  "https://huggingface.co/blog/feed.xml",
+]
+
+# --------------------------------------------------------------------------
+# 6) Docs / changelog pages - alert on lines that were ADDED.
+#    only_matching = true -> only report added lines that match the hot list.
+# --------------------------------------------------------------------------
+# (Gemini API docs now redirect into AI Studio, a JavaScript app, so they
+#  are covered by the "AI Studio code" bundle source below instead.)
+
+[[source]]
+type = "page"
+name = "Claude models overview"
+url = "https://docs.claude.com/en/docs/about-claude/models/overview"
+
+[[source]]
+type = "page"
+name = "Claude API release notes"
+url = "https://docs.claude.com/en/release-notes/api"
+
+[[source]]
+type = "page"
+name = "xAI models docs"
+url = "https://docs.x.ai/docs/models"
+only_matching = true
+
+# --------------------------------------------------------------------------
+# 7) Web-app code ("bundle") - downloads the page's JavaScript and pulls out
+#    model-like names (gemini-4-pro-preview, gpt-6-mini ...). New names here
+#    are the classic "spotted in code" leak. Some sites block plain scripts;
+#    the test run tells you which ones work.
+# --------------------------------------------------------------------------
+[[source]]
+type = "bundle"
+name = "Gemini web app code"
+url = "https://gemini.google.com/"
+max_scripts = 40
+
+[[source]]
+type = "bundle"
+name = "AI Studio code"
+url = "https://aistudio.google.com/"
+max_scripts = 40
+
+[[source]]
+type = "bundle"
+name = "ChatGPT web app code"
+url = "https://chatgpt.com/"
+max_scripts = 60
+
+[[source]]
+type = "bundle"
+name = "Grok web app code"
+url = "https://grok.com/"
+max_scripts = 160
+
+# claude.ai and meta.ai block plain scripts (HTTP 403) - see README,
+# "Level 3", for watching those with a real browser instead.
