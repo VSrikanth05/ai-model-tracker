@@ -3,3 +3,7 @@
 🛰 Antigravity changelog — 1 new
 • Fork conversations
 ↗ https://antigravity.google/docs/changelog
+
+=== 2026-12-06T20:33:36+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #72279 [Qwen4Exp][Quantization] Let checkpoints quantize HyperConnection projections  https://github.com/vllm-project/vllm/pull/72279
