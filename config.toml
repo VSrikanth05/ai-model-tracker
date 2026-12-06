@@ -9,6 +9,13 @@ timeout_seconds = 30
 max_items_per_alert = 15
 
 [alerts]
+# Who gets what: "all" = every alert, "hot" = only 🔥 lines.
+# Default: your phone (Telegram) buzzes only for big leaks, Discord gets the full feed.
+# If you only set up Telegram, change it to "all" or you'll miss non-hot items
+# (everything is always written to state/findings.log too).
+telegram = "hot"
+discord = "all"
+
 # Anything matching one of these (regex, any case) gets a 🔥 and is listed first.
 hot = [
   'gpt-?6', 'gpt-?5\.[5-9]', '\bo[5-9]\b',
@@ -99,6 +106,50 @@ link = "https://openrouter.ai/models?order=newest"
 track_fields = ["pricing.prompt", "pricing.completion", "context_length"]
 
 # --------------------------------------------------------------------------
+# 2a) Other model catalogs - new IDs, prices and context sizes often land in
+#     these before the announcement. All public, no key.
+# --------------------------------------------------------------------------
+[[source]]
+type = "json_list"
+name = "LiteLLM model prices"
+# litellm adds model IDs + exact pricing the moment providers ship (or leak) them
+url = "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+track_fields = ["input_cost_per_token", "output_cost_per_token", "max_input_tokens"]
+link = "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json"
+
+[[source]]
+type = "json_list"
+name = "Vercel AI Gateway models"
+url = "https://ai-gateway.vercel.sh/v1/models"
+list_key = "data"
+id_key = "id"
+label_key = "name"
+track_fields = ["pricing.input", "pricing.output", "context_window"]
+link = "https://vercel.com/ai-gateway/models"
+
+[[source]]
+type = "json_list"
+name = "OpenCode Zen models"
+# OpenCode's gateway - stealth and free models (big-pickle, *-free) show up here
+url = "https://opencode.ai/zen/v1/models"
+list_key = "data"
+id_key = "id"
+label_key = "name"
+track_fields = ["limit.context"]
+link = "https://opencode.ai/docs/zen"
+
+[[source]]
+type = "json_list"
+name = "models.dev catalog"
+# Huge community catalog (300+ providers). Very complete but noisy - turn on if you want it.
+enabled = false
+url = "https://models.dev/api.json"
+group_key = "models"
+label_key = "name"
+track_fields = ["cost.input", "cost.output", "limit.context"]
+price_per = "million"
+
+# --------------------------------------------------------------------------
 # 2b) npm packages - coding CLIs ship new versions (sometimes with new model
 #     names inside) before the announcement. Alerts on each new version per
 #     tag; `scan` downloads the new version and looks for model names in it.
@@ -112,6 +163,24 @@ packages = ["@anthropic-ai/claude-code", "@openai/codex", "@google/gemini-cli"]
 scan = { "@anthropic-ai/claude-code" = "@anthropic-ai/claude-code-linux-x64", "@google/gemini-cli" = "@google/gemini-cli" }
 scan_tags = ["latest", "next", "preview", "nightly"]
 max_scan_mb = 600
+
+# --------------------------------------------------------------------------
+# 2c) VS Code extensions - new versions and pre-releases. Extensions in
+#     `scan` are downloaded on each new version and searched for model names
+#     (Copilot Chat in particular ships model IDs before they're announced).
+# --------------------------------------------------------------------------
+[[source]]
+type = "vscode"
+name = "VS Code extensions"
+extensions = [
+  "GitHub.copilot-chat",
+  "Google.geminicodeassist",
+  "anthropic.claude-code",
+  "saoudrizwan.claude-dev",       # Cline
+  "RooVeterinaryInc.roo-cline",   # Roo Code
+]
+scan = ["GitHub.copilot-chat", "Google.geminicodeassist", "saoudrizwan.claude-dev", "RooVeterinaryInc.roo-cline"]
+max_scan_mb = 300
 
 # --------------------------------------------------------------------------
 # 3) Hugging Face - new repos from big labs (open-weight drops land here first).
@@ -147,6 +216,10 @@ repos = [
   "anthropics/claude-code",
   "google-gemini/gemini-cli",
   "openclaw/openclaw",
+  "BerriAI/litellm",        # model IDs + pricing added very early
+  "vercel/ai",              # AI SDK providers add new model IDs early
+  "cline/cline",
+  "anomalyco/opencode",     # (was sst/opencode)
 ]
 keywords = '\b(gpt|o[1-9]|claude|opus|sonnet|haiku|gemini|gemma|grok|llama|qwen|deepseek|mistral|magistral|kimi|glm|minimax|phi|sora|veo)[-\s.]?v?\d|add(s|ed|ing)? (support for|new) model|new model|ai ultra|subscription tier|\b[12]m context'
 releases = true
@@ -163,7 +236,20 @@ feeds = [
   "https://blog.google/technology/ai/rss/",
   "https://deepmind.google/blog/rss.xml",
   "https://huggingface.co/blog/feed.xml",
+  "https://mistral.ai/rss.xml",
+  "https://qwenlm.github.io/blog/index.xml",
 ]
+
+# Anthropic and xAI have no RSS feed, so their news pages are watched instead.
+[[source]]
+type = "page"
+name = "Anthropic news"
+url = "https://www.anthropic.com/news"
+
+[[source]]
+type = "page"
+name = "xAI news"
+url = "https://x.ai/news"
 
 # --------------------------------------------------------------------------
 # 6) Docs / changelog pages - alert on lines that were ADDED.

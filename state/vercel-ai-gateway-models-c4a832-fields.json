@@ -1,0 +1,2657 @@
+{
+ "alibaba/qwen-3-14b": [
+  "0.00000012",
+  "0.00000024",
+  "40960"
+ ],
+ "alibaba/qwen-3-30b": [
+  "0.00000012",
+  "0.0000005",
+  "40960"
+ ],
+ "alibaba/qwen-3-32b": [
+  "0.00000015",
+  "0.0000006",
+  "128000"
+ ],
+ "alibaba/qwen3-coder-30b-a3b": [
+  "0.00000015",
+  "0.0000006",
+  "262144"
+ ],
+ "alibaba/qwen3-coder-next": [
+  "0.0000005",
+  "0.0000012",
+  "256000"
+ ],
+ "alibaba/qwen3-embedding-0.6b": [
+  "0.00000001",
+  null,
+  "32768"
+ ],
+ "alibaba/qwen3-embedding-4b": [
+  "0.00000002",
+  null,
+  "32768"
+ ],
+ "alibaba/qwen3-embedding-8b": [
+  "0.00000001",
+  null,
+  "32768"
+ ],
+ "alibaba/qwen3-next-80b-a3b-instruct": [
+  "0.00000009",
+  "0.0000011",
+  "262144"
+ ],
+ "alibaba/qwen3-vl-instruct": [
+  "0.0000002",
+  "0.00000088",
+  "262144"
+ ],
+ "alibaba/qwen3.5-flash": [
+  "0.0000001",
+  "0.0000004",
+  "1000000"
+ ],
+ "alibaba/qwen3.5-plus": [
+  "0.0000004",
+  "0.0000024",
+  "1000000"
+ ],
+ "alibaba/qwen3.6-27b": [
+  "0.0000006",
+  "0.0000036",
+  "256000"
+ ],
+ "alibaba/qwen3.6-35b-a3b": [
+  "0.000000375",
+  "0.00000225",
+  "262144"
+ ],
+ "alibaba/qwen3.6-plus": [
+  "0.0000005",
+  "0.000003",
+  "1000000"
+ ],
+ "alibaba/qwen3.7-flash": [
+  "0.00000003",
+  "0.00000013",
+  "991000"
+ ],
+ "alibaba/qwen3.7-max": [
+  "0.0000025",
+  "0.0000075",
+  "991000"
+ ],
+ "alibaba/qwen3.7-plus": [
+  "0.0000004",
+  "0.0000016",
+  "1000000"
+ ],
+ "alibaba/qwen3.8-2.4t-a95b": [
+  "0.000002",
+  "0.000006",
+  "262144"
+ ],
+ "alibaba/qwen3.8-27b": [
+  "0.00000006",
+  "0.00000196",
+  "262144"
+ ],
+ "alibaba/qwen3.8-flash": [
+  "0.00000015",
+  "0.00000047",
+  "991000"
+ ],
+ "alibaba/qwen3.8-max": [
+  "0.000002",
+  "0.000006",
+  "1000000"
+ ],
+ "alibaba/qwen3.8-max-0902": [
+  "0.000002",
+  "0.000006",
+  "991000"
+ ],
+ "alibaba/qwen3.8-max-prime": [
+  "0.000004",
+  "0.000012",
+  "1000000"
+ ],
+ "alibaba/qwen3.8-omni-flash": [
+  "0.00000015",
+  "0.00000047",
+  "1000000"
+ ],
+ "alibaba/qwen4-35b-a3b": [
+  "0.00000006",
+  "0.00000036",
+  "1000000"
+ ],
+ "alibaba/qwen4-max": [
+  "0.0000015",
+  "0.0000045",
+  "1000000"
+ ],
+ "alibaba/wan-v2.5-t2v-preview": [
+  null,
+  null,
+  "0"
+ ],
+ "alibaba/wan-v2.6-i2v": [
+  null,
+  null,
+  "0"
+ ],
+ "alibaba/wan-v2.6-i2v-flash": [
+  null,
+  null,
+  "0"
+ ],
+ "alibaba/wan-v2.6-r2v": [
+  null,
+  null,
+  "0"
+ ],
+ "alibaba/wan-v2.6-r2v-flash": [
+  null,
+  null,
+  "0"
+ ],
+ "alibaba/wan-v2.6-t2v": [
+  null,
+  null,
+  "0"
+ ],
+ "alibaba/wan-v2.7-r2v": [
+  null,
+  null,
+  "0"
+ ],
+ "alibaba/wan-v2.7-t2v": [
+  null,
+  null,
+  "0"
+ ],
+ "alibaba/wan-v3.0-video": [
+  null,
+  null,
+  "0"
+ ],
+ "alibaba/wan-v3.0-video-prime": [
+  null,
+  null,
+  "0"
+ ],
+ "amazon/ergo-1.0": [
+  "0.000001",
+  "0.000003",
+  "1048576"
+ ],
+ "amazon/nova-2-lite": [
+  "0.00000033",
+  "0.00000275",
+  "1000000"
+ ],
+ "amazon/nova-lite": [
+  "0.00000006",
+  "0.00000024",
+  "300000"
+ ],
+ "amazon/nova-micro": [
+  "0.000000035",
+  "0.00000014",
+  "128000"
+ ],
+ "amazon/nova-pro": [
+  "0.0000008",
+  "0.0000032",
+  "300000"
+ ],
+ "amazon/titan-embed-text-v2": [
+  "0.00000002",
+  null,
+  "0"
+ ],
+ "anthropic/claude-fable-5": [
+  "0.00001",
+  "0.00005",
+  "1000000"
+ ],
+ "anthropic/claude-fable-5-batch": [
+  "0.000005",
+  "0.000025",
+  "1000000"
+ ],
+ "anthropic/claude-fable-5.1": [
+  "0.00001",
+  "0.00005",
+  "1000000"
+ ],
+ "anthropic/claude-fable-5.1-batch": [
+  "0.000005",
+  "0.000025",
+  "1000000"
+ ],
+ "anthropic/claude-fable-5.2": [
+  "0.000008",
+  "0.00004",
+  "1000000"
+ ],
+ "anthropic/claude-fable-5.2-fast": [
+  "0.000016",
+  "0.00008",
+  "1000000"
+ ],
+ "anthropic/claude-fable-5.2-batch": [
+  "0.000004",
+  "0.00002",
+  "1000000"
+ ],
+ "anthropic/claude-haiku-4.5": [
+  "0.000001",
+  "0.000005",
+  "200000"
+ ],
+ "anthropic/claude-haiku-4.5-batch": [
+  "0.0000005",
+  "0.0000025",
+  "200000"
+ ],
+ "anthropic/claude-haiku-5.5": [
+  "0.0000001",
+  "0.0000005",
+  "1000000"
+ ],
+ "anthropic/claude-haiku-5.5-batch": [
+  "0.00000005",
+  "0.00000025",
+  "1000000"
+ ],
+ "anthropic/claude-opus-4.5": [
+  "0.000005",
+  "0.000025",
+  "200000"
+ ],
+ "anthropic/claude-opus-4.5-batch": [
+  "0.0000025",
+  "0.0000125",
+  "200000"
+ ],
+ "anthropic/claude-opus-4.6": [
+  "0.000005",
+  "0.000025",
+  "1000000"
+ ],
+ "anthropic/claude-opus-4.6-batch": [
+  "0.0000025",
+  "0.0000125",
+  "1000000"
+ ],
+ "anthropic/claude-opus-4.7": [
+  "0.000005",
+  "0.000025",
+  "1000000"
+ ],
+ "anthropic/claude-opus-4.7-batch": [
+  "0.0000025",
+  "0.0000125",
+  "1000000"
+ ],
+ "anthropic/claude-opus-4.8": [
+  "0.000005",
+  "0.000025",
+  "1000000"
+ ],
+ "anthropic/claude-opus-4.8-fast": [
+  "0.00001",
+  "0.00005",
+  "1000000"
+ ],
+ "anthropic/claude-opus-4.8-batch": [
+  "0.0000025",
+  "0.0000125",
+  "1000000"
+ ],
+ "anthropic/claude-opus-5": [
+  "0.000005",
+  "0.000025",
+  "1000000"
+ ],
+ "anthropic/claude-opus-5-fast": [
+  "0.00001",
+  "0.00005",
+  "1000000"
+ ],
+ "anthropic/claude-opus-5-batch": [
+  "0.0000025",
+  "0.0000125",
+  "1000000"
+ ],
+ "anthropic/claude-opus-5.5": [
+  "0.000004",
+  "0.00002",
+  "1000000"
+ ],
+ "anthropic/claude-opus-5.5-fast": [
+  "0.000008",
+  "0.00004",
+  "1000000"
+ ],
+ "anthropic/claude-opus-5.5-batch": [
+  "0.000002",
+  "0.00001",
+  "1000000"
+ ],
+ "anthropic/claude-sonnet-4.5": [
+  "0.000003",
+  "0.000015",
+  "1000000"
+ ],
+ "anthropic/claude-sonnet-4.6": [
+  "0.000003",
+  "0.000015",
+  "1000000"
+ ],
+ "anthropic/claude-sonnet-4.6-batch": [
+  "0.0000015",
+  "0.0000075",
+  "1000000"
+ ],
+ "anthropic/claude-sonnet-5": [
+  "0.000002",
+  "0.00001",
+  "1000000"
+ ],
+ "anthropic/claude-sonnet-5-batch": [
+  "0.000001",
+  "0.000005",
+  "1000000"
+ ],
+ "anthropic/claude-sonnet-5.5": [
+  "0.000002",
+  "0.00001",
+  "1000000"
+ ],
+ "anthropic/claude-sonnet-5.5-batch": [
+  "0.000001",
+  "0.000005",
+  "1000000"
+ ],
+ "assemblyai/stt-3.7": [
+  "0",
+  null,
+  null
+ ],
+ "assemblyai/tts-1": [
+  "0.000015",
+  null,
+  null
+ ],
+ "assemblyai/universal-2": [
+  "0",
+  null,
+  null
+ ],
+ "baseten/bison-1": [
+  "0.0000001",
+  "0",
+  "131072"
+ ],
+ "baseten/elephant-1": [
+  "0.000000035",
+  "0",
+  "16384"
+ ],
+ "baseten/groundhog-1": [
+  "0.000000035",
+  "0",
+  "131072"
+ ],
+ "baseten/joey-1": [
+  "0.00000001",
+  "0",
+  "16384"
+ ],
+ "baseten/mammoth-1": [
+  "0.0000001",
+  "0",
+  "16384"
+ ],
+ "bfl/flux-2-flex": [
+  null,
+  null,
+  "0"
+ ],
+ "bfl/flux-2-klein-4b": [
+  null,
+  null,
+  "0"
+ ],
+ "bfl/flux-2-klein-9b": [
+  null,
+  null,
+  "0"
+ ],
+ "bfl/flux-2-max": [
+  null,
+  null,
+  "67300"
+ ],
+ "bfl/flux-2-pro": [
+  null,
+  null,
+  "67300"
+ ],
+ "bfl/flux-3-image": [
+  null,
+  null,
+  "0"
+ ],
+ "bfl/flux-3-image-klein": [
+  null,
+  null,
+  "0"
+ ],
+ "bfl/flux-3-video": [
+  null,
+  null,
+  "0"
+ ],
+ "bfl/flux-3.1-image": [
+  null,
+  null,
+  "0"
+ ],
+ "bfl/flux-kontext-max": [
+  null,
+  null,
+  "512"
+ ],
+ "bfl/flux-kontext-pro": [
+  null,
+  null,
+  "512"
+ ],
+ "bfl/flux-pro-1.0-fill": [
+  null,
+  null,
+  "0"
+ ],
+ "bfl/flux-pro-1.1": [
+  null,
+  null,
+  "0"
+ ],
+ "bfl/flux-pro-1.1-ultra": [
+  null,
+  null,
+  "0"
+ ],
+ "bytedance/seed-2.1-turbo": [
+  "0.0000005",
+  "0.0000025",
+  "262144"
+ ],
+ "bytedance/seedance-2.0": [
+  null,
+  null,
+  "0"
+ ],
+ "bytedance/seedance-2.0-fast": [
+  null,
+  null,
+  "0"
+ ],
+ "bytedance/seedance-2.0-mini": [
+  null,
+  null,
+  "0"
+ ],
+ "bytedance/seedance-2.5": [
+  null,
+  null,
+  "0"
+ ],
+ "bytedance/seedance-2.5-flash": [
+  null,
+  null,
+  "0"
+ ],
+ "bytedance/seedance-v1.0-pro": [
+  null,
+  null,
+  "0"
+ ],
+ "bytedance/seedance-v1.0-pro-fast": [
+  null,
+  null,
+  "0"
+ ],
+ "bytedance/seedream-4.0": [
+  null,
+  null,
+  "0"
+ ],
+ "bytedance/seedream-4.5": [
+  null,
+  null,
+  "0"
+ ],
+ "bytedance/seedream-5.0-lite": [
+  null,
+  null,
+  "0"
+ ],
+ "bytedance/seedream-5.0-pro": [
+  null,
+  null,
+  "0"
+ ],
+ "bytedance/seedream-5.5": [
+  null,
+  null,
+  "0"
+ ],
+ "callstack/apex": [
+  "0.0000005",
+  "0.000003",
+  "262144"
+ ],
+ "cohere/command-a": [
+  "0.0000025",
+  "0.00001",
+  "256000"
+ ],
+ "cohere/embed-v4.0": [
+  "0.00000012",
+  null,
+  "128000"
+ ],
+ "cohere/embed-v5.0-fast": [
+  "0.00000008",
+  null,
+  "128000"
+ ],
+ "cohere/embed-v5.0-pro": [
+  "0.00000012",
+  null,
+  "128000"
+ ],
+ "cohere/rerank-v3.5": [
+  null,
+  null,
+  "4096"
+ ],
+ "cohere/rerank-v4-fast": [
+  null,
+  null,
+  "32000"
+ ],
+ "cohere/rerank-v4-pro": [
+  null,
+  null,
+  "32000"
+ ],
+ "cohere/rerank-v5-fast": [
+  "0.00000002",
+  null,
+  "32768"
+ ],
+ "cohere/rerank-v5-pro": [
+  "0.00000005",
+  null,
+  "32768"
+ ],
+ "convaiinnovations/laya": [
+  "0.0000000105",
+  "0",
+  "8192"
+ ],
+ "deepseek/deepseek-r1": [
+  "0.00000135",
+  "0.0000054",
+  "128000"
+ ],
+ "deepseek/deepseek-v3.1": [
+  "0.00000025",
+  "0.00000095",
+  "163840"
+ ],
+ "deepseek/deepseek-v3.2": [
+  "0.00000062",
+  "0.00000185",
+  "128000"
+ ],
+ "deepseek/deepseek-v3.2-thinking": [
+  "0.00000062",
+  "0.00000185",
+  "128000"
+ ],
+ "deepseek/deepseek-v4-flash": [
+  "0.00000013",
+  "0.00000026",
+  "1000000"
+ ],
+ "deepseek/deepseek-v4-flash-0731": [
+  "0.00000013",
+  "0.00000026",
+  "1000000"
+ ],
+ "deepseek/deepseek-v4-flash-vision-exp": [
+  "0.0000002156",
+  "0.0000006468",
+  "1048576"
+ ],
+ "deepseek/deepseek-v4-pro": [
+  "0.00000132",
+  "0.00000396",
+  "1048600"
+ ],
+ "deepseek/deepseek-v4-pro-0813": [
+  "0.00000132",
+  "0.00000396",
+  "1048600"
+ ],
+ "deepseek/deepseek-v4.1-flash": [
+  "0.0000003",
+  "0.0000012",
+  "1048576"
+ ],
+ "deepseek/deepseek-v4.1-flash-1017": [
+  "0.0000003",
+  "0.0000012",
+  "1048576"
+ ],
+ "deepseek/deepseek-v4.1-flash-1017-fast": [
+  "0.0000006",
+  "0.0000024",
+  "1048576"
+ ],
+ "deepseek/deepseek-v4.1-flash-1017-ultrafast": [
+  "0.0000012",
+  "0.0000048",
+  "1048576"
+ ],
+ "deepseek/deepseek-v4.1-flash-fast": [
+  "0.0000006",
+  "0.0000024",
+  "1048576"
+ ],
+ "elevenlabs/eleven-flash-v2": [
+  "0.00004",
+  null,
+  null
+ ],
+ "elevenlabs/eleven-flash-v2.5": [
+  "0.00004",
+  null,
+  null
+ ],
+ "elevenlabs/eleven-multilingual-v2": [
+  "0.00008",
+  null,
+  null
+ ],
+ "elevenlabs/eleven-realtime-v1-max": [
+  "0.0000018",
+  "0.000009",
+  "0"
+ ],
+ "elevenlabs/eleven-realtime-v1-mini": [
+  "0.0000002",
+  "0.000006",
+  "0"
+ ],
+ "elevenlabs/eleven-v3": [
+  "0.00008",
+  null,
+  null
+ ],
+ "elevenlabs/eleven-v3-conversational": [
+  "0.00004",
+  null,
+  null
+ ],
+ "elevenlabs/eleven-v4": [
+  "0.00008",
+  null,
+  null
+ ],
+ "elevenlabs/eleven-v4-turbo": [
+  "0.00004",
+  null,
+  null
+ ],
+ "elevenlabs/music-v2": [
+  null,
+  null,
+  null
+ ],
+ "elevenlabs/music-v2.5": [
+  null,
+  null,
+  null
+ ],
+ "elevenlabs/scribe-v2": [
+  "0",
+  null,
+  null
+ ],
+ "elevenlabs/scribe-v2-realtime": [
+  null,
+  null,
+  null
+ ],
+ "elevenlabs/sound-effects-v2": [
+  null,
+  null,
+  null
+ ],
+ "elorian/glimpse": [
+  "0.0000006",
+  "0.000003",
+  "220000"
+ ],
+ "fireworks/ember-1": [
+  "0.000003",
+  "0.000015",
+  "1048576"
+ ],
+ "fish-audio/drama-3": [
+  "0.00005",
+  null,
+  null
+ ],
+ "fish-audio/s1": [
+  "0.000015",
+  null,
+  null
+ ],
+ "fish-audio/s2-pro": [
+  "0.000015",
+  null,
+  null
+ ],
+ "fish-audio/s2.1-pro": [
+  "0.000015",
+  null,
+  null
+ ],
+ "fish-audio/s3-pro": [
+  "0",
+  null,
+  null
+ ],
+ "fish-audio/s3-pro-free": [
+  "0",
+  null,
+  null
+ ],
+ "fish-audio/transcribe-1": [
+  "0.0000000001",
+  null,
+  null
+ ],
+ "fish-audio/transcribe-2-pro": [
+  "0",
+  null,
+  null
+ ],
+ "google/gemini-2.5-flash": [
+  "0.0000003",
+  "0.0000025",
+  "1000000"
+ ],
+ "google/gemini-2.5-flash-image": [
+  "0.0000003",
+  "0.0000025",
+  "32768"
+ ],
+ "google/gemini-2.5-flash-lite": [
+  "0.0000001",
+  "0.0000004",
+  "1048576"
+ ],
+ "google/gemini-2.5-flash-lite-batch": [
+  "0.00000005",
+  "0.0000002",
+  "1048576"
+ ],
+ "google/gemini-2.5-pro": [
+  "0.00000125",
+  "0.00001",
+  "1048576"
+ ],
+ "google/gemini-3-flash": [
+  "0.0000005",
+  "0.000003",
+  "1000000"
+ ],
+ "google/gemini-3-flash-batch": [
+  "0.00000025",
+  "0.0000015",
+  "1000000"
+ ],
+ "google/gemini-3-pro-image": [
+  "0.000002",
+  "0.000012",
+  "65536"
+ ],
+ "google/gemini-3.1-flash-image": [
+  "0.0000005",
+  "0.000003",
+  "131072"
+ ],
+ "google/gemini-3.1-flash-lite": [
+  "0.00000025",
+  "0.0000015",
+  "1000000"
+ ],
+ "google/gemini-3.1-flash-lite-batch": [
+  "0.000000125",
+  "0.00000075",
+  "1000000"
+ ],
+ "google/gemini-3.1-flash-lite-image": [
+  "0.00000025",
+  "0.0000015",
+  "65536"
+ ],
+ "google/gemini-3.1-pro-preview": [
+  "0.000002",
+  "0.000012",
+  "1000000"
+ ],
+ "google/gemini-3.1-pro-preview-batch": [
+  "0.000001",
+  "0.000006",
+  "1000000"
+ ],
+ "google/gemini-3.5-flash": [
+  "0.0000015",
+  "0.000009",
+  "1000000"
+ ],
+ "google/gemini-3.5-flash-lite": [
+  "0.0000003",
+  "0.0000025",
+  "1000000"
+ ],
+ "google/gemini-3.5-flash-lite-batch": [
+  "0.00000015",
+  "0.00000125",
+  "1000000"
+ ],
+ "google/gemini-3.5-transcribe": [
+  "0.000002",
+  "0.000012",
+  null
+ ],
+ "google/gemini-3.5-transcribe-live": [
+  "0.0000000001",
+  null,
+  null
+ ],
+ "google/gemini-3.6-flash": [
+  "0.00000075",
+  "0.00000375",
+  "1000000"
+ ],
+ "google/gemini-3.6-flash-batch": [
+  "0.000000375",
+  "0.000001875",
+  "1000000"
+ ],
+ "google/gemini-3.7-flash": [
+  "0.00000075",
+  "0.00000375",
+  "1000000"
+ ],
+ "google/gemini-3.8-flash": [
+  "0.00000075",
+  "0.00000375",
+  "1000000"
+ ],
+ "google/gemini-3.8-flash-lite-tts": [
+  "0.0000005",
+  "0.000006",
+  null
+ ],
+ "google/gemini-3.8-flash-tts": [
+  "0.0000005",
+  "0.000009",
+  null
+ ],
+ "google/gemini-3.8-live": [
+  "0.00000075",
+  "0.0000045",
+  "0"
+ ],
+ "google/gemini-3.8-live-extended-thinking": [
+  "0.00000075",
+  "0.0000045",
+  "0"
+ ],
+ "google/gemini-4-argon": [
+  "0.000004",
+  "0.00002",
+  "1000000"
+ ],
+ "google/gemini-4-carbon": [
+  "0.000004",
+  "0.00002",
+  "1000000"
+ ],
+ "google/gemini-4-hydrogen": [
+  "0.0000015",
+  "0.0000075",
+  "1000000"
+ ],
+ "google/gemini-4-neon": [
+  "0.000003",
+  "0.000015",
+  "1000000"
+ ],
+ "google/gemini-4-neon-fast": [
+  "0.0000054",
+  "0.000027",
+  "1000000"
+ ],
+ "google/gemini-decision-1": [
+  "0.0000001",
+  "0",
+  "262144"
+ ],
+ "google/gemini-embedding-001": [
+  "0.00000015",
+  null,
+  "0"
+ ],
+ "google/gemini-embedding-2": [
+  "0.0000002",
+  null,
+  "0"
+ ],
+ "google/gemini-nano-banana-2.1": [
+  "0.0000015",
+  "0.0000075",
+  "131072"
+ ],
+ "google/gemini-omni-1.2-flash": [
+  "0.0000015",
+  "0.000009",
+  "131072"
+ ],
+ "google/gemini-omni-flash-preview": [
+  "0.0000015",
+  "0.000009",
+  "1000000"
+ ],
+ "google/gemma-4-26b-a4b-it": [
+  "0.00000015",
+  "0.0000006",
+  "262144"
+ ],
+ "google/gemma-4-31b-it": [
+  "0.00000014",
+  "0.0000004",
+  "262144"
+ ],
+ "google/text-embedding-005": [
+  "0.000000025",
+  null,
+  "0"
+ ],
+ "google/text-multilingual-embedding-002": [
+  "0.000000025",
+  null,
+  "0"
+ ],
+ "google/veo-3.1-fast-generate-001": [
+  null,
+  null,
+  "0"
+ ],
+ "google/veo-3.1-generate-001": [
+  null,
+  null,
+  "0"
+ ],
+ "google/veo-3.1-lite-generate-001": [
+  null,
+  null,
+  "0"
+ ],
+ "heygen/heygen-decision-1": [
+  "0.00000014",
+  "0",
+  "131072"
+ ],
+ "heygen/heygen-decision-1-turbo": [
+  "0.00000009",
+  "0",
+  "262144"
+ ],
+ "heygen/heygen-video-1": [
+  null,
+  null,
+  "0"
+ ],
+ "humansand/ampersand-v0.1": [
+  "0.000001",
+  "0.0000052",
+  "1000000"
+ ],
+ "inception/mercury-3": [
+  "0.0000001",
+  "0.00000035",
+  "1000000"
+ ],
+ "inclusionai/ling-3.0-flash": [
+  "0.000000021",
+  "0.000000063",
+  "256000"
+ ],
+ "inclusionai/ling-3.0-flash-fin": [
+  "0.000000075",
+  "0.00000022",
+  "256000"
+ ],
+ "inclusionai/ling-3.0-flash-sante": [
+  "0.000000075",
+  "0.00000022",
+  "256000"
+ ],
+ "inclusionai/ling-3.0-flash-vl": [
+  "0.000000075",
+  "0.00000022",
+  "256000"
+ ],
+ "inclusionai/ling-3.1-flash": [
+  "0.0000003",
+  "0.0000009",
+  "262144"
+ ],
+ "inclusionai/ling-3.1-flash-1019": [
+  "0.0000003",
+  "0.0000009",
+  "1000000"
+ ],
+ "inference-net/schematron-v2-small": [
+  "0.00000005",
+  "0.00000023",
+  "128000"
+ ],
+ "inference-net/schematron-v2-turbo": [
+  "0.00000003",
+  "0.00000015",
+  "128000"
+ ],
+ "interfaze/interfaze-beta": [
+  "0.0000015",
+  "0.0000035",
+  "1000000"
+ ],
+ "klingai/kling-v2.5-turbo-i2v": [
+  null,
+  null,
+  "0"
+ ],
+ "klingai/kling-v2.5-turbo-t2v": [
+  null,
+  null,
+  "0"
+ ],
+ "klingai/kling-v2.6-i2v": [
+  null,
+  null,
+  "0"
+ ],
+ "klingai/kling-v2.6-motion-control": [
+  null,
+  null,
+  "0"
+ ],
+ "klingai/kling-v2.6-t2v": [
+  null,
+  null,
+  "0"
+ ],
+ "klingai/kling-v3.0-i2v": [
+  null,
+  null,
+  "0"
+ ],
+ "klingai/kling-v3.0-motion-control": [
+  null,
+  null,
+  "0"
+ ],
+ "klingai/kling-v3.0-t2v": [
+  null,
+  null,
+  "0"
+ ],
+ "liquid/d1.2": [
+  "0.00000002",
+  "0",
+  "65536"
+ ],
+ "liquid/d1.2-ultra": [
+  "0.000000042",
+  "0",
+  "65536"
+ ],
+ "liquid/d1.3-ultra": [
+  "0.000000042",
+  "0",
+  "65536"
+ ],
+ "liquid/lfm2.5-24b-a2b": [
+  "0.00000005",
+  "0.0000007",
+  "128000"
+ ],
+ "meituan/longcat-2.5": [
+  "0.0000003",
+  "0.0000012",
+  "1048576"
+ ],
+ "meta/llama-3.1-70b": [
+  "0.00000072",
+  "0.00000072",
+  "128000"
+ ],
+ "meta/llama-3.1-8b": [
+  "0.00000022",
+  "0.00000022",
+  "128000"
+ ],
+ "meta/llama-3.3-70b": [
+  "0.00000072",
+  "0.00000072",
+  "128000"
+ ],
+ "meta/llama-4-maverick": [
+  "0.00000024",
+  "0.00000097",
+  "128000"
+ ],
+ "meta/llama-4-scout": [
+  "0.00000017",
+  "0.00000066",
+  "128000"
+ ],
+ "meta/muse-ember": [
+  "0.0000001",
+  "0.0000005",
+  "1048576"
+ ],
+ "meta/muse-glimmer-30b": [
+  "0.00000035",
+  "0.0000015",
+  "131072"
+ ],
+ "meta/muse-image-1.0": [
+  null,
+  null,
+  "0"
+ ],
+ "meta/muse-spark-1.1": [
+  "0.00000125",
+  "0.00000425",
+  "1048576"
+ ],
+ "meta/muse-spark-1.2": [
+  "0.00000125",
+  "0.00000425",
+  "1048576"
+ ],
+ "meta/muse-spark-1.2-contributor": [
+  "0.0000001",
+  "0.0000002",
+  "1048576"
+ ],
+ "meta/muse-spark-1.3": [
+  "0.00000125",
+  "0.00000425",
+  "1048576"
+ ],
+ "meta/muse-spark-1.3-contributor": [
+  "0.0000001",
+  "0.0000002",
+  "1048576"
+ ],
+ "meta/muse-spark-open": [
+  "0.00000125",
+  "0.00000425",
+  "1048576"
+ ],
+ "meta/muse-wonder-1.0": [
+  "0.000004",
+  "0.00002",
+  "1048576"
+ ],
+ "microsoft/decision-1.1": [
+  "0.000000042",
+  "0",
+  "0"
+ ],
+ "microsoft/mai-image-2.6": [
+  "0.000005",
+  "0.000038",
+  "0"
+ ],
+ "microsoft/mai-image-2.6-flash": [
+  "0.00000175",
+  "0.000019",
+  "0"
+ ],
+ "microsoft/mai-image-2.7": [
+  "0.000005",
+  "0.000034",
+  "0"
+ ],
+ "microsoft/mai-image-2.7-flash": [
+  "0.00000175",
+  "0.00001",
+  "0"
+ ],
+ "microsoft/mai-transcribe-2": [
+  "0",
+  null,
+  null
+ ],
+ "microsoft/mai-transcribe-2-streaming": [
+  null,
+  null,
+  null
+ ],
+ "microsoft/mai-transcribe-2.5": [
+  "0",
+  null,
+  null
+ ],
+ "microsoft/mai-voice-2": [
+  "0.000022",
+  null,
+  null
+ ],
+ "microsoft/mai-voice-2-flash": [
+  "0.000015",
+  null,
+  null
+ ],
+ "microsoft/mai-voice-2.1": [
+  "0.000022",
+  null,
+  null
+ ],
+ "microsoft/mai-voice-2.1-flash": [
+  "0.000015",
+  null,
+  null
+ ],
+ "microsoft/microsoft-decision-1": [
+  "0.000000042",
+  "0",
+  "32768"
+ ],
+ "minimax/minimax-h3": [
+  null,
+  null,
+  "0"
+ ],
+ "minimax/minimax-h3-image": [
+  "0.0000023",
+  "0.0000038",
+  "0"
+ ],
+ "minimax/minimax-h3-image-highspeed": [
+  "0.0000023",
+  "0.0000076",
+  "0"
+ ],
+ "minimax/minimax-h3-max": [
+  null,
+  null,
+  "0"
+ ],
+ "minimax/minimax-m2.1": [
+  "0.0000003",
+  "0.0000012",
+  "204800"
+ ],
+ "minimax/minimax-m2.5": [
+  "0.0000003",
+  "0.0000012",
+  "1000000"
+ ],
+ "minimax/minimax-m2.7": [
+  "0.0000003",
+  "0.0000012",
+  "204800"
+ ],
+ "minimax/minimax-m3": [
+  "0.0000003",
+  "0.0000012",
+  "1000000"
+ ],
+ "minimax/minimax-m3.1-flash": [
+  "0.00000015",
+  "0.0000006",
+  "1000000"
+ ],
+ "minimax/minimax-m4": [
+  "0.0000008",
+  "0.0000031",
+  "1000000"
+ ],
+ "mistral/codestral": [
+  "0.0000003",
+  "0.0000009",
+  "128000"
+ ],
+ "mistral/codestral-embed": [
+  "0.00000015",
+  null,
+  "0"
+ ],
+ "mistral/ministral-14b": [
+  "0.0000002",
+  "0.0000002",
+  "262144"
+ ],
+ "mistral/ministral-3b": [
+  "0.0000001",
+  "0.0000001",
+  "131072"
+ ],
+ "mistral/ministral-8b": [
+  "0.00000015",
+  "0.00000015",
+  "262144"
+ ],
+ "mistral/mistral-embed": [
+  "0.0000001",
+  null,
+  "0"
+ ],
+ "mistral/mistral-large-3": [
+  "0.0000005",
+  "0.0000015",
+  "262144"
+ ],
+ "mistral/mistral-large-4": [
+  "0.0000007",
+  "0.0000021",
+  "1048576"
+ ],
+ "mistral/mistral-medium-3.5": [
+  "0.0000015",
+  "0.0000075",
+  "262144"
+ ],
+ "mistral/mistral-nemo": [
+  "0.000000029",
+  "0.00000003",
+  "131072"
+ ],
+ "mistral/mistral-small": [
+  "0.00000015",
+  "0.0000006",
+  "262144"
+ ],
+ "mistral/voxtral-mini-transcribe-3": [
+  "0",
+  null,
+  null
+ ],
+ "mistral/voxtral-mini-tts-3": [
+  "0.000016",
+  null,
+  null
+ ],
+ "mistral/voxtral-small-transcribe-3": [
+  "0",
+  null,
+  null
+ ],
+ "mixedbread/toast-1": [
+  "0.0000003",
+  "0.00000072",
+  "131000"
+ ],
+ "modaic/mo": [
+  "0.00000004",
+  "0",
+  "262144"
+ ],
+ "moonshotai/kimi-k2": [
+  "0.00000057",
+  "0.0000023",
+  "131072"
+ ],
+ "moonshotai/kimi-k2.5": [
+  "0.0000006",
+  "0.000003",
+  "256000"
+ ],
+ "moonshotai/kimi-k2.6": [
+  "0.00000095",
+  "0.000004",
+  "262000"
+ ],
+ "moonshotai/kimi-k2.7-code": [
+  "0.00000095",
+  "0.000004",
+  "256000"
+ ],
+ "moonshotai/kimi-k2.7-code-highspeed": [
+  "0.0000019",
+  "0.000008",
+  "262144"
+ ],
+ "moonshotai/kimi-k3": [
+  "0.000003",
+  "0.000015",
+  "1000000"
+ ],
+ "moonshotai/kimi-k3-fast": [
+  "0.000006",
+  "0.0000225",
+  "1000000"
+ ],
+ "moonshotai/kimi-k3.1-pro": [
+  "0.000002",
+  "0.00001",
+  "1000000"
+ ],
+ "moonshotai/kimi-k3.1-pro-highspeed": [
+  "0.000004",
+  "0.00002",
+  "1048576"
+ ],
+ "morph/morph-v3-fast": [
+  "0.0000008",
+  "0.0000012",
+  "81920"
+ ],
+ "morph/morph-v3-large": [
+  "0.0000009",
+  "0.0000019",
+  "81920"
+ ],
+ "nace-ai/drex-max-v1.2": [
+  "0.00000004",
+  "0",
+  "262144"
+ ],
+ "nvidia/nemotron-3-super-120b-a12b": [
+  "0.00000015",
+  "0.00000065",
+  "256000"
+ ],
+ "nvidia/nemotron-3-ultra-550b-a55b": [
+  "0.0000006",
+  "0.0000024",
+  "1000000"
+ ],
+ "nvidia/nemotron-3.5-lightning": [
+  "0.00000006",
+  "0.00000016",
+  "262144"
+ ],
+ "nvidia/nemotron-3.5-lightning-free": [
+  "0",
+  "0",
+  "1000000"
+ ],
+ "nvidia/nemotron-3.5-super-vl": [
+  "0.0000002",
+  "0.0000005",
+  "1048576"
+ ],
+ "nvidia/nemotron-nano-12b-v2-vl": [
+  "0.0000002",
+  "0.0000006",
+  "131072"
+ ],
+ "nvidia/nemotron-nano-9b-v2": [
+  "0.00000006",
+  "0.00000023",
+  "131072"
+ ],
+ "openai/gpt-4.1": [
+  "0.000002",
+  "0.000008",
+  "1047576"
+ ],
+ "openai/gpt-4.1-fast": [
+  "0.0000035",
+  "0.000014",
+  "1047576"
+ ],
+ "openai/gpt-4.1-batch": [
+  "0.000001",
+  "0.000004",
+  "1047576"
+ ],
+ "openai/gpt-4.1-mini": [
+  "0.0000004",
+  "0.0000016",
+  "1047576"
+ ],
+ "openai/gpt-4.1-mini-fast": [
+  "0.0000007",
+  "0.0000028",
+  "1047576"
+ ],
+ "openai/gpt-4.1-mini-batch": [
+  "0.0000002",
+  "0.0000008",
+  "1047576"
+ ],
+ "openai/gpt-4.1-nano": [
+  "0.0000001",
+  "0.0000004",
+  "1047576"
+ ],
+ "openai/gpt-4o": [
+  "0.0000025",
+  "0.00001",
+  "128000"
+ ],
+ "openai/gpt-4o-fast": [
+  "0.00000425",
+  "0.000017",
+  "128000"
+ ],
+ "openai/gpt-4o-batch": [
+  "0.00000125",
+  "0.000005",
+  "128000"
+ ],
+ "openai/gpt-4o-mini": [
+  "0.00000015",
+  "0.0000006",
+  "128000"
+ ],
+ "openai/gpt-4o-mini-fast": [
+  "0.00000025",
+  "0.000001",
+  "128000"
+ ],
+ "openai/gpt-4o-mini-batch": [
+  "0.000000075",
+  "0.0000003",
+  "128000"
+ ],
+ "openai/gpt-4o-mini-transcribe": [
+  "0.00000125",
+  "0.000005",
+  null
+ ],
+ "openai/gpt-4o-transcribe": [
+  "0.0000025",
+  "0.00001",
+  null
+ ],
+ "openai/gpt-5": [
+  "0.00000125",
+  "0.00001",
+  "400000"
+ ],
+ "openai/gpt-5-fast": [
+  "0.0000025",
+  "0.00002",
+  "400000"
+ ],
+ "openai/gpt-5-batch": [
+  "0.000000625",
+  "0.000005",
+  "400000"
+ ],
+ "openai/gpt-5-codex": [
+  "0.00000125",
+  "0.00001",
+  "400000"
+ ],
+ "openai/gpt-5-mini": [
+  "0.00000025",
+  "0.000002",
+  "400000"
+ ],
+ "openai/gpt-5-mini-fast": [
+  "0.00000045",
+  "0.0000036",
+  "400000"
+ ],
+ "openai/gpt-5-mini-batch": [
+  "0.000000125",
+  "0.000001",
+  "400000"
+ ],
+ "openai/gpt-5-nano": [
+  "0.00000005",
+  "0.0000004",
+  "400000"
+ ],
+ "openai/gpt-5-nano-batch": [
+  "0.000000025",
+  "0.0000002",
+  "400000"
+ ],
+ "openai/gpt-5-pro": [
+  "0.000015",
+  "0.00012",
+  "400000"
+ ],
+ "openai/gpt-5-pro-batch": [
+  "0.0000075",
+  "0.00006",
+  "400000"
+ ],
+ "openai/gpt-5.1-codex": [
+  "0.00000125",
+  "0.00001",
+  "400000"
+ ],
+ "openai/gpt-5.1-codex-max": [
+  "0.00000125",
+  "0.00001",
+  "400000"
+ ],
+ "openai/gpt-5.1-codex-mini": [
+  "0.00000025",
+  "0.000002",
+  "400000"
+ ],
+ "openai/gpt-5.1-thinking": [
+  "0.00000125",
+  "0.00001",
+  "400000"
+ ],
+ "openai/gpt-5.1-thinking-fast": [
+  "0.0000025",
+  "0.00002",
+  "400000"
+ ],
+ "openai/gpt-5.2": [
+  "0.00000175",
+  "0.000014",
+  "400000"
+ ],
+ "openai/gpt-5.2-fast": [
+  "0.0000035",
+  "0.000028",
+  "400000"
+ ],
+ "openai/gpt-5.2-batch": [
+  "0.000000875",
+  "0.000007",
+  "400000"
+ ],
+ "openai/gpt-5.2-codex": [
+  "0.00000175",
+  "0.000014",
+  "400000"
+ ],
+ "openai/gpt-5.2-pro": [
+  "0.000021",
+  "0.000168",
+  "400000"
+ ],
+ "openai/gpt-5.3-codex": [
+  "0.00000175",
+  "0.000014",
+  "400000"
+ ],
+ "openai/gpt-5.3-codex-fast": [
+  "0.0000035",
+  "0.000028",
+  "400000"
+ ],
+ "openai/gpt-5.4": [
+  "0.0000025",
+  "0.000015",
+  "1050000"
+ ],
+ "openai/gpt-5.4-fast": [
+  "0.000005",
+  "0.00003",
+  "1050000"
+ ],
+ "openai/gpt-5.4-batch": [
+  "0.00000125",
+  "0.0000075",
+  "1050000"
+ ],
+ "openai/gpt-5.4-mini": [
+  "0.00000075",
+  "0.0000045",
+  "400000"
+ ],
+ "openai/gpt-5.4-mini-fast": [
+  "0.0000015",
+  "0.000009",
+  "400000"
+ ],
+ "openai/gpt-5.4-mini-batch": [
+  "0.000000375",
+  "0.00000225",
+  "400000"
+ ],
+ "openai/gpt-5.4-nano": [
+  "0.0000002",
+  "0.00000125",
+  "400000"
+ ],
+ "openai/gpt-5.4-nano-batch": [
+  "0.0000001",
+  "0.000000625",
+  "400000"
+ ],
+ "openai/gpt-5.4-pro": [
+  "0.00003",
+  "0.00018",
+  "1050000"
+ ],
+ "openai/gpt-5.5": [
+  "0.000005",
+  "0.00003",
+  "1000000"
+ ],
+ "openai/gpt-5.5-fast": [
+  "0.0000125",
+  "0.000075",
+  "1000000"
+ ],
+ "openai/gpt-5.5-batch": [
+  "0.0000025",
+  "0.000015",
+  "1000000"
+ ],
+ "openai/gpt-5.5-pro": [
+  "0.00003",
+  "0.00018",
+  "1000000"
+ ],
+ "openai/gpt-5.5-pro-batch": [
+  "0.000015",
+  "0.00009",
+  "1000000"
+ ],
+ "openai/gpt-5.6-luna": [
+  "0.0000002",
+  "0.0000012",
+  "1050000"
+ ],
+ "openai/gpt-5.6-luna-fast": [
+  "0.0000004",
+  "0.0000024",
+  "1050000"
+ ],
+ "openai/gpt-5.6-luna-batch": [
+  "0.0000001",
+  "0.0000006",
+  "1050000"
+ ],
+ "openai/gpt-5.6-sol": [
+  "0.000004",
+  "0.00002",
+  "1050000"
+ ],
+ "openai/gpt-5.6-sol-fast": [
+  "0.000008",
+  "0.00004",
+  "1050000"
+ ],
+ "openai/gpt-5.6-sol-batch": [
+  "0.000002",
+  "0.00001",
+  "1050000"
+ ],
+ "openai/gpt-5.6-terra": [
+  "0.000002",
+  "0.000012",
+  "1050000"
+ ],
+ "openai/gpt-5.6-terra-fast": [
+  "0.000004",
+  "0.000024",
+  "1050000"
+ ],
+ "openai/gpt-5.6-terra-batch": [
+  "0.000001",
+  "0.000006",
+  "1050000"
+ ],
+ "openai/gpt-6-astra": [
+  "0.00001",
+  "0.00005",
+  "1050000"
+ ],
+ "openai/gpt-6-astra-fast": [
+  "0.00002",
+  "0.0001",
+  "1050000"
+ ],
+ "openai/gpt-6-astra-batch": [
+  "0.000005",
+  "0.000025",
+  "1050000"
+ ],
+ "openai/gpt-6-luna": [
+  "0.0000001",
+  "0.0000005",
+  "1050000"
+ ],
+ "openai/gpt-6-luna-fast": [
+  "0.0000002",
+  "0.000001",
+  "1050000"
+ ],
+ "openai/gpt-6-luna-batch": [
+  "0.00000005",
+  "0.00000025",
+  "1050000"
+ ],
+ "openai/gpt-6-luna-decisions": [
+  "0.0000001",
+  "0",
+  "1050000"
+ ],
+ "openai/gpt-6-sol": [
+  "0.000002",
+  "0.00001",
+  "1050000"
+ ],
+ "openai/gpt-6-sol-fast": [
+  "0.000004",
+  "0.00002",
+  "1050000"
+ ],
+ "openai/gpt-6-sol-batch": [
+  "0.000001",
+  "0.000005",
+  "1050000"
+ ],
+ "openai/gpt-6.1-sol": [
+  "0.000002",
+  "0.00001",
+  "1050000"
+ ],
+ "openai/gpt-6.1-sol-fast": [
+  "0.000004",
+  "0.00002",
+  "1050000"
+ ],
+ "openai/gpt-6.1-sol-batch": [
+  "0.000001",
+  "0.000005",
+  "1050000"
+ ],
+ "openai/gpt-6.1-terra": [
+  "0.000001",
+  "0.000005",
+  "1050000"
+ ],
+ "openai/gpt-6.1-terra-fast": [
+  "0.000002",
+  "0.00001",
+  "1050000"
+ ],
+ "openai/gpt-6.2-astra": [
+  "0.000008",
+  "0.00004",
+  "1050000"
+ ],
+ "openai/gpt-6.2-astra-fast": [
+  "0.000016",
+  "0.00008",
+  "1050000"
+ ],
+ "openai/gpt-6.2-sol": [
+  "0.000002",
+  "0.00001",
+  "1050000"
+ ],
+ "openai/gpt-6.2-sol-fast": [
+  "0.000004",
+  "0.00002",
+  "1050000"
+ ],
+ "openai/gpt-image-2": [
+  "0.000005",
+  "0.00003",
+  "0"
+ ],
+ "openai/gpt-image-2.5-flare": [
+  "0.000005",
+  "0.00003",
+  "0"
+ ],
+ "openai/gpt-image-2.5-sunburst": [
+  "0.000005",
+  "0.00003",
+  "0"
+ ],
+ "openai/gpt-image-2.6-flare": [
+  "0.000005",
+  "0.00003",
+  "0"
+ ],
+ "openai/gpt-image-2.6-sunburst": [
+  "0.000005",
+  "0.00003",
+  "0"
+ ],
+ "openai/gpt-live-1": [
+  null,
+  null,
+  "0"
+ ],
+ "openai/gpt-live-1.1": [
+  null,
+  null,
+  "0"
+ ],
+ "openai/gpt-live-transcribe": [
+  "0.0000000002",
+  null,
+  null
+ ],
+ "openai/gpt-oss-120b": [
+  "0.0000001",
+  "0.0000005",
+  "131072"
+ ],
+ "openai/gpt-oss-20b": [
+  "0.00000003",
+  "0.00000014",
+  "131072"
+ ],
+ "openai/gpt-oss-safeguard-120b": [
+  "0.00000015",
+  "0.0000006",
+  "128000"
+ ],
+ "openai/gpt-oss-safeguard-20b": [
+  "0.00000007",
+  "0.0000002",
+  "128000"
+ ],
+ "openai/gpt-realtime-1.5": [
+  "0.000004",
+  "0.000016",
+  "0"
+ ],
+ "openai/gpt-realtime-2": [
+  "0.000004",
+  "0.000024",
+  "0"
+ ],
+ "openai/gpt-realtime-2.1": [
+  "0.000004",
+  "0.000024",
+  "128000"
+ ],
+ "openai/gpt-realtime-mini": [
+  "0.0000006",
+  "0.0000024",
+  "0"
+ ],
+ "openai/gpt-realtime-whisper": [
+  "0.0000000002",
+  null,
+  null
+ ],
+ "openai/gpt-transcribe": [
+  "0",
+  null,
+  null
+ ],
+ "openai/o1": [
+  "0.000015",
+  "0.00006",
+  "200000"
+ ],
+ "openai/o3": [
+  "0.000002",
+  "0.000008",
+  "200000"
+ ],
+ "openai/o3-fast": [
+  "0.0000035",
+  "0.000014",
+  "200000"
+ ],
+ "openai/o3-mini": [
+  "0.0000011",
+  "0.0000044",
+  "200000"
+ ],
+ "openai/o3-pro": [
+  "0.00002",
+  "0.00008",
+  "200000"
+ ],
+ "openai/o4-mini": [
+  "0.0000011",
+  "0.0000044",
+  "200000"
+ ],
+ "openai/text-embedding-3-large": [
+  "0.00000013",
+  null,
+  "0"
+ ],
+ "openai/text-embedding-3-small": [
+  "0.00000002",
+  null,
+  "0"
+ ],
+ "openai/text-embedding-ada-002": [
+  "0.0000001",
+  null,
+  "0"
+ ],
+ "openai/tts-1": [
+  "0.000015",
+  null,
+  null
+ ],
+ "openai/tts-1-hd": [
+  "0.00003",
+  null,
+  null
+ ],
+ "openai/whisper-1": [
+  "0.0000000001",
+  null,
+  null
+ ],
+ "paperinstruments/ultramarine-1-flash": [
+  "0.00000015",
+  "0.0000005",
+  "1048576"
+ ],
+ "parallel/parallel-decisions-fast": [
+  null,
+  null,
+  "32000"
+ ],
+ "particle/particle-1": [
+  "0.000000125",
+  "0.0000005",
+  "1048576"
+ ],
+ "perplexity/pplx-decider-flash-v1.2": [
+  "0.00000001",
+  "0",
+  "262144"
+ ],
+ "perplexity/pplx-decider-flash-v1.3": [
+  "0.00000001",
+  "0",
+  "262144"
+ ],
+ "perplexity/pplx-decider-v1.2": [
+  "0.00000002",
+  "0",
+  "262144"
+ ],
+ "perplexity/pplx-decider-v1.3": [
+  "0.00000002",
+  "0",
+  "262144"
+ ],
+ "perplexity/pplx-embed-v1-0.6b": [
+  "0.000000004",
+  null,
+  "32000"
+ ],
+ "perplexity/pplx-embed-v1-4b": [
+  "0.00000003",
+  null,
+  "32000"
+ ],
+ "perplexity/sonar": [
+  "0.00000025",
+  "0.0000025",
+  "127000"
+ ],
+ "quiverai/arrow-2": [
+  "0.000004",
+  "0.00002",
+  "131072"
+ ],
+ "quiverai/arrow-2-telos": [
+  "0.000006",
+  "0.00003",
+  "131072"
+ ],
+ "recraft/recraft-v2": [
+  null,
+  null,
+  "0"
+ ],
+ "recraft/recraft-v3": [
+  null,
+  null,
+  "0"
+ ],
+ "recraft/recraft-v4": [
+  null,
+  null,
+  "0"
+ ],
+ "recraft/recraft-v4-pro": [
+  null,
+  null,
+  "0"
+ ],
+ "recraft/recraft-v4.1": [
+  null,
+  null,
+  "0"
+ ],
+ "recraft/recraft-v4.1-flash": [
+  null,
+  null,
+  "0"
+ ],
+ "recraft/recraft-v4.1-flash-v2": [
+  null,
+  null,
+  "0"
+ ],
+ "recraft/recraft-v4.1-pro": [
+  null,
+  null,
+  "0"
+ ],
+ "recraft/recraft-v4.1-utility": [
+  null,
+  null,
+  "0"
+ ],
+ "recraft/recraft-v4.1-utility-pro": [
+  null,
+  null,
+  "0"
+ ],
+ "recursive/flint-v1.1": [
+  "0",
+  "0",
+  "262144"
+ ],
+ "reflection/beam": [
+  "0.000000125",
+  "0.0000004",
+  "1048576"
+ ],
+ "reflection/beam-contributor": [
+  "0",
+  "0",
+  "1048576"
+ ],
+ "sakana/fugu-max": [
+  "0.000002",
+  "0.000006",
+  "1000000"
+ ],
+ "sakana/fugu-ultra": [
+  "0.000005",
+  "0.00003",
+  "1000000"
+ ],
+ "sakana/fugu-ultra-v2": [
+  "0.000005",
+  "0.00003",
+  "1000000"
+ ],
+ "sakana/namazu": [
+  "0.0000019",
+  "0.000006",
+  "256000"
+ ],
+ "scaledown/extract-1": [
+  "0.00000005",
+  "0",
+  "1000000"
+ ],
+ "scaledown/scaledown-classify-1": [
+  "0.00000005",
+  "0",
+  "0"
+ ],
+ "scaledown/scaledown-extract-1": [
+  "0.00000005",
+  "0",
+  "1000000"
+ ],
+ "scaledown/scaledown-summarize-1": [
+  "0.00000005",
+  "0",
+  "1000000"
+ ],
+ "scaledown/toolcall": [
+  "0",
+  "0",
+  "1000000"
+ ],
+ "stealth/glyph-cluster": [
+  "0",
+  "0",
+  "256000"
+ ],
+ "stealth/tinsel-alpha": [
+  "0",
+  "0",
+  "1048576"
+ ],
+ "stepfun/step-3.7-flash": [
+  "0.0000002",
+  "0.00000115",
+  "256000"
+ ],
+ "stepfun/step-5": [
+  "0.000001",
+  "0.0000027",
+  "1000000"
+ ],
+ "stepfun/step-5-preview": [
+  "0.000001",
+  "0.0000027",
+  "1000000"
+ ],
+ "subquadratic/subq-savant-1.4": [
+  "0.0000001",
+  "0.0000005",
+  "4194304"
+ ],
+ "subquadratic/subq-snap-1.2": [
+  "0.00000004",
+  "0",
+  "393216"
+ ],
+ "tencent/hy-mt2-lite": [
+  "0.000000044",
+  "0.000000177",
+  "8000"
+ ],
+ "tencent/hy-mt2-plus": [
+  "0.000000074",
+  "0.000000295",
+  "8000"
+ ],
+ "tencent/hy-mt2-pro": [
+  "0.000000074",
+  "0.000000295",
+  "8000"
+ ],
+ "tencent/hy3": [
+  "0.00000014",
+  "0.00000058",
+  "262144"
+ ],
+ "tencent/hy4": [
+  "0.000000417",
+  "0.0000012505",
+  "1024000"
+ ],
+ "tencent/hy4-flash": [
+  "0.00000007",
+  "0.000000281",
+  "1024000"
+ ],
+ "tencent/hy4-preview": [
+  "0.000000834",
+  "0.000002501",
+  "1024000"
+ ],
+ "thinkingmachines/inkling": [
+  "0.000001",
+  "0.00000405",
+  "256000"
+ ],
+ "thinkingmachines/inkling-2-mini": [
+  "0.000000075",
+  "0.0000003",
+  "1048576"
+ ],
+ "thinkingmachines/inkling-2-small": [
+  "0.0000003",
+  "0.000001",
+  "1048576"
+ ],
+ "thinkingmachines/inkling-small": [
+  "0.00000045",
+  "0.0000012",
+  "1000000"
+ ],
+ "topaz/proteus": [
+  null,
+  null,
+  "0"
+ ],
+ "topaz/starlight-precise-2.6": [
+  null,
+  null,
+  "0"
+ ],
+ "topaz/wonder-3.5": [
+  null,
+  null,
+  "0"
+ ],
+ "typesafe-ai/jev": [
+  "0.000000042",
+  "0",
+  "32000"
+ ],
+ "typesafe-ai/jev-1.13.0": [
+  "0.000000042",
+  "0",
+  "32000"
+ ],
+ "typesafe-ai/jev-1.14.0": [
+  "0.000000042",
+  "0",
+  "32000"
+ ],
+ "voyage/rerank-2.5": [
+  "0.00000005",
+  null,
+  "32000"
+ ],
+ "voyage/rerank-2.5-lite": [
+  "0.00000002",
+  null,
+  "32000"
+ ],
+ "voyage/rerank-3": [
+  "0.00000005",
+  null,
+  "32000"
+ ],
+ "voyage/rerank-3-lite": [
+  "0.00000002",
+  null,
+  "32000"
+ ],
+ "voyage/voyage-3-large": [
+  "0.00000018",
+  null,
+  "0"
+ ],
+ "voyage/voyage-3.5": [
+  "0.00000006",
+  null,
+  "0"
+ ],
+ "voyage/voyage-3.5-lite": [
+  "0.00000002",
+  null,
+  "0"
+ ],
+ "voyage/voyage-4": [
+  "0.00000006",
+  null,
+  "32000"
+ ],
+ "voyage/voyage-4-large": [
+  "0.00000012",
+  null,
+  "32000"
+ ],
+ "voyage/voyage-4-lite": [
+  "0.00000002",
+  null,
+  "32000"
+ ],
+ "voyage/voyage-code-2": [
+  "0.00000012",
+  null,
+  "0"
+ ],
+ "voyage/voyage-code-3": [
+  "0.00000018",
+  null,
+  "0"
+ ],
+ "voyage/voyage-finance-2": [
+  "0.00000012",
+  null,
+  "0"
+ ],
+ "voyage/voyage-law-2": [
+  "0.00000012",
+  null,
+  "0"
+ ],
+ "spacexai/grok-4.20-multi-agent": [
+  "0.00000125",
+  "0.0000025",
+  "2000000"
+ ],
+ "spacexai/grok-4.20-multi-agent-batch": [
+  "0.000001",
+  "0.000002",
+  "2000000"
+ ],
+ "spacexai/grok-4.20-multi-agent-beta": [
+  "0.00000125",
+  "0.0000025",
+  "2000000"
+ ],
+ "spacexai/grok-4.20-non-reasoning": [
+  "0.00000125",
+  "0.0000025",
+  "2000000"
+ ],
+ "spacexai/grok-4.20-non-reasoning-batch": [
+  "0.000001",
+  "0.000002",
+  "2000000"
+ ],
+ "spacexai/grok-4.20-non-reasoning-beta": [
+  "0.00000125",
+  "0.0000025",
+  "2000000"
+ ],
+ "spacexai/grok-4.20-reasoning": [
+  "0.00000125",
+  "0.0000025",
+  "2000000"
+ ],
+ "spacexai/grok-4.20-reasoning-batch": [
+  "0.000001",
+  "0.000002",
+  "2000000"
+ ],
+ "spacexai/grok-4.20-reasoning-beta": [
+  "0.00000125",
+  "0.0000025",
+  "2000000"
+ ],
+ "spacexai/grok-4.3": [
+  "0.00000125",
+  "0.0000025",
+  "1000000"
+ ],
+ "spacexai/grok-4.3-batch": [
+  "0.000001",
+  "0.000002",
+  "1000000"
+ ],
+ "spacexai/grok-4.5": [
+  "0.000002",
+  "0.000006",
+  "500000"
+ ],
+ "spacexai/grok-4.6": [
+  "0.000002",
+  "0.000006",
+  "500000"
+ ],
+ "spacexai/grok-4.7": [
+  "0.000002",
+  "0.000006",
+  "500000"
+ ],
+ "spacexai/grok-imagine-image": [
+  null,
+  null,
+  "0"
+ ],
+ "spacexai/grok-imagine-image-2.0": [
+  null,
+  null,
+  "0"
+ ],
+ "spacexai/grok-imagine-video": [
+  null,
+  null,
+  "0"
+ ],
+ "spacexai/grok-imagine-video-1.5": [
+  null,
+  null,
+  "0"
+ ],
+ "spacexai/grok-imagine-video-1.5-lite": [
+  null,
+  null,
+  "0"
+ ],
+ "spacexai/grok-stt": [
+  "0",
+  null,
+  null
+ ],
+ "spacexai/grok-tts": [
+  "0.000015",
+  null,
+  null
+ ],
+ "spacexai/grok-voice-3.0": [
+  null,
+  null,
+  "0"
+ ],
+ "xiaomi/mimo-v2.6-flash": [
+  "0.00000014",
+  "0.00000028",
+  "1048576"
+ ],
+ "xiaomi/mimo-v2.6-pro": [
+  "0.000000435",
+  "0.00000087",
+  "1048576"
+ ],
+ "xiaomi/mimo-v2.6-pro-ultraspeed": [
+  "0.00000435",
+  "0.0000087",
+  "1048576"
+ ],
+ "zai/glm-4.5": [
+  "0.0000006",
+  "0.0000022",
+  "128000"
+ ],
+ "zai/glm-4.5-air": [
+  "0.0000002",
+  "0.0000011",
+  "128000"
+ ],
+ "zai/glm-4.5v": [
+  "0.0000006",
+  "0.0000018",
+  "66000"
+ ],
+ "zai/glm-4.6": [
+  "0.0000006",
+  "0.0000022",
+  "200000"
+ ],
+ "zai/glm-4.7": [
+  "0.0000006",
+  "0.0000022",
+  "200000"
+ ],
+ "zai/glm-4.7-flash": [
+  "0.00000007",
+  "0.0000004",
+  "200000"
+ ],
+ "zai/glm-4.7-flashx": [
+  "0.00000006",
+  "0.0000004",
+  "200000"
+ ],
+ "zai/glm-5": [
+  "0.000001",
+  "0.0000032",
+  "202800"
+ ],
+ "zai/glm-5-turbo": [
+  "0.0000012",
+  "0.000004",
+  "202800"
+ ],
+ "zai/glm-5.1": [
+  "0.0000014",
+  "0.0000044",
+  "202800"
+ ],
+ "zai/glm-5.2": [
+  "0.0000014",
+  "0.0000044",
+  "1000000"
+ ],
+ "zai/glm-5.2-fast": [
+  "0.0000028",
+  "0.0000088",
+  "1000000"
+ ],
+ "zai/glm-5.3": [
+  "0.0000014",
+  "0.0000044",
+  "1000000"
+ ],
+ "zai/glm-5.3-fast": [
+  "0.0000021",
+  "0.0000066",
+  "1048576"
+ ],
+ "zai/glm-5.3-flash": [
+  "0.00000015",
+  "0.0000005",
+  "1000000"
+ ],
+ "zai/glm-5.3-flashx": [
+  "0.00000037",
+  "0.00000125",
+  "1000000"
+ ],
+ "zai/glm-5.3-flashx-legal": [
+  "0.00000037",
+  "0.00000125",
+  "1000000"
+ ],
+ "zai/glm-5.4": [
+  "0.0000014",
+  "0.0000044",
+  "1048576"
+ ],
+ "zai/glm-5v-turbo": [
+  "0.0000012",
+  "0.000004",
+  "200000"
+ ]
+}

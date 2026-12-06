@@ -1,0 +1,332 @@
+{
+ "big-pickle": [
+  "200000"
+ ],
+ "mimo-v2.6-flash-free": [
+  "200000"
+ ],
+ "deepseek-v4.1-flash-free": [
+  "200000"
+ ],
+ "claude-fable-5": [
+  "1000000"
+ ],
+ "jev-1.13": [
+  "64000"
+ ],
+ "claude-fable-5-1": [
+  "1000000"
+ ],
+ "claude-haiku-4-5": [
+  "200000"
+ ],
+ "claude-haiku-5-5": [
+  "1000000"
+ ],
+ "claude-opus-4-5": [
+  "200000"
+ ],
+ "claude-opus-4-6": [
+  "1000000"
+ ],
+ "claude-opus-4-7": [
+  "1000000"
+ ],
+ "claude-opus-4-8": [
+  "1000000"
+ ],
+ "claude-opus-5": [
+  "1000000"
+ ],
+ "claude-opus-5-5": [
+  "1000000"
+ ],
+ "claude-sonnet-4-5": [
+  "1000000"
+ ],
+ "claude-sonnet-4-6": [
+  "1000000"
+ ],
+ "claude-sonnet-5": [
+  "1000000"
+ ],
+ "claude-sonnet-5-5": [
+  "1000000"
+ ],
+ "deepseek-v4.1-flash": [
+  "1000000"
+ ],
+ "deepseek-v4-pro": [
+  "1000000"
+ ],
+ "gemini-3.5-flash": [
+  "1048576"
+ ],
+ "gemini-3.5-flash-lite": [
+  "1048576"
+ ],
+ "gemini-3.6-flash": [
+  "1048576"
+ ],
+ "gemini-3.7-flash": [
+  "1048576"
+ ],
+ "gemini-3.8-flash": [
+  "1048576"
+ ],
+ "gemini-4-argon": [
+  "1048576"
+ ],
+ "glm-5.3": [
+  "1000000"
+ ],
+ "glm-5.3-flash": [
+  "1000000"
+ ],
+ "gpt-5": [
+  "400000"
+ ],
+ "gpt-5-codex": [
+  "400000"
+ ],
+ "gpt-5-nano": [
+  "400000"
+ ],
+ "gpt-5.1": [
+  "400000"
+ ],
+ "gpt-5.1-codex": [
+  "400000"
+ ],
+ "gpt-5.1-codex-max": [
+  "400000"
+ ],
+ "gpt-5.1-codex-mini": [
+  "400000"
+ ],
+ "gpt-5.2": [
+  "400000"
+ ],
+ "gpt-5.2-codex": [
+  "400000"
+ ],
+ "gpt-5.3-codex": [
+  "400000"
+ ],
+ "gpt-5.3-codex-spark": [
+  "128000"
+ ],
+ "gpt-5.4": [
+  "1050000"
+ ],
+ "gpt-5.4-mini": [
+  "400000"
+ ],
+ "gpt-5.4-nano": [
+  "400000"
+ ],
+ "gpt-5.4-pro": [
+  "1050000"
+ ],
+ "gpt-5.5": [
+  "1050000"
+ ],
+ "gpt-5.5-pro": [
+  "1050000"
+ ],
+ "gpt-5.6-luna": [
+  "1050000"
+ ],
+ "gpt-5.6-sol": [
+  "1050000"
+ ],
+ "gpt-6-astra": [
+  "1050000"
+ ],
+ "gpt-6-sol": [
+  "1050000"
+ ],
+ "gpt-6.1-sol": [
+  "1050000"
+ ],
+ "gpt-6-luna": [
+  "1050000"
+ ],
+ "gpt-5.6-terra": [
+  "1050000"
+ ],
+ "gpt-image-2.5-sunburst": [
+  "0"
+ ],
+ "grok-4.5": [
+  "500000"
+ ],
+ "grok-4.6": [
+  "500000"
+ ],
+ "grok-4.7": [
+  "500000"
+ ],
+ "grok-build-0.1": [
+  "256000"
+ ],
+ "kimi-k3": [
+  "1048576"
+ ],
+ "minimax-m2.5": [
+  "204800"
+ ],
+ "minimax-m2.7": [
+  "204800"
+ ],
+ "minimax-m3": [
+  "512000"
+ ],
+ "muse-spark-1.2": [
+  "1048576"
+ ],
+ "muse-spark-1.3": [
+  "1048576"
+ ],
+ "muse-wonder-1.0": [
+  "1048576"
+ ],
+ "mistral-large-4": [
+  "524288"
+ ],
+ "qwen3.5-plus": [
+  "262144"
+ ],
+ "qwen3.6-plus": [
+  "262144"
+ ],
+ "qwen3.8-flash": [
+  "1000000"
+ ],
+ "qwen3.8-max": [
+  "262144"
+ ],
+ "gpt-live-1": [
+  "0"
+ ],
+ "iceman-free": [
+  "262144"
+ ],
+ "flint-40b-free": [
+  "262144"
+ ],
+ "nemotron-3.5-super-vl-free": [
+  "1048576"
+ ],
+ "jev-1.13-free": [
+  "64000"
+ ],
+ "nemotron-3.5-lightning-free": [
+  "262144"
+ ],
+ "muse-ember-1.0": [
+  "1048576"
+ ],
+ "claude-fable-5-2": [
+  "1000000"
+ ],
+ "gemini-4-carbon": [
+  "1048576"
+ ],
+ "gemini-decision-1": [
+  "262144"
+ ],
+ "gpt-6-luna-decision": [
+  "1050000"
+ ],
+ "gemini-4-hydrogen": [
+  "1048576"
+ ],
+ "gemini-nano-banana-2.1": [
+  "131072"
+ ],
+ "hy4-flash-free": [
+  "1048576"
+ ],
+ "grok-imagine-image-2.0": [
+  "64000"
+ ],
+ "gpt-6.2-sol": [
+  "1050000"
+ ],
+ "gpt-6.2-astra": [
+  "1050000"
+ ],
+ "gemini-4-neon": [
+  "1048576"
+ ],
+ "text-embedding-3-small": [
+  "8192"
+ ],
+ "text-embedding-3-large": [
+  "8192"
+ ],
+ "gemini-embedding-001": [
+  "2048"
+ ],
+ "gemini-embedding-2": [
+  "8192"
+ ],
+ "codestral-embed": [
+  "8192"
+ ],
+ "mistral-embed": [
+  "8000"
+ ],
+ "qwen3-embedding-8b": [
+  "32768"
+ ],
+ "bge-m3": [
+  "8192"
+ ],
+ "cohere-embed-v5-fast": [
+  "128000"
+ ],
+ "cohere-embed-v5-pro": [
+  "128000"
+ ],
+ "voyage-4": [
+  "32000"
+ ],
+ "voyage-code-4": [
+  "32000"
+ ],
+ "gemini-omni-1.2-flash": [
+  "131072"
+ ],
+ "gpt-live-1.1": [
+  "0"
+ ],
+ "jev-1.14": [
+  "64000"
+ ],
+ "grok-imagine-video-1.5": [
+  "1024"
+ ],
+ "grok-imagine-video-1.5-lite": [
+  "1024"
+ ],
+ "kimi-k3.1-pro": [
+  "1048576"
+ ],
+ "gpt-transcribe": [
+  "0"
+ ],
+ "grok-voice-transcribe-2.0": [
+  "0"
+ ],
+ "seaglass-alpha-free": [
+  "1048576"
+ ],
+ "subq-savant-1.4-free": [
+  "4194304"
+ ],
+ "tinsel-alpha-free": [
+  "1048576"
+ ]
+}

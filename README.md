@@ -17,10 +17,12 @@ and have a Discord full of people watching.
 |---|--------|----------------|-------------|
 | 1 | **API model lists** (OpenAI, Anthropic, Gemini, xAI, Mistral, DeepSeek) | New model IDs often appear in `/models` hours or days before the blog post | Your own API key (free tier is fine) |
 | 2 | **OpenRouter**, new IDs **and price/context changes** | Labs test "stealth"/cloaked models here under fake names; you also get 💲 alerts for price drops, models going FREE, or 200K → 1M context | No |
+| 2a | **LiteLLM prices file, Vercel AI Gateway, OpenCode Zen** (models.dev optional) | New model IDs, exact prices and context sizes often land in these catalogs hours or days early; OpenCode Zen lists stealth/free models | No |
+| 2c | **VS Code extensions** (Copilot Chat, Gemini Code Assist, Claude Code, Cline, Roo Code) | Every new version and pre-release; all but Claude Code are **scanned** for model names on each new version | No |
 | 2b | **npm packages** (Claude Code, Codex, Gemini CLI) | Every new version per tag (latest/next/alpha/nightly). Claude Code and Gemini CLI are also **scanned** for model names on each new version | No |
 | 3 | **Hugging Face orgs** | Open-weight models (Qwen, DeepSeek, Llama, Amazon…) land here first, sometimes as empty placeholders | No |
 | 4 | **GitHub repos**: commits, **pull requests** and releases (SDKs, vLLM, Codex, Claude Code, Gemini CLI, OpenClaw…) | Engineers add support for a model before or on launch day; PRs show it while work is still in progress | Token needed when run on your PC (60/hour limit without) |
-| 5 | **Company blogs (RSS)** | Official announcement, which confirms a leak | No |
+| 5 | **Company news** (RSS for OpenAI, Google, DeepMind, HF, Mistral, Qwen; pages for Anthropic and xAI) | Official announcement, which confirms a leak | No |
 | 6 | **Docs and changelogs** (Claude models and release notes, Claude Code CHANGELOG, Antigravity, MiniMax, xAI) | Model or pricing rows sometimes go up early | No |
 | 7 | **Web-app code** (Gemini, AI Studio, ChatGPT, Grok) | Unreleased model names sit in the JavaScript before launch. This is the classic "spotted in code" leak | No |
 
@@ -49,6 +51,13 @@ confirmed products**.
 * **🔥 hot list** (`[alerts] hot` in `config.toml`): matches such as
   `gpt-6`, `claude`, `gemini-4` or `preview` get a fire emoji and go to the top.
 * Every alert is also saved in `state/findings.log`, so you have a history.
+* **Who gets what** (`[alerts]` in `config.toml`): by default **Telegram gets only
+  🔥 lines**, so your phone buzzes only for big leaks, and **Discord gets
+  everything**. If you only use Telegram, set `telegram = "all"`.
+* **Price/context alerts** fire only on changes of 10% or more, or a move to
+  or from FREE (`min_change_pct` per source). Smaller changes are saved silently.
+* **Changing the model-name pattern** starts a fresh baseline for the code scans
+  instead of alerting on every old name.
 
 ### Files
 

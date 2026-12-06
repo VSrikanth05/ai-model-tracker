@@ -345,6 +345,7 @@
  "claude-wt-admin",
  "gemini-extension.json",
  "gpt-tokenizer",
+ "kimi-code",
  "o3-sh",
  "o5-bmin"
 ]

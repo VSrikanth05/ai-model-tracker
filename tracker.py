@@ -36,6 +36,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -74,11 +75,13 @@ def slug(text: str) -> str:
     return s[:60] + "-" + hashlib.md5(text.encode()).hexdigest()[:6]
 
 
-def http_get_bytes(url: str, headers: dict | None = None) -> bytes:
+def http_get_bytes(url: str, headers: dict | None = None, max_bytes: int | None = None) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
     try:
         with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-            data = r.read()
+            data = r.read(max_bytes + 1) if max_bytes else r.read()
+        if max_bytes and len(data) > max_bytes:
+            raise RuntimeError(f"download bigger than {max_bytes / 1e6:.0f} MB, skipped: {url}")
         if data[:2] == b"\x1f\x8b":  # some servers gzip even when not asked
             data = gzip.decompress(data)
         return data
@@ -96,15 +99,19 @@ def get_json(url: str, headers: dict | None = None):
     return json.loads(http_get(url, headers))
 
 
-def post_json(url: str, payload: dict) -> None:
+def post_json(url: str, payload: dict, headers: dict | None = None):
     req = urllib.request.Request(
         url,
         data=json.dumps(payload).encode(),
-        headers={"Content-Type": "application/json", "User-Agent": UA},
+        headers={"Content-Type": "application/json", "User-Agent": UA, **(headers or {})},
         method="POST",
     )
     with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-        r.read()
+        body = r.read()
+    try:
+        return json.loads(body) if body else None
+    except ValueError:
+        return None
 
 
 # --------------------------------------------------------------------------
@@ -159,26 +166,45 @@ def check_json_list(src: dict, key: str, cfg: dict) -> list[str]:
     items = data.get(src["list_key"], []) if src.get("list_key") else data
     id_key, label_key = src.get("id_key", "id"), src.get("label_key")
     track = src.get("track_fields", [])
+    per = src.get("price_per", "token")
     current, fields_now = {}, {}
-    for it in items:
-        if isinstance(it, str):
-            current[it] = it
-            continue
-        mid = it.get(id_key)
-        if not mid:
-            continue
-        mid = str(mid)
+    for mid, it in _iter_models(items, id_key, src.get("group_key")):
         label = it.get(label_key) if label_key else None
         text = f"{mid} — {label}" if label and label != mid else mid
         if track:
             vals = [_dig(it, p) for p in track]
             fields_now[mid] = [None if v is None else str(v) for v in vals]
-            text += "  [" + ", ".join(_fmt_field(p, v) for p, v in zip(track, vals)) + "]"
+            text += "  [" + ", ".join(_fmt_field(p, v, per) for p, v in zip(track, vals)) + "]"
         current[mid] = text
     out = diff_ids(key, current)
     if track:
-        out += _field_changes(f"{key}-fields", track, fields_now)
+        out += _field_changes(f"{key}-fields", track, fields_now, per, src.get("min_change_pct", 10))
     return out
+
+
+def _iter_models(items, id_key: str, group_key: str | None):
+    """
+    Yields (model_id, model_dict) from the common shapes:
+      list   [{"id": ...}, ...]                     (OpenAI-style)
+      dict   {"model-id": {...}, ...}               (LiteLLM prices file)
+      groups {"provider": {"models": {"id": {...}}}} (models.dev, group_key="models")
+    """
+    if isinstance(items, dict):
+        for k, v in items.items():
+            if not isinstance(v, dict):
+                continue
+            if group_key:
+                for mk, mv in (v.get(group_key) or {}).items():
+                    if isinstance(mv, dict):
+                        yield f"{k}/{mk}", mv
+            elif k != "sample_spec":  # LiteLLM's example entry
+                yield str(k), v
+        return
+    for it in items:
+        if isinstance(it, str):
+            yield it, {}
+        elif isinstance(it, dict) and it.get(id_key):
+            yield str(it[id_key]), it
 
 
 def _dig(obj, path: str):
@@ -190,42 +216,61 @@ def _dig(obj, path: str):
     return obj
 
 
-def _fmt_field(path: str, v) -> str:
+def _fmt_field(path: str, v, per: str = "token") -> str:
+    """per = 'token' (OpenRouter, LiteLLM: $ per token) or 'million' (models.dev)."""
     if v is None:
         return "?"
     try:
         f = float(v)
     except (TypeError, ValueError):
         return str(v)
-    if path.startswith("pricing."):
-        name = path.split(".")[-1]
+    p = path.lower()
+    if any(w in p for w in ("pricing", "cost", "price")):
+        name = "out" if any(w in p for w in ("output", "completion")) else "in"
         if f == 0:
             return f"{name} FREE"
         if f < 0:
             return f"{name} variable"
-        return f"{name} ${f * 1e6:.2f}/M"
-    if "context" in path:
+        return f"{name} ${f * (1e6 if per == 'token' else 1):.4g}/M"
+    if "context" in p or "input_tokens" in p:
         return f"{f / 1e6:.3g}M ctx" if f >= 1e6 else f"{f / 1e3:.3g}K ctx"
     return f"{path} {v}"
 
 
-def _field_changes(fkey: str, track: list[str], fields_now: dict) -> list[str]:
-    """Alert when a known model's price / context length changes."""
+def _big_change(old, new, min_pct: float) -> bool:
+    """True if a value changed by at least min_pct %, or went to/from 0 / missing."""
+    try:
+        o, n = float(old), float(new)
+    except (TypeError, ValueError):
+        return old != new
+    if o == 0 or n == 0:
+        return o != n
+    return abs(n - o) / abs(o) * 100 >= min_pct
+
+
+def _field_changes(fkey: str, track: list[str], fields_now: dict, per: str = "token",
+                   min_pct: float = 10) -> list[str]:
+    """Alert when a known model's price / context length changes by >= min_pct %."""
     prev = load_state(fkey)
     out = []
-    if prev is not None:
-        for mid, vals in fields_now.items():
-            old = prev.get(mid)
-            if old is None or old == vals:
-                continue
-            diffs = [f"{_fmt_field(p, o)} → {_fmt_field(p, n)}"
-                     for p, o, n in zip(track, old, vals) if o != n]
-            out.append(f"💲 {mid}: " + "; ".join(diffs))
-        prev.update(fields_now)
-    else:
-        prev = fields_now
+    if prev is None:
+        save_state(fkey, fields_now)
         log(f"  price/context baseline saved ({len(fields_now)} models)")
-    save_state(fkey, prev)
+        return out
+    changed = False
+    for mid, vals in fields_now.items():
+        old = prev.get(mid)
+        if old == vals:
+            continue
+        changed = True
+        if old is not None:
+            diffs = [f"{_fmt_field(p, o, per)} → {_fmt_field(p, n, per)}"
+                     for p, o, n in zip(track, old, vals) if o != n and _big_change(o, n, min_pct)]
+            if diffs:  # small price wiggles are saved silently
+                out.append(f"💲 {mid}: " + "; ".join(diffs))
+        prev[mid] = vals
+    if changed:  # only rewrite the file when something actually changed
+        save_state(fkey, prev)
     return out
 
 
@@ -306,7 +351,7 @@ def check_npm(src: dict, key: str, cfg: dict) -> list[str]:
         scan_pkg = scan_map.get(pkg)
         if not scan_pkg:
             continue
-        skey = f"{key}-scan-{slug(scan_pkg)}"
+        skey = f"{key}-scan-{slug(scan_pkg)}-{SCAN_TAG}"
         if load_state(skey) is None:
             versions = [tags["latest"]] if "latest" in tags else []  # first time: baseline
         elif prev is None:
@@ -330,21 +375,97 @@ def scan_npm_package(pkg: str, version: str, max_mb: float) -> set[str]:
         log(f"  {pkg} {version} is {size / 1e6:.0f} MB > max_scan_mb={max_mb}, not scanned")
         return set()
     log(f"  scanning {pkg} {version} ({size / 1e6:.0f} MB)…")
-    raw = http_get_bytes(meta["dist"]["tarball"])  # already un-gzipped -> .tar
+    names = scan_archive(http_get_bytes(meta["dist"]["tarball"]))  # already un-gzipped -> .tar
+    log(f"  {len(names)} model-like names in {pkg} {version}")
+    return names
+
+
+def scan_archive(raw: bytes) -> set[str]:
+    """Model-like names inside a .tar (npm) or .zip (.vsix). Read in memory only -
+    nothing is extracted to disk or run."""
     pat = re.compile(DEFAULT_MODEL_PATTERN.encode(), re.I)
     ignore = re.compile(DEFAULT_IGNORE, re.I)
     names = set()
-    with tarfile.open(fileobj=io.BytesIO(raw), mode="r:*") as tf:
-        for m in tf:  # read in memory only - nothing is extracted or run
-            if not m.isfile():
-                continue
-            data = tf.extractfile(m).read()
-            for hit in pat.finditer(data):
-                n = hit.group(0).decode("latin-1").lower()
-                if not ignore.search(n):
-                    names.add(n)
-    log(f"  {len(names)} model-like names in {pkg} {version}")
+
+    def scan(data: bytes):
+        for hit in pat.finditer(data):
+            n = hit.group(0).decode("latin-1").lower()
+            if not ignore.search(n):
+                names.add(n)
+
+    if raw[:4] == b"PK\x03\x04":
+        with zipfile.ZipFile(io.BytesIO(raw)) as zf:
+            for info in zf.infolist():
+                if not info.is_dir():
+                    scan(zf.read(info))
+    else:
+        with tarfile.open(fileobj=io.BytesIO(raw), mode="r:*") as tf:
+            for m in tf:
+                if m.isfile():
+                    scan(tf.extractfile(m).read())
     return names
+
+
+MARKETPLACE = "https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery"
+
+
+def check_vscode(src: dict, key: str, cfg: dict) -> list[str]:
+    """
+    VS Code Marketplace extensions (Copilot Chat, Gemini Code Assist, Cline...).
+    Alerts on new versions, pre-releases included. Extensions listed in `scan`
+    are downloaded on a new version and searched for model names.
+    """
+    ids = src["extensions"]
+    body = {"filters": [{"criteria": [{"filterType": 7, "value": x} for x in ids],
+                         "pageSize": len(ids)}],
+            "flags": 1 | 16 | 128}  # versions + version properties + asset URLs
+    d = post_json(MARKETPLACE, body, {"Accept": "application/json;api-version=7.2-preview.1"})
+    scan_set = {s.lower() for s in src.get("scan", [])}
+    keep = src.get("versions", 10)
+    max_bytes = int(src.get("max_scan_mb", 300) * 1e6)
+    out = []
+    for e in d["results"][0]["extensions"]:
+        ext_id = f"{e['publisher']['publisherName']}.{e['extensionName']}"
+        seen = {}  # newest first: version -> (is_prerelease, asset_uri)
+        for v in e["versions"]:
+            if v["version"] in seen:
+                continue  # same version for another platform
+            pre = any(p.get("key") == "Microsoft.VisualStudio.Code.PreRelease" and p.get("value") == "true"
+                      for p in v.get("properties", []))
+            seen[v["version"]] = (pre, v.get("assetUri"))
+            if len(seen) >= keep:
+                break
+        current = {ver: f"{ext_id} {'pre-release ' if pre else ''}{ver}  "
+                        f"https://marketplace.visualstudio.com/items?itemName={ext_id}"
+                   for ver, (pre, _) in seen.items()}
+        tkey = f"{key}-{slug(ext_id)}"
+        prev = load_state(tkey)
+        out += diff_ids(tkey, current)
+
+        if ext_id.lower() not in scan_set or not seen:
+            continue
+        skey = f"{key}-scan-{slug(ext_id)}-{SCAN_TAG}"
+        if load_state(skey) is None:
+            versions = [next(iter(seen))]  # first time: baseline from the newest
+        elif prev is None:
+            versions = []
+        else:
+            versions = [v for v in seen if v not in prev][:3]
+        found = {}
+        for ver in versions:
+            try:
+                log(f"  scanning {ext_id} {ver}…")
+                raw = http_get_bytes(f"{seen[ver][1]}/Microsoft.VisualStudio.Services.VSIXPackage",
+                                     max_bytes=max_bytes)
+                names = scan_archive(raw)
+                log(f"  {len(names)} model-like names in {ext_id} {ver}")
+                for n in names:
+                    found.setdefault(n, f"{n}   (in {ext_id} {ver} code)")
+            except Exception as ex:
+                log(f"  ! scan {ext_id} {ver}: {ex}")
+        if found:
+            out += diff_ids(skey, found)
+    return out
 
 
 def parse_feed(raw: bytes) -> list[tuple[str, str, str]]:
@@ -394,6 +515,10 @@ def html_to_lines(raw: str) -> list[str]:
     return lines
 
 
+def _line_hash(line: str) -> str:
+    return hashlib.sha1(line.encode("utf-8")).hexdigest()[:12]
+
+
 # Lines that come and go on docs pages without meaning anything (cookie banners...)
 PAGE_NOISE = r"cookie|consent|accept all|reject all|privacy (policy|settings)|opens in new tab|^customize\b"
 
@@ -404,18 +529,23 @@ def check_page(src: dict, key: str, cfg: dict) -> list[str]:
     lines = [l for l in html_to_lines(http_get(src["url"])) if not noise.search(l)]
     if not lines:
         raise RuntimeError("page has no readable text (built by JavaScript?) - use type = \"bundle\" for it")
+    # State keeps short fingerprints of lines, not the lines themselves, and is
+    # only rewritten when the set of lines really changed - keeps the repo small.
+    now = {_line_hash(l) for l in lines}
     prev = load_state(key)
+    if isinstance(prev, list):  # old format: full lines
+        prev = {"hashes": sorted({_line_hash(l) for l in prev})}
     if prev is None:
-        if lines:
-            save_state(key, lines)
-            log(f"  baseline saved ({len(lines)} lines) - alerts start next run")
+        save_state(key, {"hashes": sorted(now)})
+        log(f"  baseline saved ({len(lines)} lines) - alerts start next run")
         return []
-    if len(lines) < 0.3 * len(prev):
+    prev_set = set(prev["hashes"])
+    if len(now) < 0.3 * len(prev_set):
         log("  ! page looks very different (blocked? redesign?) - keeping old baseline")
         return []
-    prev_set = set(prev)
-    added = [l for l in lines if l not in prev_set]
-    save_state(key, lines)
+    added = [l for l in lines if _line_hash(l) not in prev_set]
+    if now != prev_set:
+        save_state(key, {"hashes": sorted(now)})
     if src.get("only_matching"):
         hot = hot_regex(cfg)
         added = [l for l in added if hot.search(l)]
@@ -424,17 +554,31 @@ def check_page(src: dict, key: str, cfg: dict) -> list[str]:
 
 DEFAULT_MODEL_PATTERN = (
     r"\b(?:"
-    r"(?:gpt|o[1-9]|claude|gemini|gemma|llama|qwen|deepseek|sora|veo|imagen|lyria|nano-banana)"
+    r"(?:gpt|o[1-9]|claude|gemini|gemma|llama|qwen|deepseek|sora|veo|imagen|lyria|nano-banana"
+    r"|minimax|glm|kimi|nova|genie|mimo"                           # other model families
+    r"|astra|krypton|helium|gluon|cobalt|argon|neon|pixelbot)"     # known codenames
     r"-[a-z0-9][a-z0-9.\-]{0,40}[a-z0-9]"
     # grok needs a version number (grok-4-fast), else CSS hashes like grok-1dxz92u match
     r"|grok-\d+(?:\.\d+)?(?:-[a-z0-9][a-z0-9.\-]{0,30}[a-z0-9])?\b"
     r")"
 )
-# UI/CSS names that look like models but aren't (gemini-u-top-priority-bg ...)
+# UI/CSS names that look like models but aren't (gemini-u-top-priority-bg, cobalt-blue ...)
 DEFAULT_IGNORE = (
     r"-bg\b|-text\b|gradient|css|uiserver|hover|dialog|banner|tile|loading|"
-    r"-link\b|-icon|-button|\.(mp3|mp4|png|svg|webp|js)$|suggestion|signed-out|panel"
+    r"-link\b|-icon|-button|\.(mp3|mp4|png|svg|webp|js)$|suggestion|signed-out|panel|"
+    r"-(blue|red|green|gray|grey|white|black|purple|orange|yellow|pink)\b|-\d00\b"
 )
+
+
+def pattern_tag(pattern: str) -> str:
+    """Short fingerprint of a pattern. Scan baselines are keyed by it, so changing
+    the pattern starts a fresh baseline instead of alerting on every old name."""
+    return "p" + hashlib.md5(pattern.encode()).hexdigest()[:6]
+
+
+# Package scans (npm, VS Code) use the default pattern; the tag in their state
+# file name changes whenever the pattern does, which starts a fresh baseline.
+SCAN_TAG = pattern_tag(DEFAULT_MODEL_PATTERN + DEFAULT_IGNORE)
 
 
 def check_bundle(src: dict, key: str, cfg: dict) -> list[str]:
@@ -453,7 +597,8 @@ def check_bundle(src: dict, key: str, cfg: dict) -> list[str]:
             texts.append(http_get(urllib.parse.urljoin(page_url, s)))
         except Exception as e:
             log(f"  ! script {s[:60]}: {e}")
-    pat = re.compile(src.get("pattern", DEFAULT_MODEL_PATTERN), re.I)
+    pattern = src.get("pattern", DEFAULT_MODEL_PATTERN)
+    pat = re.compile(pattern, re.I)
     ignore_src = src.get("ignore", DEFAULT_IGNORE)
     ignore = re.compile(ignore_src, re.I) if ignore_src else None
     found = {}
@@ -463,7 +608,7 @@ def check_bundle(src: dict, key: str, cfg: dict) -> list[str]:
             if not (ignore and ignore.search(name)):
                 found[name] = name
     log(f"  scanned {len(texts)} files, {len(found)} model-like names")
-    return diff_ids(key, found)
+    return diff_ids(f"{key}-{pattern_tag(pattern + ignore_src)}", found)
 
 
 CHECKERS = {
@@ -471,6 +616,7 @@ CHECKERS = {
     "huggingface": check_huggingface,
     "github": check_github,
     "npm": check_npm,
+    "vscode": check_vscode,
     "rss": check_rss,
     "page": check_page,
     "bundle": check_bundle,
@@ -505,20 +651,28 @@ def chunks(text: str, size: int):
         text = text[size:]
 
 
-def send_alert(text: str) -> None:
+def send_alert(text: str, hot_text: str | None = None, cfg: dict | None = None) -> None:
+    """
+    text     = the full alert, hot_text = only its 🔥 lines (None if there are none).
+    [alerts] telegram / discord = "all" or "hot" decides which one each gets,
+    e.g. phone buzzes only for big leaks while Discord gets the full feed.
+    """
+    mode = (cfg or {}).get("alerts", {})
     tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     tg_chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     discord = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
-    if tg_token and tg_chat:
+    pick = lambda m: text if m != "hot" else hot_text
+    tg_text, dc_text = pick(mode.get("telegram", "all")), pick(mode.get("discord", "all"))
+    if tg_token and tg_chat and tg_text:
         try:
-            for c in chunks(text, 4000):
+            for c in chunks(tg_text, 4000):
                 post_json(f"https://api.telegram.org/bot{tg_token}/sendMessage",
                           {"chat_id": tg_chat, "text": c, "disable_web_page_preview": True})
         except Exception as e:
             log(f"! Telegram send failed: {e}")
-    if discord:
+    if discord and dc_text:
         try:
-            for c in chunks(text, 1900):
+            for c in chunks(dc_text, 1900):
                 post_json(discord, {"content": c})
                 time.sleep(1)  # stay under Discord's rate limit
         except Exception as e:
@@ -554,7 +708,9 @@ def run_once(cfg: dict, only: str | None = None) -> int:
         STATE_DIR.mkdir(exist_ok=True)
         with FINDINGS_LOG.open("a", encoding="utf-8") as f:
             f.write(f"\n=== {datetime.now(timezone.utc).isoformat(timespec='seconds')}\n{block}\n")
-        send_alert(block)
+        hot = hot_regex(cfg)
+        hot_items = [i for i in items if hot.search(i)]
+        send_alert(block, format_block(src, hot_items, cfg) if hot_items else None, cfg)
     log(f"done - {total} new item(s)")
     return total
 
