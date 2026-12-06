@@ -101,6 +101,27 @@ Open `.env` and fill in what you have. Everything is optional.
 3. **Important:** right-click the server → Notification Settings → **All Messages**.
    Otherwise Discord only notifies on @mentions, and webhook posts arrive silently.
 
+**d) Discord tracker channels (optional, like big tracker servers):**
+Each kind of alert can go to its own read-only channel. Make the channels,
+create one webhook in each, and paste each URL into `.env`:
+
+| `.env` line | Channel | Gets |
+|---|---|---|
+| `DISCORD_WEBHOOK_HOT` | `#🔥-hot-leaks` | a copy of every 🔥 item, from any source |
+| `DISCORD_WEBHOOK_CODE` | `#🧩-code-leaks` | model names found in web-app, npm and VS Code code, plus new versions |
+| `DISCORD_WEBHOOK_MODELS` | `#🤖-new-models` | OpenRouter, LiteLLM, Vercel, OpenCode, Hugging Face |
+| `DISCORD_WEBHOOK_PRICES` | `#💲-price-changes` | price and context changes |
+| `DISCORD_WEBHOOK_GITHUB` | `#🐙-github` | commits, pull requests, releases |
+| `DISCORD_WEBHOOK_NEWS` | `#📰-official-news` | blogs, news, docs, changelogs |
+| `DISCORD_WEBHOOK_URL` | main | anything whose own channel isn't set up yet |
+
+To make them **read-only** (only admins and the tracker can post): put them in one
+category → Edit Category → Permissions → @everyone → **Send Messages ❌**,
+Send Messages in Threads ❌, Create Threads ❌. Webhooks still post.
+`python tracker.py --test-alert` posts one hello in every channel you've set up.
+Add each URL as a GitHub secret with the same name.
+A source can also be sent to a channel by hand: `channel = "news"` in its `config.toml` block.
+
 Both get **every** alert (`telegram = "all"`, `discord = "all"` in `config.toml`).
 Set `telegram = "hot"` if your phone buzzes too much.
 

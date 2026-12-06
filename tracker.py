@@ -651,34 +651,103 @@ def chunks(text: str, size: int):
         text = text[size:]
 
 
-def send_alert(text: str, hot_text: str | None = None, cfg: dict | None = None) -> None:
+# Discord: each kind of alert goes to its own channel. The webhook for channel X
+# comes from DISCORD_WEBHOOK_X; if that one isn't set, DISCORD_WEBHOOK_URL is used,
+# so nothing is lost while you're still setting channels up.
+DISCORD_CHANNELS = {
+    "hot":    "every 🔥 item from any source",
+    "code":   "model names found in web-app, npm and VS Code code + new versions",
+    "models": "new models on OpenRouter, LiteLLM, Vercel, OpenCode, Hugging Face",
+    "prices": "price and context-length changes",
+    "github": "commits, pull requests and releases",
+    "news":   "official blogs, news, docs and changelogs",
+}
+TYPE_CHANNEL = {"bundle": "code", "npm": "code", "vscode": "code",
+                "json_list": "models", "huggingface": "models",
+                "github": "github", "rss": "news", "page": "news"}
+
+
+def _env(name: str) -> str:
+    return os.environ.get(name, "").strip()
+
+
+def discord_url(channel: str) -> str:
+    if channel == "hot":  # extra copy - never falls back, or the main channel gets doubles
+        return _env("DISCORD_WEBHOOK_HOT")
+    return _env(f"DISCORD_WEBHOOK_{channel.upper()}") or _env("DISCORD_WEBHOOK_URL")
+
+
+def telegram_ready() -> bool:
+    return bool(_env("TELEGRAM_BOT_TOKEN") and _env("TELEGRAM_CHAT_ID"))
+
+
+def send_telegram(text: str) -> None:
+    try:
+        for c in chunks(text, 4000):
+            post_json(f"https://api.telegram.org/bot{_env('TELEGRAM_BOT_TOKEN')}/sendMessage",
+                      {"chat_id": _env("TELEGRAM_CHAT_ID"), "text": c, "disable_web_page_preview": True})
+    except Exception as e:
+        log(f"! Telegram send failed: {type(e).__name__}")  # never print the URL: it holds the token
+
+
+def send_discord(url: str, text: str, channel: str = "") -> None:
+    try:
+        for c in chunks(text, 1900):
+            post_json(url, {"content": c, "flags": 4})  # 4 = no link previews, keeps channels tidy
+            time.sleep(1)  # stay under Discord's rate limit
+    except Exception as e:
+        log(f"! Discord send failed{f' (#{channel})' if channel else ''}: {type(e).__name__}")
+
+
+def deliver(src: dict, items: list[str], cfg: dict) -> None:
     """
-    text     = the full alert, hot_text = only its 🔥 lines (None if there are none).
-    [alerts] telegram / discord = "all" or "hot" decides which one each gets,
-    e.g. phone buzzes only for big leaks while Discord gets the full feed.
+    Telegram: one message per source. Discord: items split into channels by kind,
+    plus a copy of every 🔥 item in the hot channel.
+    [alerts] telegram / discord = "all" or "hot" limits either one to 🔥 items.
     """
-    mode = (cfg or {}).get("alerts", {})
-    tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-    tg_chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
-    discord = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
-    pick = lambda m: text if m != "hot" else hot_text
-    tg_text, dc_text = pick(mode.get("telegram", "all")), pick(mode.get("discord", "all"))
-    if tg_token and tg_chat and tg_text:
-        try:
-            for c in chunks(tg_text, 4000):
-                post_json(f"https://api.telegram.org/bot{tg_token}/sendMessage",
-                          {"chat_id": tg_chat, "text": c, "disable_web_page_preview": True})
-        except Exception as e:
-            log(f"! Telegram send failed: {e}")
-    if discord and dc_text:
-        try:
-            for c in chunks(dc_text, 1900):
-                post_json(discord, {"content": c})
-                time.sleep(1)  # stay under Discord's rate limit
-        except Exception as e:
-            log(f"! Discord send failed: {e}")
-    if not ((tg_token and tg_chat) or discord):
+    modes = cfg.get("alerts", {})
+    hot = hot_regex(cfg)
+    only_hot = lambda its: [i for i in its if hot.search(i)]
+
+    tg_items = only_hot(items) if modes.get("telegram", "all") == "hot" else items
+    if telegram_ready() and tg_items:
+        send_telegram(format_block(src, tg_items, cfg))
+
+    groups: dict[str, list[str]] = {}
+    for it in items:
+        ch = "prices" if it.startswith("💲") else src.get("channel") or TYPE_CHANNEL.get(src["type"], "news")
+        groups.setdefault(ch, []).append(it)
+    for ch, its in groups.items():
+        if modes.get("discord", "all") == "hot":
+            its = only_hot(its)
+        url = discord_url(ch)
+        if its and url:
+            send_discord(url, format_block(src, its, cfg), ch)
+    if only_hot(items) and discord_url("hot"):
+        send_discord(discord_url("hot"), format_block(src, only_hot(items), cfg), "hot")
+
+    if not (telegram_ready() or _env("DISCORD_WEBHOOK_URL")
+            or any(discord_url(c) for c in DISCORD_CHANNELS)):
         log("(no Telegram/Discord set in .env - printing only)")
+
+
+def send_test_alert() -> None:
+    """One Telegram message, and one message in every Discord channel you've set up."""
+    where = "GitHub (24/7 runs)" if _env("GITHUB_ACTIONS") else "your PC"
+    sent = []
+    if telegram_ready():
+        send_telegram(f"✅ AI Model Tracker test from {where} - Telegram alerts are working.")
+        sent.append("Telegram")
+    if _env("DISCORD_WEBHOOK_URL"):
+        send_discord(_env("DISCORD_WEBHOOK_URL"),
+                     f"✅ Test from {where} - main channel. Gets anything whose own channel isn't set up.")
+        sent.append("Discord main")
+    for ch, desc in DISCORD_CHANNELS.items():
+        url = _env(f"DISCORD_WEBHOOK_{ch.upper()}")
+        if url:
+            send_discord(url, f"✅ Test from {where} - this is the **{ch}** channel. It gets: {desc}.", ch)
+            sent.append(f"Discord #{ch}")
+    log("test sent to: " + (", ".join(sent) if sent else "nothing - no Telegram/Discord set in .env"))
 
 
 # --------------------------------------------------------------------------
@@ -708,9 +777,7 @@ def run_once(cfg: dict, only: str | None = None) -> int:
         STATE_DIR.mkdir(exist_ok=True)
         with FINDINGS_LOG.open("a", encoding="utf-8") as f:
             f.write(f"\n=== {datetime.now(timezone.utc).isoformat(timespec='seconds')}\n{block}\n")
-        hot = hot_regex(cfg)
-        hot_items = [i for i in items if hot.search(i)]
-        send_alert(block, format_block(src, hot_items, cfg) if hot_items else None, cfg)
+        deliver(src, items, cfg)
     log(f"done - {total} new item(s)")
     return total
 
@@ -764,10 +831,7 @@ def main() -> None:
         return
 
     if args.test_alert:
-        where = "GitHub (24/7 runs)" if os.environ.get("GITHUB_ACTIONS") else "your PC"
-        send_alert(f"✅ AI Model Tracker test message from {where} - alerts are working.")
-        if os.environ.get("TELEGRAM_BOT_TOKEN") or os.environ.get("DISCORD_WEBHOOK_URL"):
-            log("test alert sent (check Telegram/Discord)")
+        send_test_alert()
         return
 
     while True:
