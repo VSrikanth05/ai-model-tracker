@@ -247,3 +247,12 @@
 🔥 [sgl-project/sglang] [Feat] config: Load qwen4 and qwen4_moe checkpoints as Qwen4-Exp (#55674)  https://github.com/sgl-project/sglang/commit/16f6c2486550c81cb373efd13c5e02c74035cb1f
 🔥 [sgl-project/sglang] PR #56090 [Perf] hisparse: Paged KV residency with a host-row cache, ported to DeepSeek-V4  https://github.com/sgl-project/sglang/pull/56090
 • [sgl-project/sglang] PR #56086 [Fix] function_call: Ignore tags outside <tool_call> in Qwen3/Granite  https://github.com/sgl-project/sglang/pull/56086
+
+=== 2026-12-07T22:50:59+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.176.0-alpha.37  https://www.npmjs.com/package/@openai/codex/v/0.176.0-alpha.37
+
+=== 2026-12-07T22:51:22+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Feat] parser: Add the Qwen4 reasoning parser and template detection (#55675)  https://github.com/sgl-project/sglang/commit/3529043266d40a137ab6b031a0f20283f031e430
+🔥 [sgl-project/sglang] [Feat] function_call: Add the Qwen4 tool-call detector (#55676)  https://github.com/sgl-project/sglang/commit/234d7324dd2136e4ec061e98d3a912608063fcd6
