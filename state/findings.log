@@ -98,3 +98,13 @@
 === 2026-12-07T18:21:24+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #72527 [Bugfix][ROCm][Qwen4Exp] Pin the PLE table at its exact size instead of the next power of two  https://github.com/vllm-project/vllm/pull/72527
+
+=== 2026-12-07T18:50:52+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 nvidia/nemotron-3-ultra-550b-a55b: in $0.5/M → in $0.25/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-07T18:51:39+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #72533 [Bugfix][DeepSeek-V4.1] Allow empty Engram head shards  https://github.com/vllm-project/vllm/pull/72533
+🔥 [sgl-project/sglang] [Fix] VLM: Make GLM-4.1V/4.5V/4.6V and GLM-5.3-Flash GPU image preprocessing bit-exact (#55648)  https://github.com/sgl-project/sglang/commit/91c1c89e03141d602cc0e50a66d7857b4ed410d3
