@@ -261,3 +261,15 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #72579 [Doc][Recipe] Qwen4-35B-A3B FP8: other layers stay BF16 as shipped  https://github.com/vllm-project/vllm/pull/72579
 🔥 [vllm-project/vllm] PR #72578 [DeepSeek-V4] Stop runtime JIT of CombineTopkSwaIndicesKernel at offset prefill chunks  https://github.com/vllm-project/vllm/pull/72578
+
+=== 2026-12-07T23:50:52+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.1259/M → in $0.2737/M
+🔥 💲 deepseek/deepseek-v4-pro: in $0.5849/M → in $0.89/M
+🔥 💲 z-ai/glm-5.1: in $0.8498/M → in $1.4/M; out $2.671/M → out $4.4/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.1259/M → in $0.2737/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-07T23:51:37+00:00
+🛰 GitHub model commits — 1 new
+• [BerriAI/litellm] PR #57013 fix(cost-map): move Azure Cohere Rerank v5 and DeepSeek V4.1 Flash retirement dates to the schedule page  https://github.com/BerriAI/litellm/pull/57013
