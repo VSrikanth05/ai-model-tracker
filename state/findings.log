@@ -117,3 +117,26 @@
 === 2026-12-07T19:06:26+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #72536 [Bugfix][Tool Parser] Keep the argument tail in DeepSeek V3/V3.1 streaming when it shares a delta with the call end token  https://github.com/vllm-project/vllm/pull/72536
+
+=== 2026-12-07T19:51:18+00:00
+🛰 npm CLI packages — 131 new
+🔥 @anthropic-ai/claude-code next → 2.1.339  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.339
+🔥 claude-1p-request-classauto   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+🔥 claude-code-android-emulatorframebufferclaude-cod   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+🔥 claude-config.session   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+🔥 claude-code-server.result   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+🔥 claude-code-compactiontengu   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+🔥 claude-lsremote-a   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+🔥 claude-sessions.example.comself-hosted   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+🔥 claude-code-memory-bindingpr   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+🔥 claude-github-actions-claude   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+🔥 claude-code-memory-asked-fromcapabilitiesenvvarre   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+🔥 claude-ol9   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+🔥 claude-science-cellsallow   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+🔥 claude-swarm-claude   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+🔥 claude-in-chrome-mcpcli   (in @anthropic-ai/claude-code-linux-x64 2.1.339 code)
+…and 116 more
+
+=== 2026-12-07T19:51:51+00:00
+🛰 AI company blogs — 1 new
+• Join Google and Kaggle’s new AI Evaluation Intensive  https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/
