@@ -155,3 +155,13 @@
 === 2026-12-07T20:06:32+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #56062 [Doc] [NVIDIA] cookbook: Add Vera Rubin recipe for DeepSeek-V4.1-Flash-1017  https://github.com/sgl-project/sglang/pull/56062
+
+=== 2026-12-07T20:20:52+00:00
+🛰 OpenCode Zen models — 1 new
+• amazon-ergo-1.0 — Amazon Ergo 1.0  [1.05M ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-07T20:21:25+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] [Bugfix] Apply session.update language and prompt to Qwen3-ASR realtime (#61031)  https://github.com/vllm-project/vllm/commit/54d590dfea08569e5b366ac52fa78aea37015697
+• [vllm-project/vllm] [Perf][Model][Multimodal] Batch Gemma 4 vision pooler and fuse vision/audio RMSNorm and 2D RoPE (#60478)  https://github.com/vllm-project/vllm/commit/06ff18d69e2b295b140984d8410810d168cf3a13
