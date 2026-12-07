@@ -174,3 +174,19 @@
 === 2026-12-07T20:36:07+00:00
 🛰 npm CLI packages — 1 new
 🔥 @openai/codex alpha → 0.176.0-alpha.36  https://www.npmjs.com/package/@openai/codex/v/0.176.0-alpha.36
+
+=== 2026-12-07T20:50:51+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 z-ai/glm-5.3-flash: in $0.0356/M → in $0.0399/M
+• 💲 thinkingmachines/inkling-2-mini: in $0.06/M → in $0.02475/M; out $0.24/M → out $0.099/M
+• 💲 ~z-ai/glm-flash-latest: in $0.0356/M → in $0.0399/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.0765/M → in $0.04455/M; out $0.2295/M → out $0.1633/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-07T20:50:55+00:00
+🛰 Hugging Face new repos — 1 new
+• nvidia/Halos-Safety-Reasoner  https://huggingface.co/nvidia/Halos-Safety-Reasoner
+
+=== 2026-12-07T20:51:20+00:00
+🛰 GitHub model commits — 1 new
+🔥 [anomalyco/opencode] PR #68971 docs(console): deprecate Claude Sonnet 4.5  https://github.com/anomalyco/opencode/pull/68971
