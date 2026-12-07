@@ -140,3 +140,18 @@
 === 2026-12-07T19:51:51+00:00
 🛰 AI company blogs — 1 new
 • Join Google and Kaggle’s new AI Evaluation Intensive  https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/
+
+=== 2026-12-07T20:05:52+00:00
+🛰 OpenRouter models — 7 new
+🔥 qwen/qwen4-35b-a3b:tee — Qwen: Qwen4 35B A3B (TEE)  [in $0.039/M, out $0.29/M, 1.05M ctx]
+🔥 z-ai/glm-5.2:tee — Z.ai: GLM 5.2 (TEE)  [in $0.55/M, out $1.75/M, 1.05M ctx]
+🔥 z-ai/glm-5.1:tee — Z.ai: GLM 5.1 (TEE)  [in $0.85/M, out $2.75/M, 203K ctx]
+🔥 💲 z-ai/glm-5.1: in $1.4/M → in $0.8498/M; out $4.4/M → out $2.671/M
+• thinkingmachines/inkling-2-mini:tee — Thinking Machines: Inkling 2 Mini (TEE)  [in $0.025/M, out $0.1/M, 262K ctx]
+• google/gemma-4-26b-a4b-it:tee — Google: Gemma 4 26B A4B  (TEE)  [in $0.045/M, out $0.165/M, 262K ctx]
+• 💲 mistralai/mistral-small-3.2-24b-instruct: 256K ctx → 131K ctx
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-07T20:06:32+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56062 [Doc] [NVIDIA] cookbook: Add Vera Rubin recipe for DeepSeek-V4.1-Flash-1017  https://github.com/sgl-project/sglang/pull/56062
