@@ -82,3 +82,9 @@
 • macOS users can now execute agent terminal commands within a sandbox to prevent damage to files outside the workspace.
 • Improvements (1) Terminal commands can now be executed within a sandbox for macOS users.
 ↗ https://antigravity.google/docs/changelog
+
+=== 2026-12-07T18:12:44+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 z-ai/glm-5.3-flash: out $0.0815/M → out $0.125/M
+• 💲 ~z-ai/glm-flash-latest: out $0.0815/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
