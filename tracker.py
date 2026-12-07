@@ -691,7 +691,26 @@ def send_telegram(text: str) -> None:
         log(f"! Telegram send failed: {type(e).__name__}")  # never print the URL: it holds the token
 
 
+def webhook_problem(url: str) -> str:
+    """Says what's wrong with a webhook secret without ever printing it."""
+    if re.fullmatch(r"https://(?:\w+\.)?discord(?:app)?\.com/api/webhooks/\d+/[\w-]+", url):
+        return ""
+    if "=" in url and url.split("=", 1)[0].isupper():
+        return "it starts with a NAME= part - paste only the https://discord.com/api/webhooks/... link"
+    if not url.startswith("https://"):
+        return "it doesn't start with https:// - paste only the https://discord.com/api/webhooks/... link"
+    if "discord" not in url:
+        return "it isn't a discord.com webhook link"
+    if any(c.isspace() for c in url) or url.startswith(("'", '"')) or url.endswith(("'", '"')):
+        return "it has spaces or quotes in it"
+    return f"it doesn't look like a full webhook link ({len(url)} characters, a full one is about 120)"
+
+
 def send_discord(url: str, text: str, channel: str = "") -> None:
+    bad = webhook_problem(url)
+    if bad:
+        log(f"! Discord webhook{f' for #{channel}' if channel else ''} is wrong: {bad}")
+        return
     try:
         for c in chunks(text, 1900):
             post_json(url, {"content": c, "flags": 4})  # 4 = no link previews, keeps channels tidy
