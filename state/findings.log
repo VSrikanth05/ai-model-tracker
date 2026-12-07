@@ -256,3 +256,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Feat] parser: Add the Qwen4 reasoning parser and template detection (#55675)  https://github.com/sgl-project/sglang/commit/3529043266d40a137ab6b031a0f20283f031e430
 🔥 [sgl-project/sglang] [Feat] function_call: Add the Qwen4 tool-call detector (#55676)  https://github.com/sgl-project/sglang/commit/234d7324dd2136e4ec061e98d3a912608063fcd6
+
+=== 2026-12-07T23:21:23+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #72579 [Doc][Recipe] Qwen4-35B-A3B FP8: other layers stay BF16 as shipped  https://github.com/vllm-project/vllm/pull/72579
+🔥 [vllm-project/vllm] PR #72578 [DeepSeek-V4] Stop runtime JIT of CombineTopkSwaIndicesKernel at offset prefill chunks  https://github.com/vllm-project/vllm/pull/72578
