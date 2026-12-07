@@ -195,3 +195,12 @@
 🛰 GitHub model commits — 2 new
 🔥 [anomalyco/opencode] docs(console): deprecate Claude Sonnet 4.5 (#68971)  https://github.com/anomalyco/opencode/commit/1825936c72e3f778bef9115d0d43990b272aeec9
 • [sgl-project/sglang] PR #56074 [Feat] quantization: Let configs opt in to Qwen3-VL vision quantization  https://github.com/sgl-project/sglang/pull/56074
+
+=== 2026-12-07T21:21:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56077 [Fix] HiCache: Count DeepSeek-V4 host pool bytes per slot across all layers  https://github.com/sgl-project/sglang/pull/56077
+
+=== 2026-12-07T21:21:29+00:00
+🛰 Claude models overview — 1 new
+•  GET / v1/ models
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
