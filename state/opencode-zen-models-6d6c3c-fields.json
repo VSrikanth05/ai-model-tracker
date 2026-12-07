@@ -328,5 +328,8 @@
  ],
  "tinsel-alpha-free": [
   "1048576"
+ ],
+ "deepseek-v4.1-flash-ultra-fast": [
+  "1000000"
  ]
 }

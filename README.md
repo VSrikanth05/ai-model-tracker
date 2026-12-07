@@ -51,6 +51,11 @@ confirmed products**.
 * **🔥 hot list** (`[alerts] hot` in `config.toml`): matches such as
   `gpt-6`, `claude`, `gemini-4` or `preview` get a fire emoji and go to the top.
 * Every alert is also saved in `state/findings.log`, so you have a history.
+* **Run log:** every run adds one line to `state/runs.log` (time in IST, sources OK,
+  errors, how many new items and from where). Open it on GitHub to see it's running.
+* **Daily status:** once a day (first run after 9:00 IST, `status_hour` in
+  `config.toml`) Telegram and Discord get "✅ AI Model Tracker is running: N runs,
+  N new, any sources with errors". If that message stops coming, something is wrong.
 * **Who gets what** (`[alerts]` in `config.toml`): both Telegram and Discord get
   everything, with 🔥 items first. Set either to `"hot"` to get only 🔥 lines there.
 * **Price/context alerts** fire only on changes of 10% or more, or a move to
@@ -67,6 +72,8 @@ confirmed products**.
 | `.env.example` | Copy to `.env` and add your keys and bot tokens |
 | `.github/workflows/tracker.yml` | Runs it free on GitHub every 15 minutes |
 | `state/` | Memory of what has been seen (created automatically) |
+| `state/runs.log` | One line per run: is it running, did anything fail |
+| `state/findings.log` | Every alert ever sent |
 
 ---
 
@@ -101,8 +108,9 @@ Open `.env` and fill in what you have. Everything is optional.
 3. **Important:** right-click the server → Notification Settings → **All Messages**.
    Otherwise Discord only notifies on @mentions, and webhook posts arrive silently.
 
-**d) Discord tracker channels (optional, like big tracker servers):**
-Each kind of alert can go to its own read-only channel. Make the channels,
+**d) Discord tracker channels (optional, OFF by default):**
+By default every alert goes to the one channel of `DISCORD_WEBHOOK_URL`.
+To split them like big tracker servers, set `discord_channels = true` in `config.toml`. Then each kind of alert can go to its own read-only channel. Make the channels,
 create one webhook in each, and paste each URL into `.env`:
 
 | `.env` line | Channel | Gets |
@@ -140,7 +148,7 @@ python tracker.py
 ## 4. Run it 24/7
 
 ### Option A: GitHub Actions (free, your PC can be off) ✅ best
-1. Create a **private** GitHub repo and upload this folder (`.env` is
+1. Create a **public** GitHub repo (unlimited free minutes; private repos get 2,000/month) and upload this folder (`.env` is
    git-ignored and never uploaded).
 2. Repo → Settings → Secrets and variables → Actions → add each key from
    `.env` as a secret, with the same names.

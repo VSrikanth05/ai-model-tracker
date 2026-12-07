@@ -7,3 +7,78 @@
 === 2026-12-06T20:33:36+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #72279 [Qwen4Exp][Quantization] Let checkpoints quantize HyperConnection projections  https://github.com/vllm-project/vllm/pull/72279
+
+=== 2026-12-07T17:50:28+00:00
+🛰 OpenRouter models — 10 new
+🔥 baidu/ernie-5.5-flash-preview — Baidu: ERNIE-5.5-Flash-Preview  [in $0.28/M, out $1.13/M, 1.02M ctx]
+🔥 💲 tencent/hy4-preview: in $0.7506/M → in $0.834/M; out $2.251/M → out $2.501/M
+🔥 💲 deepseek/deepseek-v4-pro: in $0.89/M → in $0.7573/M
+• inclusionai/ling-3.2-flash — inclusionAI: Ling 3.2 Flash  [in $0.3/M, out $0.9/M, 262K ctx]
+• 💲 inclusionai/lingsante-3.1-air-vl: in $0.06/M → in $0.12/M; out $0.18/M → out $0.36/M
+• 💲 xiaomi/mimo-v2.6-flash-mopd: in $0.25/M → in $0.5/M; out $0.5/M → out $1/M
+• 💲 qwen/qwen3.6-27b: out $2/M → out $2.43/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.0675/M → in $0.09/M; out $0.225/M → out $0.27/M
+• 💲 google/gemma-3-27b-it: out $0.45/M → out $0.16/M
+• 💲 deepseek/deepseek-chat: in $0.2574/M → in $0.32/M; out $1.029/M → out $0.89/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-07T17:50:30+00:00
+🛰 LiteLLM model prices — 2 new
+• fal_ai/alibaba/happy-wan/text-to-video  [?, ?, ?]
+• fal_ai/alibaba/happy-wan/image-to-video  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-07T17:50:33+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 💲 subquadratic/subq-savant-1.4: in $0.1/M → in FREE; out $0.5/M → out FREE
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-07T17:50:36+00:00
+🛰 OpenCode Zen models — 1 new
+🔥 deepseek-v4.1-flash-ultra-fast — DeepSeek V4.1 Flash Ultra Fast  [1M ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-07T17:51:14+00:00
+🛰 npm CLI packages — 3 new
+🔥 @openai/codex alpha → 0.176.0-alpha.35  https://www.npmjs.com/package/@openai/codex/v/0.176.0-alpha.35
+• @google/gemini-cli latest → 0.72.1  https://www.npmjs.com/package/@google/gemini-cli/v/0.72.1
+• @google/gemini-cli nightly → 0.73.0-nightly.20261207.g8ba1fdb29  https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0-nightly.20261207.g8ba1fdb29
+
+=== 2026-12-07T17:52:28+00:00
+🛰 GitHub model commits — 28 new
+🔥 [vllm-project/vllm] PR #72523 [Perf][GLM-5.3-Flash] Prune unused rows from the MTP draft layer  https://github.com/vllm-project/vllm/pull/72523
+🔥 [vllm-project/vllm] PR #72507 [ROCm][CI] Run the Qwen4Exp monokernel tests on a whole MI355 GPU  https://github.com/vllm-project/vllm/pull/72507
+🔥 [vllm-project/vllm] PR #72501 [Bugfix] Register the DeepSeek-V4.1 mHC boundary kernel for JIT warmup  https://github.com/vllm-project/vllm/pull/72501
+🔥 [huggingface/transformers] Fix CPU and disk offload of Qwen4-Exp and Qwen4 MoE (#51715)  https://github.com/huggingface/transformers/commit/e814abe910680a233bdf6be4892c45b4a2015185
+🔥 [huggingface/transformers] Fix qwen4 MTP (#51805)  https://github.com/huggingface/transformers/commit/88595e6d40b57e518bc51ba1cc19949b7ae0b482
+🔥 [huggingface/transformers] Skip test_generate_with_mtp for Qwen4-MoE (#51733)  https://github.com/huggingface/transformers/commit/3d671d06236158be98aca15fd80d34b546b1d9fc
+🔥 [huggingface/transformers] PR #51826 [Qwen4] Chunk QSA indexer scoring and selection to avoid O(S^2) FP32 OOM  https://github.com/huggingface/transformers/pull/51826
+🔥 [huggingface/transformers] PR #51822 [Qwen4] Make the indexer's scoring and selection a module-level function  https://github.com/huggingface/transformers/pull/51822
+🔥 [ggml-org/llama.cpp] PR #34015 qwen4exp : defer PLE gather to first PLE layer when lazily prefetched  https://github.com/ggml-org/llama.cpp/pull/34015
+🔥 [sgl-project/sglang] [Fix] disaggregation: Clear a DeepSeek-V4 decode row's request state after its previous forward (#52417)  https://github.com/sgl-project/sglang/commit/4ff96cbf372c0fcb12aa08acde5f11eee5926dff
+🔥 [sgl-project/sglang] [Fix] [NPU] mtp: Fix MTP decode crash for GLM5.2 (#53399)  https://github.com/sgl-project/sglang/commit/5c7590f200046f330e2aaed881988de7ef82fd0d
+🔥 [sgl-project/sglang] [Perf] [NVIDIA] GLM-5.3-Flash: Add opt-in FP8 for the BF16 KDA projections (#46426)  https://github.com/sgl-project/sglang/commit/70a4db899aa7dd9293146cb6898aaddfee0b6db4
+🔥 [sgl-project/sglang] [Test] [NPU] glm5.3-flash: add the W8A8 1P1D 16P perf and accuracy cases (#55321)  https://github.com/sgl-project/sglang/commit/23d57a4ecb34e586b9f70382ddd908c04d34a99c
+• [vllm-project/vllm] PR #72496 [GLM 5.3 Flash Perf] Support hopper fp8 latency specialized kernel, 30% E2E Throughput Improvement  https://github.com/vllm-project/vllm/pull/72496
+• [vllm-project/vllm] PR #72495 [Bugfix] DeepSeekV3 streaming tool-call args truncated when closing tag shares a multi-token delta  https://github.com/vllm-project/vllm/pull/72495
+…and 13 more
+
+=== 2026-12-07T17:52:35+00:00
+🛰 AI company blogs — 1 new
+• Harness Adapters for All, Now!  https://huggingface.co/blog/harness-adapters-for-all
+
+=== 2026-12-07T17:52:38+00:00
+🛰 Anthropic news — 1 new
+• December 7, 2026
+↗ https://www.anthropic.com/news
+
+=== 2026-12-07T17:52:50+00:00
+🛰 Antigravity changelog — 7 new
+• All App × CLI × Commands × IDEs × Learn × SDK × Blog × Releases ×
+• Getting started Install and launch your first agent → Remote Agents Try it Run cloud agent tasks from web, App, or CLI → Remote Control Drive desktop and CLI sessions from any browser → Plans and pricing Tiers, AI credit pools, and rate limits →
+• Try searching Slash commands Choose a model Model quotas (/usage) Swarm (/swarm) MCP setup Agent skills
+• ↑ ↓ Navigate Home End First / last ↵ Open ⌘ ↵ New tab esc Close
+• Command cheat sheet
+• macOS users can now execute agent terminal commands within a sandbox to prevent damage to files outside the workspace.
+• Improvements (1) Terminal commands can now be executed within a sandbox for macOS users.
+↗ https://antigravity.google/docs/changelog

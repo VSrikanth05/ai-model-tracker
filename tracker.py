@@ -43,6 +43,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 STATE_DIR = ROOT / "state"
 FINDINGS_LOG = STATE_DIR / "findings.log"
+RUNS_LOG = STATE_DIR / "runs.log"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 TIMEOUT = 30
 
@@ -699,10 +700,16 @@ def send_discord(url: str, text: str, channel: str = "") -> None:
         log(f"! Discord send failed{f' (#{channel})' if channel else ''}: {type(e).__name__}")
 
 
+def split_discord(cfg: dict) -> bool:
+    """[alerts] discord_channels = true -> one channel per kind; false -> all in one."""
+    return bool(cfg.get("alerts", {}).get("discord_channels", False))
+
+
 def deliver(src: dict, items: list[str], cfg: dict) -> None:
     """
-    Telegram: one message per source. Discord: items split into channels by kind,
-    plus a copy of every 🔥 item in the hot channel.
+    Telegram: one message per source. Discord: one message per source in the main
+    channel (DISCORD_WEBHOOK_URL), or - with discord_channels = true - items split
+    into channels by kind, plus a copy of every 🔥 item in the hot channel.
     [alerts] telegram / discord = "all" or "hot" limits either one to 🔥 items.
     """
     modes = cfg.get("alerts", {})
@@ -712,6 +719,14 @@ def deliver(src: dict, items: list[str], cfg: dict) -> None:
     tg_items = only_hot(items) if modes.get("telegram", "all") == "hot" else items
     if telegram_ready() and tg_items:
         send_telegram(format_block(src, tg_items, cfg))
+
+    if not split_discord(cfg):
+        dc_items = only_hot(items) if modes.get("discord", "all") == "hot" else items
+        if dc_items and _env("DISCORD_WEBHOOK_URL"):
+            send_discord(_env("DISCORD_WEBHOOK_URL"), format_block(src, dc_items, cfg))
+        if not (telegram_ready() or _env("DISCORD_WEBHOOK_URL")):
+            log("(no Telegram/Discord set in .env - printing only)")
+        return
 
     groups: dict[str, list[str]] = {}
     for it in items:
@@ -731,7 +746,7 @@ def deliver(src: dict, items: list[str], cfg: dict) -> None:
         log("(no Telegram/Discord set in .env - printing only)")
 
 
-def send_test_alert() -> None:
+def send_test_alert(cfg: dict) -> None:
     """One Telegram message, and one message in every Discord channel you've set up."""
     where = "GitHub (24/7 runs)" if _env("GITHUB_ACTIONS") else "your PC"
     sent = []
@@ -739,10 +754,11 @@ def send_test_alert() -> None:
         send_telegram(f"✅ AI Model Tracker test from {where} - Telegram alerts are working.")
         sent.append("Telegram")
     if _env("DISCORD_WEBHOOK_URL"):
-        send_discord(_env("DISCORD_WEBHOOK_URL"),
-                     f"✅ Test from {where} - main channel. Gets anything whose own channel isn't set up.")
-        sent.append("Discord main")
-    for ch, desc in DISCORD_CHANNELS.items():
+        what = ("Gets anything whose own channel isn't set up." if split_discord(cfg)
+                else "Every alert and the daily ✅ status report come here.")
+        send_discord(_env("DISCORD_WEBHOOK_URL"), f"✅ AI Model Tracker test from {where}. {what}")
+        sent.append("Discord")
+    for ch, desc in (DISCORD_CHANNELS.items() if split_discord(cfg) else []):
         url = _env(f"DISCORD_WEBHOOK_{ch.upper()}")
         if url:
             send_discord(url, f"✅ Test from {where} - this is the **{ch}** channel. It gets: {desc}.", ch)
@@ -753,8 +769,70 @@ def send_test_alert() -> None:
 # --------------------------------------------------------------------------
 # main
 # --------------------------------------------------------------------------
+def local_now(cfg: dict) -> datetime:
+    """Now in your time zone ([settings] timezone = "+05:30"), for logs and the daily report."""
+    m = re.fullmatch(r"([+-])(\d{1,2}):?(\d{2})?", cfg.get("settings", {}).get("timezone", "+00:00"))
+    sign, hh, mm = (m.groups() if m else ("+", "0", "0"))
+    off = (int(hh) * 60 + int(mm or 0)) * (1 if sign == "+" else -1)
+    from datetime import timedelta
+    name = cfg.get("settings", {}).get("timezone_name")
+    tz = timezone(timedelta(minutes=off), name) if name else timezone(timedelta(minutes=off))
+    return datetime.now(tz)
+
+
+def write_run_log(cfg: dict, stats: dict) -> None:
+    """One line per run in state/runs.log (newest last, keeps about a month)."""
+    now = local_now(cfg)
+    line = (f"{now:%Y-%m-%d %H:%M} {now.tzname()}  ok={stats['ok']} errors={len(stats['errors'])} "
+            f"new={stats['new']}  took={stats['secs']}s")
+    if stats["found"]:
+        line += "  new from: " + ", ".join(f"{n} ({c})" for n, c in stats["found"].items())
+    if stats["errors"]:
+        line += "  failed: " + ", ".join(stats["errors"])
+    STATE_DIR.mkdir(exist_ok=True)
+    keep = cfg.get("settings", {}).get("run_log_lines", 3000)
+    old = RUNS_LOG.read_text(encoding="utf-8").splitlines() if RUNS_LOG.exists() else []
+    RUNS_LOG.write_text("\n".join((old + [line])[-keep:]) + "\n", encoding="utf-8", newline="\n")
+
+
+def heartbeat(cfg: dict, stats: dict) -> None:
+    """
+    Counts runs since the last report and, once a day at [alerts] status_hour (your
+    time), posts "✅ tracker alive: N runs, N new, errors..." to Telegram and Discord.
+    So silence never leaves you guessing whether it's still running.
+    """
+    hb = load_state("heartbeat") or {}
+    hb["runs"] = hb.get("runs", 0) + 1
+    hb["new"] = hb.get("new", 0) + stats["new"]
+    errs = hb.setdefault("errors", {})
+    for name in stats["errors"]:
+        errs[name] = errs.get(name, 0) + 1
+    now = local_now(cfg)
+    hb.setdefault("since", f"{now:%d %b %H:%M}")
+    hour = cfg.get("alerts", {}).get("status_hour", 9)
+    if hour is not False and hb.get("sent_on") != f"{now:%Y-%m-%d}" and now.hour >= int(hour):
+        lines = [f"✅ AI Model Tracker is running — daily status ({now:%d %b %H:%M} {now.tzname()})",
+                 f"• {hb['runs']} run{'s' if hb['runs'] != 1 else ''} since {hb['since']}, last one just now",
+                 f"• {hb['new']} new item(s) found and sent" if hb["new"] else "• no new items since the last report",
+                 f"• {stats['ok']} sources checked OK this run"]
+        if errs:
+            lines.append("• sources with errors: " + ", ".join(f"{n} ({c}x)" for n, c in errs.items()))
+        lines.append("Full run log: state/runs.log in the GitHub repo")
+        text = "\n".join(lines)
+        log("daily status:\n" + text)
+        if telegram_ready():
+            send_telegram(text)
+        if _env("DISCORD_WEBHOOK_URL"):
+            send_discord(_env("DISCORD_WEBHOOK_URL"), text)
+        hb = {"sent_on": f"{now:%Y-%m-%d}", "runs": 0, "new": 0, "errors": {},
+              "since": f"{now:%d %b %H:%M}"}
+    save_state("heartbeat", hb)
+
+
 def run_once(cfg: dict, only: str | None = None) -> int:
     total = 0
+    started = time.time()
+    stats = {"ok": 0, "errors": [], "new": 0, "found": {}}
     for src in cfg.get("source", []):
         if not src.get("enabled", True):
             continue
@@ -768,17 +846,24 @@ def run_once(cfg: dict, only: str | None = None) -> int:
             continue
         except Exception as e:
             log(f"  ! error: {e}")
+            stats["errors"].append(src["name"])
             continue
+        stats["ok"] += 1
         if not items:
             continue
         total += len(items)
+        stats["found"][src["name"]] = len(items)
         block = format_block(src, items, cfg)
         print("\n" + block + "\n", flush=True)
         STATE_DIR.mkdir(exist_ok=True)
-        with FINDINGS_LOG.open("a", encoding="utf-8") as f:
+        with FINDINGS_LOG.open("a", encoding="utf-8", newline="\n") as f:
             f.write(f"\n=== {datetime.now(timezone.utc).isoformat(timespec='seconds')}\n{block}\n")
         deliver(src, items, cfg)
-    log(f"done - {total} new item(s)")
+    log(f"done - {total} new item(s), {stats['ok']} sources OK, {len(stats['errors'])} with errors")
+    if not only:  # test runs of one source don't count
+        stats.update(new=total, secs=round(time.time() - started))
+        write_run_log(cfg, stats)
+        heartbeat(cfg, stats)
     return total
 
 
@@ -831,7 +916,7 @@ def main() -> None:
         return
 
     if args.test_alert:
-        send_test_alert()
+        send_test_alert(cfg)
         return
 
     while True:

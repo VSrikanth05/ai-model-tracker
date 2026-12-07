@@ -7,6 +7,9 @@
 [settings]
 timeout_seconds = 30
 max_items_per_alert = 15
+# Your time zone, used in state/runs.log and the daily status message.
+timezone = "+05:30"
+timezone_name = "IST"
 
 [alerts]
 # Who gets what: "all" = every alert, "hot" = only 🔥 lines.
@@ -15,6 +18,15 @@ max_items_per_alert = 15
 # Change telegram to "hot" if your phone buzzes too much.
 telegram = "all"
 discord = "all"
+
+# false = every Discord alert goes to ONE channel (the DISCORD_WEBHOOK_URL webhook).
+# true  = split into #hot / #code / #models / #prices / #github / #news channels.
+discord_channels = false
+
+# Once a day, at the first run after this hour (your time), post
+# "✅ tracker is running: N runs, N new, errors..." so you know it's alive.
+# Set to false to turn it off.
+status_hour = 9
 
 # Anything matching one of these (regex, any case) gets a 🔥 and is listed first.
 hot = [

@@ -1,6 +1,6 @@
 # Runs the tracker every 15 minutes on GitHub's servers (free, your PC can be off).
 # Put your keys in: repo -> Settings -> Secrets and variables -> Actions.
-# Use a PRIVATE repository.
+# Public repo = unlimited free Actions minutes. .env is never uploaded.
 name: AI model tracker
 
 on:
