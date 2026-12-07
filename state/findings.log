@@ -241,3 +241,9 @@
 === 2026-12-07T22:21:16+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #56986 feat(cost-map): backport gemini-4-live and gemini-4-live-translate to rc/1.113.0 (#55746)  https://github.com/BerriAI/litellm/pull/56986
+
+=== 2026-12-07T22:36:29+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] [Feat] config: Load qwen4 and qwen4_moe checkpoints as Qwen4-Exp (#55674)  https://github.com/sgl-project/sglang/commit/16f6c2486550c81cb373efd13c5e02c74035cb1f
+🔥 [sgl-project/sglang] PR #56090 [Perf] hisparse: Paged KV residency with a host-row cache, ported to DeepSeek-V4  https://github.com/sgl-project/sglang/pull/56090
+• [sgl-project/sglang] PR #56086 [Fix] function_call: Ignore tags outside <tool_call> in Qwen3/Granite  https://github.com/sgl-project/sglang/pull/56086
