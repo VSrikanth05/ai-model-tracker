@@ -190,3 +190,8 @@
 === 2026-12-07T20:51:20+00:00
 🛰 GitHub model commits — 1 new
 🔥 [anomalyco/opencode] PR #68971 docs(console): deprecate Claude Sonnet 4.5  https://github.com/anomalyco/opencode/pull/68971
+
+=== 2026-12-07T21:06:47+00:00
+🛰 GitHub model commits — 2 new
+🔥 [anomalyco/opencode] docs(console): deprecate Claude Sonnet 4.5 (#68971)  https://github.com/anomalyco/opencode/commit/1825936c72e3f778bef9115d0d43990b272aeec9
+• [sgl-project/sglang] PR #56074 [Feat] quantization: Let configs opt in to Qwen3-VL vision quantization  https://github.com/sgl-project/sglang/pull/56074
