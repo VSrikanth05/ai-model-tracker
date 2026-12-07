@@ -108,3 +108,12 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #72533 [Bugfix][DeepSeek-V4.1] Allow empty Engram head shards  https://github.com/vllm-project/vllm/pull/72533
 🔥 [sgl-project/sglang] [Fix] VLM: Make GLM-4.1V/4.5V/4.6V and GLM-5.3-Flash GPU image preprocessing bit-exact (#55648)  https://github.com/sgl-project/sglang/commit/91c1c89e03141d602cc0e50a66d7857b4ed410d3
+
+=== 2026-12-07T19:05:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.09/M → in $0.0765/M; out $0.27/M → out $0.2295/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-07T19:06:26+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #72536 [Bugfix][Tool Parser] Keep the argument tail in DeepSeek V3/V3.1 streaming when it shares a delta with the call end token  https://github.com/vllm-project/vllm/pull/72536
