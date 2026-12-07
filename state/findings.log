@@ -228,3 +228,7 @@
 🔥 - Improved subagent launches: Claude is now less likely to pick a costlier model than your session's without being asked
 …and 109 more
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-07T21:51:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #72560 [Perf][Qwen4Exp] SM120 split-K plans for the fused HC down+SiLU kernel  https://github.com/vllm-project/vllm/pull/72560
