@@ -232,3 +232,12 @@
 === 2026-12-07T21:51:25+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #72560 [Perf][Qwen4Exp] SM120 split-K plans for the fused HC down+SiLU kernel  https://github.com/vllm-project/vllm/pull/72560
+
+=== 2026-12-07T22:20:51+00:00
+🛰 Vercel AI Gateway models — 1 new
+• 💲 alibaba/qwen3.8-27b: in $0.06/M → in $0.5/M; out $1.96/M → out $3/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-07T22:21:16+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #56986 feat(cost-map): backport gemini-4-live and gemini-4-live-translate to rc/1.113.0 (#55746)  https://github.com/BerriAI/litellm/pull/56986
