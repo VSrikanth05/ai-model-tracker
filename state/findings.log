@@ -204,3 +204,27 @@
 🛰 Claude models overview — 1 new
 •  GET / v1/ models
 ↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-07T21:35:52+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.339  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-07T21:36:21+00:00
+🛰 Claude Code changelog — 124 new
+🔥 - Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry
+🔥 - Added a "don't ask again" choice to the "This session belongs to another account" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off (anthropics/claude-code#113656)
+🔥 - Fixed a partly shown reply disappearing when the connection drops and Claude can't finish it
+🔥 - Fixed Ctrl+C and Ctrl+D doing nothing at permission prompts, in MCP server forms and in `claude setup-token`: pressed twice, they now cancel or exit
+🔥 - Fixed `CLAUDE.md` imports of Markdown files not loading when a comma or period follows, and `@agent-name` mentions being ignored when a period follows
+🔥 - Fixed MCP prompt commands splitting quoted arguments, and Claude not seeing images in failed MCP tool results
+🔥 - Fixed artifact updates being refused when Claude sent edits to the page together with its other files
+🔥 - Fixed Claude not being told when a message it sent to another session on the same computer was lost because that session ended before reading it
+🔥 - Fixed the desktop app's automatic "continue" after a restart, sleep or a usage limit showing as your own message on phones and claude.ai with Remote Control on
+🔥 - Fixed Claude starting a reply by itself after you press Stop all tasks in a cloud session
+🔥 - Remote Control: Fixed the goal set with `/goal` not showing when you follow a session on claude.ai/code
+🔥 - Windows: Fixed `.claude.json` being replaced with default settings when it was online-only in a cloud drive and could not be read
+🔥 - Fixed `claude --bg` crashing on Windows when stdin is a named pipe that nothing has connected to; `-p` now warns there, and stream-json input exits with an error
+🔥 - Reverted the 2.1.337 fix for repeated refused requests in cloud sessions at a usage limit, because it could make Claude start again after you pressed Stop
+🔥 - Improved subagent launches: Claude is now less likely to pick a costlier model than your session's without being asked
+…and 109 more
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
