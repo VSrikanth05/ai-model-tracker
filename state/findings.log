@@ -333,3 +333,9 @@
 🛰 OpenRouter models — 1 new
 • 💲 nvidia/nemotron-3.5-lightning: 262K ctx → 1.05M ctx
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T02:06:26+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #72607 [ROCm][Disagg][CI] Add GLM-5.3 and Kimi-K3.1-Pro to MoRIIO model catalog  https://github.com/vllm-project/vllm/pull/72607
+🔥 [vllm-project/vllm] PR #72606 [Perf][MoE] qwen4_mega_moe: fused CuTeDSL MoE backend for Qwen3.8-Flash-Next NVFP4 on DEP2/4/8, on by default  https://github.com/vllm-project/vllm/pull/72606
+• [sgl-project/sglang] [Fix] moe: Keep FP32 router logits for DeepSeekV3 routing on the FlashInfer TRT-LLM FP8 per-tensor path (#56022)  https://github.com/sgl-project/sglang/commit/68ba032835dbc3533665d192168f772a5e16e025
