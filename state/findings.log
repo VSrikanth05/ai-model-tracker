@@ -514,3 +514,7 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] PR #72785 [Quantization] PRQ / NVFP4 on SM12x: per-row split, dual producers, NVFP4 W4A16 decode, Gemma 4 and Qwen 3.5 (combined PR4 + PR5)  https://github.com/vllm-project/vllm/pull/72785
 • [vllm-project/vllm] PR #72784 [Model] PRQ on Gemma 4 and Qwen 3.5; load PRQ scale buffers in name-based loaders  https://github.com/vllm-project/vllm/pull/72784
+
+=== 2026-12-08T11:51:21+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56350 [Doc] [NPU] Cookbook: Add Ascend recipes for Hy3 Preview and Qwen3 BF16  https://github.com/sgl-project/sglang/pull/56350
