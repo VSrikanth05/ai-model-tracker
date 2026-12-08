@@ -349,3 +349,28 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] [Recipe] Qwen4-35B-A3B: support nightly wheels, NVFP4 K/V cache on DGX Spark (#72610)  https://github.com/vllm-project/vllm/commit/c8fb7d12fc9b764cd1df72858e9a6063e9390bca
 🔥 [vllm-project/vllm] PR #72615 [Model][PCP] Add experimental eager PCP for dense Qwen3.5  https://github.com/vllm-project/vllm/pull/72615
+
+=== 2026-12-08T02:51:13+00:00
+🛰 GitHub model commits — 2 new
+🔥 [huggingface/transformers] PR #51852 [Qwen4 / Gemma4] Avoid 4D broadcast OOM in reverse_embedding / get_pe…  https://github.com/huggingface/transformers/pull/51852
+🔥 [sgl-project/sglang] PR #56151 [CI][NPU] Fix GLM-5.3-Flash router policy and Kimi-K3 32P warmup timeout  https://github.com/sgl-project/sglang/pull/56151
+
+=== 2026-12-08T02:51:18+00:00
+🛰 Antigravity changelog — 48 new
+🔥 Enabled live browser preview, an interactive terminal, the Swarm panel for remote swarms, and local skill upload for remote conversations in the desktop app.
+🔥 Fixed an issue where hitting your rolling 5-hour usage limit displayed a subscription upgrade prompt instead of 5-hour limit reset messaging.
+🔥 Fixed an issue where embedded HTML widgets and HTML artifact previews fell back to system fonts instead of matching your chosen Appearance typeface.
+• v2.39.0
+• December 8, 2026
+• Conversation forking, personal Gemini API keys, redesigned sidebar, and consolidated permissions
+• This release introduces local conversation forking, personal Gemini API key support, a redesigned left sidebar, Settings Search, and a consolidated Request Review permission preset. It also adds desktop tools for remote conversations, Agent Plugins 1.1.0 support, built-in browser Save Image, OpenTel
+• Improvements (23) Enabled conversation forking for local desktop conversations. Open Fork Conversation on any completed turn, or select Fork from the conversation header or left sidebar menu, to choose Fork in Current Folder or Fork in New Git Worktree (for Git repositories), with a Forked from bann
+• Enabled personal Gemini API keys in Settings under Models > API Keys on personal Google Accounts, letting you route local conversations and commit message generation directly through the Gemini Developer API after relaunching the app.
+• Consolidated the Default and Request Review permission presets into a single default Request Review preset alongside Auto and Turbo, running commands inside the terminal sandbox when available and asking before sensitive operations (or before every command when the sandbox is unavailable).
+• Enabled the redesigned left sidebar with status-based conversation grouping by default, a Pinned section for pinned workspaces and conversations, and a unified Customize Sidebar menu for filtering, sorting (including Manual Order), and display options.
+• Enabled Settings Search across the Settings sidebar, Unified Search, and a dedicated Settings category in the command palette (opened directly with Option+Cmd+, on macOS or Ctrl+Alt+, on Windows and Linux), letting you search settings by label, description, option, or keyword and jump straight to th
+• Enabled Agent Plugins 1.1.0 support in the desktop app, including portable hooks.json hooks and 1.1.0 MCP server definitions.
+• Added the /feedback slash command to the message box slash menu so you can open the feedback dialog directly without sending a message to the agent.
+• Enabled Move to Project in the conversation menu and sidebar drag-and-drop for remote conversations so you can move them across cloud projects, create a new project, or return them to standalone.
+…and 33 more
+↗ https://antigravity.google/docs/changelog
