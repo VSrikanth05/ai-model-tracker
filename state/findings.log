@@ -322,3 +322,9 @@
 🛰 OpenRouter models — 1 new
 • 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T01:36:23+00:00
+🛰 GitHub model commits — 3 new
+🔥 [BerriAI/litellm] PR #57033 fix(anthropic): send only one of temperature and top_p to Claude 4.5 and 4.6 (lts/1.108.x)  https://github.com/BerriAI/litellm/pull/57033
+• [vllm-project/vllm] [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 (#72131)  https://github.com/vllm-project/vllm/commit/52c991bb36283d6303f00d8cbea034c57d0eb0ab
+• [sgl-project/sglang] PR #56123 [Test] [MLU] model: Document Qwen3-8B serving and add single-device nightly coverage  https://github.com/sgl-project/sglang/pull/56123
