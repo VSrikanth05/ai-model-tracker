@@ -771,3 +771,12 @@
 🛰 OpenRouter models — 1 new
 🔥 💲 z-ai/glm-5.1: in $1.4/M → in $0.7644/M; out $4.4/M → out $2.402/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T18:20:51+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 gemini/gemini-nano-banana-3  [in $1.5/M, out $7.5/M, 131K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-08T18:21:27+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #57236 fix(cost-map): add lyria-realtime-exp shutdown date and point gemini-3.1-flash-image at nano-banana-3  https://github.com/BerriAI/litellm/pull/57236
