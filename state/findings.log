@@ -564,3 +564,18 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #72822 [Perf][Qwen4Exp] Enable fused hc_up_gate_mix_small_m on SM80  https://github.com/vllm-project/vllm/pull/72822
 🔥 [sgl-project/sglang] PR #56364 [Doc] cookbook: Restore the Qwen3.8-Flash-Next Mintlify preview  https://github.com/sgl-project/sglang/pull/56364
+
+=== 2026-12-08T13:35:52+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.2696/M → in $0.2423/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.2693/M → in $0.2416/M; out $0.8078/M → out $0.7247/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T13:36:35+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #72825 [Model] Qwen4Exp: pass quant_config and prefix to embed_tokens  https://github.com/vllm-project/vllm/pull/72825
+• [vllm-project/vllm] [Bugfix][Multimodal] Qwen3-VL dummy video and GLM4.1V test: count padded frames in the transformers video budget (#71561)  https://github.com/vllm-project/vllm/commit/869ecfde924209b0a344f0abbed0e5724f0cda42
+
+=== 2026-12-08T13:36:38+00:00
+🛰 AI company blogs — 1 new
+• Millennium expands access to OpenAI models and expertise  https://openai.com/index/millennium-expands-openai-access
