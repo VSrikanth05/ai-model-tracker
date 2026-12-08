@@ -381,3 +381,11 @@
 • [vllm-project/vllm] PR #72623 [XPU] Add sequence parallelism and PP sharding for DeepSeek V4  https://github.com/vllm-project/vllm/pull/72623
 • [sgl-project/sglang] PR #56164 [CI] [PPU] Add Qwen3-30B-A3B MoE nightly tests and 12h main sanity workflow  https://github.com/sgl-project/sglang/pull/56164
 • [sgl-project/sglang] PR #56161 [Doc] [NPU] cookbook: add Qwen3.5 dense Atlas A3 recipes  https://github.com/sgl-project/sglang/pull/56161
+
+=== 2026-12-08T03:21:28+00:00
+🛰 GitHub model commits — 5 new
+🔥 [vllm-project/vllm] PR #72629 [Perf][KVCache] Qwen4Exp: reserve no speculative state blocks for the PLE short conv  https://github.com/vllm-project/vllm/pull/72629
+• [vllm-project/vllm] PR #72624 [Bugfix][XPU] Fix draft step routing and local argmax for Qwen3.5 MTP  https://github.com/vllm-project/vllm/pull/72624
+• [sgl-project/sglang] [Doc] [NPU] cookbook: add Qwen3.5 dense Atlas A3 recipes (#56161)  https://github.com/sgl-project/sglang/commit/214cdae83982fe33e402600694b26685a360bb21
+• [sgl-project/sglang] PR #56171 [Doc] [AMD] cookbook: Add single-GPU Qwen3.8-Flash-Next FP8 AgentX recipe on MI355X  https://github.com/sgl-project/sglang/pull/56171
+• [sgl-project/sglang] PR #56170 [Fix] sglang-processor: Preserve structured qwen3_coder tool arguments in mixed unions  https://github.com/sgl-project/sglang/pull/56170
