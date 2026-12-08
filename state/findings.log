@@ -478,3 +478,7 @@
 === 2026-12-08T09:36:27+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Model] Count Qwen3-VL video patches with the HF video processor (#71853)  https://github.com/vllm-project/vllm/commit/b09bc47aab579fd75c33e0a331f8c68e15b0c415
+
+=== 2026-12-08T09:51:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #72746 [Spec Decode] Serve Qwen4Exp with DFlash2 tree verification on SM120  https://github.com/vllm-project/vllm/pull/72746
