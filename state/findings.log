@@ -832,3 +832,12 @@
 === 2026-12-08T20:06:29+00:00
 🛰 AI company blogs — 1 new
 • SPECTER3: Embeddings for scientific search and patent retrieval  https://huggingface.co/blog/allenai/specter3
+
+=== 2026-12-08T20:21:23+00:00
+🛰 npm CLI packages — 6 new
+🔥 @anthropic-ai/claude-code next → 2.1.340  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.340
+🔥 claude-code.d.ts-60478957.txt.zst   (in @anthropic-ai/claude-code-linux-x64 2.1.340 code)
+🔥 claude-apps-gatewaybcdfghjkmnpqrstvwxyz400   (in @anthropic-ai/claude-code-linux-x64 2.1.340 code)
+🔥 claude-ship-watchingwatch   (in @anthropic-ai/claude-code-linux-x64 2.1.340 code)
+🔥 claude-directory-proof.jsondevice   (in @anthropic-ai/claude-code-linux-x64 2.1.340 code)
+🔥 claude-export-importprojects   (in @anthropic-ai/claude-code-linux-x64 2.1.340 code)
