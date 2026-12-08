@@ -780,3 +780,22 @@
 === 2026-12-08T18:21:27+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #57236 fix(cost-map): add lyria-realtime-exp shutdown date and point gemini-3.1-flash-image at nano-banana-3  https://github.com/BerriAI/litellm/pull/57236
+
+=== 2026-12-08T18:35:51+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 z-ai/glm-5.3-flash: in $0.0399/M → in $0.105/M; out $0.0784/M → out $0.34/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T18:35:53+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 google/gemini-nano-banana-3 — Gemini Nano Banana 3  [in $1.5/M, out $7.5/M, 131K ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-08T18:36:19+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] fix(cost-map): add lyria-realtime-exp shutdown date and point gemini-3.1-flash-image at nano-banana-3 (#57236)  https://github.com/BerriAI/litellm/commit/79de9e89f0374b2defdb2a5f79b506492976d741
+• [sgl-project/sglang] PR #56410 [Fix] [AMD] qwen3_5: Apply online MXFP4 GDN only to quantized checkpoints  https://github.com/sgl-project/sglang/pull/56410
+
+=== 2026-12-08T18:36:21+00:00
+🛰 AI company blogs — 1 new
+• Perplexity builds and secures AI search with Codex and Daybreak  https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
