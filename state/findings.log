@@ -675,3 +675,15 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #56388 [Fix] [AMD] deepseek-v4.1: Build HIP prefill graph replay metadata at the live rows under attention DP  https://github.com/sgl-project/sglang/pull/56388
 • [BerriAI/litellm] fix(cost-map): add batch prices to xai grok-4.5 and grok-4.20 alias rows (#57078)  https://github.com/BerriAI/litellm/commit/670d58229b8f2e4bf6aeb3c03f1c7c7420659765
+
+=== 2026-12-08T16:05:52+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.1401/M → in $0.1259/M
+• qwen/qwen3.8-27b:tee — Qwen: Qwen3.8 27B (TEE)  [in $0.034/M, out $1.25/M, 262K ctx]
+• 💲 ~deepseek/deepseek-pro-latest: in $0.1399/M → in $0.1259/M; out $0.4198/M → out $4.4/M
+• 💲 tencent/hy3: in $0.132/M → in $0.0825/M; out $0.528/M → out $0.33/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T16:06:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56391 [Fix] [AMD] deepseek-v4.1: Take Mega-mHC's seam choice in the HIP decoder tail  https://github.com/sgl-project/sglang/pull/56391
