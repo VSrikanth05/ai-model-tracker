@@ -308,3 +308,12 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Test] layer-boundary: Give the Qwen4-Exp test configs num_experts (#56112)  https://github.com/sgl-project/sglang/commit/de96b60a74eb0cc6e9223987828b286994172164
 • [ggml-org/llama.cpp] PR #34046 models: qwen35/qwen35moe: move inp_out_ids crop before wo in last layer  https://github.com/ggml-org/llama.cpp/pull/34046
+
+=== 2026-12-08T01:06:00+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 openai/gpt-5.6-sol: out $30/M → out $33/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T01:06:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #57032 fix(anthropic): send only one of temperature and top_p to Claude 4.5 and 4.6  https://github.com/BerriAI/litellm/pull/57032
