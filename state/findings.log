@@ -629,3 +629,22 @@
 === 2026-12-08T14:51:25+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #56377 [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for Llama-3.1, Gemma-4, EmbeddingGemma2, and Ornith-1.0  https://github.com/sgl-project/sglang/pull/56377
+
+=== 2026-12-08T15:05:51+00:00
+🛰 OpenRouter models — 2 new
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+• 💲 ~deepseek/deepseek-pro-latest: out $4.4/M → out $0.4673/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T15:06:21+00:00
+🛰 GitHub model commits — 1 new
+• [huggingface/transformers] Let Gemma 4 Unified run text-only inputs with Flash Attention on its language model (#51880)  https://github.com/huggingface/transformers/commit/c11c14b5dd7e4039130322889e67c1ff69da7473
+
+=== 2026-12-08T15:06:26+00:00
+🛰 Claude API release notes — 5 new
+• The Compliance API Activity Feed now records a system_actor
+• on memory activities from Anthropic’s bulk migration off the legacy memory experience . The actor’s service
+• is memory-migration
+• . These memory activities used to have a user_actor
+• for the user who owns the memory. The change did not relabel activities that were already recorded. See Understand the Activity object .
+↗ https://docs.claude.com/en/release-notes/api
