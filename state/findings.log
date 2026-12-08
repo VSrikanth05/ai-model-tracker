@@ -518,3 +518,13 @@
 === 2026-12-08T11:51:21+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #56350 [Doc] [NPU] Cookbook: Add Ascend recipes for Hy3 Preview and Qwen3 BF16  https://github.com/sgl-project/sglang/pull/56350
+
+=== 2026-12-08T12:05:52+00:00
+🛰 OpenRouter models — 2 new
+• amazon/ergo-1.0:tee — Amazon Ergo (TEE)  [in $0.765/M, out $2.385/M, 1.05M ctx]
+• google/gemma-4-31b-it:tee — Google: Gemma 4 31B (TEE)  [in $0.096/M, out $0.296/M, 131K ctx]
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T12:06:28+00:00
+🛰 GitHub model commits — 1 new
+• [huggingface/transformers] PR #51880 Let Gemma 4 Unified run text-only inputs with Flash Attention on its language model  https://github.com/huggingface/transformers/pull/51880
