@@ -842,7 +842,7 @@
  "nvidia/nemotron-3.5-lightning": [
   "0.00000006",
   "0.00000016",
-  "262144"
+  "1048576"
  ],
  "nvidia/nemotron-3.5-lightning:free": [
   "0",

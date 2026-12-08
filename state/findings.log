@@ -328,3 +328,8 @@
 🔥 [BerriAI/litellm] PR #57033 fix(anthropic): send only one of temperature and top_p to Claude 4.5 and 4.6 (lts/1.108.x)  https://github.com/BerriAI/litellm/pull/57033
 • [vllm-project/vllm] [PP] Send sequence-parallel shards between stages for DeepSeek-V3.2/V4/V4.1, MiniMax-M3 and Step5 (#72131)  https://github.com/vllm-project/vllm/commit/52c991bb36283d6303f00d8cbea034c57d0eb0ab
 • [sgl-project/sglang] PR #56123 [Test] [MLU] model: Document Qwen3-8B serving and add single-device nightly coverage  https://github.com/sgl-project/sglang/pull/56123
+
+=== 2026-12-08T01:50:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 nvidia/nemotron-3.5-lightning: 262K ctx → 1.05M ctx
+↗ https://openrouter.ai/models?order=newest
