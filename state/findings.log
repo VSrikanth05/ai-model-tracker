@@ -298,3 +298,8 @@
 🛰 Antigravity changelog — 1 new
 • Live bouncing-ball odds game
 ↗ https://antigravity.google/docs/changelog
+
+=== 2026-12-08T00:36:22+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #56112 [Test] layer-boundary: Give the Qwen4-Exp test configs num_experts  https://github.com/sgl-project/sglang/pull/56112
+🔥 [sgl-project/sglang] PR #56111 [Feat] [AMD] GLM5.3: Support rejection sampling for EAGLE draft trees (topk > 1) on gfx950  https://github.com/sgl-project/sglang/pull/56111
