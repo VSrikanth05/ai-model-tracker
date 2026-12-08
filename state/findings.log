@@ -317,3 +317,8 @@
 === 2026-12-08T01:06:25+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #57032 fix(anthropic): send only one of temperature and top_p to Claude 4.5 and 4.6  https://github.com/BerriAI/litellm/pull/57032
+
+=== 2026-12-08T01:20:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
