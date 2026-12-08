@@ -416,3 +416,8 @@
 🔥 [anomalyco/opencode] PR #69031 feat(core): handle the Google AI Ultra plan's monthly allowance  https://github.com/anomalyco/opencode/pull/69031
 • [huggingface/transformers] PR #51857 [Gemma4] Use scaled pad embedding for multimodal inputs_embeds PLE lookup  https://github.com/huggingface/transformers/pull/51857
 • [BerriAI/litellm] PR #57078 fix(cost-map): add batch prices to xai grok-4.5 and grok-4.20 alias rows  https://github.com/BerriAI/litellm/pull/57078
+
+=== 2026-12-08T07:07:19+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #56240 [Doc] cookbook: Use 32 resident experts and the decode CUDA graph in the Qwen4-35B-A3B 16 GB recipe  https://github.com/sgl-project/sglang/pull/56240
+• [sgl-project/sglang] PR #56241 [Perf] qwen2-audio: Project only valid audio frames  https://github.com/sgl-project/sglang/pull/56241
