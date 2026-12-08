@@ -393,3 +393,26 @@
 === 2026-12-08T03:36:21+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] [Perf][Qwen4Exp] SM120 split-K plans for the fused HC down+SiLU kernel (#72560)  https://github.com/vllm-project/vllm/commit/f3f8f016d7b1830127b03bf77dcc6294577a914a
+
+=== 2026-12-08T06:09:55+00:00
+🛰 OpenRouter models — 2 new
+🔥 google/gemini-nano-banana-2.1:batch — Google: Nano Banana 2.1 (batch)  [in $0.75/M, out $3.75/M, 65.5K ctx]
+🔥 google/gemini-3.1-flash-lite-image:batch — Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)  [in $0.125/M, out $0.75/M, 65.5K ctx]
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T06:09:58+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.176.0-alpha.39  https://www.npmjs.com/package/@openai/codex/v/0.176.0-alpha.39
+
+=== 2026-12-08T06:10:32+00:00
+🛰 GitHub model commits — 10 new
+🔥 [vllm-project/vllm] [LoRA][Perf] Use grouped LoRA for DeepSeek-V4 wo_a (#71819)  https://github.com/vllm-project/vllm/commit/43315b3408c824e72fa42b3dd6ed13cd06635ec4
+🔥 [vllm-project/vllm] PR #72667 [Bugfix][Qwen4Exp] Mask stale physical selection rows by the live count  https://github.com/vllm-project/vllm/pull/72667
+🔥 [vllm-project/vllm] PR #72666 [Perf][Qwen4Exp] Tune the H20 FP8 prefill scorer tiling and aligned stores  https://github.com/vllm-project/vllm/pull/72666
+🔥 [vllm-project/vllm] PR #72659 [Perf][ROCm] Tune Qwen4 sparse GQA tile width on gfx1100  https://github.com/vllm-project/vllm/pull/72659
+🔥 [sgl-project/sglang] PR #56235 [Perf] [NVIDIA] qwen4: Fuse the SM120 hyper-connection layer boundary  https://github.com/sgl-project/sglang/pull/56235
+🔥 [sgl-project/sglang] PR #56233 [Perf] [NVIDIA] qwen4: Add an SM120 gated HC mix for 1..16 rows  https://github.com/sgl-project/sglang/pull/56233
+🔥 [sgl-project/sglang] PR #56222 [Perf][NPU] Fuse clamped SwiGLU with npu_clipped_swiglu in MoE and GLM-5.3 ViT  https://github.com/sgl-project/sglang/pull/56222
+🔥 [anomalyco/opencode] PR #69031 feat(core): handle the Google AI Ultra plan's monthly allowance  https://github.com/anomalyco/opencode/pull/69031
+• [huggingface/transformers] PR #51857 [Gemma4] Use scaled pad embedding for multimodal inputs_embeds PLE lookup  https://github.com/huggingface/transformers/pull/51857
+• [BerriAI/litellm] PR #57078 fix(cost-map): add batch prices to xai grok-4.5 and grok-4.20 alias rows  https://github.com/BerriAI/litellm/pull/57078
