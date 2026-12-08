@@ -425,3 +425,14 @@
 === 2026-12-08T07:21:25+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #56256 [Fix] model loading: read Qwen3.5 checkpoint files from object storage paths  https://github.com/sgl-project/sglang/pull/56256
+
+=== 2026-12-08T07:36:21+00:00
+🛰 GitHub model commits — 4 new
+🔥 [sgl-project/sglang] PR #56259 [Perf] [AMD] GLM-5.3-Flash: DSA k-pool split top-k for long-context MTP target verify  https://github.com/sgl-project/sglang/pull/56259
+🔥 [sgl-project/sglang] PR #56257 [Perf] [AMD] GLM-5.3-Flash: Pack the DSA target-verify sparse-attention inputs in one launch  https://github.com/sgl-project/sglang/pull/56257
+🔥 [BerriAI/litellm] PR #57113 fix(gemini): map image detail original to ultra high resolution on Gemini 3+  https://github.com/BerriAI/litellm/pull/57113
+• [sgl-project/sglang] [Doc] [AMD] cookbook: Add single-GPU Qwen3.8-Flash-Next FP8 AgentX recipe on MI355X (#56171)  https://github.com/sgl-project/sglang/commit/83f2bd6a5428df930724c7b23b78909196714862
+
+=== 2026-12-08T07:36:24+00:00
+🛰 AI company blogs — 1 new
+• Post-quantum SSH on the Hub  https://huggingface.co/blog/ssh-post-quantum
