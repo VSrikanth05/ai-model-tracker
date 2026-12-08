@@ -389,3 +389,7 @@
 • [sgl-project/sglang] [Doc] [NPU] cookbook: add Qwen3.5 dense Atlas A3 recipes (#56161)  https://github.com/sgl-project/sglang/commit/214cdae83982fe33e402600694b26685a360bb21
 • [sgl-project/sglang] PR #56171 [Doc] [AMD] cookbook: Add single-GPU Qwen3.8-Flash-Next FP8 AgentX recipe on MI355X  https://github.com/sgl-project/sglang/pull/56171
 • [sgl-project/sglang] PR #56170 [Fix] sglang-processor: Preserve structured qwen3_coder tool arguments in mixed unions  https://github.com/sgl-project/sglang/pull/56170
+
+=== 2026-12-08T03:36:21+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Perf][Qwen4Exp] SM120 split-K plans for the fused HC down+SiLU kernel (#72560)  https://github.com/vllm-project/vllm/commit/f3f8f016d7b1830127b03bf77dcc6294577a914a
