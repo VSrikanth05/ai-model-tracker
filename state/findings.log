@@ -648,3 +648,9 @@
 • . These memory activities used to have a user_actor
 • for the user who owns the memory. The change did not relabel activities that were already recorded. See Understand the Activity object .
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-08T15:20:52+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.1568/M → in $0.1401/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.1558/M → in $0.1401/M; out $0.4673/M → out $4.4/M
+↗ https://openrouter.ai/models?order=newest
