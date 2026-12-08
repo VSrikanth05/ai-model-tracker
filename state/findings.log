@@ -374,3 +374,10 @@
 • Enabled Move to Project in the conversation menu and sidebar drag-and-drop for remote conversations so you can move them across cloud projects, create a new project, or return them to standalone.
 …and 33 more
 ↗ https://antigravity.google/docs/changelog
+
+=== 2026-12-08T03:06:29+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] [Perf][Qwen4Exp] Split-K Triton HC down+SiLU for decode batches on SM8x (#72080)  https://github.com/vllm-project/vllm/commit/88d02a4aaaced39f9b48300c768f5ebac6ad957f
+• [vllm-project/vllm] PR #72623 [XPU] Add sequence parallelism and PP sharding for DeepSeek V4  https://github.com/vllm-project/vllm/pull/72623
+• [sgl-project/sglang] PR #56164 [CI] [PPU] Add Qwen3-30B-A3B MoE nightly tests and 12h main sanity workflow  https://github.com/sgl-project/sglang/pull/56164
+• [sgl-project/sglang] PR #56161 [Doc] [NPU] cookbook: add Qwen3.5 dense Atlas A3 recipes  https://github.com/sgl-project/sglang/pull/56161
