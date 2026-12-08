@@ -812,3 +812,7 @@
 === 2026-12-08T19:21:35+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #56412 [Fix] gemma4: Normalize attention shapes for standalone text configs  https://github.com/sgl-project/sglang/pull/56412
+
+=== 2026-12-08T19:36:30+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56413 [Fix] deepseek-v4.1: Bind the mHC Sinkhorn residual for torch.compile  https://github.com/sgl-project/sglang/pull/56413
