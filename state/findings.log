@@ -803,3 +803,12 @@
 === 2026-12-08T18:52:10+00:00
 🛰 Hugging Face new repos — 1 new
 • nvidia/EgoHand-v2-EA  https://huggingface.co/nvidia/EgoHand-v2-EA
+
+=== 2026-12-08T19:21:00+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.09/M → in $0.0765/M; out $0.27/M → out $0.2295/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T19:21:35+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #56412 [Fix] gemma4: Normalize attention shapes for standalone text configs  https://github.com/sgl-project/sglang/pull/56412
