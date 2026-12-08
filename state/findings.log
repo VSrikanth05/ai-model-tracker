@@ -625,3 +625,7 @@
 🔥 [vllm-project/vllm] PR #72844 [SP][XPU] Qwen4Exp: AG+GEMM and GEMM+RS for attention projections in HC SP  https://github.com/vllm-project/vllm/pull/72844
 🔥 [anomalyco/opencode] docs: unfeature Gemini 4 Argon on Go (#69130)  https://github.com/anomalyco/opencode/commit/6e232f2aa001cc73fd7b45688e4652476d662aaa
 • [vllm-project/vllm] [Perf][MoE] Add tuned FP8 [32,32] fused_moe configs for H20-3e and RTX PRO 5000 (Qwen3.8-Flash-Next TP4) (#72775)  https://github.com/vllm-project/vllm/commit/4d9d33efaf179c85491a8785c8b37118d0c2b4c5
+
+=== 2026-12-08T14:51:25+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #56377 [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for Llama-3.1, Gemma-4, EmbeddingGemma2, and Ornith-1.0  https://github.com/sgl-project/sglang/pull/56377
