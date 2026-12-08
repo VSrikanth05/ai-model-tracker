@@ -663,3 +663,15 @@
 === 2026-12-08T15:36:29+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #56383 [Perf] qwen4: Replay the breakable prefill CUDA graph for multimodal target batches  https://github.com/sgl-project/sglang/pull/56383
+
+=== 2026-12-08T15:50:50+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 z-ai/glm-5.1: in $1.4/M → in $0.8498/M; out $4.4/M → out $2.671/M
+• qwen/qwen3.6-27b:tee — Qwen: Qwen3.6 27B (TEE)  [in $0.25/M, out $2.43/M, 262K ctx]
+• 💲 ~deepseek/deepseek-pro-latest: out $4.4/M → out $0.4198/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T15:51:17+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #56388 [Fix] [AMD] deepseek-v4.1: Build HIP prefill graph replay metadata at the live rows under attention DP  https://github.com/sgl-project/sglang/pull/56388
+• [BerriAI/litellm] fix(cost-map): add batch prices to xai grok-4.5 and grok-4.20 alias rows (#57078)  https://github.com/BerriAI/litellm/commit/670d58229b8f2e4bf6aeb3c03f1c7c7420659765
