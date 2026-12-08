@@ -470,3 +470,7 @@
 === 2026-12-08T09:06:14+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #72729 [Frontend][Perf] Parallelize DeepSeek-V4/V4.1 tokenization and add V4 anti-injection  https://github.com/vllm-project/vllm/pull/72729
+
+=== 2026-12-08T09:21:52+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [CI] [NPU] npu-nightly: Fix GLM-5.3-Flash router policy and Kimi-K3 32P warmup timeout (#56151)  https://github.com/sgl-project/sglang/commit/ced7b28436cd2a537444e44245efc31f4ecd5461
