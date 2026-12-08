@@ -273,3 +273,19 @@
 === 2026-12-07T23:51:37+00:00
 🛰 GitHub model commits — 1 new
 • [BerriAI/litellm] PR #57013 fix(cost-map): move Azure Cohere Rerank v5 and DeepSeek V4.1 Flash retirement dates to the schedule page  https://github.com/BerriAI/litellm/pull/57013
+
+=== 2026-12-08T00:05:50+00:00
+🛰 OpenRouter models — 2 new
+• 💲 tencent/hy3: in $0.0825/M → in $0.132/M; out $0.33/M → out $0.528/M
+• 💲 google/gemma-3-4b-it: in $0.05/M → in $0.04/M; out $0.1/M → out $0.05/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T00:06:21+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] [Perf][ROCm][Qwen4Exp][4/N] Fused GDN prefill under prefix caching (#72099)  https://github.com/vllm-project/vllm/commit/b6b1bf902026d7dbcfef016bc417e3f6ce166a68
+🔥 [sgl-project/sglang] PR #56103 [Feat] [AMD] GLM5.3: Support rejection sampling for EAGLE draft trees (topk > 1) on gfx950  https://github.com/sgl-project/sglang/pull/56103
+
+=== 2026-12-08T00:06:24+00:00
+🛰 Anthropic news — 1 new
+• December 8, 2026
+↗ https://www.anthropic.com/news
