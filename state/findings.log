@@ -339,3 +339,8 @@
 🔥 [vllm-project/vllm] PR #72607 [ROCm][Disagg][CI] Add GLM-5.3 and Kimi-K3.1-Pro to MoRIIO model catalog  https://github.com/vllm-project/vllm/pull/72607
 🔥 [vllm-project/vllm] PR #72606 [Perf][MoE] qwen4_mega_moe: fused CuTeDSL MoE backend for Qwen3.8-Flash-Next NVFP4 on DEP2/4/8, on by default  https://github.com/vllm-project/vllm/pull/72606
 • [sgl-project/sglang] [Fix] moe: Keep FP32 router logits for DeepSeekV3 routing on the FlashInfer TRT-LLM FP8 per-tensor path (#56022)  https://github.com/sgl-project/sglang/commit/68ba032835dbc3533665d192168f772a5e16e025
+
+=== 2026-12-08T02:21:20+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #72610 [Recipe] Qwen4-35B-A3B: support nightly wheels, NVFP4 K/V cache on DGX Spark  https://github.com/vllm-project/vllm/pull/72610
+🔥 [sgl-project/sglang] PR #56142 [Doc] cookbook: Fix DeepSeek-V4.1-Flash recipe selection  https://github.com/sgl-project/sglang/pull/56142
