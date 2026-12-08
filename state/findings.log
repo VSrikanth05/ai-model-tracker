@@ -528,3 +528,8 @@
 === 2026-12-08T12:06:28+00:00
 🛰 GitHub model commits — 1 new
 • [huggingface/transformers] PR #51880 Let Gemma 4 Unified run text-only inputs with Flash Attention on its language model  https://github.com/huggingface/transformers/pull/51880
+
+=== 2026-12-08T12:21:21+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] [XPU][Qwen4] NVFP4 KV cache, BLOCK_N 8 QSA launch config, pinned PLE and bf16 KV fixes, kernel tests (#71939)  https://github.com/vllm-project/vllm/commit/eb9504410e3ec5adcae3a418e30089917beadf44
+🔥 [sgl-project/sglang] PR #56356 [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 RTX PRO 6000, GLM-5.3 B300 / H200)  https://github.com/sgl-project/sglang/pull/56356
