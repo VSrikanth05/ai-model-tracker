@@ -692,3 +692,22 @@
 🛰 OpenRouter models — 1 new
 🔥 meta/muse-ember-1.1:free — Meta: Muse Ember 1.1 (free)  [in FREE, out FREE, 1.05M ctx]
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T16:35:55+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 meta/muse-ember-1.1 — Muse Ember 1.1  [in FREE, out FREE, 1.05M ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-08T16:35:58+00:00
+🛰 Hugging Face new repos — 1 new
+• google/magenta-realtime-3  https://huggingface.co/google/magenta-realtime-3
+
+=== 2026-12-08T16:36:23+00:00
+🛰 GitHub model commits — 2 new
+🔥 [ggml-org/llama.cpp] model : fix fused QKV support in qwen4exp (#33853)  https://github.com/ggml-org/llama.cpp/commit/218c576c89c83293a58d2d6169a93c0ec39c8b1a
+🔥 [anomalyco/opencode] feat(core): handle the Google AI Ultra plan's monthly allowance (#69031)  https://github.com/anomalyco/opencode/commit/55c47dbd01916041a0a05900cbedf3aeddf02906
+
+=== 2026-12-08T16:36:28+00:00
+🛰 AI Studio code — 1 new
+🔥 gemini-nano-banana-3
+↗ https://aistudio.google.com/

@@ -17,6 +17,7 @@
  "google/gemma-4-E4B-it-qat-q4_0-unquantized-assistant",
  "google/gemma-4-E4B-it-qat-w4a16-ct",
  "google/gnm-v3",
+ "google/magenta-realtime-3",
  "google/medgemma-2-26B-A4B-it",
  "google/medgemma-2-E4B-it",
  "google/tabfm-1.0.0-jax",
