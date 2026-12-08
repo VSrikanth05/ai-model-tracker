@@ -504,3 +504,13 @@
 === 2026-12-08T10:51:22+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #72775 [Perf][MoE] Add tuned FP8 [32,32] fused_moe configs for H20-3e and RTX PRO 5000 (Qwen3.8-Flash-Next TP4)  https://github.com/vllm-project/vllm/pull/72775
+
+=== 2026-12-08T11:20:52+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4-flash-0731: in $0.06/M → in $0.0458/M; out $0.18/M → out $0.27/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T11:21:38+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #72785 [Quantization] PRQ / NVFP4 on SM12x: per-row split, dual producers, NVFP4 W4A16 decode, Gemma 4 and Qwen 3.5 (combined PR4 + PR5)  https://github.com/vllm-project/vllm/pull/72785
+• [vllm-project/vllm] PR #72784 [Model] PRQ on Gemma 4 and Qwen 3.5; load PRQ scale buffers in name-based loaders  https://github.com/vllm-project/vllm/pull/72784
