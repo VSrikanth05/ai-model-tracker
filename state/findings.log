@@ -445,3 +445,11 @@
 === 2026-12-08T08:06:33+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #57116 fix(gemini): map image detail original to ultra high resolution on Gemini 3+  https://github.com/BerriAI/litellm/pull/57116
+
+=== 2026-12-08T08:20:58+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.176.0-alpha.40  https://www.npmjs.com/package/@openai/codex/v/0.176.0-alpha.40
+
+=== 2026-12-08T08:21:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Doc] [AMD] cookbook: Fix the Qwen4-35B-A3B AMD image tag and Docker launch notes (#55243)  https://github.com/sgl-project/sglang/commit/9dc135a266019f573fdd23268a8d6066b59306f3
