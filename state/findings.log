@@ -654,3 +654,12 @@
 🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.1568/M → in $0.1401/M
 • 💲 ~deepseek/deepseek-pro-latest: in $0.1558/M → in $0.1401/M; out $0.4673/M → out $4.4/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T15:35:52+00:00
+🛰 OpenRouter models — 1 new
+• qwen/qwen3.5-27b:tee — Qwen: Qwen3.5-27B (TEE)  [in $0.18/M, out $1.5/M, 262K ctx]
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T15:36:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56383 [Perf] qwen4: Replay the breakable prefill CUDA graph for multimodal target batches  https://github.com/sgl-project/sglang/pull/56383
