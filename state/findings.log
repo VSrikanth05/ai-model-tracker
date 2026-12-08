@@ -344,3 +344,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #72610 [Recipe] Qwen4-35B-A3B: support nightly wheels, NVFP4 K/V cache on DGX Spark  https://github.com/vllm-project/vllm/pull/72610
 🔥 [sgl-project/sglang] PR #56142 [Doc] cookbook: Fix DeepSeek-V4.1-Flash recipe selection  https://github.com/sgl-project/sglang/pull/56142
+
+=== 2026-12-08T02:36:23+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] [Recipe] Qwen4-35B-A3B: support nightly wheels, NVFP4 K/V cache on DGX Spark (#72610)  https://github.com/vllm-project/vllm/commit/c8fb7d12fc9b764cd1df72858e9a6063e9390bca
+🔥 [vllm-project/vllm] PR #72615 [Model][PCP] Add experimental eager PCP for dense Qwen3.5  https://github.com/vllm-project/vllm/pull/72615
