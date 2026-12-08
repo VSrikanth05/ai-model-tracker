@@ -466,3 +466,7 @@
 • [sgl-project/sglang] [Perf] [B200] moe: Add Triton 3.8.0 TMA FP8 MoE configs for DeepSeek-V3/R1 & Qwen3-MoE (#54069)  https://github.com/sgl-project/sglang/commit/3d43092f8f4ef221c905fbe8ecce7894f9821557
 • [sgl-project/sglang] PR #56300 [Fix] [XPU] models: Fix MiniMax-M2 qk-norm, Llama-4 vision detection, LTX-2 vocoder and diffusers video task type  https://github.com/sgl-project/sglang/pull/56300
 • [sgl-project/sglang] PR #56296 [Perf] epd/glm4v: Support GLM-4V M-RoPE rebuild and avoid retokenizing pre-tokenized EPD prompts  https://github.com/sgl-project/sglang/pull/56296
+
+=== 2026-12-08T09:06:14+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #72729 [Frontend][Perf] Parallelize DeepSeek-V4/V4.1 tokenization and add V4 anti-injection  https://github.com/vllm-project/vllm/pull/72729
