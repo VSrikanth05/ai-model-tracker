@@ -845,3 +845,7 @@
 === 2026-12-08T20:36:25+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #72918 [Rust Frontend] Constrain non-strict GLM-4.7 tool calls with the shallow structural tag  https://github.com/vllm-project/vllm/pull/72918
+
+=== 2026-12-08T21:06:18+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56429 [sglang-miles] Qwen4: expose LoRA modules and hidden dims  https://github.com/sgl-project/sglang/pull/56429
