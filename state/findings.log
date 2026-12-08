@@ -841,3 +841,7 @@
 🔥 claude-ship-watchingwatch   (in @anthropic-ai/claude-code-linux-x64 2.1.340 code)
 🔥 claude-directory-proof.jsondevice   (in @anthropic-ai/claude-code-linux-x64 2.1.340 code)
 🔥 claude-export-importprojects   (in @anthropic-ai/claude-code-linux-x64 2.1.340 code)
+
+=== 2026-12-08T20:36:25+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #72918 [Rust Frontend] Constrain non-strict GLM-4.7 tool calls with the shallow structural tag  https://github.com/vllm-project/vllm/pull/72918
