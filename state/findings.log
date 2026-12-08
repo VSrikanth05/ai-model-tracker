@@ -585,3 +585,15 @@
 🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.2423/M → in $0.2173/M
 • 💲 ~deepseek/deepseek-pro-latest: in $0.2416/M → in $0.2165/M; out $0.7247/M → out $0.6494/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T14:05:50+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.2173/M → in $0.1948/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.2165/M → in $0.194/M; out $0.6494/M → out $0.5821/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T14:06:20+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] PR #56372 [Feat] [H200] deepseek-v4.1: Enable out-of-the-box SM90 DSpark serving, session-sticky DP routing, and mHC/ConfidenceHead fusion  https://github.com/sgl-project/sglang/pull/56372
+🔥 [sgl-project/sglang] PR #56370 [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for GLM-4.5V/4.6V, DeepSeek-V3.1, Kimi-K2, and MiMo-V2-Flash  https://github.com/sgl-project/sglang/pull/56370
+• [vllm-project/vllm] PR #72834 Enable KV offloading for Qwen3.6-35B-A3B  https://github.com/vllm-project/vllm/pull/72834
