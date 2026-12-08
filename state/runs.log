@@ -82,3 +82,4 @@
 2026-12-08 22:22 IST  ok=22 errors=0 new=2  took=67s  new from: GitHub model commits (2)
 2026-12-08 22:37 IST  ok=22 errors=0 new=7  took=81s  new from: OpenRouter models (1), OpenCode Zen models (1), npm CLI packages (1), Hugging Face new repos (1), GitHub model commits (1), AI company blogs (2)
 2026-12-08 22:51 IST  ok=22 errors=0 new=5  took=60s  new from: OpenRouter models (4), AI company blogs (1)
+2026-12-08 23:06 IST  ok=22 errors=0 new=7  took=41s  new from: Claude API release notes (7)

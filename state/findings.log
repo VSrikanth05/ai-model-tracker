@@ -755,3 +755,14 @@
 === 2026-12-08T17:21:29+00:00
 🛰 AI company blogs — 1 new
 • See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.  https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
+
+=== 2026-12-08T17:36:18+00:00
+🛰 Claude API release notes — 7 new
+🔥 We’ve launched workload authorization grants in beta for Claude Managed Agents on the Claude API, as part of agent identity. An agent can call an OAuth-protected MCP server as itself, with no secret for you to store. To use them, request access .
+🔥 Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New Admin API keys from claude.ai and the Claude Console cover one organization. E
+• December 8, 2026
+• Compliance API keys restricted to one organization can read more of the Activity Feed . They return sign-ins, sign-outs, and changes to the parent organization’s security settings. The change reaches parent organizations gradually. Keys for the parent organization return the same activities as befor
+• activities, so keep paging until has_more
+• is false
+• . See Activities copied to each organization .
+↗ https://docs.claude.com/en/release-notes/api
