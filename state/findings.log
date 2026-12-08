@@ -303,3 +303,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #56112 [Test] layer-boundary: Give the Qwen4-Exp test configs num_experts  https://github.com/sgl-project/sglang/pull/56112
 🔥 [sgl-project/sglang] PR #56111 [Feat] [AMD] GLM5.3: Support rejection sampling for EAGLE draft trees (topk > 1) on gfx950  https://github.com/sgl-project/sglang/pull/56111
+
+=== 2026-12-08T00:51:15+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Test] layer-boundary: Give the Qwen4-Exp test configs num_experts (#56112)  https://github.com/sgl-project/sglang/commit/de96b60a74eb0cc6e9223987828b286994172164
+• [ggml-org/llama.cpp] PR #34046 models: qwen35/qwen35moe: move inp_out_ids crop before wo in last layer  https://github.com/ggml-org/llama.cpp/pull/34046
