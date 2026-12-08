@@ -542,3 +542,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Fix] multimodal: Load GLM-5.3-Flash media processors with a separate tokenizer (#53523)  https://github.com/sgl-project/sglang/commit/d38c3eca8d68eefb94bd3672cd17ea94d1830a5e
 🔥 [sgl-project/sglang] [Fix] multimodal: Reject GLM5.3 images without a prompt placeholder (#54076)  https://github.com/sgl-project/sglang/commit/e5fd474dd5349053dbfada2bcd57bcece7c88a39
+
+=== 2026-12-08T12:51:18+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #72816 [Model][Spec Decode] Enable DeepSeek-V4.1 DSpark speculative decoding under PP  https://github.com/vllm-project/vllm/pull/72816
+🔥 [sgl-project/sglang] [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 RTX PRO 6000, GLM-5.3 B300 / H200) (#56356)  https://github.com/sgl-project/sglang/commit/7f61bb6e62914f291d5f1793185d07dd0535e601
