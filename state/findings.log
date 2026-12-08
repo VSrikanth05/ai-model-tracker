@@ -687,3 +687,8 @@
 === 2026-12-08T16:06:19+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #56391 [Fix] [AMD] deepseek-v4.1: Take Mega-mHC's seam choice in the HIP decoder tail  https://github.com/sgl-project/sglang/pull/56391
+
+=== 2026-12-08T16:20:58+00:00
+🛰 OpenRouter models — 1 new
+🔥 meta/muse-ember-1.1:free — Meta: Muse Ember 1.1 (free)  [in FREE, out FREE, 1.05M ctx]
+↗ https://openrouter.ai/models?order=newest
