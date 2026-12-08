@@ -474,3 +474,7 @@
 === 2026-12-08T09:21:52+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [CI] [NPU] npu-nightly: Fix GLM-5.3-Flash router policy and Kimi-K3 32P warmup timeout (#56151)  https://github.com/sgl-project/sglang/commit/ced7b28436cd2a537444e44245efc31f4ecd5461
+
+=== 2026-12-08T09:36:27+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Model] Count Qwen3-VL video patches with the HF video processor (#71853)  https://github.com/vllm-project/vllm/commit/b09bc47aab579fd75c33e0a331f8c68e15b0c415
