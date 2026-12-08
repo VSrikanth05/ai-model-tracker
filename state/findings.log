@@ -500,3 +500,7 @@
 === 2026-12-08T10:36:21+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #72767 Replace Marlin for GLM-5.3-Flash's INT4 MoE experts on B300 with faster TKDSL kernels  https://github.com/vllm-project/vllm/pull/72767
+
+=== 2026-12-08T10:51:22+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #72775 [Perf][MoE] Add tuned FP8 [32,32] fused_moe configs for H20-3e and RTX PRO 5000 (Qwen3.8-Flash-Next TP4)  https://github.com/vllm-project/vllm/pull/72775
