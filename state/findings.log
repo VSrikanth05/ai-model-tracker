@@ -716,3 +716,30 @@
 🛰 GitHub model commits — 2 new
 🔥 [anomalyco/opencode] feat(core): turn on the Google AI Ultra plan sign-in (#69179)  https://github.com/anomalyco/opencode/commit/428b0e86635b7b5ebe16a17fdc1440f53e7306ae
 🔥 [anomalyco/opencode] PR #69179 feat(core): turn on the Google AI Ultra plan sign-in  https://github.com/anomalyco/opencode/pull/69179
+
+=== 2026-12-08T17:05:53+00:00
+🛰 OpenRouter models — 1 new
+🔥 google/gemini-nano-banana-3 — Google: Nano Banana 3  [in $1.5/M, out $7.5/M, 131K ctx]
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T17:05:56+00:00
+🛰 OpenCode Zen models — 1 new
+🔥 muse-ember-1.1-free — Muse Ember 1.1 Free  [1.05M ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-08T17:05:58+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.176.0-alpha.43  https://www.npmjs.com/package/@openai/codex/v/0.176.0-alpha.43
+
+=== 2026-12-08T17:06:02+00:00
+🛰 Hugging Face new repos — 1 new
+• nvidia/Kumo-Labs-Tabular-Language-Predictor  https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor
+
+=== 2026-12-08T17:06:49+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #72886 [Bugfix][Model] Fall back when Qwen3.5 RMSNorm cannot JIT with an older nvcc  https://github.com/vllm-project/vllm/pull/72886
+
+=== 2026-12-08T17:06:52+00:00
+🛰 AI company blogs — 2 new
+🔥 Create and edit images in Search with Nano Banana 3, our best image model yet.  https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
+🔥 Nano Banana 3 brings precise creative control to your images  https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
