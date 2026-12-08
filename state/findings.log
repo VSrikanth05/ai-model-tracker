@@ -597,3 +597,18 @@
 🔥 [sgl-project/sglang] PR #56372 [Feat] [H200] deepseek-v4.1: Enable out-of-the-box SM90 DSpark serving, session-sticky DP routing, and mHC/ConfidenceHead fusion  https://github.com/sgl-project/sglang/pull/56372
 🔥 [sgl-project/sglang] PR #56370 [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for GLM-4.5V/4.6V, DeepSeek-V3.1, Kimi-K2, and MiMo-V2-Flash  https://github.com/sgl-project/sglang/pull/56370
 • [vllm-project/vllm] PR #72834 Enable KV offloading for Qwen3.6-35B-A3B  https://github.com/vllm-project/vllm/pull/72834
+
+=== 2026-12-08T14:20:58+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.1948/M → in $0.1746/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.194/M → in $0.1746/M; out $0.5821/M → out $4.4/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T14:21:02+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.176.0-alpha.42  https://www.npmjs.com/package/@openai/codex/v/0.176.0-alpha.42
+
+=== 2026-12-08T14:21:34+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #72837 [Feature][Frontend] Support continue_final_message in Qwen4Renderer  https://github.com/vllm-project/vllm/pull/72837
+🔥 [anomalyco/opencode] PR #69130 docs: unfeature Gemini 4 Argon on Go  https://github.com/anomalyco/opencode/pull/69130
