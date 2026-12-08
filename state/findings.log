@@ -490,3 +490,13 @@
 === 2026-12-08T10:21:20+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #56329 [Feat] [NPU] spec: Enable Qwen3.6 DMTP target and draft graphs on Ascend  https://github.com/sgl-project/sglang/pull/56329
+
+=== 2026-12-08T10:35:52+00:00
+🛰 OpenRouter models — 2 new
+• 💲 qwen/qwen3.8-flash: in $0.15/M → in $0.113/M; out $0.47/M → out $0.382/M
+• 💲 qwen/qwen3.7-plus: in $0.32/M → in $0.2208/M; out $1.28/M → out $0.8808/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-08T10:36:21+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #72767 Replace Marlin for GLM-5.3-Flash's INT4 MoE experts on B300 with faster TKDSL kernels  https://github.com/vllm-project/vllm/pull/72767
