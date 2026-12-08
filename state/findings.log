@@ -486,3 +486,7 @@
 === 2026-12-08T10:06:23+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #72750 [Spec Decode] Serve Qwen4Exp with DFlash2 tree verification on SM120  https://github.com/vllm-project/vllm/pull/72750
+
+=== 2026-12-08T10:21:20+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #56329 [Feat] [NPU] spec: Enable Qwen3.6 DMTP target and draft graphs on Ascend  https://github.com/sgl-project/sglang/pull/56329
