@@ -1131,3 +1131,10 @@
 🛰 OpenRouter models — 1 new
 • 💲 ~deepseek/deepseek-pro-latest: out $4.4/M → out $0.7445/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T12:05:56+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.2482/M → in $0.2233/M
+🔥 💲 z-ai/glm-5.1: in $1.4/M → in $0.9394/M; out $4.4/M → out $2.952/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.2482/M → in $0.2231/M; out $0.7445/M → out $0.6692/M
+↗ https://openrouter.ai/models?order=newest
