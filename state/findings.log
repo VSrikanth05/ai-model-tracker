@@ -1185,3 +1185,8 @@
 🔥 [sgl-project/sglang] PR #56726 [Feat] [NVIDIA] deepseek-v4.1: Add CAKE NVFP4 sparse MLA on SM120  https://github.com/sgl-project/sglang/pull/56726
 🔥 [BerriAI/litellm] PR #57471 fix(cost-map): update azure_ai/deepseek-v4.1-flash retirement date  https://github.com/BerriAI/litellm/pull/57471
 • [sgl-project/sglang] [Doc] [NPU] docs: add cookbook for qwen3-vl (#56640)  https://github.com/sgl-project/sglang/commit/f0707d2d2e98678a14206ce34abf7193644cd272
+
+=== 2026-12-09T13:36:00+00:00
+🛰 OpenRouter models — 1 new
+• 💲 ~deepseek/deepseek-pro-latest: out $4.4/M → out $0.4831/M
+↗ https://openrouter.ai/models?order=newest
