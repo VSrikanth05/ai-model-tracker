@@ -1111,3 +1111,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #73077 [Recipe][ROCm] Qwen4-35B-A3B: prefill CUDA graphs and probabilistic MTP drafts for agentic traffic on MI355X  https://github.com/vllm-project/vllm/pull/73077
 • [sgl-project/sglang] [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 H200 concurrency points, Muse Spark GB300 on main) (#56672)  https://github.com/sgl-project/sglang/commit/3d3b1897043c9818f1e2717642bdccb0e7d9c8bc
+
+=== 2026-12-09T11:06:30+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Fix] qwen4_exp: Read the AITER switch through use_aiter() (#56689)  https://github.com/sgl-project/sglang/commit/2814608a6cf96c61472f3c99433c520b945525a2
