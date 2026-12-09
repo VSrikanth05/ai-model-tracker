@@ -1159,3 +1159,23 @@
 🛰 OpenRouter models — 1 new
 • 💲 ~deepseek/deepseek-pro-latest: out $4.4/M → out $0.5386/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T13:06:57+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.1805/M → in $0.1615/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.1795/M → in $0.1615/M; out $0.5386/M → out $4.4/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T13:07:33+00:00
+🛰 GitHub model commits — 1 new
+🔥 [huggingface/transformers] PR #51928 Keep Qwen4's residual streams in their dtype after the PLE layer under autocast  https://github.com/huggingface/transformers/pull/51928
+
+=== 2026-12-09T13:07:39+00:00
+🛰 Antigravity changelog — 6 new
+• Choosing your workflow
+• Choosing a surface
+• Extending Antigravity
+• Choosing an agent pattern
+• Working remotely
+• Permissions and unattended runs
+↗ https://antigravity.google/docs/changelog
