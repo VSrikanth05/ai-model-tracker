@@ -1120,3 +1120,9 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #73081 [Feature][Qwen4Exp] Keep leading PLE rows in GPU memory when the table is CPU-offloaded  https://github.com/vllm-project/vllm/pull/73081
 • [huggingface/transformers] PR #51924 Exporters: fix the CPU fusions on Gemma3 / PaliGemma, NNCF on Mamba2, runner precision, output order; run the NNCF tests in CI  https://github.com/huggingface/transformers/pull/51924
+
+=== 2026-12-09T11:36:11+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.2768/M → in $0.2482/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.2768/M → in $0.2482/M
+↗ https://openrouter.ai/models?order=newest
