@@ -1043,3 +1043,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #73016 [DeepSeek-V4.1][SM90] Enable opt-in 528/288 compact KV cache (`nvfp4_ds_mla`) on Hopper  https://github.com/vllm-project/vllm/pull/73016
 • [vllm-project/vllm] [Kernel][MoE] Add RTX 4090 FP8 fused MoE configs for Qwen3-30B-A3B (TP1/TP2) (#73003)  https://github.com/vllm-project/vllm/commit/e375d68183e870ae454554df4683c7ed0faaa8fe
+
+=== 2026-12-09T07:36:17+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #56607 [Fix] moe: Cast non-FP32 DeepSeekV3 routing logits to BF16 in FlashInfer TRT-LLM runner  https://github.com/sgl-project/sglang/pull/56607
