@@ -1106,3 +1106,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #73076 [ROCm][Perf][Qwen4Exp] Specialized decode (--monokernel) at TP1 on MI350P  https://github.com/vllm-project/vllm/pull/73076
 • [sgl-project/sglang] [Perf] models: Skip redundant hidden_states.clone() in Qwen2Moe dual-stream when experts are non-inplace (#52989)  https://github.com/sgl-project/sglang/commit/eb4c5fc3f73a8784584b62c2ece421b13ff613d6
+
+=== 2026-12-09T10:51:24+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #73077 [Recipe][ROCm] Qwen4-35B-A3B: prefill CUDA graphs and probabilistic MTP drafts for agentic traffic on MI355X  https://github.com/vllm-project/vllm/pull/73077
+• [sgl-project/sglang] [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 H200 concurrency points, Muse Spark GB300 on main) (#56672)  https://github.com/sgl-project/sglang/commit/3d3b1897043c9818f1e2717642bdccb0e7d9c8bc
