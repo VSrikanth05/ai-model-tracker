@@ -1115,3 +1115,8 @@
 === 2026-12-09T11:06:30+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Fix] qwen4_exp: Read the AITER switch through use_aiter() (#56689)  https://github.com/sgl-project/sglang/commit/2814608a6cf96c61472f3c99433c520b945525a2
+
+=== 2026-12-09T11:21:19+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #73081 [Feature][Qwen4Exp] Keep leading PLE rows in GPU memory when the table is CPU-offloaded  https://github.com/vllm-project/vllm/pull/73081
+• [huggingface/transformers] PR #51924 Exporters: fix the CPU fusions on Gemma3 / PaliGemma, NNCF on Mamba2, runner precision, output order; run the NNCF tests in CI  https://github.com/huggingface/transformers/pull/51924
