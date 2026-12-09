@@ -1051,3 +1051,15 @@
 === 2026-12-09T07:51:24+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #56615 [Perf] [NVIDIA] moe: Default BF16 Mixtral, Qwen2-MoE and DeepSeek-V2 to flashinfer_trtllm on SM100  https://github.com/sgl-project/sglang/pull/56615
+
+=== 2026-12-09T08:20:53+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 qwen/qwen4-35b-a3b: in $0.06/M → in $0.024/M; out $0.36/M → out $0.144/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T08:21:28+00:00
+🛰 GitHub model commits — 4 new
+🔥 [sgl-project/sglang] [Perf] [AMD] qwen4-exp: Qwen4 Day0-4 Pack the BF16 GDN input projections and take tuned row-major small-M GEMMs on gfx950 (#55193)  https://github.com/sgl-project/sglang/commit/8e172904b7794449f5f18976b3a9ffb46743f99d
+🔥 [sgl-project/sglang] [Perf] [AMD] mrope: Qwen4 Day0-3 Rotate 1-D text positions with the fused M-RoPE kernel on HIP (#55192)  https://github.com/sgl-project/sglang/commit/1ad788da8052610f049ce6fa91a58f49ef2ead42
+🔥 [sgl-project/sglang] [Perf] [AMD] hyperconnection: Qwen4 Day0-2 Fuse the HC combine with the next per-branch norm, and a BLAS prefill mix, on HIP (#55191)  https://github.com/sgl-project/sglang/commit/6dbf1218c6d81a29782a20c355643d2710420587
+🔥 [sgl-project/sglang] [Perf] [AMD] qsa: Qwen4 Day0-1 Split-K sparse decode and verify attention that reads the KV pool in place on HIP (#55190)  https://github.com/sgl-project/sglang/commit/77efa0911358e12be5fb61da6deb4c101a7e3d7e
