@@ -1206,3 +1206,7 @@
 === 2026-12-09T14:21:32+00:00
 🛰 AI company blogs — 1 new
 • Can Your Agent's Memory Find the Answer? Introducing recall-eval  https://huggingface.co/blog/recall-eval
+
+=== 2026-12-09T14:36:19+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #73110 [SP][XPU] Qwen3.5 MoE: residual sequence parallelism for TP-only MoE layers  https://github.com/vllm-project/vllm/pull/73110
