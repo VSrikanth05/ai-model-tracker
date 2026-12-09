@@ -974,3 +974,7 @@
 === 2026-12-09T04:00:28+00:00
 🛰 GitHub model commits — 1 new
 🔥 [ggml-org/llama.cpp] PR #34164 qwen4exp: use ggml_conv_2d_dw_direct for the PLE conv  https://github.com/ggml-org/llama.cpp/pull/34164
+
+=== 2026-12-09T04:06:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56524 [Perf] spec: KV-only fast path for non-last tokens in Qwen4 QSA MTP  https://github.com/sgl-project/sglang/pull/56524
