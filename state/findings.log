@@ -970,3 +970,7 @@
 🔥 [anomalyco/opencode] feat(core): put the Google AI Ultra plan sign-in back behind its flag (#69304)  https://github.com/anomalyco/opencode/commit/6fc82b578339cb271add3882f803e695b6c4d61f
 🔥 [anomalyco/opencode] PR #69307 feat(core): turn on the Google AI Ultra plan sign-in  https://github.com/anomalyco/opencode/pull/69307
 🔥 [anomalyco/opencode] PR #69304 feat(core): put the Google AI Ultra plan sign-in back behind its flag  https://github.com/anomalyco/opencode/pull/69304
+
+=== 2026-12-09T04:00:28+00:00
+🛰 GitHub model commits — 1 new
+🔥 [ggml-org/llama.cpp] PR #34164 qwen4exp: use ggml_conv_2d_dw_direct for the PLE conv  https://github.com/ggml-org/llama.cpp/pull/34164
