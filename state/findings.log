@@ -1474,3 +1474,19 @@
 === 2026-12-09T22:21:16+00:00
 🛰 GitHub model commits — 1 new
 🔥 [anomalyco/opencode] docs: document the Google AI Ultra plan and announce it on the homepage (#69284)  https://github.com/anomalyco/opencode/commit/9c47757076e965dad24bb7ebb96f5239e6bfed34
+
+=== 2026-12-09T22:35:52+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.02/M → in $0.045/M; out $0.2/M → out $0.25/M
+🔥 💲 z-ai/glm-5.3-flash: in $0.042/M → in $0.105/M; out $0.184/M → out $0.34/M
+• 💲 google/gemma-4-31b-it: in $0.2/M → in $0.1/M; out $0.4/M → out $0.34/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T22:35:54+00:00
+🛰 Vercel AI Gateway models — 1 new
+• bfl/flux-3.1-video — FLUX 3.1 Video  [?, ?, 0K ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-09T22:36:25+00:00
+🛰 AI company blogs — 1 new
+🔥 Try your Google AI Ultra plan in eligible coding agents  https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
