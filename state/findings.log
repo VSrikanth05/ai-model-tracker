@@ -1295,3 +1295,12 @@
 === 2026-12-09T17:06:27+00:00
 🛰 AI company blogs — 1 new
 • Agents That Wake Up: How CUGA Listens, Acts and Reports Back  https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
+
+=== 2026-12-09T17:24:51+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Model] Gemma 4: clear error for checkpoints without a vision tower (#65835)  https://github.com/vllm-project/vllm/commit/492afd7bd254c1102a5b93bb6140c5608cacdcb6
+
+=== 2026-12-09T17:24:55+00:00
+🛰 Claude API release notes — 1 new
+🔥 You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the beta header, and the limits.
+↗ https://docs.claude.com/en/release-notes/api
