@@ -1316,3 +1316,15 @@
 • [sgl-project/sglang] PR #56782 [Fix] [NVIDIA] qsa: Serve Qwen3.8 SM121 sparse decode at TP4/TP8 and past the KDA contract  https://github.com/sgl-project/sglang/pull/56782
 • [sgl-project/sglang] PR #56779 [Doc] [Intel] cookbook: Add Intel Arc B-Series (BMG) configs for Qwen3.8-27B, Wan-Animate-2, and Qwen-Image-2.1  https://github.com/sgl-project/sglang/pull/56779
 • [sgl-project/sglang] PR #56774 [Doc] [Intel] cookbook: add validated BMG recipes for Llama-3.1-70B and Llama-3.3-70B  https://github.com/sgl-project/sglang/pull/56774
+
+=== 2026-12-09T18:20:58+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.0019/M → in $0.02/M; out $0.33/M → out $0.2/M
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.0019/M → in $0.12/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.0019/M → in $0.02/M; out $0.33/M → out $0.2/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T18:21:26+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #73162 [Qwen4][ROCm] Remove torch.compile  https://github.com/vllm-project/vllm/pull/73162
+🔥 [ollama/ollama] renderers: accept Qwen4's "off" reasoning effort (#20185)  https://github.com/ollama/ollama/commit/b9b001d4b0c725ffcfb02e5eeae6340bda8d49a0
