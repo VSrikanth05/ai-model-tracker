@@ -1063,3 +1063,9 @@
 🔥 [sgl-project/sglang] [Perf] [AMD] mrope: Qwen4 Day0-3 Rotate 1-D text positions with the fused M-RoPE kernel on HIP (#55192)  https://github.com/sgl-project/sglang/commit/1ad788da8052610f049ce6fa91a58f49ef2ead42
 🔥 [sgl-project/sglang] [Perf] [AMD] hyperconnection: Qwen4 Day0-2 Fuse the HC combine with the next per-branch norm, and a BLAS prefill mix, on HIP (#55191)  https://github.com/sgl-project/sglang/commit/6dbf1218c6d81a29782a20c355643d2710420587
 🔥 [sgl-project/sglang] [Perf] [AMD] qsa: Qwen4 Day0-1 Split-K sparse decode and verify attention that reads the KV pool in place on HIP (#55190)  https://github.com/sgl-project/sglang/commit/77efa0911358e12be5fb61da6deb4c101a7e3d7e
+
+=== 2026-12-09T08:36:20+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #73048 [ROCm][Perf][Qwen4Exp] QSA sparse attention: stop at the last selected index  https://github.com/vllm-project/vllm/pull/73048
+🔥 [vllm-project/vllm] PR #73046 [Perf][Tokenizer] Replace copy.deepcopy with targeted shallow copies in DeepSeek-V4/V4.1  https://github.com/vllm-project/vllm/pull/73046
+• [sgl-project/sglang] PR #56640 [Doc] [NPU] docs: add cookbook for qwen3-vl  https://github.com/sgl-project/sglang/pull/56640
