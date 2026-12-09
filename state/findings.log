@@ -1277,3 +1277,13 @@
 • December 9, 2026
 • A Compliance Access Key with the read:compliance_org_data
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-09T16:51:20+00:00
+🛰 GitHub model commits — 1 new
+• [ggml-org/llama.cpp] deepseek41: prompt processing optimization (#33578)  https://github.com/ggml-org/llama.cpp/commit/efa8709c5421c9c9303aeab8e3a30efa5534c118
+
+=== 2026-12-09T16:51:25+00:00
+🛰 Claude API release notes — 2 new
+🔥 You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.
+🔥 We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects.
+↗ https://docs.claude.com/en/release-notes/api
