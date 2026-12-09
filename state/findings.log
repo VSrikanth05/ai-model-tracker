@@ -1456,3 +1456,12 @@
 • or updated_at.gt
 • . See Poll for sessions with new activity .
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-09T22:06:12+00:00
+🛰 OpenRouter models — 1 new
+• 💲 inclusionai/ling-3.2-flash: 262K ctx → 1.05M ctx
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T22:06:55+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Perf] [AMD] deepseek-v4.1: Default decoder SWA bounded replay on for PD prefill on ROCm (#55088)  https://github.com/sgl-project/sglang/commit/a7771e894d8b301ee8519888ce6ed66a960a53bf
