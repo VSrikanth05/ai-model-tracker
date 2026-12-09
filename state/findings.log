@@ -1038,3 +1038,8 @@
 🛰 OpenRouter models — 1 new
 🔥 💲 qwen/qwen4-35b-a3b: in $0.024/M → in $0.06/M; out $0.144/M → out $0.36/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T07:06:24+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #73016 [DeepSeek-V4.1][SM90] Enable opt-in 528/288 compact KV cache (`nvfp4_ds_mla`) on Hopper  https://github.com/vllm-project/vllm/pull/73016
+• [vllm-project/vllm] [Kernel][MoE] Add RTX 4090 FP8 fused MoE configs for Qwen3-30B-A3B (TP1/TP2) (#73003)  https://github.com/vllm-project/vllm/commit/e375d68183e870ae454554df4683c7ed0faaa8fe
