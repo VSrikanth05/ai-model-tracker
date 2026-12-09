@@ -998,3 +998,7 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] PR #72990 [Perf][Qwen3.5] Fuse dynamic per-token INT8 input quant into Gemma add-RMSNorm  https://github.com/vllm-project/vllm/pull/72990
 • [BerriAI/litellm] PR #57413 fix(cost-map): add the Databricks Gemini 3.7 Flash retirement date  https://github.com/BerriAI/litellm/pull/57413
+
+=== 2026-12-09T04:51:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56558 [Perf] [AMD] hyperconnection: Run the Qwen4-Exp HC mix on TokenSpeed's gfx950 Gluon kernels  https://github.com/sgl-project/sglang/pull/56558
