@@ -1310,7 +1310,7 @@
 🔥 [sgl-project/sglang] PR #56770 [Doc] [AMD] cookbook: Move the GLM-5.2 MI355X AgentX recipe to the rocm724-mi35x-20261202 and put DCP4 on HiCache  https://github.com/sgl-project/sglang/pull/56770
 🔥 [BerriAI/litellm] PR #57520 feat(cost-map): add batch pricing to Bedrock GovCloud Claude Sonnet 4.5 rows  https://github.com/BerriAI/litellm/pull/57520
 
-=== 2026-12-09T17:51:47+00:00
+=== 2026-12-09T17:52:41+00:00
 🛰 GitHub model commits — 4 new
 🔥 [vllm-project/vllm] [ROCm][Docs] DeepSeek-V4.1-Flash: MI300X and MI325X AgentX presets from InferenceX #5046 and #5395 (#72941)  https://github.com/vllm-project/vllm/commit/090fad9329d3b2bf244685728ff1edcb8eb4076e
 • [sgl-project/sglang] PR #56782 [Fix] [NVIDIA] qsa: Serve Qwen3.8 SM121 sparse decode at TP4/TP8 and past the KDA contract  https://github.com/sgl-project/sglang/pull/56782
