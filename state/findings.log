@@ -1328,3 +1328,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #73162 [Qwen4][ROCm] Remove torch.compile  https://github.com/vllm-project/vllm/pull/73162
 🔥 [ollama/ollama] renderers: accept Qwen4's "off" reasoning effort (#20185)  https://github.com/ollama/ollama/commit/b9b001d4b0c725ffcfb02e5eeae6340bda8d49a0
+
+=== 2026-12-09T18:38:01+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Doc] [AMD] cookbook: Move the GLM-5.2 MI355X AgentX recipe to the rocm724-mi35x-20261202 and put DCP4 on HiCache (#56770)  https://github.com/sgl-project/sglang/commit/eb0cca77ce147525a6fea053f7eea606c34161a7
+• [vllm-project/vllm] Enable KV offloading for Qwen3.6-35B-A3B (#72834)  https://github.com/vllm-project/vllm/commit/e49b97a318955533465b863e7fe4efee42053645
