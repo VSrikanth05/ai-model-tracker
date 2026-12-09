@@ -1252,3 +1252,28 @@
 === 2026-12-09T16:08:04+00:00
 🛰 AI company blogs — 1 new
 • We’re co-designing an AI research assistant for policymakers.  https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/
+
+=== 2026-12-09T16:37:39+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 fireworks_ai/accounts/fireworks/routers/glm-5p3-flex-spot  [in $0.35/M, out $1.1/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-09T16:38:06+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] [ROCm][Perf][DSv4.1] Support EPLB initial placement for static mode and add expert placement plan for DeepSeek-V4.1-Flash (#72383)  https://github.com/vllm-project/vllm/commit/4255fc93be75321ee8ef8297b210830d58b89562
+🔥 [anomalyco/opencode] feat(core): hold back the Google AI Ultra plan sign-in notice (#69460)  https://github.com/anomalyco/opencode/commit/dca97920b83f940ea5a3009a5a33b113d542714a
+🔥 [anomalyco/opencode] PR #69460 feat(core): hold back the Google AI Ultra plan sign-in notice  https://github.com/anomalyco/opencode/pull/69460
+• [BerriAI/litellm] feat(cost-map): add Fireworks GLM 5.3 Flex Spot router row (#57407)  https://github.com/BerriAI/litellm/commit/8054a3cd277ab6e1ae2a9ffa8fe4071a19a8ff65
+
+=== 2026-12-09T16:38:08+00:00
+🛰 AI company blogs — 1 new
+🔥 How Mazda and OpenAI are rethinking automotive design with Astra  https://openai.com/index/mazda-openai-automotive-design-astra
+
+=== 2026-12-09T16:38:11+00:00
+🛰 Claude API release notes — 5 new
+🔥 scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in beta for Claude Enterprise organizations. The Activity Feed records the approvals, denials, and blocks that Enterprise Admin API keys make. See Read connectors an
+🔥 The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project. The file metadata and chat messages endpoints can return the labels of files in chats too. Labels are in beta for Claude Enterprise organizations. See M
+🔥 Security posture is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API .
+• December 9, 2026
+• A Compliance Access Key with the read:compliance_org_data
+↗ https://docs.claude.com/en/release-notes/api
