@@ -1088,3 +1088,11 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #56689 [Fix] qwen4_exp: Read the AITER switch through use_aiter()  https://github.com/sgl-project/sglang/pull/56689
 🔥 [sgl-project/sglang] PR #56687 [Feat] [NVIDIA] qwen4_exp/ple: Share the offloaded PLE host table across instances  https://github.com/sgl-project/sglang/pull/56687
+
+=== 2026-12-09T09:50:54+00:00
+🛰 Hugging Face new repos — 1 new
+• tencent/WePocketModel1.0-2B-MLX-4bit  https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit
+
+=== 2026-12-09T09:51:28+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #73064 [ROCm][Perf] Qwen3.8-Flash-Next: AITER MegaMoE TP for prefill batches from 8192 tokens (gfx950, TP2)  https://github.com/vllm-project/vllm/pull/73064

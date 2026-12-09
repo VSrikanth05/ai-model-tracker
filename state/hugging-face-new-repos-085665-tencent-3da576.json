@@ -28,5 +28,6 @@
  "tencent/WeMM-Ecom-9B-GGUF",
  "tencent/WeMM-Ecom-9B-GPTQ",
  "tencent/WePocketModel1.0-2B-MLX",
+ "tencent/WePocketModel1.0-2B-MLX-4bit",
  "tencent/WePocketModel1.0-4B-MLX"
 ]
