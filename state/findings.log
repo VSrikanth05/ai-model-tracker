@@ -1506,3 +1506,12 @@
 🔥 [vllm-project/vllm] [ROCm][CI] Run the Qwen4Exp monokernel tests on a whole MI355 GPU (#72507)  https://github.com/vllm-project/vllm/commit/4e02c02907d1752212c8cd75257bc7db881416c1
 🔥 [anomalyco/opencode] PR #69536 feat(core): show Google's Unpaid Services Terms while signing in to the Google AI Ultra plan  https://github.com/anomalyco/opencode/pull/69536
 • [vllm-project/vllm] [Bugfix][Multimodal] Gemma 4: accept torch.Tensor videos (#71170)  https://github.com/vllm-project/vllm/commit/2d3688ecc8c8a991ab84f9f021b37bf76e7fdf27
+
+=== 2026-12-09T23:21:20+00:00
+🛰 GitHub model commits — 6 new
+🔥 [sgl-project/sglang] [Feat] qwen4: Capture aux hidden states for EAGLE3 and DFlash drafts (#55681)  https://github.com/sgl-project/sglang/commit/0f853ba6428ba9a1788cb0b7afa97e54ce661b4b
+🔥 [sgl-project/sglang] PR #56831 [Feat] processor: Lower DeepSeek-V4/V4.1 forced tool calls and strict tools to their xgrammar model tags  https://github.com/sgl-project/sglang/pull/56831
+🔥 [anomalyco/opencode] feat(site): announce the Google AI Ultra plan with the home page chip (#69537)  https://github.com/anomalyco/opencode/commit/394e12f8735b912f09606a3c806eefbc17b96b4c
+🔥 [anomalyco/opencode] feat(core): show Google's Unpaid Services Terms while signing in to the Google AI Ultra plan (#69536)  https://github.com/anomalyco/opencode/commit/7eb6677742aa0b33cdbe3a8456c13a8762aa1d77
+🔥 [anomalyco/opencode] PR #69537 feat(site): announce the Google AI Ultra plan with the home page chip  https://github.com/anomalyco/opencode/pull/69537
+• [ollama/ollama] PR #20338 mlxrunner: disable TF32 in gemma4embedding and lfm3audio tests  https://github.com/ollama/ollama/pull/20338
