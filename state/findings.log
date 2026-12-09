@@ -962,3 +962,11 @@
 🔥 - Remote Control: Fixed messages being lost when Claude Code closed or restarted before Claude had read them
 …and 62 more
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-09T03:51:24+00:00
+🛰 GitHub model commits — 5 new
+🔥 [sgl-project/sglang] [Doc] [NPU] cookbook: add qwen4 cookbook for npu (#56497)  https://github.com/sgl-project/sglang/commit/9cf3bf5923c0301db858850bac86769cb5376cb4
+🔥 [sgl-project/sglang] [Doc] [NPU] Cookbook: Add Ascend recipes for Hy3 Preview and Qwen3 BF16 (#56350)  https://github.com/sgl-project/sglang/commit/28b19e6e9c342d12c7086c31ddf707f4cc1d136c
+🔥 [anomalyco/opencode] feat(core): put the Google AI Ultra plan sign-in back behind its flag (#69304)  https://github.com/anomalyco/opencode/commit/6fc82b578339cb271add3882f803e695b6c4d61f
+🔥 [anomalyco/opencode] PR #69307 feat(core): turn on the Google AI Ultra plan sign-in  https://github.com/anomalyco/opencode/pull/69307
+🔥 [anomalyco/opencode] PR #69304 feat(core): put the Google AI Ultra plan sign-in back behind its flag  https://github.com/anomalyco/opencode/pull/69304
