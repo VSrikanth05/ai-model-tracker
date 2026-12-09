@@ -1239,3 +1239,16 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #73121 [Bugfix][LoRA] Fix lm_head-only LoRA warmup and enable lm_head LoRA on Qwen4Exp  https://github.com/vllm-project/vllm/pull/73121
 • [BerriAI/litellm] fix(cost-map): add Databricks GLM 5.4 and the Gemini 3.7 Flash retirement date (#57413)  https://github.com/BerriAI/litellm/commit/027dcf40248b8a361f54ea7576d44491b52604de
+
+=== 2026-12-09T16:07:28+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.02/M → in $0.0019/M; out $0.2/M → out $0.33/M
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.12/M → in $0.0019/M
+🔥 💲 deepseek/deepseek-v4-flash-0731: in $0.0458/M → in $0.06/M; out $0.27/M → out $0.18/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.02/M → in $0.0019/M; out $0.2/M → out $0.33/M
+• 💲 tencent/hy3: in $0.132/M → in $0.0825/M; out $0.528/M → out $0.33/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T16:08:04+00:00
+🛰 AI company blogs — 1 new
+• We’re co-designing an AI research assistant for policymakers.  https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/
