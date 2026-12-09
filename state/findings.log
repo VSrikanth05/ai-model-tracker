@@ -1346,3 +1346,21 @@
 === 2026-12-09T19:27:14+00:00
 🛰 AI company blogs — 1 new
 • What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)  https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
+
+=== 2026-12-09T19:51:04+00:00
+🛰 OpenRouter models — 5 new
+• 💲 qwen/qwen3.8-27b:tee: out $1.25/M → out $1.44/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.0765/M → in $0.04455/M; out $0.2295/M → out $0.1633/M
+• 💲 google/gemma-4-26b-a4b-it:tee: in $0.0433/M → in $0.0498/M
+• 💲 google/gemma-4-31b-it:tee: in $0.096/M → in $0.1104/M
+• 💲 qwen/qwen3.5-27b:tee: out $1.5/M → out $1.725/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T19:51:37+00:00
+🛰 GitHub model commits — 1 new
+• [ggml-org/llama.cpp] PR #34228 chat : accept JSON string values in Gemma 4 tool calls  https://github.com/ggml-org/llama.cpp/pull/34228
+
+=== 2026-12-09T19:51:41+00:00
+🛰 Claude models overview — 1 new
+• capabilities : ModelCapabilities { async_tools , batch , citations , 8 more } or null
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
