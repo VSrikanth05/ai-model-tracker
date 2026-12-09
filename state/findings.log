@@ -1287,3 +1287,11 @@
 🔥 You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.
 🔥 We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects.
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-09T17:06:24+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56761 [Fix] [NVIDIA] qwen4: Address review findings in the SM120 BS1 stack  https://github.com/sgl-project/sglang/pull/56761
+
+=== 2026-12-09T17:06:27+00:00
+🛰 AI company blogs — 1 new
+• Agents That Wake Up: How CUGA Listens, Acts and Reports Back  https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
