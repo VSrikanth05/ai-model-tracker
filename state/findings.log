@@ -1304,3 +1304,8 @@
 🛰 Claude API release notes — 1 new
 🔥 You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the beta header, and the limits.
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-09T17:37:02+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #56770 [Doc] [AMD] cookbook: Move the GLM-5.2 MI355X AgentX recipe to the rocm724-mi35x-20261202 and put DCP4 on HiCache  https://github.com/sgl-project/sglang/pull/56770
+🔥 [BerriAI/litellm] PR #57520 feat(cost-map): add batch pricing to Bedrock GovCloud Claude Sonnet 4.5 rows  https://github.com/BerriAI/litellm/pull/57520
