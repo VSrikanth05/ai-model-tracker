@@ -1069,3 +1069,8 @@
 🔥 [vllm-project/vllm] PR #73048 [ROCm][Perf][Qwen4Exp] QSA sparse attention: stop at the last selected index  https://github.com/vllm-project/vllm/pull/73048
 🔥 [vllm-project/vllm] PR #73046 [Perf][Tokenizer] Replace copy.deepcopy with targeted shallow copies in DeepSeek-V4/V4.1  https://github.com/vllm-project/vllm/pull/73046
 • [sgl-project/sglang] PR #56640 [Doc] [NPU] docs: add cookbook for qwen3-vl  https://github.com/sgl-project/sglang/pull/56640
+
+=== 2026-12-09T08:51:16+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #56671 [Feat] enable LPLB for DeepSeek-V4/V4.1-Flash  https://github.com/sgl-project/sglang/pull/56671
+🔥 [sgl-project/sglang] PR #56663 [Fix] [AMD] aiter: DeepSeek-V4 TP4's shared-expert down_proj at M=177..192 takes a CK kernel that accepts a column-major x_scale  https://github.com/sgl-project/sglang/pull/56663
