@@ -1210,3 +1210,8 @@
 === 2026-12-09T14:36:19+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #73110 [SP][XPU] Qwen3.5 MoE: residual sequence parallelism for TP-only MoE layers  https://github.com/vllm-project/vllm/pull/73110
+
+=== 2026-12-09T14:51:19+00:00
+🛰 GitHub model commits — 2 new
+🔥 [anomalyco/opencode] PR #69422 feat(core): link Google's guide and /connect in Google AI Ultra plan errors  https://github.com/anomalyco/opencode/pull/69422
+• [vllm-project/vllm] [MM][LoRA] Support tower and connector LoRA for Mistral3 (#72726)  https://github.com/vllm-project/vllm/commit/34eee532af296712fad7028a83d6f6c69aeb94ff
