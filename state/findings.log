@@ -1443,3 +1443,16 @@
 === 2026-12-09T21:21:16+00:00
 🛰 AI company blogs — 1 new
 • How much water and electricity does AI use?  https://openai.com/index/how-much-water-and-electricity-does-ai-use
+
+=== 2026-12-09T21:36:00+00:00
+🛰 OpenCode Zen models — 1 new
+🔥 flint-v1.1-free — Flint 1.1 Free  [262K ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-09T21:36:26+00:00
+🛰 Claude API release notes — 4 new
+• The Compliance API’s remote session list can now return only the sessions with activity since a given time: use order_by=updated_at
+• with updated_at.gte
+• or updated_at.gt
+• . See Poll for sessions with new activity .
+↗ https://docs.claude.com/en/release-notes/api
