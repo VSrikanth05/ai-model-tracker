@@ -1439,3 +1439,7 @@
 🔥 - Remote Control: Fixed the connection ending after one refused request, and Claude starting again by itself after you press Stop all tasks
 …and 76 more
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-09T21:21:16+00:00
+🛰 AI company blogs — 1 new
+• How much water and electricity does AI use?  https://openai.com/index/how-much-water-and-electricity-does-ai-use
