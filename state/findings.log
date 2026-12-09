@@ -1215,3 +1215,16 @@
 🛰 GitHub model commits — 2 new
 🔥 [anomalyco/opencode] PR #69422 feat(core): link Google's guide and /connect in Google AI Ultra plan errors  https://github.com/anomalyco/opencode/pull/69422
 • [vllm-project/vllm] [MM][LoRA] Support tower and connector LoRA for Mistral3 (#72726)  https://github.com/vllm-project/vllm/commit/34eee532af296712fad7028a83d6f6c69aeb94ff
+
+=== 2026-12-09T15:19:43+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T15:20:29+00:00
+🛰 GitHub model commits — 5 new
+🔥 [anomalyco/opencode] feat(core): show Google's Unpaid Services Terms while signing in to the Google AI Ultra plan (#69435)  https://github.com/anomalyco/opencode/commit/6db524390372e7c014029e321ad3c8e6f5487f76
+🔥 [anomalyco/opencode] feat(core): link Google's guide and /connect in Google AI Ultra plan errors (#69422)  https://github.com/anomalyco/opencode/commit/e2e421ce7def33a5786a27d9b8f61c21b5ecbe75
+🔥 [anomalyco/opencode] PR #69435 feat(core): show Google's Unpaid Services Terms while signing in to the Google AI Ultra plan  https://github.com/anomalyco/opencode/pull/69435
+• [vllm-project/vllm] PR #73118 [Perf][Multimodal] Qwen3-VL: send images as one frame instead of two identical copies  https://github.com/vllm-project/vllm/pull/73118
+• [huggingface/transformers] Exporters: fix the CPU fusions on Gemma3 / PaliGemma, NNCF on Mamba2, fused RMS norm on ONNX, runner precision, output order; run the NNCF tests in CI (#51924)  https://github.com/huggingface/transformers/commit/517f63f36e4859b2351df4030abc6065b4442189
