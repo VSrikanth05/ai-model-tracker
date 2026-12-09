@@ -1333,3 +1333,16 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Doc] [AMD] cookbook: Move the GLM-5.2 MI355X AgentX recipe to the rocm724-mi35x-20261202 and put DCP4 on HiCache (#56770)  https://github.com/sgl-project/sglang/commit/eb0cca77ce147525a6fea053f7eea606c34161a7
 • [vllm-project/vllm] Enable KV offloading for Qwen3.6-35B-A3B (#72834)  https://github.com/vllm-project/vllm/commit/e49b97a318955533465b863e7fe4efee42053645
+
+=== 2026-12-09T19:25:04+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.09/M → in $0.0765/M; out $0.27/M → out $0.2295/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T19:25:49+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #56805 [Perf] [NVIDIA] attention: Tune the Gemma 4 extend-attention tiles on SM80, SM86 and SM89 (stacked on #55661)  https://github.com/sgl-project/sglang/pull/56805
+
+=== 2026-12-09T19:25:52+00:00
+🛰 AI company blogs — 1 new
+• What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)  https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
