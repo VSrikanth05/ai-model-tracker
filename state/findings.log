@@ -1500,3 +1500,9 @@
 🛰 GitHub model commits — 2 new
 🔥 [anomalyco/opencode] feat(site): show the Google AI Ultra plan banner at the top of the home page (#69532)  https://github.com/anomalyco/opencode/commit/00f5fb04db98f7e37b2f16af0509eea82d618ec3
 🔥 [anomalyco/opencode] PR #69532 feat(site): show the Google AI Ultra plan banner at the top of the home page  https://github.com/anomalyco/opencode/pull/69532
+
+=== 2026-12-09T23:06:19+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] [ROCm][CI] Run the Qwen4Exp monokernel tests on a whole MI355 GPU (#72507)  https://github.com/vllm-project/vllm/commit/4e02c02907d1752212c8cd75257bc7db881416c1
+🔥 [anomalyco/opencode] PR #69536 feat(core): show Google's Unpaid Services Terms while signing in to the Google AI Ultra plan  https://github.com/anomalyco/opencode/pull/69536
+• [vllm-project/vllm] [Bugfix][Multimodal] Gemma 4: accept torch.Tensor videos (#71170)  https://github.com/vllm-project/vllm/commit/2d3688ecc8c8a991ab84f9f021b37bf76e7fdf27
