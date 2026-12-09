@@ -853,3 +853,112 @@
 === 2026-12-08T21:21:23+00:00
 🛰 AI company blogs — 1 new
 • Scaling a coordinated response to critical vulnerabilities  https://openai.com/index/vulnerability-response-with-ai
+
+=== 2026-12-09T03:36:35+00:00
+🛰 OpenRouter models — 13 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.05/M → in $0.12/M
+🔥 💲 z-ai/glm-5.3-flash: in $0.105/M → in $0.042/M; out $0.34/M → out $0.184/M
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.1259/M → in $0.3/M
+🔥 💲 nvidia/nemotron-3-ultra-550b-a55b: in $0.25/M → in $0.6/M; out $2/M → out $2.4/M
+🔥 💲 deepseek/deepseek-v4-pro: in $0.6542/M → in $0.89/M
+🔥 💲 z-ai/glm-5.1: in $0.7644/M → in $1.4/M; out $2.402/M → out $4.4/M
+🔥 💲 z-ai/glm-5.1:tee: in $0.765/M → in $0.94/M; out $2.475/M → out $2.95/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.1259/M → in $0.3/M
+• 💲 tencent/hy3: in $0.0825/M → in $0.132/M; out $0.33/M → out $0.528/M
+• 💲 qwen/qwen3.6-35b-a3b: in $0.12/M → in $0.1/M
+• 💲 qwen/qwen3-coder-30b-a3b-instruct: in $0.07/M → in $0.15/M; out $0.28/M → out $0.6/M
+• 💲 google/gemma-3-4b-it: in $0.04/M → in $0.05/M; out $0.05/M → out $0.1/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T03:36:38+00:00
+🛰 LiteLLM model prices — 127 new
+🔥 dashscope/deepseek-v4-pro-0813  [in $1.32/M, out $3.96/M, 1M ctx]
+🔥 dashscope/deepseek-v4.1-flash  [in $0.3/M, out $1.2/M, 1M ctx]
+🔥 dashscope/deepseek-v4.1-flash-1017  [in $0.3/M, out $1.2/M, 1M ctx]
+🔥 dashscope/glm-5.3  [in $1.4/M, out $4.4/M, 1.05M ctx]
+🔥 dashscope/glm-5.2-fast-preview  [in $2.8/M, out $8.8/M, 1.05M ctx]
+🔥 dashscope/kimi-k3  [in $3/M, out $15/M, 1.05M ctx]
+🔥 dashscope/kimi-k3.1-pro  [in $2/M, out $10/M, 1.05M ctx]
+🔥 qwencloud/deepseek-v4-pro-0813  [in $1.32/M, out $3.96/M, 1M ctx]
+🔥 qwencloud/deepseek-v4.1-flash  [in $0.3/M, out $1.2/M, 1M ctx]
+🔥 qwencloud/deepseek-v4.1-flash-1017  [in $0.3/M, out $1.2/M, 1M ctx]
+🔥 qwencloud/glm-5.3  [in $1.4/M, out $4.4/M, 1.05M ctx]
+🔥 qwencloud/glm-5.2-fast-preview  [in $2.8/M, out $8.8/M, 1.05M ctx]
+🔥 qwencloud/kimi-k3  [in $3/M, out $15/M, 1.05M ctx]
+🔥 qwencloud/kimi-k3.1-pro  [in $2/M, out $10/M, 1.05M ctx]
+🔥 qwen_ai_platform/deepseek-v4-pro-0813  [in $1.272/M, out $3.816/M, 1M ctx]
+…and 112 more
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-09T03:36:40+00:00
+🛰 OpenCode Zen models — 5 new
+🔥 veo-3.1 — Veo 3.1  [1.02K ctx]
+🔥 veo-3.1-fast — Veo 3.1 Fast  [1.02K ctx]
+• seedance-2.5 — Seedance 2.5  [0K ctx]
+• qwen3.8-omni-flash — Qwen3.8 Omni Flash  [1M ctx]
+• seedance-2.5-flash — Seedance 2.5 Flash  [0K ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-09T03:36:52+00:00
+🛰 npm CLI packages — 6 new
+🔥 @openai/codex alpha → 0.177.0-alpha.1  https://www.npmjs.com/package/@openai/codex/v/0.177.0-alpha.1
+🔥 @google/gemini-cli preview → 0.74.0-preview.0  https://www.npmjs.com/package/@google/gemini-cli/v/0.74.0-preview.0
+• @openai/codex latest → 0.175.0  https://www.npmjs.com/package/@openai/codex/v/0.175.0
+• @google/gemini-cli nightly → 0.73.0-nightly.20261209.g47337ee16  https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0-nightly.20261209.g47337ee16
+• @google/gemini-cli latest → 0.73.0  https://www.npmjs.com/package/@google/gemini-cli/v/0.73.0
+• gemini-cli-sandbox-with-npm   (in @google/gemini-cli 0.73.0-nightly.20261209.g47337ee16 code)
+
+=== 2026-12-09T03:36:55+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.340  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-09T03:37:21+00:00
+🛰 GitHub model commits — 21 new
+🔥 [ollama/ollama] PR #20296 mlxrunner: Qwen4 custom Metal kernels and batched DFlash2 serving  https://github.com/ollama/ollama/pull/20296
+🔥 [sgl-project/sglang] [Fix] qwen4_exp: Drop pending PLE prefetches when a forward aborts (#54948)  https://github.com/sgl-project/sglang/commit/b9903537f84872b1c65892920a3f5b49d962b3e9
+🔥 [sgl-project/sglang] [Fix] parser: Keep special tokens for the Qwen4 reasoning parser so </think> is seen (#56457)  https://github.com/sgl-project/sglang/commit/e6c0ebdd6e18d424fdd0267ed8fae4549280ce53
+🔥 [sgl-project/sglang] PR #56497 [Doc] [NPU] cookbook: add qwen4 cookbook for npu  https://github.com/sgl-project/sglang/pull/56497
+🔥 [anomalyco/opencode] feat(core): drop the Antigravity link from the Google AI Ultra allowance message (#69292)  https://github.com/anomalyco/opencode/commit/9320d03190b9a60eeacbc129d3f8c664201efe94
+🔥 [anomalyco/opencode] docs: hold back the Google AI Ultra plan docs and banner for now (#69282)  https://github.com/anomalyco/opencode/commit/52b5444b0b2f8b12111ceda1774c629d2b7f03cc
+🔥 [anomalyco/opencode] docs: document the Google AI Ultra plan and announce it on the homepage (#67859)  https://github.com/anomalyco/opencode/commit/6599b90f7286b82133a54b309dfc359dc41e990e
+🔥 [anomalyco/opencode] PR #69292 feat(core): drop the Antigravity link from the Google AI Ultra allowance message  https://github.com/anomalyco/opencode/pull/69292
+🔥 [anomalyco/opencode] PR #69284 docs: document the Google AI Ultra plan and announce it on the homepage  https://github.com/anomalyco/opencode/pull/69284
+🔥 [anomalyco/opencode] PR #69282 docs: hold back the Google AI Ultra plan docs and banner for now  https://github.com/anomalyco/opencode/pull/69282
+• [huggingface/transformers] PR #51899 Broadcast the Qwen2.5-Omni Token2Wav block mask for SDPA  https://github.com/huggingface/transformers/pull/51899
+• [ggml-org/llama.cpp] openvino: CI fixes, NPU embeddings, GPU GDN and gemma-3 fixes (#34158)  https://github.com/ggml-org/llama.cpp/commit/d2640767401fd480bd939b18209b460b57a648a4
+• [ggml-org/llama.cpp] qwen2vl : load the RMS norm epsilon (#34008)  https://github.com/ggml-org/llama.cpp/commit/3b602ce5bdaccb86236b2e06dc9dfe610b2fe760
+• [ggml-org/llama.cpp] PR #34158 openvino: CI fixes, NPU embeddings, GPU GDN and gemma-3 fixes  https://github.com/ggml-org/llama.cpp/pull/34158
+• [ollama/ollama] mlx: add DeepSeek V4.1 Flash and host-backed table lifecycle (#19667)  https://github.com/ollama/ollama/commit/a100047a092d862b108006632aa4f0036c920531
+…and 6 more
+
+=== 2026-12-09T03:37:26+00:00
+🛰 Anthropic news — 1 new
+• December 9, 2026
+↗ https://www.anthropic.com/news
+
+=== 2026-12-09T03:37:29+00:00
+🛰 Claude models overview — 2 new
+• lifecycle[]
+• "lifecycle[]" : optional array of "active" or "deprecated" or "retired"
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-09T03:37:32+00:00
+🛰 Claude Code changelog — 77 new
+🔥 - Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript
+🔥 - Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings
+🔥 - Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as `chatTabEnabled`
+🔥 - Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon
+🔥 - Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response
+🔥 - Fixed Claude Code hanging when git doesn't respond, such as when you quit, resume a session or use a worktree
+🔥 - Fixed computer use not being available after you sign in until you restart Claude Code
+🔥 - Fixed HTTP hooks at `localhost` being refused on some computers, and SessionStart hooks' output not reaching Claude after you edit an earlier message in the desktop app
+🔥 - Fixed `pkill` and `kill` commands that Claude runs sometimes crashing the desktop app or ending their own session
+🔥 - Fixed Claude being told, in side chats and forks in the desktop app, that running background commands had stopped
+🔥 - Fixed `/goal clear` doing nothing in the desktop app while Claude is working
+🔥 - Fixed `claude respawn --all` repeating shell commands that had already run, and leaving finished background sessions on the old version after an update
+🔥 - Fixed Claude Code crashing when `~/.claude.json` contains an invalid value
+🔥 - Fixed Claude Code not starting when `NODE_OPTIONS` has `--inspect` in it
+🔥 - Remote Control: Fixed messages being lost when Claude Code closed or restarted before Claude had read them
+…and 62 more
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md

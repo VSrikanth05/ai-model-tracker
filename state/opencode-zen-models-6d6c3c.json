@@ -105,11 +105,16 @@
  "qwen3.6-plus",
  "qwen3.8-flash",
  "qwen3.8-max",
+ "qwen3.8-omni-flash",
  "seaglass-alpha-free",
+ "seedance-2.5",
+ "seedance-2.5-flash",
  "subq-savant-1.4-free",
  "text-embedding-3-large",
  "text-embedding-3-small",
  "tinsel-alpha-free",
+ "veo-3.1",
+ "veo-3.1-fast",
  "voyage-4",
  "voyage-code-4"
 ]

@@ -71,6 +71,7 @@
  "gemini-cli-sandbox",
  "gemini-cli-sandbox-ide-bridge",
  "gemini-cli-sandbox-proxy",
+ "gemini-cli-sandbox-with-npm",
  "gemini-cli-seatbelt",
  "gemini-cli-seccomp",
  "gemini-cli-to-antigravity-cli",

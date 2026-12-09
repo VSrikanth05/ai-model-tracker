@@ -1,9 +1,7 @@
 {
- "sent_on": "2026-12-08",
- "runs": 60,
- "new": 160,
- "errors": {
-  "xAI models docs": 1
- },
- "since": "08 Dec 09:06"
+ "sent_on": "2026-12-09",
+ "runs": 0,
+ "new": 0,
+ "errors": {},
+ "since": "09 Dec 09:07"
 }

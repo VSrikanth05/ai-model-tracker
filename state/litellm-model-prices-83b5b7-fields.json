@@ -4095,8 +4095,8 @@
   "1000000"
  ],
  "dashscope/deepseek-v4-flash-0731": [
-  "2e-07",
-  "4e-07",
+  "4.4e-07",
+  "1.32e-06",
   "1000000"
  ],
  "dashscope/deepseek-v4-pro": [
@@ -4140,9 +4140,9 @@
   "30720"
  ],
  "dashscope/qwen-plus": [
-  "4e-07",
-  "1.2e-06",
-  "129024"
+  null,
+  null,
+  "997952"
  ],
  "dashscope/qwen-plus-2025-01-25": [
   "4e-07",
@@ -4425,8 +4425,8 @@
   "1000000"
  ],
  "qwencloud/deepseek-v4-flash-0731": [
-  "2e-07",
-  "4e-07",
+  "4.4e-07",
+  "1.32e-06",
   "1000000"
  ],
  "qwencloud/deepseek-v4-pro": [
@@ -4470,9 +4470,9 @@
   "30720"
  ],
  "qwencloud/qwen-plus": [
-  "4e-07",
-  "1.2e-06",
-  "129024"
+  null,
+  null,
+  "997952"
  ],
  "qwencloud/qwen-plus-2025-01-25": [
   "4e-07",
@@ -4705,8 +4705,8 @@
   "1000000"
  ],
  "qwen_ai_platform/deepseek-v4-flash-0731": [
-  "2e-07",
-  "4e-07",
+  "4.24e-07",
+  "1.272e-06",
   "1000000"
  ],
  "qwen_ai_platform/deepseek-v4-pro": [
@@ -4715,18 +4715,18 @@
   "1000000"
  ],
  "qwen_ai_platform/glm-5.1": [
-  "1.4e-06",
-  "4.4e-06",
+  null,
+  null,
   "202745"
  ],
  "qwen_ai_platform/glm-5.2": [
-  "1.4e-06",
-  "4.4e-06",
+  "1.1e-06",
+  "3.851e-06",
   "1048576"
  ],
  "qwen_ai_platform/kimi-k2.7-code": [
-  "9.5e-07",
-  "4e-06",
+  "8.94e-07",
+  "3.713e-06",
   "229376"
  ],
  "qwen_ai_platform/qwen-coder": [
@@ -4745,29 +4745,29 @@
   "997952"
  ],
  "qwen_ai_platform/qwen-max": [
-  "1.6e-06",
-  "6.4e-06",
+  "3.45e-07",
+  "1.377e-06",
   "30720"
  ],
  "qwen_ai_platform/qwen-plus": [
-  "4e-07",
-  "1.2e-06",
-  "129024"
+  null,
+  null,
+  "997952"
  ],
  "qwen_ai_platform/qwen-plus-2025-01-25": [
-  "4e-07",
-  "1.2e-06",
+  "1.15e-07",
+  "2.87e-07",
   "129024"
  ],
  "qwen_ai_platform/qwen-plus-2025-04-28": [
-  "4e-07",
-  "1.2e-06",
-  "129024"
+  "1.15e-07",
+  "2.87e-07",
+  "98304"
  ],
  "qwen_ai_platform/qwen-plus-2025-07-14": [
-  "4e-07",
-  "1.2e-06",
-  "129024"
+  "1.15e-07",
+  "2.87e-07",
+  "98304"
  ],
  "qwen_ai_platform/qwen-plus-2025-07-28": [
   null,
@@ -4782,7 +4782,7 @@
  "qwen_ai_platform/qwen-plus-latest": [
   null,
   null,
-  "997952"
+  "995904"
  ],
  "qwen_ai_platform/qwen-turbo": [
   "5e-08",
@@ -4885,8 +4885,8 @@
   "991808"
  ],
  "qwen_ai_platform/qwen3.7-max": [
-  "2.5e-06",
-  "7.5e-06",
+  "1.65e-06",
+  "4.951e-06",
   "991808"
  ],
  "qwen_ai_platform/qwen3.7-plus": [
@@ -4905,8 +4905,8 @@
   "991808"
  ],
  "qwen_ai_platform/qwen3.8-omni-flash": [
-  "1.5e-07",
-  "4.7e-07",
+  "1.13e-07",
+  "3.82e-07",
   "991808"
  ],
  "qwen_ai_platform/qwq-plus": [
@@ -21695,8 +21695,8 @@
   null
  ],
  "perplexity/openai/gpt-5.6-sol": [
-  "4e-06",
-  "2e-05",
+  "5e-06",
+  "3e-05",
   null
  ],
  "perplexity/openai/gpt-5.6-terra": [
@@ -23600,8 +23600,8 @@
   "922000"
  ],
  "perplexity_orchestrator/openai/gpt-5.6-sol": [
-  "4e-06",
-  "2e-05",
+  "5e-06",
+  "3e-05",
   "922000"
  ],
  "perplexity_orchestrator/openai/gpt-5.6-terra": [
@@ -23720,8 +23720,8 @@
   "1000000"
  ],
  "perplexity_orchestrator/perplexity/glm-5.3-flash": [
-  "1.5e-07",
-  "5e-07",
+  "0.0",
+  "0.0",
   "1000000"
  ],
  "perplexity_orchestrator/perplexity/deepseek-v4-pro-0813": [
@@ -36723,5 +36723,555 @@
   "1.5e-06",
   "7.5e-06",
   "131072"
+ ],
+ "dashscope/deepseek-v4-pro-0813": [
+  "1.32e-06",
+  "3.96e-06",
+  "1000000"
+ ],
+ "dashscope/deepseek-v4.1-flash": [
+  "3e-07",
+  "1.2e-06",
+  "1000000"
+ ],
+ "dashscope/deepseek-v4.1-flash-1017": [
+  "3e-07",
+  "1.2e-06",
+  "1000000"
+ ],
+ "dashscope/glm-5.3": [
+  "1.4e-06",
+  "4.4e-06",
+  "1048576"
+ ],
+ "dashscope/glm-5.2-fast-preview": [
+  "2.8e-06",
+  "8.8e-06",
+  "1048576"
+ ],
+ "dashscope/kimi-k3": [
+  "3e-06",
+  "1.5e-05",
+  "1048576"
+ ],
+ "dashscope/kimi-k3.1-pro": [
+  "2e-06",
+  "1e-05",
+  "1048576"
+ ],
+ "dashscope/qwen3.7-flash": [
+  null,
+  null,
+  "991808"
+ ],
+ "dashscope/qwen3.7-flash-2026-07-15": [
+  null,
+  null,
+  "991808"
+ ],
+ "dashscope/qwen3.6-flash": [
+  null,
+  null,
+  "991808"
+ ],
+ "dashscope/qwen3.6-flash-2026-04-16": [
+  null,
+  null,
+  "991808"
+ ],
+ "dashscope/qwen3.5-flash": [
+  "1e-07",
+  "4e-07",
+  "991808"
+ ],
+ "dashscope/qwen3.5-flash-2026-02-23": [
+  "1e-07",
+  "4e-07",
+  "991808"
+ ],
+ "dashscope/qwen-plus-2025-12-01": [
+  null,
+  null,
+  "997952"
+ ],
+ "dashscope/qwen3.5-plus-2026-04-20": [
+  null,
+  null,
+  "991808"
+ ],
+ "dashscope/qwen3.5-plus-2026-02-15": [
+  null,
+  null,
+  "991808"
+ ],
+ "dashscope/qwen3.7-max-2026-06-08": [
+  "2.5e-06",
+  "7.5e-06",
+  "991808"
+ ],
+ "dashscope/qwen3.7-max-2026-05-20": [
+  "2.5e-06",
+  "7.5e-06",
+  "991808"
+ ],
+ "dashscope/qwen3.7-plus-2026-05-26": [
+  null,
+  null,
+  "991808"
+ ],
+ "dashscope/qwen3.6-plus": [
+  null,
+  null,
+  "991808"
+ ],
+ "dashscope/qwen3.6-plus-2026-04-02": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwencloud/deepseek-v4-pro-0813": [
+  "1.32e-06",
+  "3.96e-06",
+  "1000000"
+ ],
+ "qwencloud/deepseek-v4.1-flash": [
+  "3e-07",
+  "1.2e-06",
+  "1000000"
+ ],
+ "qwencloud/deepseek-v4.1-flash-1017": [
+  "3e-07",
+  "1.2e-06",
+  "1000000"
+ ],
+ "qwencloud/glm-5.3": [
+  "1.4e-06",
+  "4.4e-06",
+  "1048576"
+ ],
+ "qwencloud/glm-5.2-fast-preview": [
+  "2.8e-06",
+  "8.8e-06",
+  "1048576"
+ ],
+ "qwencloud/kimi-k3": [
+  "3e-06",
+  "1.5e-05",
+  "1048576"
+ ],
+ "qwencloud/kimi-k3.1-pro": [
+  "2e-06",
+  "1e-05",
+  "1048576"
+ ],
+ "qwencloud/qwen3.7-flash": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwencloud/qwen3.7-flash-2026-07-15": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwencloud/qwen3.6-flash": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwencloud/qwen3.6-flash-2026-04-16": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwencloud/qwen3.5-flash": [
+  "1e-07",
+  "4e-07",
+  "991808"
+ ],
+ "qwencloud/qwen3.5-flash-2026-02-23": [
+  "1e-07",
+  "4e-07",
+  "991808"
+ ],
+ "qwencloud/qwen-plus-2025-12-01": [
+  null,
+  null,
+  "997952"
+ ],
+ "qwencloud/qwen3.5-plus-2026-04-20": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwencloud/qwen3.5-plus-2026-02-15": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwencloud/qwen3.7-max-2026-06-08": [
+  "2.5e-06",
+  "7.5e-06",
+  "991808"
+ ],
+ "qwencloud/qwen3.7-max-2026-05-20": [
+  "2.5e-06",
+  "7.5e-06",
+  "991808"
+ ],
+ "qwencloud/qwen3.7-plus-2026-05-26": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwencloud/qwen3.6-plus": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwencloud/qwen3.6-plus-2026-04-02": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwen_ai_platform/deepseek-v4-pro-0813": [
+  "1.272e-06",
+  "3.816e-06",
+  "1000000"
+ ],
+ "qwen_ai_platform/deepseek-v4.1-flash": [
+  "2.83e-07",
+  "1.131e-06",
+  "1000000"
+ ],
+ "qwen_ai_platform/deepseek-v4.1-flash-1017": [
+  "2.83e-07",
+  "1.131e-06",
+  "1000000"
+ ],
+ "qwen_ai_platform/glm-5.3": [
+  "1.131e-06",
+  "3.957e-06",
+  "1048576"
+ ],
+ "qwen_ai_platform/glm-5.2-fast-preview": [
+  "2.2e-06",
+  "7.702e-06",
+  "1048576"
+ ],
+ "qwen_ai_platform/kimi-k3": [
+  "2.827e-06",
+  "1.4133e-05",
+  "1048576"
+ ],
+ "qwen_ai_platform/kimi-k3.1-pro": [
+  "1.837e-06",
+  "9.611e-06",
+  "1048576"
+ ],
+ "qwen_ai_platform/kimi-k2.6": [
+  "8.939e-07",
+  "3.7131e-06",
+  "229376"
+ ],
+ "qwen_ai_platform/kimi-k2.5": [
+  "5.74e-07",
+  "3.011e-06",
+  "229376"
+ ],
+ "qwen_ai_platform/qwen3.7-flash": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwen_ai_platform/qwen3.7-flash-2026-07-15": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwen_ai_platform/qwen3.6-flash": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwen_ai_platform/qwen3.6-flash-2026-04-16": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwen_ai_platform/qwen3.5-flash": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwen_ai_platform/qwen3.5-flash-2026-02-23": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwen_ai_platform/qwen-plus-2025-12-01": [
+  null,
+  null,
+  "997952"
+ ],
+ "qwen_ai_platform/qwen3.5-plus-2026-04-20": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwen_ai_platform/qwen3.5-plus-2026-02-15": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwen_ai_platform/qwen3.7-max-2026-06-08": [
+  "1.65e-06",
+  "4.951e-06",
+  "991808"
+ ],
+ "qwen_ai_platform/qwen3.7-max-2026-05-20": [
+  "1.65e-06",
+  "4.951e-06",
+  "991808"
+ ],
+ "qwen_ai_platform/qwen3.7-plus-2026-05-26": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwen_ai_platform/qwen3.6-plus": [
+  null,
+  null,
+  "991808"
+ ],
+ "qwen_ai_platform/qwen3.6-plus-2026-04-02": [
+  null,
+  null,
+  "991808"
+ ],
+ "hyperbolic/deepseek-v4-flash-0731": [
+  "6e-08",
+  "1.8e-07",
+  "1048576"
+ ],
+ "hyperbolic/deepseek-v4.1-flash": [
+  "3e-07",
+  "1.2e-06",
+  "1048576"
+ ],
+ "hyperbolic/glm-5.3": [
+  "1.4e-06",
+  "4.4e-06",
+  "1048576"
+ ],
+ "hyperbolic/glm-5.3-flash": [
+  "1.5e-07",
+  "5e-07",
+  "1048576"
+ ],
+ "hyperbolic/hy4-preview": [
+  "8.34e-07",
+  "2.501e-06",
+  "1048576"
+ ],
+ "hyperbolic/kimi-k3": [
+  "3e-06",
+  "1.5e-05",
+  "1048576"
+ ],
+ "hyperbolic/mimo-v2.6-flash": [
+  "1.4e-07",
+  "2.8e-07",
+  "1048576"
+ ],
+ "hyperbolic/minimax-m3": [
+  "3e-07",
+  "1.2e-06",
+  "524288"
+ ],
+ "hyperbolic/nemotron-3-ultra-550b-a55b": [
+  "5e-07",
+  "2.2e-06",
+  "202800"
+ ],
+ "hyperbolic/step-5-preview": [
+  "1e-06",
+  "2.7e-06",
+  "1000000"
+ ],
+ "tencent/deepseek-v3.2": [
+  "5.7e-07",
+  "1.71e-06",
+  "96000"
+ ],
+ "tencent/ap-guangzhou/deepseek-v3.2": [
+  "2.8e-07",
+  "4.2e-07",
+  "96000"
+ ],
+ "tencent/deepseek-v4-pro-202606": [
+  "1.32e-06",
+  "3.96e-06",
+  "1000000"
+ ],
+ "tencent/deepseek-v4.1-flash-1017": [
+  "3e-07",
+  "1.2e-06",
+  "1000000"
+ ],
+ "tencent/deepseek-v4-flash-202605": [
+  "3e-07",
+  "1.2e-06",
+  "1000000"
+ ],
+ "tencent/ap-guangzhou/glm-5.3-flashx": [
+  "2.8e-07",
+  "9.7e-07",
+  "1000000"
+ ],
+ "tencent/ap-guangzhou/glm-5.3-flash": [
+  "1.1116e-07",
+  "3.8907e-07",
+  "1000000"
+ ],
+ "tencent/glm-5.4": [
+  "1.4e-06",
+  "4.4e-06",
+  "1000000"
+ ],
+ "tencent/ap-guangzhou/glm-5.4": [
+  "1.1116e-06",
+  "3.8907e-06",
+  "1000000"
+ ],
+ "tencent/ap-guangzhou/glm-5.3": [
+  "1.1116e-06",
+  "3.8907e-06",
+  "1000000"
+ ],
+ "tencent/ap-guangzhou/glm-5.2": [
+  "1.12e-06",
+  "3.92e-06",
+  "1000000"
+ ],
+ "tencent/ap-guangzhou/kimi-k3": [
+  "2.731e-06",
+  "1.3653e-05",
+  "1000000"
+ ],
+ "tencent/kimi-k3.1-pro": [
+  "2e-06",
+  "1e-05",
+  "1000000"
+ ],
+ "tencent/ap-guangzhou/kimi-k3.1-pro": [
+  "1.775e-06",
+  "9.284e-06",
+  "1000000"
+ ],
+ "tencent/kimi-k3.1-pro-highspeed": [
+  "4e-06",
+  "2e-05",
+  "1000000"
+ ],
+ "tencent/ap-guangzhou/kimi-k3.1-pro-highspeed": [
+  "3.55e-06",
+  "1.8567e-05",
+  "1000000"
+ ],
+ "tencent/kimi-k2.6": [
+  "8.58e-07",
+  "3.566e-06",
+  "256000"
+ ],
+ "tencent/kimi-k2.5": [
+  "6e-07",
+  "3e-06",
+  "224000"
+ ],
+ "tencent/ap-guangzhou/kimi-k2.5": [
+  "5.6e-07",
+  "2.94e-06",
+  "224000"
+ ],
+ "tencent/hy4-flash": [
+  "7e-08",
+  "2.81e-07",
+  "960000"
+ ],
+ "tencent/hy3": [
+  "1.32e-07",
+  "5.28e-07",
+  "192000"
+ ],
+ "tencent/minimax-m4": [
+  "8e-07",
+  "3.1e-06",
+  "1000000"
+ ],
+ "tencent/ap-guangzhou/minimax-m4": [
+  "6.95e-07",
+  "2.779e-06",
+  "1000000"
+ ],
+ "tencent/minimax-m3.1-flash": [
+  "1.5e-07",
+  "6e-07",
+  "1000000"
+ ],
+ "tencent/ap-guangzhou/minimax-m3.1-flash": [
+  "1.39e-07",
+  "5.56e-07",
+  "1000000"
+ ],
+ "perplexity_orchestrator/google/gemini-4-carbon": [
+  "4e-06",
+  "2e-05",
+  "1048576"
+ ],
+ "perplexity_orchestrator/amazon/ergo-1.0": [
+  "1e-06",
+  "3e-06",
+  "1000000"
+ ],
+ "global.zai.glm-5.4": [
+  "1.4e-06",
+  "4.4e-06",
+  "872000"
+ ],
+ "us.zai.glm-5.4": [
+  "1.54e-06",
+  "4.84e-06",
+  "872000"
+ ],
+ "runwayml/happywan": [
+  null,
+  null,
+  null
+ ],
+ "runwayml/happywan_prime": [
+  null,
+  null,
+  null
+ ],
+ "vertex_ai/gemini-robotics-er-2-streaming-preview": [
+  "1e-06",
+  "5e-06",
+  "131072"
+ ],
+ "gemini-nano-banana-3": [
+  "1.5e-06",
+  "7.5e-06",
+  "131072"
+ ],
+ "vertex_ai/gemini-nano-banana-3": [
+  "1.5e-06",
+  "7.5e-06",
+  "131072"
+ ],
+ "meta/muse-ember-1.1": [
+  "0.0",
+  "0.0",
+  "1048576"
  ]
 }
