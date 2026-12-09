@@ -1033,3 +1033,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] [Perf][Qwen4Exp] Enable fused hc_up_gate_mix_small_m on SM80 (#72822)  https://github.com/vllm-project/vllm/commit/a1f96766bec3d4c9b35c781ec529b7130afab5f0
 • [sgl-project/sglang] PR #56588 [Test] [NPU] accuracy: Add A5 accuracy cases for DeepSeek-V3.1-Terminus and Qwen3.6  https://github.com/sgl-project/sglang/pull/56588
+
+=== 2026-12-09T06:50:51+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 qwen/qwen4-35b-a3b: in $0.024/M → in $0.06/M; out $0.144/M → out $0.36/M
+↗ https://openrouter.ai/models?order=newest
