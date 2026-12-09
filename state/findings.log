@@ -1368,3 +1368,74 @@
 === 2026-12-09T20:21:19+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Bugfix][Tool Parser] Keep unparsed DeepSeek V3 tool calls as content (#48367)  https://github.com/vllm-project/vllm/commit/2da238d170c2211d4535b3337e764d2da9aad1e5
+
+=== 2026-12-09T20:35:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 thinkingmachines/inkling: in $1/M → in $1.25/M; out $4.05/M → out $5.062/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T20:35:56+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.177.0-alpha.3  https://www.npmjs.com/package/@openai/codex/v/0.177.0-alpha.3
+
+=== 2026-12-09T20:35:58+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.341  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-09T20:36:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56813 [CI] [AMD] qwen3.5: Expect BF16 GDN in_proj packing for qwen4_exp on ROCm  https://github.com/sgl-project/sglang/pull/56813
+
+=== 2026-12-09T20:36:32+00:00
+🛰 AI company blogs — 1 new
+• OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm  https://openai.com/index/violence-interventions-in-chatgpt
+
+=== 2026-12-09T20:36:35+00:00
+🛰 Claude models overview — 7 new
+• object also includes async_tools
+• , which reports whether the model supports async tools . With async tools, you answer a slow tool call right away and send its result later. When async_tools.supported
+• , a request returns a 400 error if it has the wait_20261101
+• tool or a tool_result
+• block with status: "running"
+• . Even when supported
+• , the API can still reject such a request for another reason. Examples are a call that can’t be async and an organization with HIPAA readiness enabled.
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-09T20:36:37+00:00
+🛰 Claude API release notes — 15 new
+🔥 We’ve added permission policies to custom tools in Claude Managed Agents. Use auto
+🔥 . Claude keeps working, and you send the tool’s result when it’s ready. Declare the new wait tool in tools
+🔥 , and Claude calls it when it has nothing else to do or say until a result arrives. See API support for async tools for the platforms and models that support them. To check a model in code on the Claude API, read its capabilities.async_tools.supported
+🔥 value from the Models API Preview with links to the API reference available — press Tab until focus enters the card, Escape to return. . To get the types, update to the latest version of the SDK .
+🔥 We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools
+🔥 when you create a session. Async tools change how your client answers tool calls, so read Async tools in Claude Managed Agents first.
+• to have the server check each call or always_ask
+• to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow
+• on custom tools with no policy, so update ant
+• before your next ant apply
+• . See Custom tools .
+• We’ve launched async tools on the Messages API. Your application can now answer a slow tool call right away with a tool_result
+• block whose status
+• is "running"
+• to {"type": "enabled"}
+↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-09T20:36:40+00:00
+🛰 Claude Code changelog — 91 new
+🔥 - Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code
+🔥 - Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open `claude agents`
+🔥 - Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer
+🔥 - Fixed resumed sessions sometimes missing earlier messages in `claude -p`, and refusing edits to files that hadn't changed
+🔥 - Fixed `claude -p` printing a blank line, instead of the error, when a built-in command such as `/compact` fails
+🔥 - Fixed memory growing by a gigabyte or more when Claude edits large files many times in one turn, in the desktop app, VS Code and `claude -p`
+🔥 - Fixed Claude working outside its worktree after you rewind or edit a message in the desktop app
+🔥 - Fixed Claude's `pkill` commands on macOS sometimes ending other sessions in the desktop app
+🔥 - Fixed `claude doctor`, `claude update`, `/status` and plugin installs hanging for up to 10 minutes when npm or git doesn't respond
+🔥 - Fixed Claude Code sometimes undoing another program's edit to `settings.json`, and deleting mistyped permission rules before it could warn you about them
+🔥 - Fixed Vertex requests being refused since 2.1.340 when your credential file names your own token service; if they still are, set `CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS` to its host in the environment
+🔥 - Fixed `claude --teleport` not accepting session links, and `/teleport` asking you to sign in again when it didn't need to
+🔥 - Fixed Claude in Chrome switching to another session's browser, and saying that no browser is connected when the connection had stopped answering
+🔥 - Fixed the terminal being left unusable when `claude attach` is killed, and the keyboard staying stuck after another program exits; pressing Enter now brings it back
+🔥 - Remote Control: Fixed the connection ending after one refused request, and Claude starting again by itself after you press Stop all tasks
+…and 76 more
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
