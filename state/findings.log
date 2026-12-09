@@ -1078,3 +1078,8 @@
 === 2026-12-09T09:06:16+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #56672 [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 H200 concurrency points, Muse Spark GB300 on main)  https://github.com/sgl-project/sglang/pull/56672
+
+=== 2026-12-09T09:21:36+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #73061 [Bugfix][GLM-5.3] Match compressed-tensors ignore entries under forget_gate  https://github.com/vllm-project/vllm/pull/73061
+🔥 [vllm-project/vllm] PR #73057 [Perf][Qwen4Exp] Enable CuTe-DSL skinny GEMM on SM80 and add Qwen4-35B-A3B plans  https://github.com/vllm-project/vllm/pull/73057
