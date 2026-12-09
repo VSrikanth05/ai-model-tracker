@@ -1228,3 +1228,14 @@
 🔥 [anomalyco/opencode] PR #69435 feat(core): show Google's Unpaid Services Terms while signing in to the Google AI Ultra plan  https://github.com/anomalyco/opencode/pull/69435
 • [vllm-project/vllm] PR #73118 [Perf][Multimodal] Qwen3-VL: send images as one frame instead of two identical copies  https://github.com/vllm-project/vllm/pull/73118
 • [huggingface/transformers] Exporters: fix the CPU fusions on Gemma3 / PaliGemma, NNCF on Mamba2, fused RMS norm on ONNX, runner precision, output order; run the NNCF tests in CI (#51924)  https://github.com/huggingface/transformers/commit/517f63f36e4859b2351df4030abc6065b4442189
+
+=== 2026-12-09T15:45:23+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 databricks/databricks-glm-5-4  [in $1.4/M, out $4.4/M, 1.05M ctx]
+• nvidia_nim/thinkingmachines/inkling-2-mini  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-09T15:46:04+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #73121 [Bugfix][LoRA] Fix lm_head-only LoRA warmup and enable lm_head LoRA on Qwen4Exp  https://github.com/vllm-project/vllm/pull/73121
+• [BerriAI/litellm] fix(cost-map): add Databricks GLM 5.4 and the Gemini 3.7 Flash retirement date (#57413)  https://github.com/BerriAI/litellm/commit/027dcf40248b8a361f54ea7576d44491b52604de

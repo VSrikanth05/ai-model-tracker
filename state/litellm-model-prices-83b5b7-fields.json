@@ -37273,5 +37273,15 @@
   "0.0",
   "0.0",
   "1048576"
+ ],
+ "nvidia_nim/thinkingmachines/inkling-2-mini": [
+  null,
+  null,
+  null
+ ],
+ "databricks/databricks-glm-5-4": [
+  "1.4e-06",
+  "4.39999e-06",
+  "1048576"
  ]
 }
