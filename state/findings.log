@@ -978,3 +978,13 @@
 === 2026-12-09T04:06:29+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #56524 [Perf] spec: KV-only fast path for non-last tokens in Qwen4 QSA MTP  https://github.com/sgl-project/sglang/pull/56524
+
+=== 2026-12-09T04:21:24+00:00
+🛰 GitHub model commits — 7 new
+🔥 [sgl-project/sglang] [Doc] cookbook: Use 32 resident experts and the decode CUDA graph in the Qwen4-35B-A3B 16 GB recipe (#56240)  https://github.com/sgl-project/sglang/commit/adf6ab68c080ed2406c5b059471353ca591f0594
+🔥 [sgl-project/sglang] [Doc] cookbook: Restore the Qwen3.8-Flash-Next Mintlify preview (#56364)  https://github.com/sgl-project/sglang/commit/93b812f0dff2969ceb2012f286e7ed8791c80890
+🔥 [sgl-project/sglang] PR #56533 [Fix] glm-5.3-flash: Preserve streamed MLA projections before fusion  https://github.com/sgl-project/sglang/pull/56533
+🔥 [sgl-project/sglang] PR #56529 [Fix] deepseek-v4.1: Recompute MoE shard counts for eager SWA tails  https://github.com/sgl-project/sglang/pull/56529
+• [vllm-project/vllm] PR #72989 [Kernel] Tune batch-invariant matmul configs for Gemma-4 on Hopper  https://github.com/vllm-project/vllm/pull/72989
+• [sgl-project/sglang] PR #56534 [Fix] gemma4: Preserve tool strings with a missing opening delimiter  https://github.com/sgl-project/sglang/pull/56534
+• [BerriAI/litellm] PR #57407 feat(cost-map): add Fireworks GLM 5.3 Flex Spot router row  https://github.com/BerriAI/litellm/pull/57407
