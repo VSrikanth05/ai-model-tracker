@@ -1190,3 +1190,19 @@
 🛰 OpenRouter models — 1 new
 • 💲 ~deepseek/deepseek-pro-latest: out $4.4/M → out $0.4831/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T14:20:52+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.1615/M → in $0.1294/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.161/M → in $0.1294/M; out $0.4831/M → out $4.4/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T14:21:28+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #73109 [Bugfix][Parser] Prevent Qwen4 tool calls from argument text  https://github.com/vllm-project/vllm/pull/73109
+🔥 [vllm-project/vllm] PR #73101 [Perf][GLM-5.3-Flash] Use grouped CuTeDSL MoE for Hopper specialized decode, 4.2% E2E Throughput Improvement  https://github.com/vllm-project/vllm/pull/73101
+🔥 [anomalyco/opencode] feat(core): turn on the Google AI Ultra plan sign-in (#69307)  https://github.com/anomalyco/opencode/commit/724b2daecfe06b7bcf28495ed07dd778f2134453
+
+=== 2026-12-09T14:21:32+00:00
+🛰 AI company blogs — 1 new
+• Can Your Agent's Memory Find the Answer? Introducing recall-eval  https://huggingface.co/blog/recall-eval
