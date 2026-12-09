@@ -1074,3 +1074,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #56671 [Feat] enable LPLB for DeepSeek-V4/V4.1-Flash  https://github.com/sgl-project/sglang/pull/56671
 🔥 [sgl-project/sglang] PR #56663 [Fix] [AMD] aiter: DeepSeek-V4 TP4's shared-expert down_proj at M=177..192 takes a CK kernel that accepts a column-major x_scale  https://github.com/sgl-project/sglang/pull/56663
+
+=== 2026-12-09T09:06:16+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #56672 [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Qwen3.8 H200 concurrency points, Muse Spark GB300 on main)  https://github.com/sgl-project/sglang/pull/56672
