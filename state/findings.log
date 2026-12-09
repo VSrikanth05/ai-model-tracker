@@ -1018,3 +1018,13 @@
 === 2026-12-09T06:06:24+00:00
 🛰 GitHub model commits — 1 new
 🔥 [huggingface/transformers] PR #51905 Score Qwen4 QSA indexer groups with a single bmm  https://github.com/huggingface/transformers/pull/51905
+
+=== 2026-12-09T06:20:52+00:00
+🛰 OpenRouter models — 2 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.0765/M → in $0.09/M; out $0.2295/M → out $0.27/M
+• 💲 qwen/qwen3-235b-a22b-2507: in $0.14/M → in $0.09/M; out $0.8/M → out $0.55/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T06:21:34+00:00
+🛰 GitHub model commits — 1 new
+🔥 [ggml-org/llama.cpp] vulkan : fuse qwen4exp's SIGMOID -> SCALE -> hc_post chain again (#33710)  https://github.com/ggml-org/llama.cpp/commit/afb813765367168bd58e193e25adef67044ba560
