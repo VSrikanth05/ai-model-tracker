@@ -988,3 +988,13 @@
 • [vllm-project/vllm] PR #72989 [Kernel] Tune batch-invariant matmul configs for Gemma-4 on Hopper  https://github.com/vllm-project/vllm/pull/72989
 • [sgl-project/sglang] PR #56534 [Fix] gemma4: Preserve tool strings with a missing opening delimiter  https://github.com/sgl-project/sglang/pull/56534
 • [BerriAI/litellm] PR #57407 feat(cost-map): add Fireworks GLM 5.3 Flex Spot router row  https://github.com/BerriAI/litellm/pull/57407
+
+=== 2026-12-09T04:35:54+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 qwen/qwen4-35b-a3b: in $0.06/M → in $0.024/M; out $0.36/M → out $0.144/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T04:36:23+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #72990 [Perf][Qwen3.5] Fuse dynamic per-token INT8 input quant into Gemma add-RMSNorm  https://github.com/vllm-project/vllm/pull/72990
+• [BerriAI/litellm] PR #57413 fix(cost-map): add the Databricks Gemini 3.7 Flash retirement date  https://github.com/BerriAI/litellm/pull/57413
