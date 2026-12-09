@@ -1,7 +1,7 @@
 {
  "sent_on": "2026-12-09",
- "runs": 70,
- "new": 285,
+ "runs": 71,
+ "new": 288,
  "errors": {
   "VS Code extensions": 1,
   "npm CLI packages": 1
