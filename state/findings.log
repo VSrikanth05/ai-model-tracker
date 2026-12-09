@@ -1465,3 +1465,12 @@
 === 2026-12-09T22:06:55+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Perf] [AMD] deepseek-v4.1: Default decoder SWA bounded replay on for PD prefill on ROCm (#55088)  https://github.com/sgl-project/sglang/commit/a7771e894d8b301ee8519888ce6ed66a960a53bf
+
+=== 2026-12-09T22:20:51+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 nvidia/nemotron-3-ultra-550b-a55b: in $0.6/M → in $0.3/M; out $2.4/M → out $1.2/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-09T22:21:16+00:00
+🛰 GitHub model commits — 1 new
+🔥 [anomalyco/opencode] docs: document the Google AI Ultra plan and announce it on the homepage (#69284)  https://github.com/anomalyco/opencode/commit/9c47757076e965dad24bb7ebb96f5239e6bfed34
