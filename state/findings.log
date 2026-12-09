@@ -1014,3 +1014,7 @@
 🔥 [sgl-project/sglang] PR #56573 [Perf] [NVIDIA] moe: Add H20 Triton 3.8.0 MoE configs for Qwen4-35B-A3B (FP8/BF16, TP1/2/4)  https://github.com/sgl-project/sglang/pull/56573
 🔥 [sgl-project/sglang] PR #56572 [Perf] [NVIDIA] moe: Add H20 Triton 3.8.0 MoE configs for Qwen4-35B-A3B (FP8/BF16, TP1/2/4)  https://github.com/sgl-project/sglang/pull/56572
 • [vllm-project/vllm] PR #73003 [Kernel][MoE] Add RTX 4090 FP8 fused MoE configs for Qwen3-30B-A3B (TP1/TP2)  https://github.com/vllm-project/vllm/pull/73003
+
+=== 2026-12-09T06:06:24+00:00
+🛰 GitHub model commits — 1 new
+🔥 [huggingface/transformers] PR #51905 Score Qwen4 QSA indexer groups with a single bmm  https://github.com/huggingface/transformers/pull/51905
