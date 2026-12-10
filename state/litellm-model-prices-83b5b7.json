@@ -4242,6 +4242,8 @@
  "gemini/gemini-pro-latest",
  "gemini/gemini-robotics-er-2-preview",
  "gemini/gemini-robotics-er-2-streaming-preview",
+ "gemini/gemini-transcribe-1",
+ "gemini/gemini-transcribe-live-1",
  "gemini/gemma-3-27b-it",
  "gemini/gemma-4-26b-a4b-it",
  "gemini/gemma-4-31b-it",

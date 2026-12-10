@@ -2084,3 +2084,13 @@
 🔥 You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claud
 • December 10, 2026
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-10T20:05:53+00:00
+🛰 LiteLLM model prices — 2 new
+• gemini/gemini-transcribe-1  [in $1.25/M, out $7.5/M, 1.05M ctx]
+• gemini/gemini-transcribe-live-1  [in $2.5/M, out $15/M, 32.8K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-10T20:05:58+00:00
+🛰 npm CLI packages — 1 new
+• @openai/codex latest → 0.176.0  https://www.npmjs.com/package/@openai/codex/v/0.176.0
