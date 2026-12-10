@@ -1582,3 +1582,13 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Feat] [NPU] engram: Support host offload for DeepSeek-V4.1 INT8 tables (#55257)  https://github.com/sgl-project/sglang/commit/b3975ef8a9209e215e6108dafc26ef720b85d297
 🔥 [BerriAI/litellm] fix(cost-map): add retirement dates to wandb DeepSeek-V3.1 and Nemotron-3-Ultra (#57658)  https://github.com/BerriAI/litellm/commit/6f6fa0104435c4309a0892040a3b2d706a3151b9
+
+=== 2026-12-10T01:50:57+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 💲 together_ai/zai-org/GLM-5.3: out $4.4/M → out $3.96/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-10T01:51:22+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] fix(cost-map): lower together_ai/zai-org/GLM-5.3 to Together's new published price (#57659)  https://github.com/BerriAI/litellm/commit/c865b48f2e8d7e1fea5e85e51a337e03ceb8ae98
+🔥 [BerriAI/litellm] PR #57681 test(e2e): move Anthropic computer tool and tool search tests off retired claude-sonnet-4-5 (backport #55409 to stable/1.112.x)  https://github.com/BerriAI/litellm/pull/57681
