@@ -1615,3 +1615,7 @@
 === 2026-12-10T02:06:16+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #56870 [Feat] quantization: Let online FP8 opt in to quantizing the Qwen3-VL vision encoder  https://github.com/sgl-project/sglang/pull/56870
+
+=== 2026-12-10T02:21:18+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] docs(google): fix swapped Gemini 4 model descriptions in Ultra plan guide (#217305)  https://github.com/openclaw/openclaw/commit/31911dbcb4b7180e1af147e01ad7a95afc710817
