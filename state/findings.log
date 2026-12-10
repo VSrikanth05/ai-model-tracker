@@ -1789,3 +1789,7 @@
 === 2026-12-10T09:21:18+00:00
 🛰 AI company blogs — 1 new
 • QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU  https://huggingface.co/blog/qvac/transcribepsy2
+
+=== 2026-12-10T09:51:24+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Doc] [AMD] cookbook: Align DeepSeek-V4.1-Flash MI355X AgentX with InferenceX #5503 (#56967)  https://github.com/sgl-project/sglang/commit/57ef52f8e43549df1e469b6df14a0be3a9d40b96
