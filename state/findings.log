@@ -2048,3 +2048,12 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #57067 [Fix] models: Inject mm_input_embeds and remap MM sentinels in DeepseekV4ModelNextN  https://github.com/sgl-project/sglang/pull/57067
 🔥 [openclaw/openclaw] fix(anthropic-vertex): stop forcing Claude 5 prices onto 5.5 rows (#217781)  https://github.com/openclaw/openclaw/commit/e4687b979ed365061399503b72f422891bc7f24c
+
+=== 2026-12-10T18:05:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-397b-a17b: in $0.5/M → in $0.45/M; out $3.6/M → out $3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T18:06:30+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] fix(openai): apply OpenAI generation defaults to GPT-6 and later (#217704)  https://github.com/openclaw/openclaw/commit/6cb65dd26b7b27e795ba68b91d19f64455d891a4
