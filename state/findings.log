@@ -1639,3 +1639,9 @@
 === 2026-12-10T03:21:33+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Doc] [Ascend] DeepSeek-V4.1: Update Mooncake PD tutorial and add HiCache setup (#54661)  https://github.com/sgl-project/sglang/commit/6e79c062efa22bb26dd39d8ee598960a12f1c247
+
+=== 2026-12-10T03:36:20+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] [Qwen4][ROCm] Remove torch.compile (#73162)  https://github.com/vllm-project/vllm/commit/e3fd93ca17312c655fc8cdea560f22f44037385b
+🔥 [sgl-project/sglang] PR #56899 [Feat] deepseek-v4: Add compressor_ops plugin binding to low-ratio compression  https://github.com/sgl-project/sglang/pull/56899
+• [sgl-project/sglang] PR #56900 [Fix] gemma4: Honor vision attention padding mask on varlen backends  https://github.com/sgl-project/sglang/pull/56900
