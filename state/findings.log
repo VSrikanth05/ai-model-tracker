@@ -1735,3 +1735,7 @@
 🔥 [vllm-project/vllm] PR #73290 [Bugfix][ROCm][Qwen4Exp] --monokernel: re-pack in place on weight reloads  https://github.com/vllm-project/vllm/pull/73290
 • [vllm-project/vllm] [EPD] Support Llama 4 image metadata-only inputs (#71322)  https://github.com/vllm-project/vllm/commit/61b20482d41de3c4af71cd3dd073304a2a1cdd7e
 • [vllm-project/vllm] PR #73288 Fix singular DeepSeek V4 DSML opener leaking into content  https://github.com/vllm-project/vllm/pull/73288
+
+=== 2026-12-10T07:21:16+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56962 [Feat] qwen4: Add opt-in small-batch HC kernels for SM90  https://github.com/sgl-project/sglang/pull/56962
