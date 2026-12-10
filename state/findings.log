@@ -1666,3 +1666,7 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] PR #73257 [CI] Re-baseline Qwen3.5-35B-A3B-FP8-DEP2 GSM8K to its measured accuracy  https://github.com/vllm-project/vllm/pull/73257
 • [vllm-project/vllm] PR #73253 [Model][Multimodal] Support mm_device_do_normalize for Gemma 3n  https://github.com/vllm-project/vllm/pull/73253
+
+=== 2026-12-10T05:06:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56929 [Test] [NPU] glm5.3: add HiCache L3 Mooncake storage to DCP and PCP accuracy cases  https://github.com/sgl-project/sglang/pull/56929
