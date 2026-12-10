@@ -1754,3 +1754,15 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #73299 [Model] DeepSeek-V4.1: keep decoder-side replay with SWA prefix caching  https://github.com/vllm-project/vllm/pull/73299
 • [vllm-project/vllm] PR #73302 [MM] Support mm_device_do_normalize for Llama 4  https://github.com/vllm-project/vllm/pull/73302
+
+=== 2026-12-10T08:20:55+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.1294/M → in $0.2902/M
+🔥 💲 deepseek/deepseek-v4-pro: in $0.3922/M → in $0.89/M
+🔥 💲 z-ai/glm-5.1: in $0.9394/M → in $1.4/M; out $2.952/M → out $4.4/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.1294/M → in $0.2902/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T08:21:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56976 [Perf] [AMD] deepseek-v4.1: Stage HIP prefill tail lengths and extend slot bounds in pinned memory  https://github.com/sgl-project/sglang/pull/56976
