@@ -1619,3 +1619,7 @@
 === 2026-12-10T02:21:18+00:00
 🛰 GitHub model commits — 1 new
 🔥 [openclaw/openclaw] docs(google): fix swapped Gemini 4 model descriptions in Ultra plan guide (#217305)  https://github.com/openclaw/openclaw/commit/31911dbcb4b7180e1af147e01ad7a95afc710817
+
+=== 2026-12-10T02:36:13+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Model] Gemma4: choose per-layer multimodal-prefix attention at construction (#71351)  https://github.com/vllm-project/vllm/commit/1167eee0190dee032b00c34d28e95af2961d2686
