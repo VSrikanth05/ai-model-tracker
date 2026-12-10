@@ -1631,3 +1631,7 @@
 === 2026-12-10T02:51:23+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #56879 [Doc] [Intel] cookbook: Update the BMG recipes for Qwen3.5, Qwen3.6 and Gemma 4  https://github.com/sgl-project/sglang/pull/56879
+
+=== 2026-12-10T03:06:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56882 [Feat] [NPU] deepseek-v4.1: Fuse index cache pages on Ascend A5  https://github.com/sgl-project/sglang/pull/56882
