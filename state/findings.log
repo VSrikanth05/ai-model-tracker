@@ -1766,3 +1766,10 @@
 === 2026-12-10T08:21:22+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #56976 [Perf] [AMD] deepseek-v4.1: Stage HIP prefill tail lengths and extend slot bounds in pinned memory  https://github.com/sgl-project/sglang/pull/56976
+
+=== 2026-12-10T08:51:39+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] PR #73316 [XPU][Bugfix] Guard Glm5Next TileLang mHC JIT warmup with HAS_TILELANG_MHC  https://github.com/vllm-project/vllm/pull/73316
+🔥 [sgl-project/sglang] PR #56982 [Fix] DeepSeek-V4: int8 DSpark markov walk crash under attn-DP + dp-lm-head  https://github.com/sgl-project/sglang/pull/56982
+🔥 [sgl-project/sglang] PR #56981 [Perf] [NVIDIA] moe: Add H20-3e Triton 3.8.0 MoE configs for Qwen4-35B-A3B (FP8 TP1/2/4, BF16 TP2/4)  https://github.com/sgl-project/sglang/pull/56981
+• [sgl-project/sglang] PR #56986 [Doc] [Intel] cookbook: Add the Qwen3.8-27B FP8 recipe on two BMG cards  https://github.com/sgl-project/sglang/pull/56986
