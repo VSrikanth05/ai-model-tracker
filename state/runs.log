@@ -190,3 +190,4 @@
 2026-12-10 10:22 IST  ok=22 errors=0 new=2  took=43s  new from: GitHub model commits (2)
 2026-12-10 10:36 IST  ok=22 errors=0 new=1  took=46s  new from: GitHub model commits (1)
 2026-12-10 10:51 IST  ok=22 errors=0 new=19  took=37s  new from: Hugging Face new repos (18), GitHub model commits (1)
+2026-12-10 11:06 IST  ok=22 errors=0 new=2  took=49s  new from: npm CLI packages (1), GitHub model commits (1)

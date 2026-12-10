@@ -1693,3 +1693,11 @@
 === 2026-12-10T05:21:34+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #56932 [Fix] hicache: Pad DeepSeek-V4 host pages to whole O_DIRECT blocks  https://github.com/sgl-project/sglang/pull/56932
+
+=== 2026-12-10T05:35:52+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.177.0-alpha.5  https://www.npmjs.com/package/@openai/codex/v/0.177.0-alpha.5
+
+=== 2026-12-10T05:36:23+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Multimodal][CUDA Graph] Add encoder CUDA graph support for Llama-3.1-Nemotron-Nano-VL (#72039)  https://github.com/vllm-project/vllm/commit/a2531b7ec43b92cdfcde4ede06e450751902b7df
