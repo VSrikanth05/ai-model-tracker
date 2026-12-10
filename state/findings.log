@@ -1946,3 +1946,18 @@
 === 2026-12-10T14:51:35+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] [Perf][Qwen4Exp] Use the Triton HC up+gate-mix kernel on SM120 above 32 tokens (#73348)  https://github.com/vllm-project/vllm/commit/4d8cfab15c5c9ef6d3f0ddb936752199ae1ab43b
+
+=== 2026-12-10T15:05:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T15:06:27+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] PR #57049 [Feat] [NPU] disaggregation: Enable decode radix cache for DeepSeek-V4.1  https://github.com/sgl-project/sglang/pull/57049
+🔥 [openclaw/openclaw] feat: let Google AI Ultra plan users search the web (#217680)  https://github.com/openclaw/openclaw/commit/6f4e62b6f35d849fe71b061f52a81d98bec2d463
+🔥 [openclaw/openclaw] PR #217704 fix(openai): apply OpenAI generation defaults to GPT-6 and later  https://github.com/openclaw/openclaw/pull/217704
+
+=== 2026-12-10T15:06:30+00:00
+🛰 AI company blogs — 1 new
+• Training the next Olmo with Google Cloud TPUs  https://huggingface.co/blog/allenai/google-cloud-neurips
