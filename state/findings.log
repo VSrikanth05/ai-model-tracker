@@ -1670,3 +1670,26 @@
 === 2026-12-10T05:06:19+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #56929 [Test] [NPU] glm5.3: add HiCache L3 Mooncake storage to DCP and PCP accuracy cases  https://github.com/sgl-project/sglang/pull/56929
+
+=== 2026-12-10T05:21:14+00:00
+🛰 Hugging Face new repos — 18 new
+• tencent/WeMM-Embedding-9B-GGUF  https://huggingface.co/tencent/WeMM-Embedding-9B-GGUF
+• tencent/WeMM-Embedding-4B-GGUF  https://huggingface.co/tencent/WeMM-Embedding-4B-GGUF
+• tencent/WeMM-Embedding-2B-GGUF  https://huggingface.co/tencent/WeMM-Embedding-2B-GGUF
+• tencent/WeMM-Embedding-Omni-35B-A3B-GGUF  https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B-GGUF
+• tencent/WeMM-Embedding-Omni-9B-GGUF  https://huggingface.co/tencent/WeMM-Embedding-Omni-9B-GGUF
+• tencent/WeMM-Embedding-Omni-5B-GGUF  https://huggingface.co/tencent/WeMM-Embedding-Omni-5B-GGUF
+• tencent/WeMM-Embedding-Omni-3B-GGUF  https://huggingface.co/tencent/WeMM-Embedding-Omni-3B-GGUF
+• tencent/WeMM-Embedding-Omni-0.9B-GGUF  https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B-GGUF
+• tencent/WeMM-Embedding-Omni-35B-A3B-FP8  https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B-FP8
+• tencent/WeMM-Embedding-Omni-9B-FP8  https://huggingface.co/tencent/WeMM-Embedding-Omni-9B-FP8
+• tencent/WeMM-Embedding-Omni-5B-FP8  https://huggingface.co/tencent/WeMM-Embedding-Omni-5B-FP8
+• tencent/WeMM-Embedding-Omni-3B-FP8  https://huggingface.co/tencent/WeMM-Embedding-Omni-3B-FP8
+• tencent/WeMM-Embedding-Omni-0.9B-FP8  https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B-FP8
+• tencent/WeMM-Embedding-Omni-35B-A3B  https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B
+• tencent/WeMM-Embedding-Omni-9B  https://huggingface.co/tencent/WeMM-Embedding-Omni-9B
+…and 3 more
+
+=== 2026-12-10T05:21:34+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56932 [Fix] hicache: Pad DeepSeek-V4 host pages to whole O_DIRECT blocks  https://github.com/sgl-project/sglang/pull/56932
