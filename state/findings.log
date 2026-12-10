@@ -1719,3 +1719,7 @@
 === 2026-12-10T06:21:15+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Test] [NPU] glm5.3: add HiCache L3 Mooncake storage to DCP and PCP accuracy cases (#56929)  https://github.com/sgl-project/sglang/commit/14ed0673867ba757e52438b3f1c9420f6d490de6
+
+=== 2026-12-10T06:36:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #56945 [Test] [NPU] rl: Skip GLM-5.2 routed expert tests when model is unavailable  https://github.com/sgl-project/sglang/pull/56945
