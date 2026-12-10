@@ -201,6 +201,8 @@
  "google/gemini-nano-banana-3",
  "google/gemini-omni-1.2-flash",
  "google/gemini-omni-flash-preview",
+ "google/gemini-transcribe-1",
+ "google/gemini-transcribe-live-1",
  "google/gemma-4-26b-a4b-it",
  "google/gemma-4-31b-it",
  "google/text-embedding-005",

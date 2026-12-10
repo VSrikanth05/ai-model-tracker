@@ -2678,5 +2678,15 @@
   null,
   null,
   "0"
+ ],
+ "google/gemini-transcribe-1": [
+  "0.00000125",
+  "0.0000075",
+  null
+ ],
+ "google/gemini-transcribe-live-1": [
+  "0.0000000001",
+  null,
+  null
  ]
 }
