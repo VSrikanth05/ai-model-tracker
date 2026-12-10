@@ -2014,3 +2014,9 @@
 🔥 [vllm-project/vllm] PR #73420 [Perf][Qwen4Exp] Vectorized persistent CUDA kernel for pinned-host PLE lookup  https://github.com/vllm-project/vllm/pull/73420
 🔥 [vllm-project/vllm] PR #73418 [Spec Decode][Qwen4Exp] Slice MTP prefill to last-token rows in QSA layers  https://github.com/vllm-project/vllm/pull/73418
 • [sgl-project/sglang] PR #57064 [Fix] qwen3-asr: Honor the requested language in transcriptions  https://github.com/sgl-project/sglang/pull/57064
+
+=== 2026-12-10T17:06:26+00:00
+🛰 AI company blogs — 3 new
+🔥 Search Live adds new visual responses for your voice conversations.  https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
+• New updates to SynthID Detector  https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
+• Playground is expanding to more countries and languages around the world.  https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
