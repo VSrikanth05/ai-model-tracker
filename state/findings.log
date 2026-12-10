@@ -2111,3 +2111,15 @@
 🛰 ChatGPT web app code — 1 new
 🔥 sora-exports.route
 ↗ https://chatgpt.com/
+
+=== 2026-12-10T21:06:25+00:00
+🛰 AI company blogs — 2 new
+• Additional privacy information for Australian users  https://openai.com/policies/au-privacy-information
+• Reconstructing molecular structures with AI  https://openai.com/index/reconstructing-molecular-structures-with-ai
+
+=== 2026-12-10T21:06:29+00:00
+🛰 Claude API release notes — 3 new
+• The API emits anthropic.messages.create
+• spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans for a batch, send its create request with a traceparent
+• header with the sampled flag off.
+↗ https://docs.claude.com/en/release-notes/api
