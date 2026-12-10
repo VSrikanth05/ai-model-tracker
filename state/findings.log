@@ -1822,3 +1822,18 @@
 === 2026-12-10T11:06:34+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Test] [NPU] npu: Only retain accuracy tests for the deepseek-v4-pro model and remove disabled off-CP/off-DSpark variants (#56955)  https://github.com/sgl-project/sglang/commit/35a67c1c0ead4f5ef2d0469892db352b44ba48f2
+
+=== 2026-12-10T11:20:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 ~deepseek/deepseek-pro-latest: out $4.4/M → out $0.7207/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T11:20:56+00:00
+🛰 OpenCode Zen models — 1 new
+🔥 gemini-nano-banana-3 — Nano Banana 3  [131K ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-10T11:21:24+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #57014 [CI] [NPU] Add release model data workflow for GLM-5.3 1P1D 32P DCP GPQA  https://github.com/sgl-project/sglang/pull/57014
+• [vllm-project/vllm] [Kernel] Tune batch-invariant matmul configs for Gemma-4 on Hopper (#72989)  https://github.com/vllm-project/vllm/commit/b49cdb3249a0bec68e584eaa93845204c4936676
