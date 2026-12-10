@@ -2123,3 +2123,14 @@
 • spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans for a batch, send its create request with a traceparent
 • header with the sampled flag off.
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-10T21:20:51+00:00
+🛰 LiteLLM model prices — 2 new
+• fal_ai/alibaba/happy-wan/prime/image-to-video  [?, ?, ?]
+• fal_ai/alibaba/happy-wan/prime/text-to-video  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-10T21:21:15+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #73459 [Model][Hardware] Qwen4Exp: enable the NVFP4 KV cache on SM80/SM86  https://github.com/vllm-project/vllm/pull/73459
+🔥 [openclaw/openclaw] PR #217921 refactor(anthropic): drop dead Claude 4.x and Mythos Preview id gates  https://github.com/openclaw/openclaw/pull/217921

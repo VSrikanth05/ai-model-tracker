@@ -2624,6 +2624,8 @@
  "fal_ai/alibaba/happy-horse/v1.1/reference-to-video",
  "fal_ai/alibaba/happy-horse/v1.1/text-to-video",
  "fal_ai/alibaba/happy-wan/image-to-video",
+ "fal_ai/alibaba/happy-wan/prime/image-to-video",
+ "fal_ai/alibaba/happy-wan/prime/text-to-video",
  "fal_ai/alibaba/happy-wan/text-to-video",
  "fal_ai/alibaba/happy-wan/us/prime/image-to-video",
  "fal_ai/alibaba/happy-wan/us/prime/text-to-video",

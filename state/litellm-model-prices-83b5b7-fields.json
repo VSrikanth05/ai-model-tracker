@@ -37463,5 +37463,15 @@
   "2.5e-06",
   "1.5e-05",
   "32768"
+ ],
+ "fal_ai/alibaba/happy-wan/prime/image-to-video": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/alibaba/happy-wan/prime/text-to-video": [
+  null,
+  null,
+  null
  ]
 }
