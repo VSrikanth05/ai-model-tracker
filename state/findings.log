@@ -2065,3 +2065,12 @@
 === 2026-12-10T18:51:22+00:00
 🛰 AI company blogs — 1 new
 • Why Open Models Matter, and When Should Teams Customize Them  https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models
+
+=== 2026-12-10T19:05:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.09/M → in $0.0765/M; out $0.27/M → out $0.2295/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T19:06:24+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #73443 [Bugfix][Tokenizer] Attach tools to system message in DeepSeek V3.2  https://github.com/vllm-project/vllm/pull/73443
