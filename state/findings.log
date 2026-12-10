@@ -1623,3 +1623,11 @@
 === 2026-12-10T02:36:13+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Model] Gemma4: choose per-layer multimodal-prefix attention at construction (#71351)  https://github.com/vllm-project/vllm/commit/1167eee0190dee032b00c34d28e95af2961d2686
+
+=== 2026-12-10T02:50:58+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.177.0-alpha.4  https://www.npmjs.com/package/@openai/codex/v/0.177.0-alpha.4
+
+=== 2026-12-10T02:51:23+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #56879 [Doc] [Intel] cookbook: Update the BMG recipes for Qwen3.5, Qwen3.6 and Gemma 4  https://github.com/sgl-project/sglang/pull/56879
