@@ -1592,3 +1592,26 @@
 🛰 GitHub model commits — 2 new
 🔥 [BerriAI/litellm] fix(cost-map): lower together_ai/zai-org/GLM-5.3 to Together's new published price (#57659)  https://github.com/BerriAI/litellm/commit/c865b48f2e8d7e1fea5e85e51a337e03ceb8ae98
 🔥 [BerriAI/litellm] PR #57681 test(e2e): move Anthropic computer tool and tool search tests off retired claude-sonnet-4-5 (backport #55409 to stable/1.112.x)  https://github.com/BerriAI/litellm/pull/57681
+
+=== 2026-12-10T02:05:52+00:00
+🛰 LiteLLM model prices — 15 new
+🔥 fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot  [in $0.3/M, out $1.2/M, 262K ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/kimi-k3-us-spot  [in $2.25/M, out $11.25/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/glm-5p3-us-spot  [in $1.05/M, out $3.3/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot  [in $0.0375/M, out $0.125/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us-spot  [in $0.1125/M, out $0.375/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot  [in $0.075/M, out $0.25/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-us-spot  [in $0.225/M, out $0.9/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot  [in $0.075/M, out $0.3/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot  [in $0.225/M, out $0.9/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-spot  [in $1/M, out $5/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/qwen4-max-spot  [in $0.75/M, out $2.25/M, 262K ctx]
+• fireworks_ai/accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot  [in $0.025/M, out $0.1/M, 262K ctx]
+• fireworks_ai/accounts/fireworks/routers/muse-spark-open-spot  [in $0.625/M, out $2.125/M, 1.05M ctx]
+• fireworks_ai/accounts/fireworks/routers/hy4-flash-spot  [in $0.035/M, out $0.1405/M, 524K ctx]
+• fireworks_ai/accounts/fireworks/routers/inkling-2-mini-spot  [in $0.075/M, out $0.25/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-10T02:06:16+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #56870 [Feat] quantization: Let online FP8 opt in to quantizing the Qwen3-VL vision encoder  https://github.com/sgl-project/sglang/pull/56870
