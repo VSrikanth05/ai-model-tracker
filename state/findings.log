@@ -1635,3 +1635,7 @@
 === 2026-12-10T03:06:19+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #56882 [Feat] [NPU] deepseek-v4.1: Fuse index cache pages on Ascend A5  https://github.com/sgl-project/sglang/pull/56882
+
+=== 2026-12-10T03:21:33+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Doc] [Ascend] DeepSeek-V4.1: Update Mooncake PD tutorial and add HiCache setup (#54661)  https://github.com/sgl-project/sglang/commit/6e79c062efa22bb26dd39d8ee598960a12f1c247
