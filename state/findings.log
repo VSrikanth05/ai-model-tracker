@@ -1781,3 +1781,11 @@
 === 2026-12-10T09:06:21+00:00
 🛰 GitHub model commits — 1 new
 🔥 [ggml-org/llama.cpp] qwen4exp : attend to the QSA selection through K/V row lists (#33007)  https://github.com/ggml-org/llama.cpp/commit/d521ac526c4ab4e6669b1ef66a8903282e026e21
+
+=== 2026-12-10T09:21:16+00:00
+🛰 GitHub model commits — 1 new
+• [ggml-org/llama.cpp] PR #34284 bench : add reproducible Qwen3-0.6B CPU benchmark suite  https://github.com/ggml-org/llama.cpp/pull/34284
+
+=== 2026-12-10T09:21:18+00:00
+🛰 AI company blogs — 1 new
+• QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU  https://huggingface.co/blog/qvac/transcribepsy2
