@@ -1645,3 +1645,7 @@
 🔥 [vllm-project/vllm] [Qwen4][ROCm] Remove torch.compile (#73162)  https://github.com/vllm-project/vllm/commit/e3fd93ca17312c655fc8cdea560f22f44037385b
 🔥 [sgl-project/sglang] PR #56899 [Feat] deepseek-v4: Add compressor_ops plugin binding to low-ratio compression  https://github.com/sgl-project/sglang/pull/56899
 • [sgl-project/sglang] PR #56900 [Fix] gemma4: Honor vision attention padding mask on varlen backends  https://github.com/sgl-project/sglang/pull/56900
+
+=== 2026-12-10T03:51:23+00:00
+🛰 GitHub model commits — 1 new
+• [ollama/ollama] mlxrunner: disable TF32 in gemma4embedding and lfm3audio tests (#20338)  https://github.com/ollama/ollama/commit/7db4c9e2f9b3814f2e9871a27887fa4cf4d28ff7
