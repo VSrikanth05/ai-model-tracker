@@ -1729,3 +1729,9 @@
 • 💲 qwen/qwen3.8-27b:tee: out $1.44/M → out $1.25/M
 • 💲 qwen/qwen3.5-27b:tee: out $1.725/M → out $1.5/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T07:06:29+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #73290 [Bugfix][ROCm][Qwen4Exp] --monokernel: re-pack in place on weight reloads  https://github.com/vllm-project/vllm/pull/73290
+• [vllm-project/vllm] [EPD] Support Llama 4 image metadata-only inputs (#71322)  https://github.com/vllm-project/vllm/commit/61b20482d41de3c4af71cd3dd073304a2a1cdd7e
+• [vllm-project/vllm] PR #73288 Fix singular DeepSeek V4 DSML opener leaking into content  https://github.com/vllm-project/vllm/pull/73288
