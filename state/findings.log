@@ -1715,3 +1715,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] [Perf][Qwen4Exp] Enable CuTe-DSL skinny GEMM on SM80 and add Qwen4-35B-A3B plans (#73057)  https://github.com/vllm-project/vllm/commit/a7969e711d0c399ab6e652d833873969d54ad5e4
 🔥 [vllm-project/vllm] PR #73269 [Perf][Qwen4Exp] Add SM89 TP=1 skinny GEMM plans for Qwen4-35B-A3B  https://github.com/vllm-project/vllm/pull/73269
+
+=== 2026-12-10T06:21:15+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Test] [NPU] glm5.3: add HiCache L3 Mooncake storage to DCP and PCP accuracy cases (#56929)  https://github.com/sgl-project/sglang/commit/14ed0673867ba757e52438b3f1c9420f6d490de6
