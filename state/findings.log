@@ -1797,3 +1797,9 @@
 === 2026-12-10T10:06:23+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #73345 [Docs] Add Phi-4-mini to batch invariance tested models  https://github.com/vllm-project/vllm/pull/73345
+
+=== 2026-12-10T10:26:05+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #73348 [Perf][Qwen4Exp] Use the Triton HC up+gate-mix kernel on SM120 above 32 tokens  https://github.com/vllm-project/vllm/pull/73348
+• [ggml-org/llama.cpp] convert : write rope_freq_base for StableLM, Gemma, Gemma2 and Falcon (#33451)  https://github.com/ggml-org/llama.cpp/commit/53b9ff20f9a869f04674c1466262959a17570999
+• [ggml-org/llama.cpp] PR #34296 deepseek2 : make the query LoRA rank optional  https://github.com/ggml-org/llama.cpp/pull/34296
