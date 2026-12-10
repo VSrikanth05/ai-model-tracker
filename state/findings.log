@@ -2189,3 +2189,7 @@
 === 2026-12-10T23:36:27+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #57117 [Fix] engram: [sglang-miles] Initialize DeepSeek V4.1 peer shards with dummy weights  https://github.com/sgl-project/sglang/pull/57117
+
+=== 2026-12-10T23:51:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #57120 [Perf] [AMD] moe: Speed up GLM-5.3-Flash FP8 MoE GEMMs on gfx950  https://github.com/sgl-project/sglang/pull/57120
