@@ -2147,3 +2147,28 @@
 🛰 Claude API release notes — 1 new
 🔥 Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API .
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-10T22:05:51+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 💲 databricks/databricks-kimi-k3-1-pro-fast: in $2/M → in $4/M; out $10/M → out $20/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-10T22:06:21+00:00
+🛰 Claude Code changelog — 106 new
+🔥 - Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code
+🔥 - Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5
+🔥 - Added `permissions.webFetchAllowRulesSkipAsk` to managed settings: Claude then fetches the sites that you allow without asking, even if a rule makes it ask about all others
+🔥 - Fixed conversations staying stuck on "Prompt is too long" when your MCP tools are too large for one request (anthropics/claude-code#102389)
+🔥 - Fixed an unrelated program sometimes being ended when Claude Code stops a local MCP server, on macOS and Linux
+🔥 - Fixed `claude plugin install` failing for official plugins on a computer where you had never opened Claude Code
+🔥 - Fixed rewind overwriting your own changes to a file after Claude's edit to it was refused
+🔥 - Fixed background hooks failing silently: you now see when one fails, and Claude gets the message of an `async` hook that exits with code 2
+🔥 - Fixed hooks in a project's settings getting the wrong `$CLAUDE_PROJECT_DIR` after `/cd`, and a CLAUDE.md that a `SessionStart` hook creates not being read
+🔥 - Fixed rules in `~/.claude/rules` being ignored when that folder has a link that Claude Code can't read
+🔥 - Fixed subagents in a scheduled task getting the whole task and sometimes doing all of it (anthropics/claude-code#115578)
+🔥 - Fixed Claude waiting for background agents that had already finished, after you rewind, retry or edit a message
+🔥 - Fixed `/stop` typed in `claude agents` starting a new session; it now tells you to open the session you mean and run `/stop` there
+🔥 - Fixed "Unknown skill" errors when Claude calls a skill it just saved with Write or Edit in an existing skills folder
+🔥 - Fixed auto mode blocking ordinary work as if it were a way around tools that Claude Code itself had turned off, such as PowerShell on Windows
+…and 91 more
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
