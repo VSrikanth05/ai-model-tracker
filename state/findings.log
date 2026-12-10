@@ -2134,3 +2134,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #73459 [Model][Hardware] Qwen4Exp: enable the NVFP4 KV cache on SM80/SM86  https://github.com/vllm-project/vllm/pull/73459
 🔥 [openclaw/openclaw] PR #217921 refactor(anthropic): drop dead Claude 4.x and Mythos Preview id gates  https://github.com/openclaw/openclaw/pull/217921
+
+=== 2026-12-10T21:36:15+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #73460 [Transformers backend] Migrate Phi-3-V  https://github.com/vllm-project/vllm/pull/73460
