@@ -1847,3 +1847,13 @@
 === 2026-12-10T11:36:20+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] [Perf][Qwen4Exp] Add SM89 TP=1 skinny GEMM plans for Qwen4-35B-A3B (#73269)  https://github.com/vllm-project/vllm/commit/28197184769bbabedfc1502ec9f0c7b792de83c3
+
+=== 2026-12-10T11:50:52+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.2162/M → in $0.1936/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.2162/M → in $0.1936/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T11:51:23+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Doc] cookbook: Use marlin MoE runner for Qwen3.6-35B-A3B NVFP4 on RTX Spark (#54858)  https://github.com/sgl-project/sglang/commit/99b6dbf498d455f248d0373614f098ee089a7fa8
