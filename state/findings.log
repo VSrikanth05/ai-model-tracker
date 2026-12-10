@@ -1793,3 +1793,7 @@
 === 2026-12-10T09:51:24+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Doc] [AMD] cookbook: Align DeepSeek-V4.1-Flash MI355X AgentX with InferenceX #5503 (#56967)  https://github.com/sgl-project/sglang/commit/57ef52f8e43549df1e469b6df14a0be3a9d40b96
+
+=== 2026-12-10T10:06:23+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #73345 [Docs] Add Phi-4-mini to batch invariance tested models  https://github.com/vllm-project/vllm/pull/73345
