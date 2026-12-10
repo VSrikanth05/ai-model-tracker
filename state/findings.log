@@ -1749,3 +1749,8 @@
 🛰 Antigravity changelog — 1 new
 • 3D pop-out poster studio
 ↗ https://antigravity.google/docs/changelog
+
+=== 2026-12-10T08:06:22+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #73299 [Model] DeepSeek-V4.1: keep decoder-side replay with SWA prefix caching  https://github.com/vllm-project/vllm/pull/73299
+• [vllm-project/vllm] PR #73302 [MM] Support mm_device_do_normalize for Llama 4  https://github.com/vllm-project/vllm/pull/73302
