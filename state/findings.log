@@ -1857,3 +1857,9 @@
 === 2026-12-10T11:51:23+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Doc] cookbook: Use marlin MoE runner for Qwen3.6-35B-A3B NVFP4 on RTX Spark (#54858)  https://github.com/sgl-project/sglang/commit/99b6dbf498d455f248d0373614f098ee089a7fa8
+
+=== 2026-12-10T12:05:51+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 z-ai/glm-5.1: in $1.4/M → in $0.9394/M; out $4.4/M → out $2.952/M
+• 💲 ~deepseek/deepseek-pro-latest: out $4.4/M → out $0.5782/M
+↗ https://openrouter.ai/models?order=newest
