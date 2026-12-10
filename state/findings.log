@@ -2001,3 +2001,16 @@
 === 2026-12-10T16:36:28+00:00
 🛰 AI company blogs — 1 new
 🔥 Accelerating Color’s beta development with open models  https://huggingface.co/blog/color-speech
+
+=== 2026-12-10T16:50:53+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 ~moonshotai/kimi-latest: in $0.1453/M → in $0.192/M; out $12.29/M → out $15.9/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T16:51:20+00:00
+🛰 GitHub model commits — 5 new
+🔥 [vllm-project/vllm] PR #73422 [Kernel] Add opt-in SM120 NVFP4 QSA decode kernel for Qwen4Exp  https://github.com/vllm-project/vllm/pull/73422
+🔥 [vllm-project/vllm] PR #73421 [Kernel] Add opt-in SM120 CUDA kernel for Qwen4Exp hc_combine_norm  https://github.com/vllm-project/vllm/pull/73421
+🔥 [vllm-project/vllm] PR #73420 [Perf][Qwen4Exp] Vectorized persistent CUDA kernel for pinned-host PLE lookup  https://github.com/vllm-project/vllm/pull/73420
+🔥 [vllm-project/vllm] PR #73418 [Spec Decode][Qwen4Exp] Slice MTP prefill to last-token rows in QSA layers  https://github.com/vllm-project/vllm/pull/73418
+• [sgl-project/sglang] PR #57064 [Fix] qwen3-asr: Honor the requested language in transcriptions  https://github.com/sgl-project/sglang/pull/57064
