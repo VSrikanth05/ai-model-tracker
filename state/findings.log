@@ -2057,3 +2057,7 @@
 === 2026-12-10T18:06:30+00:00
 🛰 GitHub model commits — 1 new
 🔥 [openclaw/openclaw] fix(openai): apply OpenAI generation defaults to GPT-6 and later (#217704)  https://github.com/openclaw/openclaw/commit/6cb65dd26b7b27e795ba68b91d19f64455d891a4
+
+=== 2026-12-10T18:21:15+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #73438 [Bugfix][PCP] Keep DeepSeek-V4.1 replay slot mappings contiguous  https://github.com/vllm-project/vllm/pull/73438
