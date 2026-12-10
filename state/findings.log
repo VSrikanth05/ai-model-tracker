@@ -1923,3 +1923,22 @@
 === 2026-12-10T14:22:42+00:00
 🛰 AI company blogs — 1 new
 • Honoring human rights defenders  https://openai.com/index/honoring-human-rights-defenders
+
+=== 2026-12-10T14:36:22+00:00
+🛰 npm CLI packages — 18 new
+🔥 @anthropic-ai/claude-code latest → 2.1.341  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.341
+🔥 claude-cloud-trashmore   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+🔥 claude-code-hook-denytengu   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+🔥 claude-code-memory-bindingnon   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+🔥 claude-remote-session-originplacematccs   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+🔥 claude-modsappend   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+🔥 claude-sandbox-noreplace224.0.0.0   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+🔥 claude-code-memory-asked-fromget   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+🔥 claude-mount   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+🔥 o2-j3   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+🔥 claude-code-route-final-answerx-claude-code-compa   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+🔥 claude-aclaude-cclaude-dclaude-hclaude-iclaude-oc   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+🔥 claude-runner-fetch   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+🔥 claude-opus-4-6-v1attached   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+🔥 claude-code-prev-tool-durationsx-cc-compaction-re   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
+…and 3 more
