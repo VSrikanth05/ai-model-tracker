@@ -1739,3 +1739,13 @@
 === 2026-12-10T07:21:16+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #56962 [Feat] qwen4: Add opt-in small-batch HC kernels for SM90  https://github.com/sgl-project/sglang/pull/56962
+
+=== 2026-12-10T07:36:24+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #73293 dflash support for Qwen4Exp  https://github.com/vllm-project/vllm/pull/73293
+🔥 [sgl-project/sglang] PR #56967 [Doc] [AMD] cookbook: Align DeepSeek-V4.1-Flash MI355X AgentX with InferenceX #5503  https://github.com/sgl-project/sglang/pull/56967
+
+=== 2026-12-10T07:36:29+00:00
+🛰 Antigravity changelog — 1 new
+• 3D pop-out poster studio
+↗ https://antigravity.google/docs/changelog
