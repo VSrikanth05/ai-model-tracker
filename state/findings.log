@@ -1913,3 +1913,13 @@
 === 2026-12-10T14:06:55+00:00
 🛰 AI company blogs — 1 new
 🔥 AlphaFold Kinome: Mapping the internal wiring of the cell  https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+
+=== 2026-12-10T14:22:38+00:00
+🛰 GitHub model commits — 3 new
+• [vllm-project/vllm] [Perf][Qwen3.5] Fuse dynamic per-token INT8 input quant into Gemma add-RMSNorm (#72990)  https://github.com/vllm-project/vllm/commit/5bd642bd42d7a1286abe5419dfa21695b8101a77
+• [vllm-project/vllm] PR #73387 [Security] Bound DeepSeek V4.1 tool schema expansion  https://github.com/vllm-project/vllm/pull/73387
+• [sgl-project/sglang] PR #57043 [Fix] parser: Recover GLM45 skipped-think answers on natural EOS  https://github.com/sgl-project/sglang/pull/57043
+
+=== 2026-12-10T14:22:42+00:00
+🛰 AI company blogs — 1 new
+• Honoring human rights defenders  https://openai.com/index/honoring-human-rights-defenders
