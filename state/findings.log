@@ -2185,3 +2185,7 @@
 === 2026-12-10T22:21:16+00:00
 🛰 GitHub model commits — 1 new
 🔥 [ollama/ollama] mlxrunner: batched DFlash2 serving with packed Qwen4 and 3.8 flash next verification (#20296)  https://github.com/ollama/ollama/commit/fc0e77e9218a26803cb6662cf3870fcbcbd78e7b
+
+=== 2026-12-10T23:36:27+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #57117 [Fix] engram: [sglang-miles] Initialize DeepSeek V4.1 peer shards with dummy weights  https://github.com/sgl-project/sglang/pull/57117
