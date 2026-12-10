@@ -1885,3 +1885,15 @@
 🛰 Grok web app code — 1 new
 🔥 o8-vm0i
 ↗ https://grok.com/
+
+=== 2026-12-10T13:05:55+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.139/M → in $0.1247/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.139/M → in $0.1247/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T13:06:26+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] [Bugfix][Qwen4Exp] Pin the offloaded PLE table at its exact size (#59848)  https://github.com/vllm-project/vllm/commit/5518b85794cd8c9c862479f9d4bc7045b4e6c5b9
+🔥 [sgl-project/sglang] PR #57028 [AMD] Enable DeepSeek-V4-Flash on RDNA  https://github.com/sgl-project/sglang/pull/57028
+• [ggml-org/llama.cpp] PR #34309 server : use the language of /v1/audio/transcriptions for Qwen3-ASR  https://github.com/ggml-org/llama.cpp/pull/34309
