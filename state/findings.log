@@ -2034,3 +2034,8 @@
 === 2026-12-10T17:21:38+00:00
 🛰 AI company blogs — 1 new
 • Accurate, robust transcription for real-world audio  https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
+
+=== 2026-12-10T17:36:30+00:00
+🛰 GitHub model commits — 2 new
+🔥 [openclaw/openclaw] fix(amazon-bedrock): follow the shared Claude contract for sampling, refusals and Claude 5 thinking (#217771)  https://github.com/openclaw/openclaw/commit/db113ec6e36cdff0445436d5cdb63789cf59847b
+🔥 [openclaw/openclaw] PR #217781 fix(anthropic-vertex): stop forcing Claude 5 prices onto 5.5 rows  https://github.com/openclaw/openclaw/pull/217781
