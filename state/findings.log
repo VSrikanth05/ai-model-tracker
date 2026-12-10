@@ -2094,3 +2094,20 @@
 === 2026-12-10T20:05:58+00:00
 🛰 npm CLI packages — 1 new
 • @openai/codex latest → 0.176.0  https://www.npmjs.com/package/@openai/codex/v/0.176.0
+
+=== 2026-12-10T20:51:24+00:00
+🛰 VS Code extensions — 5 new
+🔥 o5-4k   (in Google.geminicodeassist 2.113.0 code)
+🔥 o9-jh   (in Google.geminicodeassist 2.113.0 code)
+• Google.geminicodeassist 2.113.0  https://marketplace.visualstudio.com/items?itemName=Google.geminicodeassist
+• o4-ucn   (in Google.geminicodeassist 2.113.0 code)
+• o2-nb   (in Google.geminicodeassist 2.113.0 code)
+
+=== 2026-12-10T20:51:57+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] PR #217898 fix(bedrock-mantle): stop overriding Opus 4.7 reasoning by id  https://github.com/openclaw/openclaw/pull/217898
+
+=== 2026-12-10T20:52:11+00:00
+🛰 ChatGPT web app code — 1 new
+🔥 sora-exports.route
+↗ https://chatgpt.com/
