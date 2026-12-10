@@ -2172,3 +2172,16 @@
 🔥 - Fixed auto mode blocking ordinary work as if it were a way around tools that Claude Code itself had turned off, such as PowerShell on Windows
 …and 91 more
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-10T22:20:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.0765/M → in $0.03288/M; out $0.2295/M → out $0.1206/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T22:20:54+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.345  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-10T22:21:16+00:00
+🛰 GitHub model commits — 1 new
+🔥 [ollama/ollama] mlxrunner: batched DFlash2 serving with packed Qwen4 and 3.8 flash next verification (#20296)  https://github.com/ollama/ollama/commit/fc0e77e9218a26803cb6662cf3870fcbcbd78e7b
