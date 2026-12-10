@@ -1837,3 +1837,13 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #57014 [CI] [NPU] Add release model data workflow for GLM-5.3 1P1D 32P DCP GPQA  https://github.com/sgl-project/sglang/pull/57014
 • [vllm-project/vllm] [Kernel] Tune batch-invariant matmul configs for Gemma-4 on Hopper (#72989)  https://github.com/vllm-project/vllm/commit/b49cdb3249a0bec68e584eaa93845204c4936676
+
+=== 2026-12-10T11:35:51+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.2411/M → in $0.2162/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.2402/M → in $0.2162/M; out $0.7207/M → out $4.4/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T11:36:20+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Perf][Qwen4Exp] Add SM89 TP=1 skinny GEMM plans for Qwen4-35B-A3B (#73269)  https://github.com/vllm-project/vllm/commit/28197184769bbabedfc1502ec9f0c7b792de83c3
