@@ -1965,3 +1965,18 @@
 === 2026-12-10T15:22:44+00:00
 🛰 AI company blogs — 1 new
 • Investing in San Francisco  https://openai.com/index/investing-in-san-francisco-housing
+
+=== 2026-12-10T15:51:04+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.1247/M → in $0.55/M; out $4.4/M → out $2/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.1247/M → in $0.1386/M; out $4.4/M → out $0.4158/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T15:51:50+00:00
+🛰 GitHub model commits — 2 new
+• [huggingface/transformers] Add Phi-3-vision (#51214)  https://github.com/huggingface/transformers/commit/9e98cbb7b5506f04696a0b9a09455f9f7c336964
+• [huggingface/transformers] PR #51976 Add GGUF support for Gemma 3n  https://github.com/huggingface/transformers/pull/51976
+
+=== 2026-12-10T15:51:54+00:00
+🛰 AI company blogs — 1 new
+• Phonon TTS now speaks 15 languages  https://huggingface.co/blog/phonon-15-languages
