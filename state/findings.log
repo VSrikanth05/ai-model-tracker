@@ -1661,3 +1661,8 @@
 === 2026-12-10T04:21:26+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for Llama-3.1, Gemma-4, EmbeddingGemma2, and Ornith-1.0 (#56377)  https://github.com/sgl-project/sglang/commit/00c7f4363f01d35dec1dd8ba3141713e175a7bdf
+
+=== 2026-12-10T04:52:34+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #73257 [CI] Re-baseline Qwen3.5-35B-A3B-FP8-DEP2 GSM8K to its measured accuracy  https://github.com/vllm-project/vllm/pull/73257
+• [vllm-project/vllm] PR #73253 [Model][Multimodal] Support mm_device_do_normalize for Gemma 3n  https://github.com/vllm-project/vllm/pull/73253
