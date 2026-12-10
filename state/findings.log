@@ -2074,3 +2074,13 @@
 === 2026-12-10T19:06:24+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #73443 [Bugfix][Tokenizer] Attach tools to system message in DeepSeek V3.2  https://github.com/vllm-project/vllm/pull/73443
+
+=== 2026-12-10T19:21:16+00:00
+🛰 AI company blogs — 1 new
+• The Open Data Behind Nemotron Models  https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
+
+=== 2026-12-10T19:21:19+00:00
+🛰 Claude API release notes — 2 new
+🔥 You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claud
+• December 10, 2026
+↗ https://docs.claude.com/en/release-notes/api
