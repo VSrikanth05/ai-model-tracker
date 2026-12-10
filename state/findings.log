@@ -1515,3 +1515,61 @@
 🔥 [anomalyco/opencode] feat(core): show Google's Unpaid Services Terms while signing in to the Google AI Ultra plan (#69536)  https://github.com/anomalyco/opencode/commit/7eb6677742aa0b33cdbe3a8456c13a8762aa1d77
 🔥 [anomalyco/opencode] PR #69537 feat(site): announce the Google AI Ultra plan with the home page chip  https://github.com/anomalyco/opencode/pull/69537
 • [ollama/ollama] PR #20338 mlxrunner: disable TF32 in gemma4embedding and lfm3audio tests  https://github.com/ollama/ollama/pull/20338
+
+=== 2026-12-10T01:21:19+00:00
+🛰 OpenRouter models — 3 new
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 nvidia/nemotron-3.5-lightning: in $0.06/M → in $0.025/M; out $0.16/M → out $0.1/M
+• 💲 tencent/hy3: in $0.0825/M → in $0.132/M; out $0.33/M → out $0.528/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T01:21:21+00:00
+🛰 LiteLLM model prices — 19 new
+🔥 fal_ai/google/nano-banana-3  [?, ?, ?]
+🔥 fal_ai/google/nano-banana-3/edit  [?, ?, ?]
+🔥 fal_ai/google/nano-banana-3/dense-perception  [?, ?, ?]
+🔥 fal_ai/google/nano-banana-3/layer-decomposition  [?, ?, ?]
+🔥 fal_ai/google/nano-banana-3/segment  [?, ?, ?]
+🔥 fal_ai/google/nano-banana-3/svg-layering  [?, ?, ?]
+🔥 fal_ai/google/nano-banana-3/upsample  [?, ?, ?]
+🔥 fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-us-spot  [in $1.25/M, out $6.25/M, 1.05M ctx]
+• fal_ai/sand-ai/magi-2/text-to-video  [?, ?, ?]
+• fal_ai/sand-ai/magi-2/image-to-video  [?, ?, ?]
+• fal_ai/sand-ai/magi-2/reference-to-video  [?, ?, ?]
+• fal_ai/blackforestlabs/flux-3.1/text-to-video  [?, ?, ?]
+• fal_ai/blackforestlabs/flux-3.1/image-to-video  [?, ?, ?]
+• fal_ai/blackforestlabs/flux-3.1/reference-to-video  [?, ?, ?]
+• fireworks_ai/accounts/fireworks/routers/ember-1-spot  [in $1.5/M, out $7.5/M, 1.05M ctx]
+…and 4 more
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-10T01:21:23+00:00
+🛰 Vercel AI Gateway models — 2 new
+• alibaba/happywan — HappyWan  [?, ?, 0K ctx]
+• alibaba/happywan-prime — HappyWan Prime  [?, ?, 0K ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-10T01:21:48+00:00
+🛰 GitHub model commits — 9 new
+🔥 [vllm-project/vllm] PR #73208 [ROCm][GLM-5.3-Flash] Allow the aiter top-k backend on gfx942  https://github.com/vllm-project/vllm/pull/73208
+🔥 [ggml-org/llama.cpp] PR #34253 convert : qwen4exp accept per-shard n-gram scales, name unsupported compressed-tensors groups  https://github.com/ggml-org/llama.cpp/pull/34253
+🔥 [ollama/ollama] PR #20343 mlxrunner: stage Qwen4 PLE rows from host files off the MLX thread  https://github.com/ollama/ollama/pull/20343
+🔥 [ollama/ollama] PR #20342 mlxrunner: QSA fused Metal kernels for Qwen4 sparse attention  https://github.com/ollama/ollama/pull/20342
+🔥 [ollama/ollama] PR #20340 mlxrunner: Qwen4 MoE routed-expert Metal kernels  https://github.com/ollama/ollama/pull/20340
+🔥 [ollama/ollama] PR #20339 mlxrunner: Qwen4 MXFP8 projection, connection and shared expert kernels  https://github.com/ollama/ollama/pull/20339
+🔥 [sgl-project/sglang] [Feat] paged-experts: Support the Qwen4 NEXTN draft (#55682)  https://github.com/sgl-project/sglang/commit/d97c4b8f7fe3eca19e75a01b88366eb753a1d3c2
+🔥 [BerriAI/litellm] PR #57659 fix(cost-map): lower together_ai/zai-org/GLM-5.3 to Together's new published price  https://github.com/BerriAI/litellm/pull/57659
+🔥 [BerriAI/litellm] PR #57658 fix(cost-map): add retirement dates to wandb DeepSeek-V3.1 and Nemotron-3-Ultra  https://github.com/BerriAI/litellm/pull/57658
+
+=== 2026-12-10T01:21:51+00:00
+🛰 Anthropic news — 1 new
+• December 10, 2026
+↗ https://www.anthropic.com/news
+
+=== 2026-12-10T01:21:54+00:00
+🛰 Claude API release notes — 4 new
+🔥 API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant
+• CLI as an admin, or use a service account’s org:admin
+• token. With a sign-in or a token, leave ANTHROPIC_API_KEY
+• unset. See Admin API and CLI .
+↗ https://docs.claude.com/en/release-notes/api
