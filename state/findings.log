@@ -1705,3 +1705,13 @@
 === 2026-12-10T05:51:25+00:00
 🛰 GitHub model commits — 1 new
 🔥 [ggml-org/llama.cpp] qwen4exp: use ggml_conv_2d_dw_direct for the PLE conv (#34164)  https://github.com/ggml-org/llama.cpp/commit/d820375bd384e53ccbe9b454620eb344b2c03556
+
+=== 2026-12-10T06:05:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.0765/M → in $0.09/M; out $0.2295/M → out $0.27/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-10T06:06:16+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] [Perf][Qwen4Exp] Enable CuTe-DSL skinny GEMM on SM80 and add Qwen4-35B-A3B plans (#73057)  https://github.com/vllm-project/vllm/commit/a7969e711d0c399ab6e652d833873969d54ad5e4
+🔥 [vllm-project/vllm] PR #73269 [Perf][Qwen4Exp] Add SM89 TP=1 skinny GEMM plans for Qwen4-35B-A3B  https://github.com/vllm-project/vllm/pull/73269
