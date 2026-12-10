@@ -2061,3 +2061,7 @@
 === 2026-12-10T18:21:15+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #73438 [Bugfix][PCP] Keep DeepSeek-V4.1 replay slot mappings contiguous  https://github.com/vllm-project/vllm/pull/73438
+
+=== 2026-12-10T18:51:22+00:00
+🛰 AI company blogs — 1 new
+• Why Open Models Matter, and When Should Teams Customize Them  https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models
