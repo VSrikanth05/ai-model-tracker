@@ -1701,3 +1701,7 @@
 === 2026-12-10T05:36:23+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Multimodal][CUDA Graph] Add encoder CUDA graph support for Llama-3.1-Nemotron-Nano-VL (#72039)  https://github.com/vllm-project/vllm/commit/a2531b7ec43b92cdfcde4ede06e450751902b7df
+
+=== 2026-12-10T05:51:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [ggml-org/llama.cpp] qwen4exp: use ggml_conv_2d_dw_direct for the PLE conv (#34164)  https://github.com/ggml-org/llama.cpp/commit/d820375bd384e53ccbe9b454620eb344b2c03556
