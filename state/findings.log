@@ -2138,3 +2138,12 @@
 === 2026-12-10T21:36:15+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #73460 [Transformers backend] Migrate Phi-3-V  https://github.com/vllm-project/vllm/pull/73460
+
+=== 2026-12-10T21:51:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] refactor(anthropic): drop dead Claude 4.x template and 1M beta gates (#217921)  https://github.com/openclaw/openclaw/commit/7f499921e03c0aed54adea84da621edc1b14b02f
+
+=== 2026-12-10T21:51:31+00:00
+🛰 Claude API release notes — 1 new
+🔥 Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API .
+↗ https://docs.claude.com/en/release-notes/api
