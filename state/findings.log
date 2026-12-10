@@ -1942,3 +1942,7 @@
 🔥 claude-opus-4-6-v1attached   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
 🔥 claude-code-prev-tool-durationsx-cc-compaction-re   (in @anthropic-ai/claude-code-linux-x64 2.1.341 code)
 …and 3 more
+
+=== 2026-12-10T14:51:35+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Perf][Qwen4Exp] Use the Triton HC up+gate-mix kernel on SM120 above 32 tokens (#73348)  https://github.com/vllm-project/vllm/commit/4d8cfab15c5c9ef6d3f0ddb936752199ae1ab43b
