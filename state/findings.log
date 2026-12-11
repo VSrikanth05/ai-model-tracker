@@ -2320,3 +2320,7 @@
 === 2026-12-11T04:51:13+00:00
 🛰 GitHub model commits — 1 new
 🔥 [openclaw/openclaw] PR #218170 fix(google): default Gemini 4 Neon and Hydrogen to high thinking  https://github.com/openclaw/openclaw/pull/218170
+
+=== 2026-12-11T05:36:11+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Doc] Add tool calling sections for Ergo, DeepSeek-V3.2/V4/V4.1, Kimi-K3 and GLM-5 (#73408)  https://github.com/vllm-project/vllm/commit/2090bd371e16b2364e744fd9ba012f0055deb6a5
