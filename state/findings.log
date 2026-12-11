@@ -2383,3 +2383,14 @@
 === 2026-12-11T07:36:22+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Bugfix][XPU] Fix draft step routing and local argmax for Qwen3.5 MTP (#72624)  https://github.com/vllm-project/vllm/commit/080618df55d7f7356899cfd7515a6ce7c17eaddb
+
+=== 2026-12-11T08:05:51+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.0498/M → in $0.12/M; out $0.1992/M → out $0.48/M
+🔥 💲 z-ai/glm-5.1: in $0.9394/M → in $1.4/M; out $2.952/M → out $4.4/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.1386/M → in $0.55/M; out $0.4158/M → out $2/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T08:06:15+00:00
+🛰 GitHub model commits — 1 new
+• [anomalyco/opencode] PR #69910 docs(console): deprecate GPT 5 Nano  https://github.com/anomalyco/opencode/pull/69910
