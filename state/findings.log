@@ -2513,3 +2513,16 @@
 === 2026-12-11T14:51:24+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #57313 [Perf] multimodal: Encode a long Qwen3-VL video by frame group when the cache cannot hold it  https://github.com/sgl-project/sglang/pull/57313
+
+=== 2026-12-11T15:05:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T15:06:24+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #58096 fix(cost-map): add opencode_go/step-5, zai/glm-5.4, and zai/glm-5-turbo  https://github.com/BerriAI/litellm/pull/58096
+
+=== 2026-12-11T15:06:27+00:00
+🛰 AI company blogs — 1 new
+• Easing power grid congestion  https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
