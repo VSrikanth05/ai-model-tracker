@@ -2811,3 +2811,7 @@
 🔥 [vercel/ai] PR #26152 feat(openai): add audio understanding support for GPT-6.3 Astra  https://github.com/vercel/ai/pull/26152
 🔥 [anomalyco/opencode] fix(ai-rs): sync bundled catalogs with TS (GPT-6.3 Astra) (#70199)  https://github.com/anomalyco/opencode/commit/745b541d14ef1d0bf1ceca3fb72fc44d570be619
 🔥 [anomalyco/opencode] PR #70199 fix(ai-rs): sync bundled catalogs with TS (GPT-6.3 Astra)  https://github.com/anomalyco/opencode/pull/70199
+
+=== 2026-12-11T21:21:30+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] PR #218616 fix: restore the GPT-6.3 Astra context window and reasoning levels  https://github.com/openclaw/openclaw/pull/218616
