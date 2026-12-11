@@ -2394,3 +2394,7 @@
 === 2026-12-11T08:06:15+00:00
 🛰 GitHub model commits — 1 new
 • [anomalyco/opencode] PR #69910 docs(console): deprecate GPT 5 Nano  https://github.com/anomalyco/opencode/pull/69910
+
+=== 2026-12-11T08:21:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #57241 [Fix] function_call: Keep mid-line </function></tool_call> inside Qwen4 parameter values  https://github.com/sgl-project/sglang/pull/57241
