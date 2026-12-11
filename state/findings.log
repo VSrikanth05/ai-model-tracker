@@ -2467,3 +2467,8 @@
 === 2026-12-11T12:51:13+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] PR #218387 fix: keep replies working after the agent sends a message to the chat (Qwen 400)  https://github.com/openclaw/openclaw/pull/218387
+
+=== 2026-12-11T13:05:54+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 qwen/qwen4-35b-a3b: in $0.06/M → in $0.024/M; out $0.36/M → out $0.144/M
+↗ https://openrouter.ai/models?order=newest
