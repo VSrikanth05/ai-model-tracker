@@ -2799,3 +2799,15 @@
 🔥 [anomalyco/opencode] PR #70186 chore(core): refresh models.dev snapshot for GPT-6.3 Astra  https://github.com/anomalyco/opencode/pull/70186
 • [sgl-project/sglang] PR #57382 [Fix] function_call: Keep single quotes in streamed llama3 tool-call arguments  https://github.com/sgl-project/sglang/pull/57382
 • [BerriAI/litellm] PR #58152 feat(databricks): add the DeepSeek V4.1 Flash 1017 Fast endpoint to the cost map  https://github.com/BerriAI/litellm/pull/58152
+
+=== 2026-12-11T20:50:54+00:00
+🛰 Hugging Face new repos — 1 new
+• nvidia/NV-KERMT-70M-v2-1  https://huggingface.co/nvidia/NV-KERMT-70M-v2-1
+
+=== 2026-12-11T20:51:28+00:00
+🛰 GitHub model commits — 5 new
+🔥 [vllm-project/vllm] PR #73740 [Perf][Qwen4Exp] Add SM80 TP=2 and TP=4 skinny GEMM plans for Qwen4-35B-A3B  https://github.com/vllm-project/vllm/pull/73740
+🔥 [BerriAI/litellm] PR #58164 test(e2e): run the prompt cache growth tests on gpt-6.3-astra  https://github.com/BerriAI/litellm/pull/58164
+🔥 [vercel/ai] PR #26152 feat(openai): add audio understanding support for GPT-6.3 Astra  https://github.com/vercel/ai/pull/26152
+🔥 [anomalyco/opencode] fix(ai-rs): sync bundled catalogs with TS (GPT-6.3 Astra) (#70199)  https://github.com/anomalyco/opencode/commit/745b541d14ef1d0bf1ceca3fb72fc44d570be619
+🔥 [anomalyco/opencode] PR #70199 fix(ai-rs): sync bundled catalogs with TS (GPT-6.3 Astra)  https://github.com/anomalyco/opencode/pull/70199
