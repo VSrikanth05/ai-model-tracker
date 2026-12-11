@@ -2815,3 +2815,9 @@
 === 2026-12-11T21:21:30+00:00
 🛰 GitHub model commits — 1 new
 🔥 [openclaw/openclaw] PR #218616 fix: restore the GPT-6.3 Astra context window and reasoning levels  https://github.com/openclaw/openclaw/pull/218616
+
+=== 2026-12-11T21:36:12+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #73744 [Bugfix][Qwen4Exp] Use the compatible CuTe shared-memory allocator  https://github.com/vllm-project/vllm/pull/73744
+🔥 [openclaw/openclaw] PR #218626 fix: keep unsupported Ultrafast off GPT-6.3 Astra requests  https://github.com/openclaw/openclaw/pull/218626
+🔥 [openclaw/openclaw] PR #218618 fix(codex): let GPT-6.3 Astra answer with the bundled app-server  https://github.com/openclaw/openclaw/pull/218618
