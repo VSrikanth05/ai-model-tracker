@@ -2611,3 +2611,13 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #57359 [Doc] [AMD] glm-5.2: PD disaggregation on MI355X with the SGLang router  https://github.com/sgl-project/sglang/pull/57359
 • [huggingface/transformers] PR #52022 Fix EmbeddingGemma2 & Gemma4 audio mask indexing when attention_mask is int64  https://github.com/huggingface/transformers/pull/52022
+
+=== 2026-12-11T18:20:52+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 moonshotai/kimi-k2.6: in $0.95/M → in $0.65/M; out $4/M → out $3.41/M
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T18:21:21+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #57361 [Fix] function_call: Resolve local $ref before inferring parameter type in qwen3_coder and granite detectors  https://github.com/sgl-project/sglang/pull/57361
