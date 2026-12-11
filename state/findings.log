@@ -2242,3 +2242,9 @@
 === 2026-12-11T00:39:10+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [CI] [AMD] nightly-benchmark: Add DeepSeek-V4-Pro to the fixed-length bench on MI35x (#55634)  https://github.com/sgl-project/sglang/commit/1d29967a4188c5a3f40086cb44c62661b450c917
+
+=== 2026-12-11T01:05:52+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 ~moonshotai/kimi-pro-latest: out $8.152/M → out $24.46/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
