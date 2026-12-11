@@ -2452,3 +2452,14 @@
 • 💲 google/gemma-4-26b-a4b-it: in $0.03288/M → in $0.09/M; out $0.1206/M → out $0.27/M
 • 💲 google/gemma-4-26b-a4b-it:tee: in $0.0433/M → in $0.032/M; out $0.159/M → out $0.117/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T12:20:51+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 qwen/qwen4-35b-a3b: in $0.024/M → in $0.06/M; out $0.144/M → out $0.36/M
+• 💲 openai/gpt-oss-20b: in $0.03/M → in $0.018/M; out $0.13/M → out $0.09/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T12:21:17+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #57285 [Fix] gdn: Round sigmoid(beta)/state to BF16 in Qwen4 Triton packed target-verify (resubmission of #55677)  https://github.com/sgl-project/sglang/pull/57285
+• [sgl-project/sglang] PR #57288 [Fix] multimodal: Bound token-space Qwen3-VL video GPU preprocessing by time chunks  https://github.com/sgl-project/sglang/pull/57288
