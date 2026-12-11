@@ -2676,3 +2676,21 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #73730 [Bugfix][Frontend] Expand Qwen4 tool references before native encoding  https://github.com/vllm-project/vllm/pull/73730
 🔥 [ollama/ollama] mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread (#20343)  https://github.com/ollama/ollama/commit/7b7327838a2fb1f97187845444d099b28c8c9b0e
+
+=== 2026-12-11T19:20:50+00:00
+🛰 OpenRouter models — 3 new
+🔥 openai/gpt-6.3-astra — OpenAI: GPT-6.3 Astra  [in $8/M, out $40/M, 1.05M ctx]
+🔥 openai/gpt-6.3-astra:batch — OpenAI: GPT-6.3 Astra (batch)  [in $4/M, out $20/M, 1.05M ctx]
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T19:20:52+00:00
+🛰 Vercel AI Gateway models — 2 new
+🔥 openai/gpt-6.3-astra — GPT-6.3 Astra  [in $8/M, out $40/M, 1.05M ctx]
+🔥 openai/gpt-6.3-astra-fast — GPT-6.3 Astra (Fast)  [in $16/M, out $80/M, 1.05M ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-11T19:21:25+00:00
+🛰 GitHub model commits — 2 new
+🔥 [openai/openai-python] PR #4399 feat(api): add GPT-6.3 Astra, media, persistent reasoning and Healthcare  https://github.com/openai/openai-python/pull/4399
+🔥 [BerriAI/litellm] PR #58143 feat(cost-map): add gpt-6.3-astra and chatgpt/gpt-6.3-astra at OpenAI's published prices  https://github.com/BerriAI/litellm/pull/58143

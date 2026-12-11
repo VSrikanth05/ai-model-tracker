@@ -392,6 +392,8 @@
  "openai/gpt-6.2-astra-fast",
  "openai/gpt-6.2-sol",
  "openai/gpt-6.2-sol-fast",
+ "openai/gpt-6.3-astra",
+ "openai/gpt-6.3-astra-fast",
  "openai/gpt-image-2",
  "openai/gpt-image-2.5-flare",
  "openai/gpt-image-2.5-sunburst",

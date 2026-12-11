@@ -300,6 +300,8 @@
  "openai/gpt-6.2-sol-pro",
  "openai/gpt-6.2-sol-pro:batch",
  "openai/gpt-6.2-sol:batch",
+ "openai/gpt-6.3-astra",
+ "openai/gpt-6.3-astra:batch",
  "openai/gpt-audio",
  "openai/gpt-audio-mini",
  "openai/gpt-chat-latest",
