@@ -2552,3 +2552,8 @@
 === 2026-12-11T15:51:20+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #58100 test(translation): add azure_ai claude-sonnet-5-5 service_tier case  https://github.com/BerriAI/litellm/pull/58100
+
+=== 2026-12-11T15:53:49+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] [Bugfix][LoRA] Fix lm_head-only LoRA warmup and enable lm_head LoRA on Qwen4Exp (#73121)  https://github.com/vllm-project/vllm/commit/c9f30c6ebcc0d7313ac5d364153de3fcac7c5936
+🔥 [sgl-project/sglang] PR #57330 [Perf] [NVIDIA] glm5: Fold W_UK into q_b_proj for SM107 MLA decode (opt-in)  https://github.com/sgl-project/sglang/pull/57330
