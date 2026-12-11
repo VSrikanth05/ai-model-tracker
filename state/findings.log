@@ -2635,3 +2635,32 @@
 🛰 Gemini web app code — 1 new
 🔥 gemini-3.5-flash-lite
 ↗ https://gemini.google.com/
+
+=== 2026-12-11T18:51:01+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T18:51:25+00:00
+🛰 npm CLI packages — 18 new
+🔥 @anthropic-ai/claude-code next → 2.1.346  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.346
+🔥 claude-artifacts-blob   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+🔥 qwen-codr   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+🔥 claude-mcp-browser-bridge-claude   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+🔥 claude-code-fixed   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+🔥 claude-setup-aws-configprofile.sh   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+🔥 qwen-code   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+🔥 claude-code-context-compactedx-claude-code-prev-t   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+🔥 claude-communitytengu   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+🔥 claude-code-upload-aheadx-claude-code-wiggly-dove   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+🔥 kimi-codeyarn   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+🔥 claude-code.d.ts-3ff4d7f5.txt.zst   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+🔥 claude-bundled-skillsexec   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+🔥 claude-science.work   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+🔥 claude-code-android-emulatorclaude-code-ios-simul   (in @anthropic-ai/claude-code-linux-x64 2.1.346 code)
+…and 3 more
+
+=== 2026-12-11T18:52:03+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] [CI][ROCm] Allow 1.25% PPL tolerance for Qwen2.5-VL-3B with AITER RMSNorm (#73689)  https://github.com/vllm-project/vllm/commit/57b3937344f18c045d7d1fdefc9eeb91950fc631
+• [vllm-project/vllm] PR #73720 [Bugfix][Quantization] Pass quant_config to Qwen3.5 / Qwen3-Next token embeddings  https://github.com/vllm-project/vllm/pull/73720
