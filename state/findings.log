@@ -2706,3 +2706,21 @@
 🔥 [vercel/ai] PR #26148 [v5] feat(openai): add GPT-6.3 Astra model support  https://github.com/vercel/ai/pull/26148
 🔥 [vercel/ai] PR #26147 [v6] feat(openai): add GPT-6.3 Astra model support  https://github.com/vercel/ai/pull/26147
 🔥 [vercel/ai] PR #26146 feat(openai): add GPT-6.3 Astra model support  https://github.com/vercel/ai/pull/26146
+
+=== 2026-12-11T19:51:20+00:00
+🛰 GitHub model commits — 6 new
+🔥 [BerriAI/litellm] PR #58146 feat(cost-map): add global.openai.gpt-6.3-astra and us.openai.gpt-6.3-astra on Bedrock  https://github.com/BerriAI/litellm/pull/58146
+🔥 [vercel/ai] feat(openai): add GPT-6.3 Astra model support (#26146)  https://github.com/vercel/ai/commit/6cba764941c8bf80ed7a8c4b4978bec1027c054f
+🔥 [anomalyco/opencode] docs: add GPT 6.3 Astra to Zen (#70155)  https://github.com/anomalyco/opencode/commit/81484a0a398604866732dc12d0ff393d7c50a945
+🔥 [anomalyco/opencode] PR #70155 docs: add GPT 6.3 Astra to Zen  https://github.com/anomalyco/opencode/pull/70155
+• [ggml-org/llama.cpp] PR #34430 qwen2moe : fall back to token_embd when output.weight is missing  https://github.com/ggml-org/llama.cpp/pull/34430
+• [BerriAI/litellm] PR #58145 feat(resetdata): add DeepSeek V4.1 Flash to the cost map  https://github.com/BerriAI/litellm/pull/58145
+
+=== 2026-12-11T19:51:25+00:00
+🛰 Antigravity changelog — 5 new
+• December 10, 2026
+• Dynamic toolbar theme contrast synchronization, improved navigation handling for web content
+• Introduces dynamic toolbar icon theme synchronization and resolves an issue where opening links in chat content could improperly navigate views.
+• Fixes (2) Toolbar Theme Contrast: Fixed an issue where the chat toggle toolbar icon displayed low contrast in dark workbench themes.
+• Navigation Handling: Fixed an issue where links in chat content or artifacts could navigate the view unexpectedly.
+↗ https://antigravity.google/docs/changelog
