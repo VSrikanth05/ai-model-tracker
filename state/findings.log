@@ -2499,3 +2499,7 @@
 === 2026-12-11T14:06:30+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #73662 [MM] Support mm_device_do_normalize for LFM2-VL and Phi-4-SigLIP  https://github.com/vllm-project/vllm/pull/73662
+
+=== 2026-12-11T14:36:21+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3-Flash GB300 megakernel, MiniMax-M3.1-Flash GB300 Dynamo, Qwen3.8 B200 Dynamo agg) (#57304)  https://github.com/sgl-project/sglang/commit/ddaf8161086f1630ee9dd2c48c5d1b1d015ddf51
