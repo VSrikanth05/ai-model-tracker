@@ -2221,3 +2221,16 @@
 === 2026-12-11T00:21:28+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #57944 refactor(anthropic): remove orphaned Opus 4.6 and 4.7 model helpers  https://github.com/BerriAI/litellm/pull/57944
+
+=== 2026-12-11T00:36:24+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] PR #57951 feat(cost-map): add together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot at Together's API price  https://github.com/BerriAI/litellm/pull/57951
+• [vllm-project/vllm] PR #73495 [Bugfix] Support add_generation_prompt and continue_final_message in DeepSeek V4  https://github.com/vllm-project/vllm/pull/73495
+
+=== 2026-12-11T00:36:28+00:00
+🛰 Anthropic news — 4 new
+• 289
+• Updating the alignment and AI R&D risk assessments from our August Risk Report
+• We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.
+• Dec 10, 2026
+↗ https://www.anthropic.com/news
