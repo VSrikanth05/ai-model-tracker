@@ -2375,3 +2375,7 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] [Perf][Spec Decode] Qwen3 DFlash/DSpark draft: fuse QK-norm/RoPE/KV writes (#72349)  https://github.com/vllm-project/vllm/commit/a4eb68bdcf3aa39a805835f06c702869d9579d66
 • [sgl-project/sglang] [Fix] function_call: Flush Gemma 4 text held for a partial tool marker (#55284)  https://github.com/sgl-project/sglang/commit/aaeeb3bf65a4e69aca6a6b45fa3c0f6c539dc30e
+
+=== 2026-12-11T07:21:34+00:00
+🛰 GitHub model commits — 1 new
+🔥 [anomalyco/opencode] chore(ai): mark GPT-6 as taking async tools in the bundled catalog (#69882)  https://github.com/anomalyco/opencode/commit/50f65f82c2588ddf0c9b5fd1fa44c425b48c7109
