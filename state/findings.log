@@ -2491,3 +2491,7 @@
 🔥 [vllm-project/vllm] PR #73658 [Perf][Qwen4Exp] Shard long QSA prefill within KV-head groups  https://github.com/vllm-project/vllm/pull/73658
 • [huggingface/transformers] PR #52011 Add opt-in router_logits_fp32 option for Qwen3-MoE  https://github.com/huggingface/transformers/pull/52011
 • [sgl-project/sglang] PR #57302 [Perf] [NVIDIA] moe: Speed up Qwen3-30B-A3B and Qwen3.6-35B-A3B FP8 decode on H100 by 4%  https://github.com/sgl-project/sglang/pull/57302
+
+=== 2026-12-11T13:51:31+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #57304 [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3-Flash GB300 megakernel, MiniMax-M3.1-Flash GB300 Dynamo, Qwen3.8 B200 Dynamo agg)  https://github.com/sgl-project/sglang/pull/57304
