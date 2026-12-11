@@ -2578,3 +2578,13 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #73692 [Perf][Qwen4Exp] QSA: Add sm_80 (A100) split-K launch configs  https://github.com/vllm-project/vllm/pull/73692
 • [vllm-project/vllm] PR #73697 [Bugfix][Rust Frontend] Serve Qwen2.5-VL checkpoints matched by model type  https://github.com/vllm-project/vllm/pull/73697
+
+=== 2026-12-11T16:35:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T16:36:32+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #73701 [Kernel][MoE] Add tuned A100-SXM4-80GB config for E=128, N=768 (Qwen3-30B-A3B)  https://github.com/vllm-project/vllm/pull/73701
+• [sgl-project/sglang] PR #57340 [Fix] qwen3_5: Use z.shape[0] instead of len(z) in GatedDeltaNet  https://github.com/sgl-project/sglang/pull/57340
