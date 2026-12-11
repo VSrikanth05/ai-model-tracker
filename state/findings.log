@@ -2446,3 +2446,9 @@
 === 2026-12-11T11:21:22+00:00
 🛰 AI company blogs — 1 new
 • Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets  https://huggingface.co/blog/hf-s3ream
+
+=== 2026-12-11T11:35:52+00:00
+🛰 OpenRouter models — 2 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.03288/M → in $0.09/M; out $0.1206/M → out $0.27/M
+• 💲 google/gemma-4-26b-a4b-it:tee: in $0.0433/M → in $0.032/M; out $0.159/M → out $0.117/M
+↗ https://openrouter.ai/models?order=newest
