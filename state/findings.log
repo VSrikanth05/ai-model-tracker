@@ -2276,3 +2276,43 @@
 === 2026-12-11T01:51:36+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] feat(cost-map): add together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot at Together's API price (#57951)  https://github.com/BerriAI/litellm/commit/e8f2ef5a13edb8d021317d2a0ee686742e7d1488
+
+=== 2026-12-11T04:39:17+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4-pro: in $0.5223/M → in $0.4412/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.02/M → in $0.026/M; out $0.2/M → out $0.26/M
+• 💲 nvidia/nemotron-3.5-lightning: in $0.025/M → in $0.05/M; out $0.1/M → out $0.16/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T04:39:20+00:00
+🛰 LiteLLM model prices — 3 new
+• fal_ai/blackforestlabs/flux-3.1/fast/text-to-video  [?, ?, ?]
+• fal_ai/blackforestlabs/flux-3.1/fast/image-to-video  [?, ?, ?]
+• fal_ai/blackforestlabs/flux-3.1/fast/reference-to-video  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-11T04:39:22+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.178.0-alpha.3  https://www.npmjs.com/package/@openai/codex/v/0.178.0-alpha.3
+
+=== 2026-12-11T04:39:28+00:00
+🛰 Hugging Face new repos — 6 new
+• microsoft/moge-2-vitb-normal  https://huggingface.co/microsoft/moge-2-vitb-normal
+• microsoft/moge-2-vits-normal  https://huggingface.co/microsoft/moge-2-vits-normal
+• microsoft/moge-2-vitl-normal  https://huggingface.co/microsoft/moge-2-vitl-normal
+• microsoft/moge-2-vitl  https://huggingface.co/microsoft/moge-2-vitl
+• microsoft/moge-3-vitg  https://huggingface.co/microsoft/moge-3-vitg
+• microsoft/moge-3-vitl  https://huggingface.co/microsoft/moge-3-vitl
+
+=== 2026-12-11T04:39:50+00:00
+🛰 GitHub model commits — 5 new
+🔥 [vllm-project/vllm] [Model][Hardware] Qwen4Exp: enable the NVFP4 KV cache on SM80/SM86 (#73459)  https://github.com/vllm-project/vllm/commit/479741e5b4066245cba005ed9ce7a9f23c7396fc
+🔥 [vllm-project/vllm] PR #73519 [Recipe] Add Qwen4 SlimQuant W8A8 support on Hygon BW1100  https://github.com/vllm-project/vllm/pull/73519
+🔥 [sgl-project/sglang] [CI] [AMD] qwen3.5: Expect BF16 GDN in_proj packing for qwen4_exp on ROCm (#56813)  https://github.com/sgl-project/sglang/commit/9f2ac72f7e3372d6c62bfde534f7d1f191c344a9
+🔥 [sgl-project/sglang] PR #57186 [Perf] [NVIDIA] moe: Add A100-SXM4 Triton 3.8.0 MoE configs for Qwen4-35B-A3B (BF16 TP1/2/4)  https://github.com/sgl-project/sglang/pull/57186
+• [sgl-project/sglang] PR #57161 [Fix] glm4v: Support v5 RoPE and precomputed embeddings  https://github.com/sgl-project/sglang/pull/57161
+
+=== 2026-12-11T04:39:57+00:00
+🛰 Gemini web app code — 1 new
+🔥 gemini-3.8-flash
+↗ https://gemini.google.com/
