@@ -2370,3 +2370,8 @@
 === 2026-12-11T06:51:19+00:00
 🛰 GitHub model commits — 1 new
 🔥 [anomalyco/opencode] PR #69882 chore(ai): mark GPT-6 as taking async tools in the bundled catalog  https://github.com/anomalyco/opencode/pull/69882
+
+=== 2026-12-11T07:06:31+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] [Perf][Spec Decode] Qwen3 DFlash/DSpark draft: fuse QK-norm/RoPE/KV writes (#72349)  https://github.com/vllm-project/vllm/commit/a4eb68bdcf3aa39a805835f06c702869d9579d66
+• [sgl-project/sglang] [Fix] function_call: Flush Gemma 4 text held for a partial tool marker (#55284)  https://github.com/sgl-project/sglang/commit/aaeeb3bf65a4e69aca6a6b45fa3c0f6c539dc30e
