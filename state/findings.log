@@ -2361,3 +2361,12 @@
 🔥 [sgl-project/sglang] PR #57214 [Feat] [CPU] DeepSeek-V4.1-Flash: [3/N] Add mHC CPU kernels  https://github.com/sgl-project/sglang/pull/57214
 🔥 [sgl-project/sglang] PR #57213 [Feat] [CPU] DeepSeek-V4.1-Flash: [2/N] Add apply_rotary_emb_cpu and rmsnorm_rope_cpu kernels  https://github.com/sgl-project/sglang/pull/57213
 • [openclaw/openclaw] PR #218228 fix(google): let Gemini 3/4 pick the level for /think adaptive on Interactions  https://github.com/openclaw/openclaw/pull/218228
+
+=== 2026-12-11T06:50:52+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.12/M → in $0.0498/M; out $0.48/M → out $0.1992/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T06:51:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [anomalyco/opencode] PR #69882 chore(ai): mark GPT-6 as taking async tools in the bundled catalog  https://github.com/anomalyco/opencode/pull/69882
