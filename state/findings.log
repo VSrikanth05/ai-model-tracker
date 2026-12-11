@@ -2333,3 +2333,17 @@
 === 2026-12-11T05:51:15+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Docs] Add Phi-4-mini to batch invariance tested models (#73345)  https://github.com/vllm-project/vllm/commit/01aeb8a5058b731264dd396041fca1e42bf48a5c
+
+=== 2026-12-11T06:05:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 nvidia/nemotron-3.5-lightning: in $0.05/M → in $0.025/M; out $0.16/M → out $0.1/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T06:06:00+00:00
+🛰 npm CLI packages — 1 new
+• @openai/codex latest → 0.177.1  https://www.npmjs.com/package/@openai/codex/v/0.177.1
+
+=== 2026-12-11T06:06:27+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #57206 feat(npu): adapt DeepSeek-V4-Flash-Vision-Exp for Ascend NPU  https://github.com/sgl-project/sglang/pull/57206
+🔥 [sgl-project/sglang] PR #57200 [Feat] [CPU] DeepSeek-V4.1-Flash: [1/N] Add sqrtsoftplus_topk_cpu kernel  https://github.com/sgl-project/sglang/pull/57200
