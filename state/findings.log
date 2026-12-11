@@ -2694,3 +2694,15 @@
 🛰 GitHub model commits — 2 new
 🔥 [openai/openai-python] PR #4399 feat(api): add GPT-6.3 Astra, media, persistent reasoning and Healthcare  https://github.com/openai/openai-python/pull/4399
 🔥 [BerriAI/litellm] PR #58143 feat(cost-map): add gpt-6.3-astra and chatgpt/gpt-6.3-astra at OpenAI's published prices  https://github.com/BerriAI/litellm/pull/58143
+
+=== 2026-12-11T19:35:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T19:36:27+00:00
+🛰 GitHub model commits — 4 new
+🔥 [openai/openai-python] feat(api): add GPT-6.3 Astra, media, persistent reasoning and Healthcare (#4399)  https://github.com/openai/openai-python/commit/ecdc740dbc468a3e85192e12d1655c3fa1aa3789
+🔥 [vercel/ai] PR #26148 [v5] feat(openai): add GPT-6.3 Astra model support  https://github.com/vercel/ai/pull/26148
+🔥 [vercel/ai] PR #26147 [v6] feat(openai): add GPT-6.3 Astra model support  https://github.com/vercel/ai/pull/26147
+🔥 [vercel/ai] PR #26146 feat(openai): add GPT-6.3 Astra model support  https://github.com/vercel/ai/pull/26146
