@@ -2234,3 +2234,11 @@
 • We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.
 • Dec 10, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-11T00:38:36+00:00
+🛰 npm CLI packages — 1 new
+• @openai/codex latest → 0.177.0  https://www.npmjs.com/package/@openai/codex/v/0.177.0
+
+=== 2026-12-11T00:39:10+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [CI] [AMD] nightly-benchmark: Add DeepSeek-V4-Pro to the fixed-length bench on MI35x (#55634)  https://github.com/sgl-project/sglang/commit/1d29967a4188c5a3f40086cb44c62661b450c917
