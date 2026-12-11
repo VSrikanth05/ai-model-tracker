@@ -2503,3 +2503,13 @@
 === 2026-12-11T14:36:21+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3-Flash GB300 megakernel, MiniMax-M3.1-Flash GB300 Dynamo, Qwen3.8 B200 Dynamo agg) (#57304)  https://github.com/sgl-project/sglang/commit/ddaf8161086f1630ee9dd2c48c5d1b1d015ddf51
+
+=== 2026-12-11T14:50:51+00:00
+🛰 OpenRouter models — 2 new
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+• 💲 qwen/qwen3.8-27b:tee: in $0.034/M → in $0.06/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T14:51:24+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #57313 [Perf] multimodal: Encode a long Qwen3-VL video by frame group when the cache cannot hold it  https://github.com/sgl-project/sglang/pull/57313
