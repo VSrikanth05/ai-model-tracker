@@ -29,6 +29,7 @@
  "nvidia/Nemotron-Labs-Sigma-distill-spec-8B",
  "nvidia/Qwen3.5-0.8B-Qwen3.8-27B-Draft",
  "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
+ "nvidia/Qwen3.8-27B-SoloSpec",
  "nvidia/aerial-isac-neural-mti",
  "nvidia/asenavln-4b",
  "nvidia/failure-gen-yam-bimanual-inference"
