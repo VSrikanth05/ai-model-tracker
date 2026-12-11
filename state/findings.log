@@ -2248,3 +2248,13 @@
 🔥 💲 ~moonshotai/kimi-pro-latest: out $8.152/M → out $24.46/M
 • 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T01:20:52+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 ~moonshotai/kimi-pro-latest: out $24.46/M → out $8.152/M
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.12/M → in $0.0498/M; out $0.48/M → out $0.1992/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T01:21:21+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #73506 [Model Loader] Skip target-only checkpoint shards for GLM-5.3-Flash MTP  https://github.com/vllm-project/vllm/pull/73506
