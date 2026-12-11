@@ -2208,3 +2208,16 @@
 🛰 Anthropic news — 1 new
 • December 11, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-11T00:20:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 tencent/hy4: in $0.834/M → in $0.417/M; out $2.501/M → out $1.25/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T00:20:55+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.178.0-alpha.2  https://www.npmjs.com/package/@openai/codex/v/0.178.0-alpha.2
+
+=== 2026-12-11T00:21:28+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #57944 refactor(anthropic): remove orphaned Opus 4.6 and 4.7 model helpers  https://github.com/BerriAI/litellm/pull/57944
