@@ -2413,3 +2413,7 @@
 🛰 OpenRouter models — 1 new
 • 💲 ~deepseek/deepseek-pro-latest: out $2/M → out $1.647/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T09:36:29+00:00
+🛰 GitHub model commits — 1 new
+• [huggingface/transformers] [Gemma4] Use scaled pad embedding for multimodal inputs_embeds PLE lookup (#51857)  https://github.com/huggingface/transformers/commit/bea3daa864a623b020dc6a1d74f6e83cf0a780f6
