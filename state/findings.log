@@ -2193,3 +2193,18 @@
 === 2026-12-10T23:51:22+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #57120 [Perf] [AMD] moe: Speed up GLM-5.3-Flash FP8 MoE GEMMs on gfx950  https://github.com/sgl-project/sglang/pull/57120
+
+=== 2026-12-11T00:05:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 tencent/hy3: in $0.0825/M → in $0.132/M; out $0.33/M → out $0.528/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T00:06:25+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #73488 [ROCm][Perf][GLM-5.3-Flash] Run the indexer's hidden_states projections as one GEMM  https://github.com/vllm-project/vllm/pull/73488
+🔥 [vllm-project/vllm] PR #73487 [ROCm][Perf][GLM-5.3-Flash] Retune the indexer FWHT+quant kernel on ROCm  https://github.com/vllm-project/vllm/pull/73487
+
+=== 2026-12-11T00:06:28+00:00
+🛰 Anthropic news — 1 new
+• December 11, 2026
+↗ https://www.anthropic.com/news
