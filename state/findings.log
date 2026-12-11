@@ -2417,3 +2417,8 @@
 === 2026-12-11T09:36:29+00:00
 🛰 GitHub model commits — 1 new
 • [huggingface/transformers] [Gemma4] Use scaled pad embedding for multimodal inputs_embeds PLE lookup (#51857)  https://github.com/huggingface/transformers/commit/bea3daa864a623b020dc6a1d74f6e83cf0a780f6
+
+=== 2026-12-11T09:51:17+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #57263 [Perf] [AMD] quark/qwen4: Fuse the BF16 shared expert of Quark MXFP4 checkpoints  https://github.com/sgl-project/sglang/pull/57263
+• [sgl-project/sglang] [Feat] [NPU] DSpark: Enable DeepSeek V4.1 compact verify on Ascend A3 and A5 (#52849)  https://github.com/sgl-project/sglang/commit/69a52d5723f00e960e16aba1a2ab5172d2c97060
