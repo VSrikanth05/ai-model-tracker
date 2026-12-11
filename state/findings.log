@@ -2432,3 +2432,9 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #57271 [Test] [NPU] glm5.3: update the GLM-5.3 and GLM-5.3-Flash NPU test cases  https://github.com/sgl-project/sglang/pull/57271
 • [sgl-project/sglang] [Fix] function_call: Drop Gemma 4 tool calls cut off by max_tokens (#52648)  https://github.com/sgl-project/sglang/commit/e30a82e1b3c11e9a8b0e53e30481078d16fdd1b4
+
+=== 2026-12-11T10:51:21+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] [Fix] GLM-5.3-Flash: Relay image embeddings across MTP prefill stages (#55224)  https://github.com/sgl-project/sglang/commit/70bc9b16ffea1a48179edec01d04255b5b352f2e
+🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Preserve parameter names after linking mHC layers (#55930)  https://github.com/sgl-project/sglang/commit/ed5df8d80c951b9cb62a27ad305ab7d7bfc93d1e
+🔥 [sgl-project/sglang] [Test] deepseek-v4.1: Cover per-request SWA replay in the DP graph vote (#56203)  https://github.com/sgl-project/sglang/commit/f707b83d49d69af9a74bfcd7d9f15242d1b79396
