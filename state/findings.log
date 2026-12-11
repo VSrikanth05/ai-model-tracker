@@ -2621,3 +2621,17 @@
 === 2026-12-11T18:21:21+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #57361 [Fix] function_call: Resolve local $ref before inferring parameter type in qwen3_coder and granite detectors  https://github.com/sgl-project/sglang/pull/57361
+
+=== 2026-12-11T18:35:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T18:36:15+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #57365 [Fix] PD: Align Qwen3.5 default page sizes on SM100  https://github.com/sgl-project/sglang/pull/57365
+
+=== 2026-12-11T18:36:20+00:00
+🛰 Gemini web app code — 1 new
+🔥 gemini-3.5-flash-lite
+↗ https://gemini.google.com/
