@@ -2861,3 +2861,12 @@
 🛰 GitHub model commits — 2 new
 🔥 [openclaw/openclaw] fix(openai): transcribe audio with GPT-6.3 Astra when explicitly selected (#218629)  https://github.com/openclaw/openclaw/commit/a2b2087e9ecc182e65c3fdd213e21af051580030
 🔥 [BerriAI/litellm] test(e2e): run the prompt cache growth tests on gpt-6.3-astra (#58164)  https://github.com/BerriAI/litellm/commit/70ee7b1ea02797c775fede42f7e8a697b09c54a7
+
+=== 2026-12-11T23:35:51+00:00
+🛰 npm CLI packages — 1 new
+• @openai/codex latest → 0.177.3  https://www.npmjs.com/package/@openai/codex/v/0.177.3
+
+=== 2026-12-11T23:36:20+00:00
+🛰 GitHub model commits — 2 new
+🔥 [openclaw/openclaw] PR #218671 feat: use GPT-6.3 Astra and Persistent reasoning in Codex and OpenClaw  https://github.com/openclaw/openclaw/pull/218671
+🔥 [openclaw/openclaw] PR #218669 docs: show how to sign in with Google AI Ultra in the Control UI  https://github.com/openclaw/openclaw/pull/218669
