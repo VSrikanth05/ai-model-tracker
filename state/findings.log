@@ -2463,3 +2463,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #57285 [Fix] gdn: Round sigmoid(beta)/state to BF16 in Qwen4 Triton packed target-verify (resubmission of #55677)  https://github.com/sgl-project/sglang/pull/57285
 • [sgl-project/sglang] PR #57288 [Fix] multimodal: Bound token-space Qwen3-VL video GPU preprocessing by time chunks  https://github.com/sgl-project/sglang/pull/57288
+
+=== 2026-12-11T12:51:13+00:00
+🛰 GitHub model commits — 1 new
+• [openclaw/openclaw] PR #218387 fix: keep replies working after the agent sends a message to the chat (Qwen 400)  https://github.com/openclaw/openclaw/pull/218387
