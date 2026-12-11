@@ -2724,3 +2724,43 @@
 • Fixes (2) Toolbar Theme Contrast: Fixed an issue where the chat toggle toolbar icon displayed low contrast in dark workbench themes.
 • Navigation Handling: Fixed an issue where links in chat content or artifacts could navigate the view unexpectedly.
 ↗ https://antigravity.google/docs/changelog
+
+=== 2026-12-11T20:05:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T20:05:58+00:00
+🛰 Vercel AI Gateway models — 1 new
+• 💲 particle/particle-1: in $0.125/M → in $0.07/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-11T20:06:00+00:00
+🛰 OpenCode Zen models — 2 new
+🔥 gpt-6.3-astra — GPT-6.3 Astra  [1.05M ctx]
+• grok-voice-tts-1.0 — Grok Voice TTS 1.0  [15K ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-11T20:06:32+00:00
+🛰 AI company blogs — 1 new
+🔥 Introducing GPT‑6.3 Astra  https://openai.com/index/introducing-gpt-6-3-astra
+
+=== 2026-12-11T20:06:37+00:00
+🛰 Claude Code changelog — 84 new
+🔥 - Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next
+🔥 - Added `cc_entrypoint`, the name of the Claude Code app in use, to `metadata.user_id` in requests through an LLM gateway; `CLAUDE_CODE_ATTRIBUTION_HEADER=0` leaves it out
+🔥 - Fixed Claude often ignoring your next message after you press Esc on `/compact` or a `!` command, or `/rewind` to a command
+🔥 - Fixed long conversations failing with "Prompt is too long" after a large `CLAUDE.md` changes, and summaries being cut off at the end when the model reaches its output limit
+🔥 - Fixed deleting a background session in `claude agents` also deleting a worktree that another session uses, with its uncommitted changes
+🔥 - Fixed commands with a `timeout` over 10 minutes being stopped early in `claude -p`, the Agent SDK and cloud sessions
+🔥 - Fixed Claude sometimes undoing your edits to a file it wrote, after you mention only some lines of that file
+🔥 - Fixed Claude not being able to read part of a Jupyter notebook that's too large to read whole
+🔥 - Fixed Claude not getting a folder's `AGENTS.md` after you `/cd` into it, and `InstructionsLoaded` hooks not firing for a subfolder's `AGENTS.md` when Claude reads a file there
+🔥 - Fixed Claude Code telling you to run `/login` when the API refuses a request for another reason, such as a blocked IP address
+🔥 - Fixed Claude not seeing changes to an MCP server's tools until it reconnects, when the server doesn't declare `tools.listChanged`
+🔥 - Fixed an organization's effort cap of `low` or `medium` not applying when `CLAUDE_CODE_EFFORT_LEVEL` is `auto` or `unset`, or effort is a number
+🔥 - Fixed Claude still starting workflows after you turn Ultracode off in a conversation that was compacted
+🔥 - Fixed `claude plugin eval` in a terminal using an `ANTHROPIC_API_KEY` that you declined, instead of your claude.ai login
+🔥 - Fixed an extra billed request at startup when `ANTHROPIC_AUTH_TOKEN` holds a Claude apps gateway token outside gateway mode; spend warnings in those sessions now wait for the first reply
+…and 69 more
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
