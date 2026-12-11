@@ -2538,3 +2538,17 @@
 • 💲 inclusionai/ling-3.2-flash: 1.05M ctx → 262K ctx
 • 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T15:50:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T15:50:54+00:00
+🛰 Vercel AI Gateway models — 1 new
+• meta/llama-guard-4-12b — Llama Guard 4 12B  [in $0.18/M, out $0.18/M, 164K ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-11T15:51:20+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #58100 test(translation): add azure_ai claude-sonnet-5-5 service_tier case  https://github.com/BerriAI/litellm/pull/58100
