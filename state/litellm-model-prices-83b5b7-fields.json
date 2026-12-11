@@ -37473,5 +37473,10 @@
   null,
   null,
   null
+ ],
+ "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot": [
+  "2e-07",
+  "8e-07",
+  "1048576"
  ]
 }

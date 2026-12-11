@@ -2263,3 +2263,16 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] [ROCm][CI] Trim the amd-kernels route tests for DeepSeek-V4.1-Flash and run them in CI (#72408)  https://github.com/vllm-project/vllm/commit/f24e97640356ba19c74d9f6ffb838268d61c1333
 🔥 [sgl-project/sglang] [Feat] [NPU] DSpark: GLM-5.2 support DSpark compact mode (#49547)  https://github.com/sgl-project/sglang/commit/cdc46a73664bf6c65da22410f6c4164c7fac5a95
+
+=== 2026-12-11T01:51:00+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot  [in $0.2/M, out $0.8/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-11T01:51:07+00:00
+🛰 npm CLI packages — 1 new
+• @google/gemini-cli nightly → 0.75.0-nightly.20261211.g3b93d2ada  https://www.npmjs.com/package/@google/gemini-cli/v/0.75.0-nightly.20261211.g3b93d2ada
+
+=== 2026-12-11T01:51:36+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] feat(cost-map): add together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot at Together's API price (#57951)  https://github.com/BerriAI/litellm/commit/e8f2ef5a13edb8d021317d2a0ee686742e7d1488
