@@ -2845,3 +2845,14 @@
 === 2026-12-11T22:36:25+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vercel/ai] PR #26159 [v6] feat(openai): add video understanding support for GPT-6.3 Astra  https://github.com/vercel/ai/pull/26159
+
+=== 2026-12-11T22:50:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T22:51:30+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #73749 [ROCm][DSv4.1] MI455X: sparse MLA on AITER OPUS v4.1 a8w8 over the V4.1 MXFP8 KV record  https://github.com/vllm-project/vllm/pull/73749
+🔥 [openclaw/openclaw] fix(codex): let GPT-6.3 Astra answer with the bundled app-server  https://github.com/openclaw/openclaw/commit/fb0759e90cc593dc01e107ddda7c022a3c0ba91b
+🔥 [vercel/ai] PR #26160 [v6] feat(openai): add audio understanding support for GPT-6.3 Astra  https://github.com/vercel/ai/pull/26160
