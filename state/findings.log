@@ -2422,3 +2422,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #57263 [Perf] [AMD] quark/qwen4: Fuse the BF16 shared expert of Quark MXFP4 checkpoints  https://github.com/sgl-project/sglang/pull/57263
 • [sgl-project/sglang] [Feat] [NPU] DSpark: Enable DeepSeek V4.1 compact verify on Ascend A3 and A5 (#52849)  https://github.com/sgl-project/sglang/commit/69a52d5723f00e960e16aba1a2ab5172d2c97060
+
+=== 2026-12-11T10:06:14+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Feat] [NVIDIA] flashinfer_megamoe: SM120 prefill support with FlashInfer's cake MegaMoE backend (DeepSeek-V4-Flash) (#44359)  https://github.com/sgl-project/sglang/commit/349b33f8eb4e7c6f72157fb9fee7124bc6f6b419
+🔥 [sgl-project/sglang] PR #57267 [Feat] deepseek-v4.1: Enable decoder bounded replay for PP prefill  https://github.com/sgl-project/sglang/pull/57267
