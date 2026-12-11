@@ -37493,5 +37493,15 @@
   null,
   null,
   null
+ ],
+ "gpt-6.3-astra": [
+  "8e-06",
+  "4e-05",
+  "922000"
+ ],
+ "chatgpt/gpt-6.3-astra": [
+  null,
+  null,
+  "922000"
  ]
 }

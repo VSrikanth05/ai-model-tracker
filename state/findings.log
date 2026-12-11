@@ -2764,3 +2764,23 @@
 🔥 - Fixed an extra billed request at startup when `ANTHROPIC_AUTH_TOKEN` holds a Claude apps gateway token outside gateway mode; spend warnings in those sessions now wait for the first reply
 …and 69 more
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-11T20:20:50+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T20:20:52+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 gpt-6.3-astra  [in $8/M, out $40/M, 922K ctx]
+🔥 chatgpt/gpt-6.3-astra  [?, ?, 922K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-11T20:20:56+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.346  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-11T20:21:20+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] feat(cost-map): add gpt-6.3-astra and chatgpt/gpt-6.3-astra at OpenAI's published prices (#58143)  https://github.com/BerriAI/litellm/commit/3f134ba971c6cffc30a30642a7e7b0258eef0ee0
+🔥 [BerriAI/litellm] PR #58151 feat(cost-map): add gpt-6-luna-healthcare, gpt-6.1-terra-healthcare, and gpt-6.3-astra-healthcare with inherited prices  https://github.com/BerriAI/litellm/pull/58151
