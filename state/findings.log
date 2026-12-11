@@ -2784,3 +2784,18 @@
 🛰 GitHub model commits — 2 new
 🔥 [BerriAI/litellm] feat(cost-map): add gpt-6.3-astra and chatgpt/gpt-6.3-astra at OpenAI's published prices (#58143)  https://github.com/BerriAI/litellm/commit/3f134ba971c6cffc30a30642a7e7b0258eef0ee0
 🔥 [BerriAI/litellm] PR #58151 feat(cost-map): add gpt-6-luna-healthcare, gpt-6.1-terra-healthcare, and gpt-6.3-astra-healthcare with inherited prices  https://github.com/BerriAI/litellm/pull/58151
+
+=== 2026-12-11T20:35:52+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 global.openai.gpt-6.3-astra  [in $8/M, out $40/M, 922K ctx]
+🔥 us.openai.gpt-6.3-astra  [in $8.8/M, out $44/M, 922K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-11T20:36:24+00:00
+🛰 GitHub model commits — 6 new
+🔥 [BerriAI/litellm] feat(cost-map): add global.openai.gpt-6.3-astra and us.openai.gpt-6.3-astra on Bedrock (#58146)  https://github.com/BerriAI/litellm/commit/e3d23d8baefe87adfa165742812fe21aacde1ba9
+🔥 [vercel/ai] PR #26151 feat(openai): add video understanding support for GPT-6.3 Astra  https://github.com/vercel/ai/pull/26151
+🔥 [anomalyco/opencode] chore(core): refresh models.dev snapshot for GPT-6.3 Astra (#70186)  https://github.com/anomalyco/opencode/commit/d01a3ba52c4332d105e0998b585943c26c130ebb
+🔥 [anomalyco/opencode] PR #70186 chore(core): refresh models.dev snapshot for GPT-6.3 Astra  https://github.com/anomalyco/opencode/pull/70186
+• [sgl-project/sglang] PR #57382 [Fix] function_call: Keep single quotes in streamed llama3 tool-call arguments  https://github.com/sgl-project/sglang/pull/57382
+• [BerriAI/litellm] PR #58152 feat(databricks): add the DeepSeek V4.1 Flash 1017 Fast endpoint to the cost map  https://github.com/BerriAI/litellm/pull/58152
