@@ -2347,3 +2347,17 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #57206 feat(npu): adapt DeepSeek-V4-Flash-Vision-Exp for Ascend NPU  https://github.com/sgl-project/sglang/pull/57206
 🔥 [sgl-project/sglang] PR #57200 [Feat] [CPU] DeepSeek-V4.1-Flash: [1/N] Add sqrtsoftplus_topk_cpu kernel  https://github.com/sgl-project/sglang/pull/57200
+
+=== 2026-12-11T06:35:52+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.0498/M → in $0.12/M; out $0.1992/M → out $0.48/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T06:36:33+00:00
+🛰 GitHub model commits — 6 new
+🔥 [sgl-project/sglang] PR #57217 [Feat] [CPU] DeepSeek-V4.1-Flash: [6/N] Add fp8_scaled_bmm_cpu and 32x32 block_size_K support in fp8_scaled_mm_cpu  https://github.com/sgl-project/sglang/pull/57217
+🔥 [sgl-project/sglang] PR #57216 [Feat] [CPU] DeepSeek-V4.1-Flash: [5/N] Add quantized paged KV cache and FP4 index K CPU kernels  https://github.com/sgl-project/sglang/pull/57216
+🔥 [sgl-project/sglang] PR #57215 [Feat] [CPU] DeepSeek-V4.1-Flash: [4/N] Add sparse attention and FP4 indexer CPU kernels  https://github.com/sgl-project/sglang/pull/57215
+🔥 [sgl-project/sglang] PR #57214 [Feat] [CPU] DeepSeek-V4.1-Flash: [3/N] Add mHC CPU kernels  https://github.com/sgl-project/sglang/pull/57214
+🔥 [sgl-project/sglang] PR #57213 [Feat] [CPU] DeepSeek-V4.1-Flash: [2/N] Add apply_rotary_emb_cpu and rmsnorm_rope_cpu kernels  https://github.com/sgl-project/sglang/pull/57213
+• [openclaw/openclaw] PR #218228 fix(google): let Gemini 3/4 pick the level for /think adaptive on Interactions  https://github.com/openclaw/openclaw/pull/218228
