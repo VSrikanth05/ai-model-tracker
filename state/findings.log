@@ -2485,3 +2485,9 @@
 === 2026-12-11T13:21:34+00:00
 🛰 AI company blogs — 1 new
 • Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?  https://huggingface.co/blog/training-swarms-part-2
+
+=== 2026-12-11T13:36:20+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #73658 [Perf][Qwen4Exp] Shard long QSA prefill within KV-head groups  https://github.com/vllm-project/vllm/pull/73658
+• [huggingface/transformers] PR #52011 Add opt-in router_logits_fp32 option for Qwen3-MoE  https://github.com/huggingface/transformers/pull/52011
+• [sgl-project/sglang] PR #57302 [Perf] [NVIDIA] moe: Speed up Qwen3-30B-A3B and Qwen3.6-35B-A3B FP8 decode on H100 by 4%  https://github.com/sgl-project/sglang/pull/57302
