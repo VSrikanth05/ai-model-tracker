@@ -2408,3 +2408,8 @@
 === 2026-12-11T08:51:23+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #73598 [Bugfix][Model] Gemma 3n: embed vision- and audio-range tokens with their own embedders  https://github.com/vllm-project/vllm/pull/73598
+
+=== 2026-12-11T09:05:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 ~deepseek/deepseek-pro-latest: out $2/M → out $1.647/M
+↗ https://openrouter.ai/models?order=newest
