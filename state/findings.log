@@ -2836,3 +2836,12 @@
 • 💲 thinkingmachines/inkling-2-small: in $0.15/M → in $0.3/M; out $0.5/M → out $1/M
 • 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T22:35:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T22:36:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vercel/ai] PR #26159 [v6] feat(openai): add video understanding support for GPT-6.3 Astra  https://github.com/vercel/ai/pull/26159
