@@ -2472,3 +2472,16 @@
 🛰 OpenRouter models — 1 new
 🔥 💲 qwen/qwen4-35b-a3b: in $0.06/M → in $0.024/M; out $0.36/M → out $0.144/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T13:20:59+00:00
+🛰 OpenRouter models — 1 new
+• 💲 openai/gpt-oss-20b: in $0.018/M → in $0.03/M; out $0.09/M → out $0.13/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T13:21:31+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #73656 [Perf][MoE] Add A100-SXM4 (80GB/40GB) BF16 Triton fused_moe configs for Qwen4-35B-A3B (TP1/2/4)  https://github.com/vllm-project/vllm/pull/73656
+
+=== 2026-12-11T13:21:34+00:00
+🛰 AI company blogs — 1 new
+• Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?  https://huggingface.co/blog/training-swarms-part-2
