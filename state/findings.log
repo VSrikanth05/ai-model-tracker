@@ -2664,3 +2664,15 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] [CI][ROCm] Allow 1.25% PPL tolerance for Qwen2.5-VL-3B with AITER RMSNorm (#73689)  https://github.com/vllm-project/vllm/commit/57b3937344f18c045d7d1fdefc9eeb91950fc631
 • [vllm-project/vllm] PR #73720 [Bugfix][Quantization] Pass quant_config to Qwen3.5 / Qwen3-Next token embeddings  https://github.com/vllm-project/vllm/pull/73720
+
+=== 2026-12-11T19:06:03+00:00
+🛰 OpenRouter models — 3 new
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+• 💲 nvidia/nemotron-3.5-lightning: in $0.025/M → in $0.05/M; out $0.1/M → out $0.16/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.09/M → in $0.0675/M; out $0.27/M → out $0.2025/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T19:06:35+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #73730 [Bugfix][Frontend] Expand Qwen4 tool references before native encoding  https://github.com/vllm-project/vllm/pull/73730
+🔥 [ollama/ollama] mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread (#20343)  https://github.com/ollama/ollama/commit/7b7327838a2fb1f97187845444d099b28c8c9b0e
