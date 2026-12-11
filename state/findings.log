@@ -2870,3 +2870,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [openclaw/openclaw] PR #218671 feat: use GPT-6.3 Astra and Persistent reasoning in Codex and OpenClaw  https://github.com/openclaw/openclaw/pull/218671
 🔥 [openclaw/openclaw] PR #218669 docs: show how to sign in with Google AI Ultra in the Control UI  https://github.com/openclaw/openclaw/pull/218669
+
+=== 2026-12-11T23:51:13+00:00
+🛰 GitHub model commits — 2 new
+🔥 [openclaw/openclaw] docs: show how to sign in with Google AI Ultra in the Control UI  https://github.com/openclaw/openclaw/commit/f071ee9385e3d6a3fb2a469b006be77c64c7c6ee
+• [vllm-project/vllm] PR #73754 [Model] Add native Karpo Qwen3.5 decision inference  https://github.com/vllm-project/vllm/pull/73754
