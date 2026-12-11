@@ -2495,3 +2495,7 @@
 === 2026-12-11T13:51:31+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #57304 [Doc] cookbook: Refresh SemiAnalysis AgentX launches (GLM-5.3-Flash GB300 megakernel, MiniMax-M3.1-Flash GB300 Dynamo, Qwen3.8 B200 Dynamo agg)  https://github.com/sgl-project/sglang/pull/57304
+
+=== 2026-12-11T14:06:30+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #73662 [MM] Support mm_device_do_normalize for LFM2-VL and Phi-4-SigLIP  https://github.com/vllm-project/vllm/pull/73662
