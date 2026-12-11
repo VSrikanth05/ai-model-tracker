@@ -2567,3 +2567,14 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #57336 [Doc] cookbook: add --linear-attn-verify-backend triton to SM120 Qwen4 MTP recipes  https://github.com/sgl-project/sglang/pull/57336
 • [vllm-project/vllm] PR #73689 [CI][ROCm] Allow 1.25% PPL tolerance for Qwen2.5-VL-3B with AITER RMSNorm  https://github.com/vllm-project/vllm/pull/73689
+
+=== 2026-12-11T16:20:50+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.12/M → in $0.09/M; out $0.48/M → out $0.36/M
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T16:21:17+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #73692 [Perf][Qwen4Exp] QSA: Add sm_80 (A100) split-K launch configs  https://github.com/vllm-project/vllm/pull/73692
+• [vllm-project/vllm] PR #73697 [Bugfix][Rust Frontend] Serve Qwen2.5-VL checkpoints matched by model type  https://github.com/vllm-project/vllm/pull/73697
