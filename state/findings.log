@@ -2398,3 +2398,13 @@
 === 2026-12-11T08:21:22+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #57241 [Fix] function_call: Keep mid-line </function></tool_call> inside Qwen4 parameter values  https://github.com/sgl-project/sglang/pull/57241
+
+=== 2026-12-11T08:50:56+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro: in $0.3382/M → in $0.8882/M
+🔥 💲 z-ai/glm-5.1: in $1.4/M → in $0.9394/M; out $4.4/M → out $2.952/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-11T08:51:23+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #73598 [Bugfix][Model] Gemma 3n: embed vision- and audio-range tokens with their own embedders  https://github.com/vllm-project/vllm/pull/73598
