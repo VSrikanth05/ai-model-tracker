@@ -3062,3 +3062,12 @@
 === 2026-12-12T05:06:31+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #73787 [Recipe] Verify Llama-3.1-8B-Instruct on NVIDIA L40S  https://github.com/vllm-project/vllm/pull/73787
+
+=== 2026-12-12T05:54:30+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T05:55:00+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #73791 [Bugfix][Qwen4Exp] Compute QSA indexer rotary products in FP32  https://github.com/vllm-project/vllm/pull/73791
