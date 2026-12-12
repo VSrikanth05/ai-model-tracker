@@ -3279,3 +3279,8 @@
 === 2026-12-12T17:06:30+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #58320 test(cost): add tier 1 cost tracking cases for gpt-6.3-astra  https://github.com/BerriAI/litellm/pull/58320
+
+=== 2026-12-12T17:20:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 amazon/ergo-1.0:tee: in $0.765/M → in $0.6375/M; out $2.385/M → out $1.988/M
+↗ https://openrouter.ai/models?order=newest
