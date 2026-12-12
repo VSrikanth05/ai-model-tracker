@@ -3175,3 +3175,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [ggml-org/llama.cpp] PR #34481 qwen4exp : gather the idx cache on the CPU with --no-kv-offload  https://github.com/ggml-org/llama.cpp/pull/34481
 • [vllm-project/vllm] PR #73841 [Perf][DeepSeek V4] Fuse query normalization and shared FP8 quantization  https://github.com/vllm-project/vllm/pull/73841
+
+=== 2026-12-12T12:50:56+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
