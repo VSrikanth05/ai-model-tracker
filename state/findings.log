@@ -2973,3 +2973,23 @@
 === 2026-12-12T02:21:20+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Spec Decode][Mamba] GDN ReplaySSM for Qwen3.5/3.6 speculative decoding (#69180)  https://github.com/vllm-project/vllm/commit/f3a973288b280d5aedb49e4c64b99362139015ba
+
+=== 2026-12-12T02:35:51+00:00
+🛰 LiteLLM model prices — 11 new
+🔥 mistral/glm-5-latest-short  [?, ?, ?]
+🔥 zai/glm-5.4  [in $1.4/M, out $4.4/M, 1M ctx]
+🔥 opencode_go/glm-5.4  [in $1.4/M, out $4.4/M, 1M ctx]
+🔥 opencode_go/minimax-m4  [in $0.8/M, out $3.1/M, 1M ctx]
+🔥 opencode_go/subq-savant-1.4-free  [in FREE, out FREE, 4.19M ctx]
+🔥 opencode_go/qwen4-max  [in $1.5/M, out $4.5/M, 1M ctx]
+• sarvam/qwen38-27b  [in $0.1915/M, out $2.447/M, 262K ctx]
+• opencode_go/hy4  [in $0.834/M, out $2.501/M, 983K ctx]
+• opencode_go/hy4-flash  [in $0.07/M, out $0.281/M, 983K ctx]
+• opencode_go/longcat-2.5  [in $0.3/M, out $1.2/M, 1M ctx]
+• opencode_go/step-5  [in $1/M, out $2.7/M, 1M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-12T02:36:28+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vercel/ai] feat(openai): add audio understanding support for GPT-6.3 Astra (#26152)  https://github.com/vercel/ai/commit/ae3beec5c511d4a5be799058f9eb0bad28d02e86
+🔥 [vercel/ai] feat(openai): add video understanding support for GPT-6.3 Astra (#26151)  https://github.com/vercel/ai/commit/90191020fcd1a076735b64009e2c9b02893e43df
