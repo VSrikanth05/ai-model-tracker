@@ -2923,3 +2923,8 @@
 === 2026-12-12T00:51:13+00:00
 🛰 GitHub model commits — 1 new
 🔥 [anomalyco/opencode] PR #70283 feat(core): show Google AI Ultra monthly allowance in /usage  https://github.com/anomalyco/opencode/pull/70283
+
+=== 2026-12-12T01:05:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
