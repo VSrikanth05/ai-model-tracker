@@ -2939,3 +2939,19 @@
 • December 11, 2026
 • The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience .
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-12T01:36:24+00:00
+🛰 npm CLI packages — 2 new
+🔥 @anthropic-ai/claude-code latest → 2.1.346  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.346
+• @google/gemini-cli nightly → 0.75.0-nightly.20261212.g2ecf9dce4  https://www.npmjs.com/package/@google/gemini-cli/v/0.75.0-nightly.20261212.g2ecf9dce4
+
+=== 2026-12-12T01:36:49+00:00
+🛰 GitHub model commits — 3 new
+🔥 [anomalyco/opencode] PR #70291 feat(core): add gpt-6.3-astra system prompt and routing  https://github.com/anomalyco/opencode/pull/70291
+• [anomalyco/opencode] docs(console): add DeepSeek V4.1 Flash Fast to Go (#70292)  https://github.com/anomalyco/opencode/commit/233559e0a0e14243f794a4e1dacb51c4b49482ef
+• [anomalyco/opencode] PR #70292 docs(console): add DeepSeek V4.1 Flash Fast to Go  https://github.com/anomalyco/opencode/pull/70292
+
+=== 2026-12-12T01:36:55+00:00
+🛰 Antigravity changelog — 1 new
+• ACP server (agy acp)
+↗ https://antigravity.google/docs/changelog
