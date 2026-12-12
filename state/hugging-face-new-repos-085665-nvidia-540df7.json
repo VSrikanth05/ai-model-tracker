@@ -35,5 +35,6 @@
  "nvidia/aerial-isac-neural-mti",
  "nvidia/asenavln-4b",
  "nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec",
- "nvidia/failure-gen-yam-bimanual-inference"
+ "nvidia/failure-gen-yam-bimanual-inference",
+ "nvidia/scenefields"
 ]

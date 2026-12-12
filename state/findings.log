@@ -3344,3 +3344,11 @@
 === 2026-12-12T20:20:54+00:00
 🛰 npm CLI packages — 1 new
 🔥 @openai/codex alpha → 0.178.0-alpha.5  https://www.npmjs.com/package/@openai/codex/v/0.178.0-alpha.5
+
+=== 2026-12-12T21:06:00+00:00
+🛰 Hugging Face new repos — 1 new
+• nvidia/scenefields  https://huggingface.co/nvidia/scenefields
+
+=== 2026-12-12T21:06:21+00:00
+🛰 GitHub model commits — 1 new
+🔥 [anomalyco/opencode] feat(core): expose persistent reasoning for OpenAI GPT-6.3 Astra (#70452)  https://github.com/anomalyco/opencode/commit/33a42563fd21c095b491908254dfa69ef4d19439
