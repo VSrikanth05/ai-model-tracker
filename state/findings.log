@@ -3284,3 +3284,12 @@
 🛰 OpenRouter models — 1 new
 • 💲 amazon/ergo-1.0:tee: in $0.765/M → in $0.6375/M; out $2.385/M → out $1.988/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T17:35:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 amazon/ergo-1.0:tee: in $0.6375/M → in $0.765/M; out $1.988/M → out $2.385/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T17:36:26+00:00
+🛰 GitHub model commits — 1 new
+🔥 [google-gemini/gemini-cli] PR #30788 fix(core): preserve explicit gemini-3-pro-preview model request  https://github.com/google-gemini/gemini-cli/pull/30788
