@@ -3012,3 +3012,14 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] [Recipe][ROCm] DeepSeek-V4.1-Flash MI355X AgentX PD disaggregation over Mooncake (main nightly) (#71891)  https://github.com/vllm-project/vllm/commit/94c3c763297f977cdec13efc815b65673f7393b7
 🔥 [BerriAI/litellm] PR #58254 fix(cost-map): drop the duplicate gpt-6.3-astra row and fix the price map test import  https://github.com/BerriAI/litellm/pull/58254
+
+=== 2026-12-12T03:35:59+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.045/M → in $0.15/M; out $0.25/M → out $0.6/M
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T03:36:31+00:00
+🛰 GitHub model commits — 2 new
+🔥 [google-gemini/gemini-cli] PR #30774 fix(core): preserve explicit gemini-3-pro-preview when useGemini3_1 is enabled  https://github.com/google-gemini/gemini-cli/pull/30774
+🔥 [openclaw/openclaw] improve: recommend GPT-6.3 Astra in place of GPT-6.2 Astra  https://github.com/openclaw/openclaw/commit/265a360aa535eebec4d4cbfad92b5fbb5d9e9662
