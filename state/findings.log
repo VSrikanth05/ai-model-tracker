@@ -2928,3 +2928,14 @@
 🛰 OpenRouter models — 1 new
 • 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T01:21:33+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #73764 [Perf][Qwen4Exp] Tune small FP8 QSA decode batches on L40  https://github.com/vllm-project/vllm/pull/73764
+• [huggingface/transformers] PR #52026 Allow `sliding_window=None` in `Gemma4TextConfig`  https://github.com/huggingface/transformers/pull/52026
+
+=== 2026-12-12T01:21:38+00:00
+🛰 Claude API release notes — 2 new
+• December 11, 2026
+• The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience .
+↗ https://docs.claude.com/en/release-notes/api
