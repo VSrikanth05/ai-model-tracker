@@ -2959,3 +2959,8 @@
 === 2026-12-12T01:51:10+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #58242 fix(cost-map): sync the Bedrock GPT-6.3 Astra rows with the AWS model card and add the Mantle row  https://github.com/BerriAI/litellm/pull/58242
+
+=== 2026-12-12T02:05:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
