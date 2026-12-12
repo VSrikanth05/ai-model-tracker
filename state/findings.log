@@ -3034,3 +3034,7 @@
 🔥 [openai/codex] Offer a thread-only GPT-6.3 Astra trial in the TUI (#67370)  https://github.com/openai/codex/commit/2c8b08b2f00536508cef8f4cc494e56ca9ac7f33
 🔥 [openai/codex] PR #67370 Offer a thread-only GPT-6.3 Astra trial in the TUI  https://github.com/openai/codex/pull/67370
 🔥 [openclaw/openclaw] PR #218833 docs: add 2026.12.10 patch notes for GPT-6.3 Astra fixes  https://github.com/openclaw/openclaw/pull/218833
+
+=== 2026-12-12T04:21:26+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] fix(cost-map): drop the duplicate gpt-6.3-astra row and fix the price map test import (#58254)  https://github.com/BerriAI/litellm/commit/04f1b9478b7c52c3eb44930ea54b8b4d72d74a9f
