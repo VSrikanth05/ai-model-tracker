@@ -2955,3 +2955,7 @@
 🛰 Antigravity changelog — 1 new
 • ACP server (agy acp)
 ↗ https://antigravity.google/docs/changelog
+
+=== 2026-12-12T01:51:10+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #58242 fix(cost-map): sync the Bedrock GPT-6.3 Astra rows with the AWS model card and add the Mantle row  https://github.com/BerriAI/litellm/pull/58242
