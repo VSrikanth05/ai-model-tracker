@@ -3236,3 +3236,12 @@
 === 2026-12-12T15:06:29+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #57519 [Perf] qwen4: Reduce temporary allocations in PLE prefill  https://github.com/sgl-project/sglang/pull/57519
+
+=== 2026-12-12T15:20:50+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T15:21:26+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #58313 test(translation): add gpt-6.3-astra, azure gpt-6.2-sol, and opus-5-5 json_schema coverage  https://github.com/BerriAI/litellm/pull/58313
