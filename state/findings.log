@@ -3156,3 +3156,12 @@
 🔥 [vllm-project/vllm] [Perf][GLM-5.3-Flash] Use grouped CuTeDSL MoE for Hopper specialized decode, 4.2% E2E Throughput Improvement (#73101)  https://github.com/vllm-project/vllm/commit/192e23a6ce8e506a35dc0191a8a5947f18ab3a0e
 • [anomalyco/opencode] docs: remove DeepSeek V4.1 Flash Fast from Go (#70373)  https://github.com/anomalyco/opencode/commit/8c74af269596e4964b8d5551388ee01917bec921
 • [anomalyco/opencode] PR #70373 docs: remove DeepSeek V4.1 Flash Fast from Go  https://github.com/anomalyco/opencode/pull/70373
+
+=== 2026-12-12T12:07:33+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 moonshotai/kimi-k3: in $0.192/M → in $1.5/M; out $15.9/M → out $7.5/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T12:08:22+00:00
+🛰 GitHub model commits — 1 new
+• [ggml-org/llama.cpp] llama4: read rope_pattern and fix all-RoPE layouts (#33758)  https://github.com/ggml-org/llama.cpp/commit/e3473aa5c01f53482aaa1bb5174e26673faf2ccf
