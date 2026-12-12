@@ -3227,3 +3227,12 @@
 === 2026-12-12T14:36:33+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #57517  [Feat] DeepSeek-V4.1: Enable pipeline parallelism for PD prefill   https://github.com/sgl-project/sglang/pull/57517
+
+=== 2026-12-12T15:05:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T15:06:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #57519 [Perf] qwen4: Reduce temporary allocations in PLE prefill  https://github.com/sgl-project/sglang/pull/57519
