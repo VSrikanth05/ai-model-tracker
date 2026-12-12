@@ -2993,3 +2993,12 @@
 🛰 GitHub model commits — 2 new
 🔥 [vercel/ai] feat(openai): add audio understanding support for GPT-6.3 Astra (#26152)  https://github.com/vercel/ai/commit/ae3beec5c511d4a5be799058f9eb0bad28d02e86
 🔥 [vercel/ai] feat(openai): add video understanding support for GPT-6.3 Astra (#26151)  https://github.com/vercel/ai/commit/90191020fcd1a076735b64009e2c9b02893e43df
+
+=== 2026-12-12T03:05:50+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T03:06:21+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] PR #218805 improve: recommend GPT-6.3 Astra in place of GPT-6.2 Astra  https://github.com/openclaw/openclaw/pull/218805
