@@ -3137,3 +3137,12 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Perf] startup: Read the checkpoint into the page cache during startup and slim the Qwen4 weight load (#55888)  https://github.com/sgl-project/sglang/commit/6c6657e6858de4fb7dc8416f591f87c8d35108e2
 🔥 [sgl-project/sglang] PR #57479 [Doc] cookbook: Prefetch the Qwen4-35B-A3B NVFP4 checkpoint on RTX PRO 6000  https://github.com/sgl-project/sglang/pull/57479
+
+=== 2026-12-12T09:50:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T09:51:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #73825 [Quantization] Auto-disable DeepGEMM for Qwen4 block-FP8 MoE on SM120  https://github.com/vllm-project/vllm/pull/73825
