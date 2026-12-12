@@ -3038,3 +3038,13 @@
 === 2026-12-12T04:21:26+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] fix(cost-map): drop the duplicate gpt-6.3-astra row and fix the price map test import (#58254)  https://github.com/BerriAI/litellm/commit/04f1b9478b7c52c3eb44930ea54b8b4d72d74a9f
+
+=== 2026-12-12T04:35:50+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T04:36:17+00:00
+🛰 GitHub model commits — 2 new
+🔥 [ggml-org/llama.cpp] PR #34461 qwen4exp : keep the hyper-connection norm on the layer's device  https://github.com/ggml-org/llama.cpp/pull/34461
+🔥 [BerriAI/litellm] PR #58265 feat(cost-map): add github_copilot/gpt-6.3-astra  https://github.com/BerriAI/litellm/pull/58265
