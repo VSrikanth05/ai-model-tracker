@@ -3318,3 +3318,8 @@
 🛰 LiteLLM model prices — 1 new
 🔥 resetdata/deepseek/deepseek-v4.1-flash  [in $0.1446/M, out $0.5784/M, 1.05M ctx]
 ↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-12T18:35:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
