@@ -3245,3 +3245,9 @@
 === 2026-12-12T15:21:26+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #58313 test(translation): add gpt-6.3-astra, azure gpt-6.2-sol, and opus-5-5 json_schema coverage  https://github.com/BerriAI/litellm/pull/58313
+
+=== 2026-12-12T15:36:24+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] [Feat] openai: Serve Qwen4 thinking kwargs, control-token text and tool-call errors (#55683)  https://github.com/sgl-project/sglang/commit/da75d152e4840d049c359ad873efc4c2c413b76b
+🔥 [BerriAI/litellm] PR #58314 test(e2e): move the Claude Code matrix to GPT-6.3 Astra on OpenAI and add Vertex Fable token counting  https://github.com/BerriAI/litellm/pull/58314
+• [vllm-project/vllm] PR #73865 [Bugfix][Model] Load fused Transformers expert weights in DeepSeek-V2/V3 loader  https://github.com/vllm-project/vllm/pull/73865
