@@ -3260,3 +3260,9 @@
 === 2026-12-12T16:06:28+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #73873 [Bugfix][Parser] Guard orphan genuine-token DSML tool markup in DeepSeek-V4.1  https://github.com/vllm-project/vllm/pull/73873
+
+=== 2026-12-12T16:21:12+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] PR #57522 [Feat] DeepSeek-V4.1: Enable eager bounded replay for pipeline-parallel PD prefill  https://github.com/sgl-project/sglang/pull/57522
+🔥 [BerriAI/litellm] test(e2e): move the Claude Code matrix to GPT-6.3 Astra on OpenAI and add Vertex Fable token counting (#58314)  https://github.com/BerriAI/litellm/commit/6edd810b5b116db8f0eda20f9ced01ea4e67309a
+• [sgl-project/sglang] PR #57523 [Fix] function_call: Keep literal <|tool_call> mentions in Gemma4 prose  https://github.com/sgl-project/sglang/pull/57523
