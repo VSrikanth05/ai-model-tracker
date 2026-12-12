@@ -3323,3 +3323,15 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T19:20:52+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 qwen/qwen4-35b-a3b:tee: in $0.039/M → in $0.029/M; out $0.29/M → out $0.175/M
+🔥 💲 deepseek/deepseek-v4.1-flash: out $0.42/M → out $0.2/M
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T19:21:20+00:00
+🛰 GitHub model commits — 2 new
+🔥 [ggml-org/llama.cpp] qwen4exp : keep the hyper-connection norm on the layer's device (#34461)  https://github.com/ggml-org/llama.cpp/commit/60322a5ccada6cb80c3897ea6d7b9172fafb6e7c
+🔥 [sgl-project/sglang] PR #57547 [Feat] spec: Add Tether speculative decoding for Qwen4  https://github.com/sgl-project/sglang/pull/57547
