@@ -3146,3 +3146,7 @@
 === 2026-12-12T09:51:22+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #73825 [Quantization] Auto-disable DeepGEMM for Qwen4 block-FP8 MoE on SM120  https://github.com/vllm-project/vllm/pull/73825
+
+=== 2026-12-12T10:06:17+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #73830 [Bugfix][DeepSeek-V4.1] Cap prefill KV workspace below 2 GiB and harden 1M sparse/indexer bounds  https://github.com/vllm-project/vllm/pull/73830
