@@ -2919,3 +2919,7 @@
 • Fixes (24) Fixed an issue where project paths on Windows using two-slash file:// drive URIs were treated as network shares, causing command execution to fail with a missing directory error.
 …and 23 more
 ↗ https://antigravity.google/docs/changelog
+
+=== 2026-12-12T00:51:13+00:00
+🛰 GitHub model commits — 1 new
+🔥 [anomalyco/opencode] PR #70283 feat(core): show Google AI Ultra monthly allowance in /usage  https://github.com/anomalyco/opencode/pull/70283
