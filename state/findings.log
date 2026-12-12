@@ -3251,3 +3251,8 @@
 🔥 [sgl-project/sglang] [Feat] openai: Serve Qwen4 thinking kwargs, control-token text and tool-call errors (#55683)  https://github.com/sgl-project/sglang/commit/da75d152e4840d049c359ad873efc4c2c413b76b
 🔥 [BerriAI/litellm] PR #58314 test(e2e): move the Claude Code matrix to GPT-6.3 Astra on OpenAI and add Vertex Fable token counting  https://github.com/BerriAI/litellm/pull/58314
 • [vllm-project/vllm] PR #73865 [Bugfix][Model] Load fused Transformers expert weights in DeepSeek-V2/V3 loader  https://github.com/vllm-project/vllm/pull/73865
+
+=== 2026-12-12T15:50:59+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
