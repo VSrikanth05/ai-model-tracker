@@ -3270,3 +3270,12 @@
 === 2026-12-12T16:51:16+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #57528 [Fix] responses: Preserve required and named tool calls in Qwen4 JSON streams  https://github.com/sgl-project/sglang/pull/57528
+
+=== 2026-12-12T17:06:02+00:00
+🛰 Hugging Face new repos — 2 new
+• nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec  https://huggingface.co/nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec
+• nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec  https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec
+
+=== 2026-12-12T17:06:30+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #58320 test(cost): add tier 1 cost tracking cases for gpt-6.3-astra  https://github.com/BerriAI/litellm/pull/58320

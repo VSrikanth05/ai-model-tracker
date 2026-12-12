@@ -17,6 +17,7 @@
  "nvidia/NV-KERMT-70M-v2-1",
  "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
  "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+ "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec",
  "nvidia/Nemotron-3.5-Rerank-1B-BF16",
  "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
  "nvidia/Nemotron-Labs-Sigma-distill-3B-nfe16",
@@ -33,5 +34,6 @@
  "nvidia/Qwen3.8-27B-SoloSpec",
  "nvidia/aerial-isac-neural-mti",
  "nvidia/asenavln-4b",
+ "nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec",
  "nvidia/failure-gen-yam-bimanual-inference"
 ]
