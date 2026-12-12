@@ -3223,3 +3223,7 @@
 === 2026-12-12T14:21:31+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #57515 [Perf] dspark: Let the fused greedy step and the int8 walk serve DeepSeek-V4 markov heads  https://github.com/sgl-project/sglang/pull/57515
+
+=== 2026-12-12T14:36:33+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #57517  [Feat] DeepSeek-V4.1: Enable pipeline parallelism for PD prefill   https://github.com/sgl-project/sglang/pull/57517
