@@ -6385,6 +6385,7 @@
  "rerank-v5.0-fast",
  "rerank-v5.0-pro",
  "resetdata/deepseek/deepseek-v4-flash",
+ "resetdata/deepseek/deepseek-v4.1-flash",
  "resetdata/google/gemma-4-26b-a4b-it",
  "resetdata/openai/whisper-large-v3-turbo",
  "resetdata/qwen/qwen3-coder-30b-a3b-instruct",
