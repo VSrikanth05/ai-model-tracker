@@ -2894,3 +2894,28 @@
 🛰 OpenRouter models — 1 new
 🔥 💲 z-ai/glm-5.3-flash: in $0.105/M → in $0.074/M; out $0.34/M → out $0.24/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T00:35:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-flash: in $0.113/M → in $0.15/M; out $0.382/M → out $0.47/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T00:36:30+00:00
+🛰 Antigravity changelog — 38 new
+• v2.40.0
+• December 11, 2026
+• Built-in browser tab mute toggle, scroll to top, and new partner plugins
+• This release adds a mute toggle for built-in browser tabs, a scroll to top button for long conversations, and seven new partner plugins in the Marketplace. It also adds expanded enterprise admin controls and automatic remote SSH server upgrades, and includes 10 improvements and 24 fixes.
+• Improvements (10) Added a mute toggle button in the built-in browser tab strip and a right-click Mute Tab option to mute or unmute audio.
+• Added a floating scroll to top button in long conversations once you scroll up, letting you jump straight back to the opening prompt.
+• Updated plugin entries in the sidebar to appear inline under the Plugins item with a hover collapse toggle beside its options menu.
+• Capped the height of large square and portrait images embedded in chat responses so they fit cleanly inside the conversation view.
+• Improved diff tab loading so heavily rewritten files open significantly faster.
+• Updated Marketplace plugin upgrades to keep installed plugins enabled automatically when their hooks, MCP variables, and sidecar permissions have not changed, and only pause for review when new permissions are declared.
+• Enforced enterprise organization policies and MDM settings that disable browser access so they immediately disable the built-in browser and browser agent.
+• Enforced organization admin policies for Remote Control, remote agents, remote permission presets, and allowed models in Antigravity.
+• Added automatic remote SSH server upgrades so connecting to a host running an older server version upgrades it to match your desktop app version.
+• Added seven new partner plugins to the Marketplace: Whenever, Smarter Drafter, Ideals, Res Ipsa, Vasara, DirectCase Legal Search, and an AppSec plugin from Palo Alto Networks.
+• Fixes (24) Fixed an issue where project paths on Windows using two-slash file:// drive URIs were treated as network shares, causing command execution to fail with a missing directory error.
+…and 23 more
+↗ https://antigravity.google/docs/changelog
