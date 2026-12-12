@@ -3123,3 +3123,7 @@
 === 2026-12-12T08:11:53+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #73812 [Bugfix][Model] Fix Qwen3-Omni startup failure in text-only mode  https://github.com/vllm-project/vllm/pull/73812
+
+=== 2026-12-12T09:21:25+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #57478 [Fix] qwen: Accept embedding overrides on Qwen3-VL/Qwen3.5 and load trained classifier score.bias  https://github.com/sgl-project/sglang/pull/57478
