@@ -2964,3 +2964,12 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T02:20:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T02:21:20+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Spec Decode][Mamba] GDN ReplaySSM for Qwen3.5/3.6 speculative decoding (#69180)  https://github.com/vllm-project/vllm/commit/f3a973288b280d5aedb49e4c64b99362139015ba
