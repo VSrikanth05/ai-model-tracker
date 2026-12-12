@@ -3194,3 +3194,8 @@
 === 2026-12-12T13:21:27+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] [DeepSeek-V4] Stop runtime JIT of CombineTopkSwaIndicesKernel at offset prefill chunks (#72578)  https://github.com/vllm-project/vllm/commit/47ef7350bbd28f5b15d2d269cf3ad5e8c94ed00b
+
+=== 2026-12-12T13:36:02+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
