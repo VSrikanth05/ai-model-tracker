@@ -3023,3 +3023,14 @@
 🛰 GitHub model commits — 2 new
 🔥 [google-gemini/gemini-cli] PR #30774 fix(core): preserve explicit gemini-3-pro-preview when useGemini3_1 is enabled  https://github.com/google-gemini/gemini-cli/pull/30774
 🔥 [openclaw/openclaw] improve: recommend GPT-6.3 Astra in place of GPT-6.2 Astra  https://github.com/openclaw/openclaw/commit/265a360aa535eebec4d4cbfad92b5fbb5d9e9662
+
+=== 2026-12-12T03:50:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-12T03:51:29+00:00
+🛰 GitHub model commits — 3 new
+🔥 [openai/codex] Offer a thread-only GPT-6.3 Astra trial in the TUI (#67370)  https://github.com/openai/codex/commit/2c8b08b2f00536508cef8f4cc494e56ca9ac7f33
+🔥 [openai/codex] PR #67370 Offer a thread-only GPT-6.3 Astra trial in the TUI  https://github.com/openai/codex/pull/67370
+🔥 [openclaw/openclaw] PR #218833 docs: add 2026.12.10 patch notes for GPT-6.3 Astra fixes  https://github.com/openclaw/openclaw/pull/218833
