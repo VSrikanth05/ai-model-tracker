@@ -3601,3 +3601,8 @@
 • 💲 nvidia/nemotron-3.5-lightning: in $0.05/M → in $0.02/M; out $0.16/M → out $0.09/M
 • 💲 meta/muse-glimmer-30b: in $0.3/M → in $0.13/M; out $1.2/M → out $0.9/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-13T21:05:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
