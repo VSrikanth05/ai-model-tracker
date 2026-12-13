@@ -3352,3 +3352,36 @@
 === 2026-12-12T21:06:21+00:00
 🛰 GitHub model commits — 1 new
 🔥 [anomalyco/opencode] feat(core): expose persistent reasoning for OpenAI GPT-6.3 Astra (#70452)  https://github.com/anomalyco/opencode/commit/33a42563fd21c095b491908254dfa69ef4d19439
+
+=== 2026-12-13T00:18:43+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.15/M → in $0.05/M; out $0.2/M → out $0.48/M
+🔥 💲 openai/gpt-5.6-sol: out $30/M → out $33/M
+🔥 💲 z-ai/glm-5.2: in $0.007/M → in $0.62/M; out $5.8/M → out $2.42/M
+• 💲 z-ai/glm-4.7: in $0.4/M → in $0.6/M; out $1.75/M → out $2.2/M
+• 💲 qwen/qwen3-vl-235b-a22b-instruct: out $1.9/M → out $0.88/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-13T00:18:46+00:00
+🛰 Vercel AI Gateway models — 4 new
+🔥 inworld/inworld-stt-1 — STT-1  [in FREE, ?, ?]
+• assemblyai/tts-1.1 — TTS-1.1  [in $15/M, ?, ?]
+• inworld/inworld-tts-2 — TTS-2  [in $25/M, ?, ?]
+• inworld/inworld-tts-2-flash — TTS-2 Flash  [in $15/M, ?, ?]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-13T00:18:48+00:00
+🛰 npm CLI packages — 1 new
+• @openai/codex latest → 0.177.4  https://www.npmjs.com/package/@openai/codex/v/0.177.4
+
+=== 2026-12-13T00:19:09+00:00
+🛰 GitHub model commits — 4 new
+• [vllm-project/vllm] PR #73927 [Bugfix][Multimodal] Size the GLM-4.1V image budget from the largest grid  https://github.com/vllm-project/vllm/pull/73927
+• [huggingface/transformers] PR #52039 [serge] Fix 1 integration test for model `qwen3` failing with `huggingface_hub.errors.RepositoryNotFoundError: N Client  https://github.com/huggingface/transformers/pull/52039
+• [huggingface/transformers] PR #52038 [serge] Fix 1 integration test for model `qwen3` failing with `OSError: …/… is not a local folder and is not a valid mod  https://github.com/huggingface/transformers/pull/52038
+• [ollama/ollama] PR #20439 mlx: add GLM 5.3 and GLM 5.3 Flash support  https://github.com/ollama/ollama/pull/20439
+
+=== 2026-12-13T00:19:12+00:00
+🛰 Anthropic news — 1 new
+• December 13, 2026
+↗ https://www.anthropic.com/news

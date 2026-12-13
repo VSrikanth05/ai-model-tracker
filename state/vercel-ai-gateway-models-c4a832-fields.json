@@ -2703,5 +2703,25 @@
   "0.000016",
   "0.00008",
   "1050000"
+ ],
+ "assemblyai/tts-1.1": [
+  "0.000015",
+  null,
+  null
+ ],
+ "inworld/inworld-stt-1": [
+  "0",
+  null,
+  null
+ ],
+ "inworld/inworld-tts-2": [
+  "0.000025",
+  null,
+  null
+ ],
+ "inworld/inworld-tts-2-flash": [
+  "0.000015",
+  null,
+  null
  ]
 }
