@@ -3408,3 +3408,11 @@
 === 2026-12-13T04:51:12+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #58446 feat(cost_map): add friendliai/zai-org/GLM-5.4  https://github.com/BerriAI/litellm/pull/58446
+
+=== 2026-12-13T06:32:19+00:00
+🛰 GitHub model commits — 5 new
+🔥 [sgl-project/sglang] [Perf] [NVIDIA] moe: Add H20 Triton 3.8.0 MoE configs for Qwen4-35B-A3B (FP8 TP1/2/4, BF16 TP2/4) (#56573)  https://github.com/sgl-project/sglang/commit/f66768fc428379bbda3324a72c81210062161701
+🔥 [openclaw/openclaw] PR #220013 fix(google): default Gemini 4 Neon and Hydrogen thinking to high  https://github.com/openclaw/openclaw/pull/220013
+• [vllm-project/vllm] [Bugfix][Model] Skip unbuilt indexer weights in DeepseekV32Model loaders (#68970)  https://github.com/vllm-project/vllm/commit/2e8a03db49157f9cb344fce8d8c533393cfb46b7
+• [ollama/ollama] PR #20461 model/parsers: honor think=false in qwen3vl  https://github.com/ollama/ollama/pull/20461
+• [ollama/ollama] PR #20460 model/parsers: preserve large integer tool arguments in DeepSeek V4.1  https://github.com/ollama/ollama/pull/20460
