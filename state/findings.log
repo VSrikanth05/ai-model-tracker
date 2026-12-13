@@ -3625,3 +3625,8 @@
 === 2026-12-13T22:21:13+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Doc] [AMD] glm-5.2: PD disaggregation on MI355X with the SGLang router (#57359)  https://github.com/sgl-project/sglang/commit/578933c1fc99c60b74955dd2c1fa47a1274c2c01
+
+=== 2026-12-13T23:20:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
