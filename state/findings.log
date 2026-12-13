@@ -3385,3 +3385,22 @@
 🛰 Anthropic news — 1 new
 • December 13, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-13T03:20:59+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-13T03:21:07+00:00
+🛰 npm CLI packages — 1 new
+• @google/gemini-cli nightly → 0.75.0-nightly.20261213.g2ecf9dce4  https://www.npmjs.com/package/@google/gemini-cli/v/0.75.0-nightly.20261213.g2ecf9dce4
+
+=== 2026-12-13T03:21:29+00:00
+🛰 GitHub model commits — 2 new
+🔥 [ggml-org/llama.cpp] llama: sanity check for dflash n_embd_inp_enc and qwen4 ple_n_heads (#29286)  https://github.com/ggml-org/llama.cpp/commit/c0c90515ab6c9f3c891e6a8e138d6f5a55d83c61
+🔥 [sgl-project/sglang] PR #57578 [Feat] DeepSeek-V4.1: Enable DSpark for pipeline-parallel PD prefill  https://github.com/sgl-project/sglang/pull/57578
+
+=== 2026-12-13T03:21:33+00:00
+🛰 Antigravity changelog — 1 new
+• Fixes (22) Fixed an issue where only the Windows installer was signed while installed app files remained unsigned, which could cause security software to block Antigravity on Windows.
+↗ https://antigravity.google/docs/changelog
