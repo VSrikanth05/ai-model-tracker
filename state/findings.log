@@ -3420,3 +3420,7 @@
 === 2026-12-13T06:51:22+00:00
 🛰 GitHub model commits — 1 new
 • [ggml-org/llama.cpp] PR #34566 chat : qwen3-coder: keep past tool-call turns apart from the no-thinking prompt for LFM3  https://github.com/ggml-org/llama.cpp/pull/34566
+
+=== 2026-12-13T07:06:13+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #73975 [Bugfix][Tool Calling] Accept hyphenated and dotted names in Gemma4 offline tool-call parsing  https://github.com/vllm-project/vllm/pull/73975
