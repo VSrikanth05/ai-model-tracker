@@ -3470,3 +3470,7 @@
 🛰 OpenCode Zen models — 1 new
 • sonic-3 — Sonic 3  [0K ctx]
 ↗ https://opencode.ai/docs/zen
+
+=== 2026-12-13T12:06:16+00:00
+🛰 GitHub model commits — 1 new
+• [huggingface/transformers] PR #52057 Correctly handle unbatched audio inputs in Gemma4AudioFeatureExtractor  https://github.com/huggingface/transformers/pull/52057
