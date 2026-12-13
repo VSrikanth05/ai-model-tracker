@@ -3424,3 +3424,12 @@
 === 2026-12-13T07:06:13+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #73975 [Bugfix][Tool Calling] Accept hyphenated and dotted names in Gemma4 offline tool-call parsing  https://github.com/vllm-project/vllm/pull/73975
+
+=== 2026-12-13T07:20:50+00:00
+🛰 OpenRouter models — 1 new
+• 💲 z-ai/glm-4.7: in $0.6/M → in $0.4/M; out $2.2/M → out $1.75/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-13T07:21:19+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Fix] gemma4: Scope FA4 image masks to sliding-window layers (#51884)  https://github.com/sgl-project/sglang/commit/bc7a52bfd9575ea49b26d8026576dbdf4c9dd37d
