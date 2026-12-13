@@ -3416,3 +3416,7 @@
 • [vllm-project/vllm] [Bugfix][Model] Skip unbuilt indexer weights in DeepseekV32Model loaders (#68970)  https://github.com/vllm-project/vllm/commit/2e8a03db49157f9cb344fce8d8c533393cfb46b7
 • [ollama/ollama] PR #20461 model/parsers: honor think=false in qwen3vl  https://github.com/ollama/ollama/pull/20461
 • [ollama/ollama] PR #20460 model/parsers: preserve large integer tool arguments in DeepSeek V4.1  https://github.com/ollama/ollama/pull/20460
+
+=== 2026-12-13T06:51:22+00:00
+🛰 GitHub model commits — 1 new
+• [ggml-org/llama.cpp] PR #34566 chat : qwen3-coder: keep past tool-call turns apart from the no-thinking prompt for LFM3  https://github.com/ggml-org/llama.cpp/pull/34566
