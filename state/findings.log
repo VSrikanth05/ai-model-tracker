@@ -3479,3 +3479,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Bind the mHC Sinkhorn residual for torch.compile (#56413)  https://github.com/sgl-project/sglang/commit/64c4399b1bad2de25af0dab6c047cf09118896d6
 🔥 [sgl-project/sglang] [Feat] deepseek-v4: Add compressor_ops plugin binding to low-ratio compression (#56899)  https://github.com/sgl-project/sglang/commit/a381ae1897263f39112ee406876969a39fa45f9b
+
+=== 2026-12-13T13:06:28+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #74025 [Feature] Batch invariance for Qwen4 (PLE short conv, QSA attention and indexer)  https://github.com/vllm-project/vllm/pull/74025
+🔥 [sgl-project/sglang] [Fix] quant: Serve the DSpark draft's MXFP4 experts of NVFP4 DeepSeek-V4.1 on SM90 and SM120 (#55712)  https://github.com/sgl-project/sglang/commit/4a2dd7dff57c66dd9834d7f2e566fae315d12025
