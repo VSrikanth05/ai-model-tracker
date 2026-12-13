@@ -3445,3 +3445,13 @@
 === 2026-12-13T08:36:17+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #73988 [Bugfix][Tool Calling] Allow underscore-prefixed identifiers in Llama 4 pythonic parser  https://github.com/vllm-project/vllm/pull/73988
+
+=== 2026-12-13T10:05:52+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash: out $0.48/M → out $0.1992/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-13T10:06:20+00:00
+🛰 GitHub model commits — 2 new
+🔥 [ollama/ollama] PR #20466 mlxrunner: isolate qwen4 state on equal-length shared verifies  https://github.com/ollama/ollama/pull/20466
+• [ollama/ollama] PR #20467 model/parsers: keep DeepSeek 3 answers after tool results in content  https://github.com/ollama/ollama/pull/20467
