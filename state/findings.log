@@ -3404,3 +3404,7 @@
 🛰 Antigravity changelog — 1 new
 • Fixes (22) Fixed an issue where only the Windows installer was signed while installed app files remained unsigned, which could cause security software to block Antigravity on Windows.
 ↗ https://antigravity.google/docs/changelog
+
+=== 2026-12-13T04:51:12+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #58446 feat(cost_map): add friendliai/zai-org/GLM-5.4  https://github.com/BerriAI/litellm/pull/58446
