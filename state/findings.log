@@ -3484,3 +3484,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #74025 [Feature] Batch invariance for Qwen4 (PLE short conv, QSA attention and indexer)  https://github.com/vllm-project/vllm/pull/74025
 🔥 [sgl-project/sglang] [Fix] quant: Serve the DSpark draft's MXFP4 experts of NVFP4 DeepSeek-V4.1 on SM90 and SM120 (#55712)  https://github.com/sgl-project/sglang/commit/4a2dd7dff57c66dd9834d7f2e566fae315d12025
+
+=== 2026-12-13T13:20:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 ~z-ai/glm-flash-latest: out $0.0784/M → out $0.093/M
+↗ https://openrouter.ai/models?order=newest
