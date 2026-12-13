@@ -3437,3 +3437,7 @@
 === 2026-12-13T07:51:17+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Perf] [AMD] deepseek-v4.1: Run the closed mHC seams through Mega-mHC in prefill (#49283)  https://github.com/sgl-project/sglang/commit/a8b7e350163c2bbc3dc731cc8bdeadc84eda74c7
+
+=== 2026-12-13T08:21:26+00:00
+🛰 GitHub model commits — 1 new
+• [ollama/ollama] PR #20464 gemma4: support Nemotron Bolt  https://github.com/ollama/ollama/pull/20464
