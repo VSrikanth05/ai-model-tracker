@@ -3595,3 +3595,9 @@
 🛰 GitHub model commits — 2 new
 • [ollama/ollama] [verified] gemma4: support Nemotron Bolt (#20464)  https://github.com/ollama/ollama/commit/6c4c2f5299689ae20fda5a140368c459159185e8
 • [sgl-project/sglang] [Perf] [NVIDIA] qwen3.8: Fuse MoE finalize with the shared-expert gate (#46632)  https://github.com/sgl-project/sglang/commit/8dfdf30cb32ba4903ada30d64a888fe5b6345ca3
+
+=== 2026-12-13T20:35:51+00:00
+🛰 OpenRouter models — 2 new
+• 💲 nvidia/nemotron-3.5-lightning: in $0.05/M → in $0.02/M; out $0.16/M → out $0.09/M
+• 💲 meta/muse-glimmer-30b: in $0.3/M → in $0.13/M; out $1.2/M → out $0.9/M
+↗ https://openrouter.ai/models?order=newest
