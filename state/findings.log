@@ -3441,3 +3441,7 @@
 === 2026-12-13T08:21:26+00:00
 🛰 GitHub model commits — 1 new
 • [ollama/ollama] PR #20464 gemma4: support Nemotron Bolt  https://github.com/ollama/ollama/pull/20464
+
+=== 2026-12-13T08:36:17+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #73988 [Bugfix][Tool Calling] Allow underscore-prefixed identifiers in Llama 4 pythonic parser  https://github.com/vllm-project/vllm/pull/73988
