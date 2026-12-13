@@ -3474,3 +3474,8 @@
 === 2026-12-13T12:06:16+00:00
 🛰 GitHub model commits — 1 new
 • [huggingface/transformers] PR #52057 Correctly handle unbatched audio inputs in Gemma4AudioFeatureExtractor  https://github.com/huggingface/transformers/pull/52057
+
+=== 2026-12-13T12:36:13+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Bind the mHC Sinkhorn residual for torch.compile (#56413)  https://github.com/sgl-project/sglang/commit/64c4399b1bad2de25af0dab6c047cf09118896d6
+🔥 [sgl-project/sglang] [Feat] deepseek-v4: Add compressor_ops plugin binding to low-ratio compression (#56899)  https://github.com/sgl-project/sglang/commit/a381ae1897263f39112ee406876969a39fa45f9b
