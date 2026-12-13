@@ -3561,3 +3561,7 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-13T18:06:14+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #57748 [Doc] [NVIDIA] cookbook: Add Qwen3.6 single-GPU FP8 decode vs roofline on RTX PRO 6000 and DGX Spark  https://github.com/sgl-project/sglang/pull/57748
