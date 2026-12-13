@@ -3539,3 +3539,20 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-13T17:20:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-13T17:20:54+00:00
+🛰 OpenCode Zen models — 8 new
+🔥 gemini-3.8-flash-tts — Gemini 3.8 Flash TTS  [8.19K ctx]
+🔥 gemini-3.8-flash-lite-tts — Gemini 3.8 Flash Lite TTS  [8.19K ctx]
+• voxtral-tts-3 — Voxtral TTS 3  [0K ctx]
+• gemini-transcribe-1 — Gemini Transcribe 1  [1.05M ctx]
+• voxtral-mini-transcribe-3 — Voxtral Mini Transcribe 3  [0K ctx]
+• voxtral-small-transcribe-3 — Voxtral Small Transcribe 3  [0K ctx]
+• whisper-large-v3 — Whisper 3 Large  [0.448K ctx]
+• whisper-large-v3-turbo — Whisper Large v3 Turbo  [0.448K ctx]
+↗ https://opencode.ai/docs/zen

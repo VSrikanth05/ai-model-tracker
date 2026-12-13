@@ -373,5 +373,29 @@
  ],
  "sonic-3": [
   "0"
+ ],
+ "gemini-3.8-flash-tts": [
+  "8192"
+ ],
+ "gemini-3.8-flash-lite-tts": [
+  "8192"
+ ],
+ "voxtral-tts-3": [
+  "0"
+ ],
+ "gemini-transcribe-1": [
+  "1048576"
+ ],
+ "voxtral-mini-transcribe-3": [
+  "0"
+ ],
+ "voxtral-small-transcribe-3": [
+  "0"
+ ],
+ "whisper-large-v3": [
+  "448"
+ ],
+ "whisper-large-v3-turbo": [
+  "448"
  ]
 }

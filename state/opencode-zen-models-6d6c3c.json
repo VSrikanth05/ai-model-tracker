@@ -31,6 +31,8 @@
  "gemini-3.6-flash",
  "gemini-3.7-flash",
  "gemini-3.8-flash",
+ "gemini-3.8-flash-lite-tts",
+ "gemini-3.8-flash-tts",
  "gemini-4-argon",
  "gemini-4-carbon",
  "gemini-4-hydrogen",
@@ -41,6 +43,7 @@
  "gemini-nano-banana-2.1",
  "gemini-nano-banana-3",
  "gemini-omni-1.2-flash",
+ "gemini-transcribe-1",
  "glm-5.3",
  "glm-5.3-flash",
  "gpt-5",
@@ -122,6 +125,11 @@
  "tinsel-alpha-free",
  "veo-3.1",
  "veo-3.1-fast",
+ "voxtral-mini-transcribe-3",
+ "voxtral-small-transcribe-3",
+ "voxtral-tts-3",
  "voyage-4",
- "voyage-code-4"
+ "voyage-code-4",
+ "whisper-large-v3",
+ "whisper-large-v3-turbo"
 ]
