@@ -3510,3 +3510,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Doc] [NPU] deepseek-v4-flash/v4.1-flash: Document DSpark Compact and HiCache deployment (#45554)  https://github.com/sgl-project/sglang/commit/1b5b534b96e781445383baf7dbeebfb4e1bcefa9
 • [ggml-org/llama.cpp] PR #34589 model : gemma3 : expose layer inputs for draft models  https://github.com/ggml-org/llama.cpp/pull/34589
+
+=== 2026-12-13T14:50:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
