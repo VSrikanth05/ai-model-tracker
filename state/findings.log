@@ -3525,3 +3525,7 @@
 === 2026-12-13T15:06:20+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #57719 [Fix] qwen3.5: Honor --speculative-token-map in tied MTP drafts  https://github.com/sgl-project/sglang/pull/57719
+
+=== 2026-12-13T15:21:16+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #58475 test(translation): add azure gpt-6.1-terra coverage  https://github.com/BerriAI/litellm/pull/58475
