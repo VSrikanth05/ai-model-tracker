@@ -1,6 +1,6 @@
 {
  "sent_on": "2026-12-13",
- "runs": 67,
+ "runs": 68,
  "new": 62,
  "errors": {
   "MiniMax pricing": 1,
