@@ -3556,3 +3556,8 @@
 • whisper-large-v3 — Whisper 3 Large  [0.448K ctx]
 • whisper-large-v3-turbo — Whisper Large v3 Turbo  [0.448K ctx]
 ↗ https://opencode.ai/docs/zen
+
+=== 2026-12-13T17:35:50+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $1.35/M → out $1.96/M
+↗ https://openrouter.ai/models?order=newest
