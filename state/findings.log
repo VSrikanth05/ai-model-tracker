@@ -3493,3 +3493,9 @@
 === 2026-12-13T13:51:31+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #57706 [Fix] qwen3_vl: Use attn_tp_size instead of global tp_size for flashinfer_cudnn packed offsets  https://github.com/sgl-project/sglang/pull/57706
+
+=== 2026-12-13T14:05:52+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.0498/M → in $0.14/M; out $0.1992/M → out $0.42/M
+• 💲 qwen/qwen3.8-27b: in $0.06/M → in $0.04/M; out $1.96/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
