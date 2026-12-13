@@ -3455,3 +3455,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [ollama/ollama] PR #20466 mlxrunner: isolate qwen4 state on equal-length shared verifies  https://github.com/ollama/ollama/pull/20466
 • [ollama/ollama] PR #20467 model/parsers: keep DeepSeek 3 answers after tool results in content  https://github.com/ollama/ollama/pull/20467
+
+=== 2026-12-13T10:36:21+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] [Bugfix][ROCm][Qwen4Exp] Pin the PLE table at its exact size instead of the next power of two (#72527)  https://github.com/vllm-project/vllm/commit/b052dcda175ed3cd9c912dce9ee367c4a54db757
+🔥 [vllm-project/vllm] PR #74011 [Recipe] Add Hygon BW1100 DCU support for GLM-5.3  https://github.com/vllm-project/vllm/pull/74011
