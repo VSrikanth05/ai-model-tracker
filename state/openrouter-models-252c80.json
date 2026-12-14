@@ -453,6 +453,7 @@
  "z-ai/glm-5.3-flashx-legal",
  "z-ai/glm-5.3-prime",
  "z-ai/glm-5.3:batch",
+ "z-ai/glm-5.3:free",
  "z-ai/glm-5.4",
  "z-ai/glm-5v-turbo",
  "~anthropic/claude-fable-latest",
@@ -480,5 +481,6 @@
  "~x-ai/grok-latest",
  "~z-ai/glm-flash-latest",
  "~z-ai/glm-flash-latest:tee",
- "~z-ai/glm-latest"
+ "~z-ai/glm-latest",
+ "~z-ai/glm-latest:free"
 ]

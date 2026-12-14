@@ -3817,3 +3817,17 @@
 === 2026-12-14T09:51:25+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #74235 [Perf][Multimodal] Support multi-tower encoder CUDA graphs for Qwen3-Omni  https://github.com/vllm-project/vllm/pull/74235
+
+=== 2026-12-14T10:05:53+00:00
+🛰 OpenRouter models — 3 new
+🔥 ~z-ai/glm-latest:free — Z.ai: GLM Latest (free)  [in FREE, out FREE, 1.05M ctx]
+🔥 z-ai/glm-5.3:free — Z.ai: GLM 5.3 (free)  [in FREE, out FREE, 1.05M ctx]
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.3/M → in $0.15/M; out $1.2/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T10:06:19+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] PR #74236 [Perf][Model] Parallelize DeepSeek-V4.1 per-image preprocessing on a thread pool  https://github.com/vllm-project/vllm/pull/74236
+🔥 [openclaw/openclaw] PR #222317 test(release): require mock Google AI Ultra OAuth QA for beta  https://github.com/openclaw/openclaw/pull/222317
+🔥 [openclaw/openclaw] PR #222316 ci: validate Google AI Ultra OAuth in stable releases  https://github.com/openclaw/openclaw/pull/222316
+• [openclaw/openclaw] PR #222318 fix(mistral): let users choose reasoning effort for GLM 5.4 and DeepSeek V4.1 Flash  https://github.com/openclaw/openclaw/pull/222318
