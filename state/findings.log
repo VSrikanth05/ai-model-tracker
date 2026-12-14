@@ -3805,3 +3805,7 @@
 === 2026-12-14T09:06:29+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #57993 [Perf] qwen4: Fuse PLE target-verify short-conv into a single Triton kernel  https://github.com/sgl-project/sglang/pull/57993
+
+=== 2026-12-14T09:21:19+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Fix] cookbook: Omit HiCache from DeepSeek V4.1 PD decode commands (#56186)  https://github.com/sgl-project/sglang/commit/a08d82ba766b6a6a42278ee221b613674252f520
