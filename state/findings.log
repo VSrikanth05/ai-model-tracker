@@ -4042,3 +4042,12 @@
 🛰 GitHub model commits — 2 new
 🔥 [openai/codex] Update `$openai-docs` migration guidance for GPT-6.3 Astra (#67984)  https://github.com/openai/codex/commit/c353851eca3110c0a19f59c0b615243649d9f04c
 🔥 [openai/codex] PR #67984 Update `$openai-docs` migration guidance for GPT-6.3 Astra  https://github.com/openai/codex/pull/67984
+
+=== 2026-12-14T19:05:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.09/M → in $0.0765/M; out $0.27/M → out $0.2295/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T19:06:24+00:00
+🛰 GitHub model commits — 1 new
+🔥 [ollama/ollama] mlxrunner: QSA fused Metal kernels for Qwen4 and 3.8 flash next sparse attention (#20342)  https://github.com/ollama/ollama/commit/b02e68f02fdd82ac8ec696137a16f712d5a73454
