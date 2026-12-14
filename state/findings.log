@@ -3796,3 +3796,8 @@
 === 2026-12-14T08:36:25+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #57980 [Perf] [NVIDIA] qwen3.8-flash: Accelerate GDN QKVZ projection with FP8 on Hopper  https://github.com/sgl-project/sglang/pull/57980
+
+=== 2026-12-14T08:51:22+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #74213 [Perf][Distributed] Add hierarchical PCIe butterfly AllReduce and DeepSeek-V4.1 disaggregated 256K serving recipe  https://github.com/vllm-project/vllm/pull/74213
+🔥 [sgl-project/sglang] PR #57988 [Perf] qwen4: Fuse PLE decode and varlen prefill short-conv with SiLU and residual  https://github.com/sgl-project/sglang/pull/57988
