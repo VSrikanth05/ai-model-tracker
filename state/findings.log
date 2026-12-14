@@ -3783,3 +3783,8 @@
 === 2026-12-14T07:36:18+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] [Recipe] Qwen4-35B-A3B: note the NVFP4 draft lm_head for RTX PRO 6000 (#73784)  https://github.com/vllm-project/vllm/commit/6a7917ef076c0f766c9db9963a120fb7bc1f82c6
+
+=== 2026-12-14T07:50:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.7-plus: in $0.2208/M → in $0.32/M; out $0.8808/M → out $1.28/M
+↗ https://openrouter.ai/models?order=newest
