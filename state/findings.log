@@ -3905,3 +3905,14 @@
 === 2026-12-14T15:07:03+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Perf] [NVIDIA] gemm: Reuse small-M W8A16 for Qwen3.6 block-FP8 projections on SM103 (#57971)  https://github.com/sgl-project/sglang/commit/37b34bee50ed714fae7cd419b68051ba65c4c335
+
+=== 2026-12-14T15:21:01+00:00
+🛰 OpenRouter models — 2 new
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.08/M → in $0.1/M; out $0.1/M → out $0.4/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T15:22:34+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Fix] openai: Align native Qwen4 tool-result media with prompt order (#55562)  https://github.com/sgl-project/sglang/commit/eb6e9b06eb63b77c6acf7c5cb750cecf227c8d19
+🔥 [BerriAI/litellm] PR #58574 test(translation): add azure_ai sonnet-5-5 and opus-5-5 cross-model rows  https://github.com/BerriAI/litellm/pull/58574
