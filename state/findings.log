@@ -3887,3 +3887,17 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #58070 [Feat] [Ascend] deepseek-v4: Add attention-FFN disaggregation (AFD) for W8A8  https://github.com/sgl-project/sglang/pull/58070
 🔥 [vercel/ai] PR #26212 feat(openai): support persistent reasoning for GPT-6.3 Astra  https://github.com/vercel/ai/pull/26212
+
+=== 2026-12-14T14:51:04+00:00
+🛰 OpenRouter models — 1 new
+• 💲 ~deepseek/deepseek-flash-latest: out $0.3/M → out $0.1/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T14:51:07+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 deepseek/deepseek-v4.1-flash-1214 — DeepSeek V4.1 Flash 1214  [in $0.15/M, out $0.6/M, 1M ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-14T14:51:40+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #58072 [Test] processor: Cover DeepSeek-V4-Flash-0731 forced and strict tool calls in its OpenAI parity fixture  https://github.com/sgl-project/sglang/pull/58072
