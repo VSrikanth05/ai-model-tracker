@@ -3831,3 +3831,16 @@
 🔥 [openclaw/openclaw] PR #222317 test(release): require mock Google AI Ultra OAuth QA for beta  https://github.com/openclaw/openclaw/pull/222317
 🔥 [openclaw/openclaw] PR #222316 ci: validate Google AI Ultra OAuth in stable releases  https://github.com/openclaw/openclaw/pull/222316
 • [openclaw/openclaw] PR #222318 fix(mistral): let users choose reasoning effort for GLM 5.4 and DeepSeek V4.1 Flash  https://github.com/openclaw/openclaw/pull/222318
+
+=== 2026-12-14T12:05:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 ~deepseek/deepseek-pro-latest: out $2/M → out $1.647/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T12:05:56+00:00
+🛰 Hugging Face new repos — 1 new
+🔥 deepseek-ai/DeepSeek-V4.1-Flash-1214  https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+
+=== 2026-12-14T12:06:30+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #74266 [Bugfix] Match Triton FP32 math in qwen3_dflash2 non-CUDA fallbacks  https://github.com/vllm-project/vllm/pull/74266
