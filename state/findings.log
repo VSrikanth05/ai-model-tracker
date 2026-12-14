@@ -3813,3 +3813,7 @@
 === 2026-12-14T09:36:19+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Perf] [NVIDIA] moe: Add H20-3e Triton 3.8.0 MoE configs for Qwen4-35B-A3B (FP8 TP1/2/4, BF16 TP2/4) (#56981)  https://github.com/sgl-project/sglang/commit/4dfbb353d57dfbfda7620279acbfc8e05ee59e16
+
+=== 2026-12-14T09:51:25+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #74235 [Perf][Multimodal] Support multi-tower encoder CUDA graphs for Qwen3-Omni  https://github.com/vllm-project/vllm/pull/74235
