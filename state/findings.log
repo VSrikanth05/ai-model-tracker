@@ -3901,3 +3901,7 @@
 === 2026-12-14T14:51:40+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #58072 [Test] processor: Cover DeepSeek-V4-Flash-0731 forced and strict tool calls in its OpenAI parity fixture  https://github.com/sgl-project/sglang/pull/58072
+
+=== 2026-12-14T15:07:03+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Perf] [NVIDIA] gemm: Reuse small-M W8A16 for Qwen3.6 block-FP8 projections on SM103 (#57971)  https://github.com/sgl-project/sglang/commit/37b34bee50ed714fae7cd419b68051ba65c4c335
