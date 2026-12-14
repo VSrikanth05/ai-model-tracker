@@ -3916,3 +3916,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Fix] openai: Align native Qwen4 tool-result media with prompt order (#55562)  https://github.com/sgl-project/sglang/commit/eb6e9b06eb63b77c6acf7c5cb750cecf227c8d19
 🔥 [BerriAI/litellm] PR #58574 test(translation): add azure_ai sonnet-5-5 and opus-5-5 cross-model rows  https://github.com/BerriAI/litellm/pull/58574
+
+=== 2026-12-14T15:36:24+00:00
+🛰 GitHub model commits — 1 new
+• [openclaw/openclaw] fix(mistral): support GLM 5.4 and DeepSeek reasoning controls and respect custom effort mappings (#222318)  https://github.com/openclaw/openclaw/commit/99f8c3a8f73a69f14c2c5edd4896bb03ee3f58a7
