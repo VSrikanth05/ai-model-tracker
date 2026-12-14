@@ -4022,3 +4022,12 @@
 === 2026-12-14T18:06:47+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Doc] cookbook: Add DeepSeek V4.1 Flash 1214 variant (#58108)  https://github.com/sgl-project/sglang/commit/951b58708b97ee67b4ef2a93a4088b8bae1c5d66
+
+=== 2026-12-14T18:21:15+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #74350 [Model] Support explicit HugeTLB for CPU-offloaded DeepSeek V4.1 Engram tables  https://github.com/vllm-project/vllm/pull/74350
+• [ggml-org/llama.cpp] models: qwen35/qwen35moe: move inp_out_ids crop before wo in last layer (#34046)  https://github.com/ggml-org/llama.cpp/commit/4b6414fa9998281026348a5c3fd5410dd025c09f
+
+=== 2026-12-14T18:21:18+00:00
+🛰 AI company blogs — 1 new
+• At CodeRabbit, a designer turns ideas into software with Codex  https://openai.com/business/customer-stories/coderabbit-design-production-codex
