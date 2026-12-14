@@ -3681,3 +3681,39 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #57836 [DeepSeek-V4.1] Take prefill Indexer request rows from host lengths  https://github.com/sgl-project/sglang/pull/57836
 🔥 [sgl-project/sglang] PR #57833 [Feat] [AMD] pd: Make GLM-5.2 PD disaggregation work on MI355X, and then fast  https://github.com/sgl-project/sglang/pull/57833
+
+=== 2026-12-14T03:54:50+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash: out $0.1992/M → out $0.48/M
+🔥 💲 z-ai/glm-5.1: in $0.9394/M → in $1.4/M; out $2.952/M → out $4.4/M
+• 💲 ~deepseek/deepseek-pro-latest: out $1.647/M → out $2/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T03:54:54+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 💲 subquadratic/subq-savant-1.4: in FREE → in $0.1/M; out FREE → out $0.5/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-14T03:55:28+00:00
+🛰 GitHub model commits — 8 new
+🔥 [ggml-org/llama.cpp] PR #34647 llama : enable Hadamard-folded weights for Qwen4-Exp  https://github.com/ggml-org/llama.cpp/pull/34647
+🔥 [sgl-project/sglang] PR #57878 [Fix] glm5: Prewarm mHC prenorm kernels before serving  https://github.com/sgl-project/sglang/pull/57878
+🔥 [sgl-project/sglang] PR #57853 [Fix] qwen4: Keep RoPE parameters when loading flat text checkpoints  https://github.com/sgl-project/sglang/pull/57853
+🔥 [anomalyco/opencode] PR #70796 feat(core): add Persistent mode reminders for gpt-6.3-astra via session system messages  https://github.com/anomalyco/opencode/pull/70796
+• [vllm-project/vllm] PR #74115 [SP][XPU] Qwen3.5: MXFP8 AG+GEMM for residual SP  https://github.com/vllm-project/vllm/pull/74115
+• [sgl-project/sglang] PR #57866 [Fix] npu: Honor DeepSeek V4 BF16 expert clipping and stream BF16 wo_a weights  https://github.com/sgl-project/sglang/pull/57866
+• [sgl-project/sglang] PR #57857 [Fix] qwen3_asr: Keep audio placeholder lengths aligned across batch rows  https://github.com/sgl-project/sglang/pull/57857
+• [sgl-project/sglang] PR #57855 [Fix] configs: Preserve Qwen3-VL and Qwen3.5 subconfig objects  https://github.com/sgl-project/sglang/pull/57855
+
+=== 2026-12-14T03:55:34+00:00
+🛰 MiniMax pricing — 3 new
+🔥 MiniMax-M4-Highspeed
+• $1.60
+• $6.20
+↗ https://platform.minimax.io/docs/pricing/overview
+
+=== 2026-12-14T03:55:37+00:00
+🛰 MiniMax models intro — 2 new
+🔥 MiniMax-M4-Highspeed
+🔥 High-speed version of MiniMax-M4 with the same performance and ~2–3x output speed. Pay-as-you-go only.
+↗ https://platform.minimax.io/docs/guides/models-intro
