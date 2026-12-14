@@ -3770,3 +3770,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #57940 [Perf] [NPU] Replicate GLM-5.3-Flash KDA output projection for CP prefill  https://github.com/sgl-project/sglang/pull/57940
 • [vllm-project/vllm] PR #74167 [Spec Decode] Support recurrent Markov heads in Qwen3 DSpark drafts  https://github.com/vllm-project/vllm/pull/74167
+
+=== 2026-12-14T06:51:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Recipe] Add Qwen4 SlimQuant W8A8 support on Hygon BW1100 (#73519)  https://github.com/vllm-project/vllm/commit/562f87f1a516b52c5fbf74b93012a32f9170897c
