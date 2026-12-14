@@ -3765,3 +3765,8 @@
 🛰 Gemini web app code — 1 new
 🔥 o9-gq
 ↗ https://gemini.google.com/
+
+=== 2026-12-14T06:36:28+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #57940 [Perf] [NPU] Replicate GLM-5.3-Flash KDA output projection for CP prefill  https://github.com/sgl-project/sglang/pull/57940
+• [vllm-project/vllm] PR #74167 [Spec Decode] Support recurrent Markov heads in Qwen3 DSpark drafts  https://github.com/vllm-project/vllm/pull/74167
