@@ -3868,3 +3868,13 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #74290 [Perf][Qwen4] Reuse the QSA indexer decode/prefill split across indexer groups  https://github.com/vllm-project/vllm/pull/74290
 🔥 [sgl-project/sglang] PR #58047 [Perf] [NVIDIA] qwen4: Give the SM120 MTP draft a private NVFP4 lm_head  https://github.com/sgl-project/sglang/pull/58047
+
+=== 2026-12-14T13:47:34+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.15/M → in $0.026/M; out $0.6/M → out $0.26/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T13:48:20+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #58059 [Test][NPU] Raise qwen3.5-397b w4a8 perf retries to 3; temp nightly only-case run  https://github.com/sgl-project/sglang/pull/58059
