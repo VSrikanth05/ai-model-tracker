@@ -3942,3 +3942,39 @@
 === 2026-12-14T16:36:40+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #58097 [Fix] function_call: Preserve integer digits in Qwen3 Coder number arguments  https://github.com/sgl-project/sglang/pull/58097
+
+=== 2026-12-14T16:50:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 ~deepseek/deepseek-flash-latest: in $0.1/M → in $0.018/M; out $0.4/M → out $0.45/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T16:50:56+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.1/M; out $0.6/M → out $0.4/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-14T16:51:26+00:00
+🛰 MiniMax pricing — 12 new
+🔥 Current model version: DeepSeek-V4.1-Flash-1214
+• Back to top LLM Official Models
+• Third-Party Models
+• Recharge Now Official Models
+• DeepSeek-Flash (Peak)
+• $0.30
+• $1.20
+• $0.006
+• DeepSeek-Flash (Off-peak)
+• $0.003
+• DeepSeek-Flash
+• follows DeepSeek’s official peak/off-peak schedule: Peak is 01:00–04:00 and 06:00–10:00 UTC Monday through Friday (excluding Chinese public holidays), and all other hours, weekends, and Chinese public holidays are Off-peak (50% off).
+↗ https://platform.minimax.io/docs/pricing/overview
+
+=== 2026-12-14T16:51:28+00:00
+🛰 MiniMax models intro — 6 new
+• Back to top LLM
+• See Compare Models for cross-model capabilities and parameter support.
+• Official Models
+• Third-Party Models
+• DeepSeek-Flash
+• DeepSeek V4.1 Flash (1214) third-party model with 1M context, text/image input, and toggleable thinking.
+↗ https://platform.minimax.io/docs/guides/models-intro
