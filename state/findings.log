@@ -3933,3 +3933,12 @@
 === 2026-12-14T16:06:38+00:00
 🛰 GitHub model commits — 1 new
 🔥 [huggingface/transformers] Keep Qwen4's residual streams in their dtype after the PLE layer under autocast (#51928)  https://github.com/huggingface/transformers/commit/9682135a77461179bc0e9e4cfeb9139578800f4f
+
+=== 2026-12-14T16:35:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.8-27b: in $0.45/M → in $0.035/M; out $3/M → out $1.5/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T16:36:40+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #58097 [Fix] function_call: Preserve integer digits in Qwen3 Coder number arguments  https://github.com/sgl-project/sglang/pull/58097
