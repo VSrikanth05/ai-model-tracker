@@ -3734,3 +3734,9 @@
 === 2026-12-14T05:21:15+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #57916 [Doc] cookbook: Add CUDA IPC transport to GLM-5.3-Flash with its measured TTFT and KV cost  https://github.com/sgl-project/sglang/pull/57916
+
+=== 2026-12-14T05:36:12+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #74154 [Bugfix][DeepSeek-V4] Fix CuTeDSL sparse-attn compressor 1D metadata alignment for DBO slices  https://github.com/vllm-project/vllm/pull/74154
+🔥 [anomalyco/opencode] feat(core): add a GPT-6.3 Astra system prompt (#70836)  https://github.com/anomalyco/opencode/commit/f938afaf78fb42923bfcff44ccb4c05875ccf6a3
+• [ggml-org/llama.cpp] PR #34657 distilled : add qwen3.5-4b hexagon plugin  https://github.com/ggml-org/llama.cpp/pull/34657
