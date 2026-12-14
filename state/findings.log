@@ -3744,3 +3744,14 @@
 === 2026-12-14T05:51:15+00:00
 🛰 GitHub model commits — 1 new
 🔥 [ggml-org/llama.cpp] PR #34660 distilled : Qwen4-35B-A3B Hexagon Plugin   https://github.com/ggml-org/llama.cpp/pull/34660
+
+=== 2026-12-14T06:06:00+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.15/M → in $0.3/M; out $0.6/M → out $1.2/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.0675/M → in $0.09/M; out $0.2025/M → out $0.27/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T06:06:24+00:00
+🛰 GitHub model commits — 2 new
+🔥 [ggml-org/llama.cpp] PR #34663 distilled :  Qwen4-35B-A3B Metal Plugin  https://github.com/ggml-org/llama.cpp/pull/34663
+• [ggml-org/llama.cpp] PR #34661 distilled :  Qwen3.5-4B Metal Plugin  https://github.com/ggml-org/llama.cpp/pull/34661
