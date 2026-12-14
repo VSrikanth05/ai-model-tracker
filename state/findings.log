@@ -3844,3 +3844,13 @@
 === 2026-12-14T12:06:30+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #74266 [Bugfix] Match Triton FP32 math in qwen3_dflash2 non-CUDA fallbacks  https://github.com/vllm-project/vllm/pull/74266
+
+=== 2026-12-14T12:35:52+00:00
+🛰 OpenRouter models — 2 new
+🔥 deepseek/deepseek-v4.1-flash-1214 — DeepSeek: DeepSeek V4.1 Flash 1214  [in $0.15/M, out $0.6/M, 1.05M ctx]
+• 💲 ~deepseek/deepseek-flash-latest: in $0.026/M → in $0.15/M; out $0.26/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T12:36:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #74276 [Recipe] DeepSeek-V4.1-Flash: add the 1214 checkpoint as an opt-in variant  https://github.com/vllm-project/vllm/pull/74276
