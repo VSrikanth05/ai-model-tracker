@@ -3920,3 +3920,7 @@
 === 2026-12-14T15:36:24+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] fix(mistral): support GLM 5.4 and DeepSeek reasoning controls and respect custom effort mappings (#222318)  https://github.com/openclaw/openclaw/commit/99f8c3a8f73a69f14c2c5edd4896bb03ee3f58a7
+
+=== 2026-12-14T15:51:31+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #74314 [Qwen4Exp][HiSparse] Support the NVFP4 KV cache with HiSparse on SM11x-12x  https://github.com/vllm-project/vllm/pull/74314
