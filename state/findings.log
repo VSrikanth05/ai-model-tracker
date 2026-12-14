@@ -3924,3 +3924,12 @@
 === 2026-12-14T15:51:31+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #74314 [Qwen4Exp][HiSparse] Support the NVFP4 KV cache with HiSparse on SM11x-12x  https://github.com/vllm-project/vllm/pull/74314
+
+=== 2026-12-14T16:05:50+00:00
+🛰 OpenRouter models — 1 new
+• 💲 nvidia/nemotron-3.5-lightning: in $0.02/M → in $0.03/M; out $0.09/M → out $0.15/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T16:06:38+00:00
+🛰 GitHub model commits — 1 new
+🔥 [huggingface/transformers] Keep Qwen4's residual streams in their dtype after the PLE layer under autocast (#51928)  https://github.com/huggingface/transformers/commit/9682135a77461179bc0e9e4cfeb9139578800f4f
