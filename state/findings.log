@@ -4059,3 +4059,75 @@
 === 2026-12-14T19:21:25+00:00
 🛰 AI company blogs — 1 new
 • Meet Skydive  https://openai.com/index/meet-skydive
+
+=== 2026-12-14T21:45:15+00:00
+🛰 Vercel AI Gateway models — 3 new
+🔥 nace-ai/drex-max-v2 — Drex Max v2  [in $0.04/M, out FREE, 262K ctx]
+🔥 subquadratic/subq-snap-1.3 — SubQ Snap 1.3  [in FREE, out FREE, 393K ctx]
+🔥 💲 subquadratic/subq-savant-1.4: in $0.1/M → in FREE; out $0.5/M → out FREE
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-14T21:45:41+00:00
+🛰 npm CLI packages — 21 new
+🔥 @anthropic-ai/claude-code stable → 2.1.345  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.345
+🔥 @anthropic-ai/claude-code latest → 2.1.347  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.347
+🔥 claude-remote-container-iddefaultheaders   (in @anthropic-ai/claude-code-linux-x64 2.1.347 code)
+🔥 o5-bminthe   (in @anthropic-ai/claude-code-linux-x64 2.1.347 code)
+🔥 claude-directory-proof.jsonccs   (in @anthropic-ai/claude-code-linux-x64 2.1.347 code)
+🔥 kimi-codeplugin   (in @anthropic-ai/claude-code-linux-x64 2.1.347 code)
+🔥 claude-daemonffl   (in @anthropic-ai/claude-code-linux-x64 2.1.347 code)
+🔥 claude-plugins-officialconversation   (in @anthropic-ai/claude-code-linux-x64 2.1.347 code)
+🔥 claude-plansquery   (in @anthropic-ai/claude-code-linux-x64 2.1.347 code)
+🔥 o9-po   (in @anthropic-ai/claude-code-linux-x64 2.1.347 code)
+🔥 claude-code.hostonlynativetoolthe   (in @anthropic-ai/claude-code-linux-x64 2.1.347 code)
+🔥 claude-team-lead-entry-v1claude-team-lead-tools-v   (in @anthropic-ai/claude-code-linux-x64 2.1.347 code)
+🔥 claude-folderyes-sessionyes   (in @anthropic-ai/claude-code-linux-x64 2.1.347 code)
+🔥 claude-uploadsnames   (in @anthropic-ai/claude-code-linux-x64 2.1.347 code)
+🔥 claude-runner-settings-loadednet.kovidgoyal.kitty   (in @anthropic-ai/claude-code-linux-x64 2.1.347 code)
+…and 6 more
+
+=== 2026-12-14T21:45:44+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.347  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-14T21:46:16+00:00
+🛰 GitHub model commits — 7 new
+🔥 [vllm-project/vllm] [Model] Add RedHat NVFP4 Qwen4 recipe (#74366)  https://github.com/vllm-project/vllm/commit/082951b789551a85f4469b2785137b9daea7c6a8
+🔥 [vllm-project/vllm] PR #74366 [Model] Add RedHat NVFP4 Qwen4 recipe  https://github.com/vllm-project/vllm/pull/74366
+🔥 [sgl-project/sglang] [Doc] cookbook: Add CUDA IPC transport to GLM-5.3-Flash with its measured TTFT and KV cost (#57916)  https://github.com/sgl-project/sglang/commit/028699542e74174480762d37088365431f914ae8
+🔥 [sgl-project/sglang] PR #58146 [Perf] [NVIDIA] moe: Add H200 block-FP8 Triton fused MoE configs for Qwen4-35B-A3B (E=256, N=512)  https://github.com/sgl-project/sglang/pull/58146
+• [ollama/ollama] PR #20493 model/renderers: align DeepSeek V4.1 publisher templates  https://github.com/ollama/ollama/pull/20493
+• [sgl-project/sglang] PR #58149 [Fix] gemma4: Honor vision activation clipping configuration  https://github.com/sgl-project/sglang/pull/58149
+• [sgl-project/sglang] PR #58138 [Doc] cookbook: Recommend --enable-strict-thinking for Qwen3.8-Flash-Next coding agents  https://github.com/sgl-project/sglang/pull/58138
+
+=== 2026-12-14T21:46:20+00:00
+🛰 Claude API release notes — 8 new
+🔥 The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01
+🔥 beta header. A request without the header must include a valid anthropic-version
+🔥 CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins, publish new versions from their own pipelines, and control who can use each plugin.
+• December 14, 2026
+• header. Its response has content_scan.reason
+• values with underscores in place of hyphens, such as credential_exposure
+• for credential-exposure
+• . SDK and ant
+↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-14T21:46:23+00:00
+🛰 Claude Code changelog — 110 new
+🔥 - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps
+🔥 - Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to allow it once
+🔥 - Added `/desktop` and `claude --desktop` for people signed in with an API key or a Console account; `/desktop` asks before it copies your session to Claude Desktop
+🔥 - Added skills from MCP servers (beta) on Bedrock, Vertex, Foundry and other clouds, though not in `claude -p`, if an admin sets `disableDirectMcpSkills` to `false` in managed settings
+🔥 - Added MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; `CLAUDE_CODE_DISABLE_MCP_TASKS=1` turns them off
+🔥 - Added a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in `claude -p`, and as a date in `claude auth status`
+🔥 - Added search to Claude's Artifact tool, so that it can find your artifacts by title
+🔥 - Added a warning when removing a plugin marketplace or running `claude plugin prune` can't delete a plugin's saved options or secrets
+🔥 - Added a warning to `/logout` and `claude auth logout` that names the MCP server logins that could not be revoked
+🔥 - Fixed Claude being told to carry on with its last task and ask you nothing after `/compact`, or when a compaction runs just before your new prompt
+🔥 - Fixed auto mode ignoring what you say when it decides what to allow: to a running subagent, in the terminal when you decline a prompt or plan, and, behind gateways, in answer to Claude's questions
+🔥 - Fixed `WebFetch` allow rules not covering pages that Claude reads through a subagent: auto mode reviewed each one, and an `ask` rule for `Agent` made them ask, or fail in `claude -p`
+🔥 - Fixed Claude Code telling you to run `/login` or sign in when a firewall, proxy or organization policy refuses a request (403)
+🔥 - Fixed Re-authenticate in `/mcp` signing you out of some servers; to revoke the old token, choose Clear authentication first (anthropics/claude-code#113862)
+🔥 - Fixed MCP tools missing or out of date for a whole session when an HTTP server's first list of them is cut off, or they change while Claude Code loads them
+…and 95 more
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
