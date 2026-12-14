@@ -3726,3 +3726,7 @@
 === 2026-12-14T04:36:29+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #57896 [Feat] DeepSeek-V4.1: Enable prefix caching and HiCache for pipeline-parallel PD prefill  https://github.com/sgl-project/sglang/pull/57896
+
+=== 2026-12-14T04:51:35+00:00
+🛰 GitHub model commits — 1 new
+🔥 [anomalyco/opencode] PR #70836 feat(core): add a GPT-6.3 Astra system prompt  https://github.com/anomalyco/opencode/pull/70836
