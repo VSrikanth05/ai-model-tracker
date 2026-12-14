@@ -3878,3 +3878,7 @@
 === 2026-12-14T13:48:20+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #58059 [Test][NPU] Raise qwen3.5-397b w4a8 perf retries to 3; temp nightly only-case run  https://github.com/sgl-project/sglang/pull/58059
+
+=== 2026-12-14T14:22:20+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #74303 [RL] Add a Qwen4 rollout alignment recipe for tensor-parallel inference  https://github.com/vllm-project/vllm/pull/74303
