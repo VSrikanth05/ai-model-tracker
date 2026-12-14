@@ -3657,3 +3657,8 @@
 === 2026-12-14T00:21:27+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #74099 [Bugfix] Do not initialize CUDA when importing Qwen3.5 models  https://github.com/vllm-project/vllm/pull/74099
+
+=== 2026-12-14T00:36:11+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #74101 [Bugfix] Fix Qwen3/Qwen4EngineToolParser on embedded closing tags  https://github.com/vllm-project/vllm/pull/74101
+• [vllm-project/vllm] PR #74100 [Bugfix] Fix DeepSeekV31ToolParser streaming under multi-token bursts  https://github.com/vllm-project/vllm/pull/74100
