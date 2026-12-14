@@ -3740,3 +3740,7 @@
 🔥 [vllm-project/vllm] PR #74154 [Bugfix][DeepSeek-V4] Fix CuTeDSL sparse-attn compressor 1D metadata alignment for DBO slices  https://github.com/vllm-project/vllm/pull/74154
 🔥 [anomalyco/opencode] feat(core): add a GPT-6.3 Astra system prompt (#70836)  https://github.com/anomalyco/opencode/commit/f938afaf78fb42923bfcff44ccb4c05875ccf6a3
 • [ggml-org/llama.cpp] PR #34657 distilled : add qwen3.5-4b hexagon plugin  https://github.com/ggml-org/llama.cpp/pull/34657
+
+=== 2026-12-14T05:51:15+00:00
+🛰 GitHub model commits — 1 new
+🔥 [ggml-org/llama.cpp] PR #34660 distilled : Qwen4-35B-A3B Hexagon Plugin   https://github.com/ggml-org/llama.cpp/pull/34660
