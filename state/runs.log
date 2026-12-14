@@ -579,3 +579,4 @@
 2026-12-14 22:07 IST  ok=22 errors=0 new=2  took=78s  new from: OpenRouter models (1), GitHub model commits (1)
 2026-12-14 22:21 IST  ok=22 errors=0 new=20  took=47s  new from: OpenRouter models (1), Vercel AI Gateway models (1), MiniMax pricing (12), MiniMax models intro (6)
 2026-12-14 22:37 IST  ok=21 errors=1 new=4  took=65s  new from: OpenRouter models (1), Vercel AI Gateway models (3)  failed: npm CLI packages
+2026-12-14 22:51 IST  ok=22 errors=0 new=10  took=46s  new from: OpenRouter models (5), GitHub model commits (4), AI company blogs (1)
