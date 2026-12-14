@@ -3863,3 +3863,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] [Recipe] DeepSeek-V4.1-Flash: add the 1214 checkpoint as an opt-in variant (#74276)  https://github.com/vllm-project/vllm/commit/3c1f1a8afc11d9c6029734740b7a623ad78208dd
 🔥 [vllm-project/vllm] PR #74287 [Perf][ROCm][Qwen4Exp] Run each RDNA4 hyper-connection site as two Triton kernels  https://github.com/vllm-project/vllm/pull/74287
+
+=== 2026-12-14T13:21:37+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #74290 [Perf][Qwen4] Reuse the QSA indexer decode/prefill split across indexer groups  https://github.com/vllm-project/vllm/pull/74290
+🔥 [sgl-project/sglang] PR #58047 [Perf] [NVIDIA] qwen4: Give the SM120 MTP draft a private NVFP4 lm_head  https://github.com/sgl-project/sglang/pull/58047
