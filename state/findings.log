@@ -3755,3 +3755,13 @@
 🛰 GitHub model commits — 2 new
 🔥 [ggml-org/llama.cpp] PR #34663 distilled :  Qwen4-35B-A3B Metal Plugin  https://github.com/ggml-org/llama.cpp/pull/34663
 • [ggml-org/llama.cpp] PR #34661 distilled :  Qwen3.5-4B Metal Plugin  https://github.com/ggml-org/llama.cpp/pull/34661
+
+=== 2026-12-14T06:21:33+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #57935 [Perf] [AMD] moe: Add gfx1151 block-FP8 Triton tiles for Qwen4-35B-A3B  https://github.com/sgl-project/sglang/pull/57935
+🔥 [sgl-project/sglang] PR #57933 [Perf] [NPU] dcp: Replicate the GLM-5.2 Q projection for decode and verification  https://github.com/sgl-project/sglang/pull/57933
+
+=== 2026-12-14T06:21:41+00:00
+🛰 Gemini web app code — 1 new
+🔥 o9-gq
+↗ https://gemini.google.com/
