@@ -3774,3 +3774,8 @@
 === 2026-12-14T06:51:19+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] [Recipe] Add Qwen4 SlimQuant W8A8 support on Hygon BW1100 (#73519)  https://github.com/vllm-project/vllm/commit/562f87f1a516b52c5fbf74b93012a32f9170897c
+
+=== 2026-12-14T07:06:27+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #74180 [ROCm][Model] Qwen4 QSA: fused prepare and BF16-expanded prefill for Octave KV caches  https://github.com/vllm-project/vllm/pull/74180
+🔥 [vllm-project/vllm] PR #74179 [ROCm][Attention] octave3_mla for sparse MLA models with rope (GLM-5.3, Kimi-K3.1)  https://github.com/vllm-project/vllm/pull/74179
