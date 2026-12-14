@@ -3854,3 +3854,7 @@
 === 2026-12-14T12:36:22+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #74276 [Recipe] DeepSeek-V4.1-Flash: add the 1214 checkpoint as an opt-in variant  https://github.com/vllm-project/vllm/pull/74276
+
+=== 2026-12-14T12:51:24+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #74279 [Perf][SM90] Fuse GLM-5.3-Flash block-FP8 gate/up and clamped SwiGLU  https://github.com/vllm-project/vllm/pull/74279
