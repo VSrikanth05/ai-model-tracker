@@ -3717,3 +3717,8 @@
 🔥 MiniMax-M4-Highspeed
 🔥 High-speed version of MiniMax-M4 with the same performance and ~2–3x output speed. Pay-as-you-go only.
 ↗ https://platform.minimax.io/docs/guides/models-intro
+
+=== 2026-12-14T04:05:50+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.3/M → in $0.15/M; out $1.2/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
