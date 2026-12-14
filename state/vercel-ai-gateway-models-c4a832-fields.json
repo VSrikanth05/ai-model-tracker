@@ -2728,5 +2728,20 @@
   "0.0000001",
   "0.0000004",
   "1048576"
+ ],
+ "klingai/kling-4.0": [
+  null,
+  null,
+  "0"
+ ],
+ "klingai/kling-4.0-flash": [
+  null,
+  null,
+  "0"
+ ],
+ "klingai/kling-image-4.0": [
+  null,
+  null,
+  "0"
  ]
 }

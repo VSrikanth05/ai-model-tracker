@@ -3978,3 +3978,15 @@
 • DeepSeek-Flash
 • DeepSeek V4.1 Flash (1214) third-party model with 1M context, text/image input, and toggleable thinking.
 ↗ https://platform.minimax.io/docs/guides/models-intro
+
+=== 2026-12-14T17:06:04+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 moonshotai/kimi-k3: in $1.5/M → in $0.192/M; out $7.5/M → out $15.9/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T17:06:06+00:00
+🛰 Vercel AI Gateway models — 3 new
+• klingai/kling-4.0 — Kling 4.0  [?, ?, 0K ctx]
+• klingai/kling-4.0-flash — Kling 4.0 Flash  [?, ?, 0K ctx]
+• klingai/kling-image-4.0 — Kling Image 4.0  [?, ?, 0K ctx]
+↗ https://vercel.com/ai-gateway/models
