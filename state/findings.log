@@ -4051,3 +4051,11 @@
 === 2026-12-14T19:06:24+00:00
 🛰 GitHub model commits — 1 new
 🔥 [ollama/ollama] mlxrunner: QSA fused Metal kernels for Qwen4 and 3.8 flash next sparse attention (#20342)  https://github.com/ollama/ollama/commit/b02e68f02fdd82ac8ec696137a16f712d5a73454
+
+=== 2026-12-14T19:21:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #58130 [Perf] dspark: DeepSeek-V4.1 DSpark decode steps, PD admission and megakernel hooks for Rubin  https://github.com/sgl-project/sglang/pull/58130
+
+=== 2026-12-14T19:21:25+00:00
+🛰 AI company blogs — 1 new
+• Meet Skydive  https://openai.com/index/meet-skydive
