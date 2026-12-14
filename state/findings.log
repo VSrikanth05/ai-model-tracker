@@ -3779,3 +3779,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #74180 [ROCm][Model] Qwen4 QSA: fused prepare and BF16-expanded prefill for Octave KV caches  https://github.com/vllm-project/vllm/pull/74180
 🔥 [vllm-project/vllm] PR #74179 [ROCm][Attention] octave3_mla for sparse MLA models with rope (GLM-5.3, Kimi-K3.1)  https://github.com/vllm-project/vllm/pull/74179
+
+=== 2026-12-14T07:36:18+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Recipe] Qwen4-35B-A3B: note the NVFP4 draft lm_head for RTX PRO 6000 (#73784)  https://github.com/vllm-project/vllm/commit/6a7917ef076c0f766c9db9963a120fb7bc1f82c6
