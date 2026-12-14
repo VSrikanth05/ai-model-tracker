@@ -3653,3 +3653,7 @@
 🛰 Anthropic news — 1 new
 • December 14, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-14T00:21:27+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #74099 [Bugfix] Do not initialize CUDA when importing Qwen3.5 models  https://github.com/vllm-project/vllm/pull/74099
