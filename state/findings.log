@@ -3788,3 +3788,7 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.7-plus: in $0.2208/M → in $0.32/M; out $0.8808/M → out $1.28/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T08:06:13+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #57971 [Perf] [NVIDIA] gemm: Reuse small-M W8A16 for Qwen3.6 block-FP8 projections on SM103  https://github.com/sgl-project/sglang/pull/57971
