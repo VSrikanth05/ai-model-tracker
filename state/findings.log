@@ -3730,3 +3730,7 @@
 === 2026-12-14T04:51:35+00:00
 🛰 GitHub model commits — 1 new
 🔥 [anomalyco/opencode] PR #70836 feat(core): add a GPT-6.3 Astra system prompt  https://github.com/anomalyco/opencode/pull/70836
+
+=== 2026-12-14T05:21:15+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #57916 [Doc] cookbook: Add CUDA IPC transport to GLM-5.3-Flash with its measured TTFT and KV cost  https://github.com/sgl-project/sglang/pull/57916
