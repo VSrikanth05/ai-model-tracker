@@ -3639,3 +3639,17 @@
 === 2026-12-13T23:51:25+00:00
 🛰 GitHub model commits — 1 new
 🔥 [openclaw/openclaw] PR #221951 fix: keep GPT-6.3 Astra reasoning across tool calls through ClawRouter  https://github.com/openclaw/openclaw/pull/221951
+
+=== 2026-12-14T00:05:52+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.14/M → in $0.0498/M; out $0.42/M → out $0.1992/M
+• 💲 thinkingmachines/inkling-2-mini: in $0.06/M → in $0.075/M; out $0.24/M → out $0.3/M
+• 💲 reflection/beam-1.0-501b-a23b: in $0.3/M → in $0.25/M
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.45/M; out $1.35/M → out $3/M
+• 💲 qwen/qwen3.6-27b: in $0.249/M → in $0.32/M; out $2.43/M → out $3.2/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-14T00:06:24+00:00
+🛰 Anthropic news — 1 new
+• December 14, 2026
+↗ https://www.anthropic.com/news
