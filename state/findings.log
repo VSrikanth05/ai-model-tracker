@@ -4396,3 +4396,8 @@
 === 2026-12-15T13:36:28+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #58452 [Fix] function_call: Gate Qwen4 <tool_call> and </tool_call> markers on control token IDs  https://github.com/sgl-project/sglang/pull/58452
+
+=== 2026-12-15T13:51:26+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Test] [NPU] HiCache: add GLM-5.3 1P1D 16P DCP dummy case (#58444)  https://github.com/sgl-project/sglang/commit/5cd87a12cb71d413754905c440c560dcaa811499
+🔥 [BerriAI/litellm] PR #58777 feat(cost-map): add lyceum/deepseek/deepseek-v4.1-flash-1214  https://github.com/BerriAI/litellm/pull/58777
