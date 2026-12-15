@@ -4368,3 +4368,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [anomalyco/opencode] docs(console): rename DeepSeek V4.1 Flash Fast/Ultra Fast to 1214 (#71306)  https://github.com/anomalyco/opencode/commit/f07f2eac5f3caac8ca4630c480b3de04e9730692
 🔥 [anomalyco/opencode] PR #71306 docs(console): rename DeepSeek V4.1 Flash Fast/Ultra Fast to 1214  https://github.com/anomalyco/opencode/pull/71306
+
+=== 2026-12-15T12:35:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.076/M → in $0.085/M; out $0.112/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
