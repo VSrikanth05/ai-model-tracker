@@ -4239,3 +4239,13 @@
 === 2026-12-15T07:51:20+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #74551 [Bugfix][Multimodal] Fix GLM-5.3 incorrect video token budgets for encoder cache profiling  https://github.com/vllm-project/vllm/pull/74551
+
+=== 2026-12-15T08:05:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 inclusionai/ling-3.1-flash: in $0.3/M → in $0.075/M; out $0.9/M → out $0.225/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T08:06:34+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #58359 [Feat] [Ascend] qwen4_exp: Support Qwen4-35B-A3B-W4A8 on A3  https://github.com/sgl-project/sglang/pull/58359
+🔥 [sgl-project/sglang] PR #58357 [Feat] [Intel] cp: Support prefill CP on XPU for dense, DSA and Qwen4-Exp models  https://github.com/sgl-project/sglang/pull/58357
