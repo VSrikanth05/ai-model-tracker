@@ -4350,3 +4350,16 @@
 === 2026-12-15T11:51:18+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] [Qwen4Exp] cleanup qwen_sparse_attention layer type (#72647)  https://github.com/vllm-project/vllm/commit/4e91ab8e1fcf1f4ce688e56bdb4534c0fa6f862d
+
+=== 2026-12-15T12:05:51+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.018/M → in $0.15/M; out $0.38/M → out $0.6/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.018/M → in $0.15/M; out $0.38/M → out $0.6/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.076/M; out $0.125/M → out $0.112/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T12:06:24+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] PR #58437 [Perf] DeepSeek-V4.1/prefill: Batch incoming requests on standalone prefill workers  https://github.com/sgl-project/sglang/pull/58437
+🔥 [sgl-project/sglang] PR #58436 [Perf] [NVIDIA] DeepSeek-V4.1/decode: Shard vocabulary projections and fuse expert exchange on Hopper  https://github.com/sgl-project/sglang/pull/58436
+• [vllm-project/vllm] [Perf][MoE] Add tuned Triton FusedMoE configs for Gemma 4 26B-A4B (E=128) (#60504)  https://github.com/vllm-project/vllm/commit/6997069cefe459157c08d19c876fd0d8b14cfd4d
