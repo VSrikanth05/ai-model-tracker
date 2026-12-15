@@ -4316,3 +4316,8 @@
 === 2026-12-15T10:36:25+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Test] [NPU] qwen3.6-27b: update GPQA sampling config and accuracy baseline (#58277)  https://github.com/sgl-project/sglang/commit/a9c1efc2fded6c7f9173850792f22b3613173630
+
+=== 2026-12-15T10:50:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.111/M
+↗ https://openrouter.ai/models?order=newest
