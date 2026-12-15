@@ -37507,12 +37507,12 @@
  "global.openai.gpt-6.3-astra": [
   "8e-06",
   "4e-05",
-  "922000"
+  "920000"
  ],
  "us.openai.gpt-6.3-astra": [
   "8.8e-06",
   "4.4e-05",
-  "922000"
+  "920000"
  ],
  "mistral/glm-5-latest-short": [
   null,
@@ -37703,5 +37703,20 @@
   null,
   null,
   null
+ ],
+ "databricks/databricks-deepseek-v4-1-flash-1017-fast": [
+  "5.9997e-07",
+  "2.40002e-06",
+  "1048576"
+ ],
+ "databricks/system.ai.gpt-6-3-astra": [
+  "8e-06",
+  "4e-05",
+  "922000"
+ ],
+ "bedrock_mantle/openai.gpt-6.3-astra": [
+  "8.8e-06",
+  "4.4e-05",
+  "920000"
  ]
 }
