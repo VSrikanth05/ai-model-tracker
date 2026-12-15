@@ -4211,3 +4211,16 @@
 === 2026-12-15T06:51:18+00:00
 🛰 GitHub model commits — 1 new
 🔥 [openclaw/openclaw] PR #222950 fix: let a new Google AI Ultra plan sign-in start a fresh seven days  https://github.com/openclaw/openclaw/pull/222950
+
+=== 2026-12-15T07:05:51+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.08/M → in $0.018/M; out $0.1/M → out $0.2/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.08/M → in $0.018/M; out $0.1/M → out $0.2/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T07:06:25+00:00
+🛰 GitHub model commits — 4 new
+🔥 [sgl-project/sglang] PR #58344 [Perf] [NVIDIA] qwen4: Port the SM120 single-request stack from the qwen4 branch  https://github.com/sgl-project/sglang/pull/58344
+🔥 [sgl-project/sglang] PR #58337 [Perf] [AMD] deepseek-v4.1: Token-parallel prefill on gfx942  https://github.com/sgl-project/sglang/pull/58337
+🔥 [openclaw/openclaw] fix: let a new Google AI Ultra plan sign-in start a fresh seven days (#222950)  https://github.com/openclaw/openclaw/commit/f58b505bd57777d9eecedff6cfea9e27b861ad52
+• [sgl-project/sglang] PR #58345 [Perf] qwen3_5: Fuse GDN RMSNorm+SiLU+UE8M0 FP8 quant and use zero-copy strided views in target_verify  https://github.com/sgl-project/sglang/pull/58345
