@@ -4329,3 +4329,11 @@
 • 💲 qwen/qwen3.5-9b: in $0.075/M → in $0.085/M; out $0.111/M → out $0.125/M
 • 💲 z-ai/glm-4.7: in $0.6/M → in $0.4/M; out $2.2/M → out $1.75/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T11:21:19+00:00
+🛰 GitHub model commits — 5 new
+🔥 [vllm-project/vllm] PR #74602 [Perf][Qwen4Exp] Tune BF16 QSA prefill scoring on H20  https://github.com/vllm-project/vllm/pull/74602
+🔥 [sgl-project/sglang] PR #58429 [Feat] [NPU] dsv4: Add grouped INT8 KV and indexer caches for DeepSeek-V4.1 Flash on 910B  https://github.com/sgl-project/sglang/pull/58429
+• [sgl-project/sglang] [Fix] [NPU] qwen3.5: :bug: Support ModelSlim mixed gate/up precision (#44364)  https://github.com/sgl-project/sglang/commit/525bcaafb357623c3885b936906e231c780bf086
+• [anomalyco/opencode] docs: update DeepSeek V4.1 Flash display names to 1214 (#71278)  https://github.com/anomalyco/opencode/commit/9898e5b2738acf371ff1d26baede4eea50ff8b34
+• [anomalyco/opencode] PR #71278 docs: update DeepSeek V4.1 Flash display names to 1214  https://github.com/anomalyco/opencode/pull/71278
