@@ -4521,3 +4521,38 @@
 === 2026-12-15T17:06:05+00:00
 🛰 npm CLI packages — 1 new
 🔥 @openai/codex alpha → 0.179.0-alpha.4  https://www.npmjs.com/package/@openai/codex/v/0.179.0-alpha.4
+
+=== 2026-12-15T17:20:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.071/M; out $0.125/M → out $0.104/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T17:21:23+00:00
+🛰 npm CLI packages — 14 new
+🔥 @anthropic-ai/claude-code next → 2.1.348  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.348
+🔥 claude-in-chromeabcdefghijklmnopqrstuvxyzabcdefgh   (in @anthropic-ai/claude-code-linux-x64 2.1.348 code)
+🔥 claude-science-pluginbot   (in @anthropic-ai/claude-code-linux-x64 2.1.348 code)
+🔥 claude-codemklinkprotobufjssw   (in @anthropic-ai/claude-code-linux-x64 2.1.348 code)
+🔥 claude-in-staticinitializationuwire   (in @anthropic-ai/claude-code-linux-x64 2.1.348 code)
+🔥 claude-code.d.ts-05bcc8c2.txt.zst   (in @anthropic-ai/claude-code-linux-x64 2.1.348 code)
+🔥 claude-hfiattributionproject   (in @anthropic-ai/claude-code-linux-x64 2.1.348 code)
+🔥 claude-code-memory-asked-fromcapabilitiesenvvar   (in @anthropic-ai/claude-code-linux-x64 2.1.348 code)
+🔥 claude-mcp-browser-bridge-schema   (in @anthropic-ai/claude-code-linux-x64 2.1.348 code)
+🔥 claude-code-keeper.config   (in @anthropic-ai/claude-code-linux-x64 2.1.348 code)
+🔥 claude-code-jetbrains-pluginthe   (in @anthropic-ai/claude-code-linux-x64 2.1.348 code)
+🔥 claude-science-mac-gpu.json   (in @anthropic-ai/claude-code-linux-x64 2.1.348 code)
+🔥 claude-science-plugin.local   (in @anthropic-ai/claude-code-linux-x64 2.1.348 code)
+🔥 claude-docsthis   (in @anthropic-ai/claude-code-linux-x64 2.1.348 code)
+
+=== 2026-12-15T17:21:48+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] [ROCm][Perf][Attention] AITER gluon attention backend for Qwen3.8-27B (#65248)  https://github.com/vllm-project/vllm/commit/b6d55ee1f4109d894c8546ce50803ec4a669a2a6
+🔥 [openclaw/openclaw] PR #223444 feat(qwen): apply the GLM-5 profile default on Token Plan routes  https://github.com/openclaw/openclaw/pull/223444
+
+=== 2026-12-15T17:21:51+00:00
+🛰 Anthropic news — 4 new
+🔥 Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine
+🔥 How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.
+• 290
+• Dec 15, 2026
+↗ https://www.anthropic.com/news
