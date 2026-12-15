@@ -4922,3 +4922,13 @@
 === 2026-12-15T23:06:21+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] PR #223811 refactor(openrouter): share the DeepSeek V4 effort default across request paths  https://github.com/openclaw/openclaw/pull/223811
+
+=== 2026-12-15T23:35:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.077/M → in $0.085/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T23:36:25+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #58559 [Perf] multimodal/cache: Serve resent DeepSeek-V4.1 screenshots from the preprocess cache  https://github.com/sgl-project/sglang/pull/58559
+• [ollama/ollama] gemma4: preserve tool parameters named after schema keywords (#20507)  https://github.com/ollama/ollama/commit/7f4a910a944002148aa8a26edb64cb7959319d21
