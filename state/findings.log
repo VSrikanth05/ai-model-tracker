@@ -4254,3 +4254,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] [Model][GLM-5.3] Load ModelOpt mixed-precision checkpoints into BF16 attention and vision (#66882)  https://github.com/vllm-project/vllm/commit/93036401f68afd7d95dbd012fc8b40773fbbb144
 • [sgl-project/sglang] PR #58368 [Perf] [Intel] gemma4: Optimize TP2 SHM AllReduce and add AllReduce-RMSNorm fusion  https://github.com/sgl-project/sglang/pull/58368
+
+=== 2026-12-15T08:36:18+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] PR #58755 feat(cost-map): add baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214  https://github.com/BerriAI/litellm/pull/58755
+• [sgl-project/sglang] PR #58378 [Perf] [NVIDIA] moe: Reduce SM90 MegaMoE workspace memory by 51.8% with adaptive tiling for Qwen3.5  https://github.com/sgl-project/sglang/pull/58378
