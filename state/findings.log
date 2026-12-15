@@ -4265,3 +4265,14 @@
 🔥 [sgl-project/sglang] PR #58386 [Feat] [Intel] Qwen4 MoE on Intel XPU: TP2 online FP8 serving and decode monokernels  https://github.com/sgl-project/sglang/pull/58386
 • [vllm-project/vllm] PR #74567 [Performance][Multimodal] Add opt-in reduced JPEG decoding for DeepSeek V4.1  https://github.com/vllm-project/vllm/pull/74567
 • [sgl-project/sglang] PR #58383 [Feature] function_call: Stream DeepSeek V4.1 DSML tool names before arguments close  https://github.com/sgl-project/sglang/pull/58383
+
+=== 2026-12-15T09:06:01+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.111/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T09:06:34+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #74576 [XPU] Enable DeepSeek-V4/V4.1 Flash modeling and Token-Parallel Attention with DeepKLOX  https://github.com/vllm-project/vllm/pull/74576
+🔥 [sgl-project/sglang] PR #58390 [Feat] sail: compressed DSA index KPool and FlashMLA topk_length chain for GLM-5.3-Flash  https://github.com/sgl-project/sglang/pull/58390
+• [vllm-project/vllm] PR #74573 [Perf][Model] Fuse FP8 cache writes in eager Qwen3 decode  https://github.com/vllm-project/vllm/pull/74573
