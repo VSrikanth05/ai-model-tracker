@@ -4646,3 +4646,10 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.077/M → in $0.085/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T19:51:21+00:00
+🛰 GitHub model commits — 4 new
+🔥 [openclaw/openclaw] PR #223625 feat(qwen): use the Token Plan profile for Qwen4 Max  https://github.com/openclaw/openclaw/pull/223625
+🔥 [openclaw/openclaw] PR #223623 feat(qwen): bind Token Plan GLM-5.1 reasoning to its profile  https://github.com/openclaw/openclaw/pull/223623
+🔥 [openclaw/openclaw] PR #223621 feat(qwen): bind Token Plan GLM-5.2 reasoning to its profile  https://github.com/openclaw/openclaw/pull/223621
+• [openclaw/openclaw] PR #223624 feat(qwen): carry Token Plan DeepSeek V4 Pro profile intent  https://github.com/openclaw/openclaw/pull/223624
