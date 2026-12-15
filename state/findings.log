@@ -4484,3 +4484,21 @@
 === 2026-12-15T16:06:18+00:00
 🛰 AI company blogs — 1 new
 • Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB  https://huggingface.co/blog/phonon-small
+
+=== 2026-12-15T16:20:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.071/M; out $0.125/M → out $0.104/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T16:20:53+00:00
+🛰 LiteLLM model prices — 3 new
+🔥 fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1214  [in $0.15/M, out $0.6/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us  [in $0.1875/M, out $0.75/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast  [in $0.375/M, out $1.5/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-15T16:21:28+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #74682 [Bugfix][ROCm][DeepSeek-V4.1] Fix the QX8B scratch test on gfx942  https://github.com/vllm-project/vllm/pull/74682
+🔥 [sgl-project/sglang] PR #58502 [Perf] glm5_next: Use materialize_multimodal_features and defer pre-embed feature move  https://github.com/sgl-project/sglang/pull/58502
+🔥 [BerriAI/litellm] feat(cost-map): add Fireworks DeepSeek V4.1 Flash 1214 serverless, US, and Ultra-fast rows (#58736)  https://github.com/BerriAI/litellm/commit/02a15cf6e17e1319bd56f61b8b86af20f9cb6364

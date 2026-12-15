@@ -37593,5 +37593,20 @@
   "3e-07",
   "1.2e-06",
   "1048576"
+ ],
+ "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1214": [
+  "1.5e-07",
+  "6e-07",
+  "1048576"
+ ],
+ "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us": [
+  "1.875e-07",
+  "7.5e-07",
+  "1048576"
+ ],
+ "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast": [
+  "3.75e-07",
+  "1.5e-06",
+  "1048576"
  ]
 }
