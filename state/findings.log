@@ -4609,3 +4609,20 @@
 === 2026-12-15T18:36:36+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] [Bugfix][ROCm][DeepSeek-V4.1] Fix the QX8B scratch test on gfx942 (#74682)  https://github.com/vllm-project/vllm/commit/585040b5c97ea1484e398d033f86d4592a485452
+
+=== 2026-12-15T19:05:53+00:00
+🛰 OpenRouter models — 4 new
+🔥 scaledown/toolcall-fast:free — ScaleDown: Toolcall Fast (free)  [in FREE, out FREE, 100K ctx]
+🔥 💲 z-ai/glm-5.1: in $1.4/M → in $0.9394/M; out $4.4/M → out $2.952/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.09/M → in $0.0765/M; out $0.27/M → out $0.2295/M
+• 💲 qwen/qwen3.5-9b: in $0.077/M → in $0.085/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T19:06:20+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #74707 [HiSparse][Qwen4Exp] Support HiSparse with the NVFP4 QSA KV cache  https://github.com/vllm-project/vllm/pull/74707
+
+=== 2026-12-15T19:06:23+00:00
+🛰 Anthropic news — 1 new
+🔥 Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.
+↗ https://www.anthropic.com/news
