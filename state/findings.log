@@ -4392,3 +4392,7 @@
 === 2026-12-15T13:06:36+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #74627 [Docs] Add Qwen3.5-4B and Qwen3-VL-8B-Instruct to batch invariance tested models  https://github.com/vllm-project/vllm/pull/74627
+
+=== 2026-12-15T13:36:28+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #58452 [Fix] function_call: Gate Qwen4 <tool_call> and </tool_call> markers on control token IDs  https://github.com/sgl-project/sglang/pull/58452
