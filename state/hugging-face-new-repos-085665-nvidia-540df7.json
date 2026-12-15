@@ -1,6 +1,7 @@
 [
  "nvidia/Alpamayo2-Edge-DFlash2",
  "nvidia/Alpamayo2-Edge-Robotics",
+ "nvidia/Amazon-FMR-Ergo-NVFP4",
  "nvidia/BioReason-Pro-2-9B-RL",
  "nvidia/BioReason-Pro-2-9B-SFT",
  "nvidia/CodonFM-Encodon-5B-CDWT-v1",
