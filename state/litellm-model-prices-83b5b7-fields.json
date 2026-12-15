@@ -25345,18 +25345,18 @@
   "1000000"
  ],
  "empiriolabs/deepseek-v4-flash-0731": [
-  "4.24e-07",
-  "1.272e-06",
-  "1000000"
- ],
- "empiriolabs/deepseek-v4-flash-0731:variant1": [
   "4.4e-07",
   "1.32e-06",
   "1000000"
  ],
+ "empiriolabs/deepseek-v4-flash-0731:variant1": [
+  "4.8e-07",
+  "1.44e-06",
+  "1000000"
+ ],
  "empiriolabs/deepseek-v4-pro": [
-  "1.65e-06",
-  "3.3e-06",
+  "1.74e-06",
+  "3.48e-06",
   "1000000"
  ],
  "empiriolabs/deepseek-v4-pro-0813": [
@@ -25365,18 +25365,18 @@
   "1000000"
  ],
  "empiriolabs/deepseek-v4-pro:variant1": [
-  "2.4e-06",
-  "4.8e-06",
+  "2.55e-06",
+  "5.1e-06",
   "1000000"
  ],
  "empiriolabs/deepseek-v4-pro:variant2": [
-  "1.65e-06",
-  "3.301e-06",
+  "1.7e-06",
+  "3.4e-06",
   "1000000"
  ],
  "empiriolabs/deepseek-v4-pro:variant3": [
-  "2.4e-06",
-  "4.8e-06",
+  "2.55e-06",
+  "5.1e-06",
   "1000000"
  ],
  "empiriolabs/fugu-max": [
@@ -25385,8 +25385,8 @@
   "1000000"
  ],
  "empiriolabs/fugu-ultra-v1-0": [
-  "7.5e-06",
-  "4.5e-05",
+  "5e-06",
+  "3e-05",
   "1000000"
  ],
  "empiriolabs/fugu-ultra-v1-1": [
@@ -25415,8 +25415,8 @@
   "202752"
  ],
  "empiriolabs/glm-5-1": [
-  "8.25e-07",
-  "3.301e-06",
+  "9.9e-07",
+  "3.8e-06",
   "202745"
  ],
  "empiriolabs/glm-5-2": [
@@ -25425,13 +25425,13 @@
   "1048576"
  ],
  "empiriolabs/glm-5-2:variant1": [
-  "1.1e-06",
-  "3.851e-06",
+  "1.2e-06",
+  "4.1e-06",
   "1048576"
  ],
  "empiriolabs/glm-5-2:variant2": [
-  "1.4e-06",
-  "4.4e-06",
+  "1.5e-06",
+  "4.7e-06",
   "1048576"
  ],
  "empiriolabs/glm-5-3": [
@@ -25445,8 +25445,8 @@
   "1048576"
  ],
  "empiriolabs/kimi-k2-6": [
-  "8.939e-07",
-  "3.7131e-06",
+  "9.5e-07",
+  "4e-06",
   "262144"
  ],
  "empiriolabs/kimi-k2-7-code": [
@@ -25460,8 +25460,8 @@
   "262144"
  ],
  "empiriolabs/kimi-k2-7-code:variant1": [
-  "8.939e-07",
-  "3.7131e-06",
+  "9.3e-07",
+  "3.9e-06",
   "262144"
  ],
  "empiriolabs/kimi-k3": [
@@ -25515,8 +25515,8 @@
   "1048458"
  ],
  "empiriolabs/mistral-small-4": [
-  "1.5e-07",
-  "6e-07",
+  "1.88e-07",
+  "7.5e-07",
   "262144"
  ],
  "empiriolabs/muse-glimmer-30b": [
@@ -25545,8 +25545,8 @@
   "317379"
  ],
  "empiriolabs/nova-lite-2": [
-  "3.8e-07",
-  "3.16e-06",
+  "3.6e-07",
+  "3e-06",
   "1000000"
  ],
  "empiriolabs/nova-micro-1-0": [
@@ -25555,8 +25555,8 @@
   "133003"
  ],
  "empiriolabs/nova-pro-1-0": [
-  "2.4e-06",
-  "9.6e-06",
+  "9e-07",
+  "3.6e-06",
   "317319"
  ],
  "empiriolabs/perplexity-advanced-deep-research": [
@@ -25590,13 +25590,13 @@
   "919330"
  ],
  "empiriolabs/qwen3-5-122b-a10b": [
-  "1.15e-07",
-  "9.17e-07",
+  "1.7e-07",
+  "1.35e-06",
   "258048"
  ],
  "empiriolabs/qwen3-5-27b": [
-  "8.6e-08",
-  "6.88e-07",
+  "1.3e-07",
+  "1e-06",
   "258048"
  ],
  "empiriolabs/qwen3-5-35b-a3b": [
@@ -25605,8 +25605,8 @@
   "258048"
  ],
  "empiriolabs/qwen3-5-397b-a17b": [
-  "1.72e-07",
-  "1.032e-06",
+  "2.5e-07",
+  "1.5e-06",
   "258048"
  ],
  "empiriolabs/qwen3-5-4b": [
@@ -25625,18 +25625,18 @@
   "995904"
  ],
  "empiriolabs/qwen3-5-flash:variant1": [
-  "2.9e-08",
-  "2.87e-07",
+  "3.3e-08",
+  "3.2e-07",
   "995904"
  ],
  "empiriolabs/qwen3-5-omni-flash": [
-  "8e-07",
-  "4.4e-06",
+  "4e-07",
+  "2.2e-06",
   "196608"
  ],
  "empiriolabs/qwen3-5-omni-plus": [
-  "2.8e-06",
-  "1.66e-05",
+  "1.4e-06",
+  "8.3e-06",
   "196608"
  ],
  "empiriolabs/qwen3-5-plus": [
@@ -25645,13 +25645,13 @@
   "983616"
  ],
  "empiriolabs/qwen3-5-plus:variant1": [
-  "1.15e-07",
-  "6.88e-07",
+  "1.3e-07",
+  "7.8e-07",
   "983616"
  ],
  "empiriolabs/qwen3-6-27b": [
-  "4.12564e-07",
-  "2.475384e-06",
+  "5e-07",
+  "3e-06",
   "229376"
  ],
  "empiriolabs/qwen3-6-35b-a3b": [
@@ -25665,8 +25665,8 @@
   "983616"
  ],
  "empiriolabs/qwen3-6-flash:variant1": [
-  "1.65e-07",
-  "9.9e-07",
+  "1.85e-07",
+  "1.1e-06",
   "983616"
  ],
  "empiriolabs/qwen3-6-plus": [
@@ -25675,8 +25675,8 @@
   "983616"
  ],
  "empiriolabs/qwen3-6-plus:variant1": [
-  "2.76e-07",
-  "1.651e-06",
+  "3.1e-07",
+  "1.85e-06",
   "983616"
  ],
  "empiriolabs/qwen3-7-flash": [
@@ -25685,8 +25685,8 @@
   "983616"
  ],
  "empiriolabs/qwen3-7-flash:variant1": [
-  "2.8e-08",
-  "1.1e-07",
+  "2.9e-08",
+  "1.2e-07",
   "983616"
  ],
  "empiriolabs/qwen3-7-max": [
@@ -25695,8 +25695,8 @@
   "983616"
  ],
  "empiriolabs/qwen3-7-max:variant1": [
-  "1.65e-06",
-  "4.951e-06",
+  "1.85e-06",
+  "5.5e-06",
   "983616"
  ],
  "empiriolabs/qwen3-7-plus": [
@@ -25705,8 +25705,8 @@
   "983616"
  ],
  "empiriolabs/qwen3-7-plus:variant1": [
-  "2.76e-07",
-  "1.101e-06",
+  "3.1e-07",
+  "1.25e-06",
   "983616"
  ],
  "empiriolabs/qwen3-8-27b": [
@@ -25715,7 +25715,7 @@
   "262144"
  ],
  "empiriolabs/qwen3-8-flash": [
-  "1.6e-07",
+  "1.5e-07",
   "4.7e-07",
   "983616"
  ],
@@ -25730,42 +25730,42 @@
   "983616"
  ],
  "empiriolabs/qwen3-8-max:variant1": [
-  "1.65e-06",
-  "4.951e-06",
+  "1.8e-06",
+  "5.4e-06",
   "983616"
  ],
  "empiriolabs/qwen3-8-omni-flash": [
-  "3e-07",
-  "9.4e-07",
+  "1.5e-07",
+  "4.7e-07",
   "1006592"
  ],
  "empiriolabs/seed-2-0-code": [
-  "4e-07",
-  "2.4e-06",
+  "5.5e-07",
+  "3.3e-06",
   "229096"
  ],
  "empiriolabs/seed-2-0-lite": [
-  "3.1e-07",
-  "2.5e-06",
+  "2.7e-07",
+  "2.15e-06",
   "229096"
  ],
  "empiriolabs/seed-2-0-mini": [
-  "1.2e-07",
-  "5e-07",
+  "1.1e-07",
+  "4.4e-07",
   "229156"
  ],
  "empiriolabs/seed-2-0-pro": [
-  "6.3e-07",
-  "3.79e-06",
+  "5.5e-07",
+  "3.3e-06",
   "229096"
  ],
  "empiriolabs/seed-2-1-turbo": [
-  "6.3e-07",
-  "3.13e-06",
+  "5.5e-07",
+  "2.75e-06",
   "229093"
  ],
  "empiriolabs/skylark-embedding-vision": [
-  "2.5e-07",
+  "1.6e-07",
   null,
   "8000"
  ],
@@ -25800,17 +25800,17 @@
   "262144"
  ],
  "empiriolabs/text-embedding-v4": [
-  "7e-08",
+  "8.8e-08",
   null,
   "8192"
  ],
  "empiriolabs/tongyi-embedding-vision-flash": [
-  "9e-08",
+  "1.13e-07",
   null,
   "1024"
  ],
  "empiriolabs/tongyi-embedding-vision-plus": [
-  "9e-08",
+  "1.13e-07",
   null,
   "1024"
  ],
@@ -37607,6 +37607,61 @@
  "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast": [
   "3.75e-07",
   "1.5e-06",
+  "1048576"
+ ],
+ "empiriolabs/deepseek-v4-1-flash-1214": [
+  "1.125e-07",
+  "4.5e-07",
+  "1048576"
+ ],
+ "empiriolabs/glm-5-4": [
+  "1.4e-06",
+  "4.4e-06",
+  "1048576"
+ ],
+ "empiriolabs/minimax-m4": [
+  "6e-07",
+  "2.325e-06",
+  "1048576"
+ ],
+ "empiriolabs/minimax-m4-highspeed": [
+  "2e-06",
+  "7.75e-06",
+  "1048576"
+ ],
+ "empiriolabs/muse-ember-1-1": [
+  "9e-08",
+  "4.4e-07",
+  "1048576"
+ ],
+ "empiriolabs/qwen-audio-3-1-understanding": [
+  "1.06e-06",
+  "4.8e-07",
+  "65536"
+ ],
+ "empiriolabs/qwen4-35b-a3b": [
+  "5.7e-08",
+  "3.39e-07",
+  "131072"
+ ],
+ "empiriolabs/qwen4-max": [
+  "1.5e-06",
+  "4.5e-06",
+  "983616"
+ ],
+ "empiriolabs/step-5": [
+  "1e-06",
+  "2.7e-06",
+  "1048576"
+ ],
+ "lyceum/deepseek/deepseek-v4.1-flash-1214": [
+  "3.3e-07",
+  "1.3e-06",
+  "1048576"
+ ],
+ "gemini/lyria-4": [
+  "0.0",
+  "0.0",
   "1048576"
  ]
 }

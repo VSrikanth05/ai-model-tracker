@@ -4653,3 +4653,32 @@
 🔥 [openclaw/openclaw] PR #223623 feat(qwen): bind Token Plan GLM-5.1 reasoning to its profile  https://github.com/openclaw/openclaw/pull/223623
 🔥 [openclaw/openclaw] PR #223621 feat(qwen): bind Token Plan GLM-5.2 reasoning to its profile  https://github.com/openclaw/openclaw/pull/223621
 • [openclaw/openclaw] PR #223624 feat(qwen): carry Token Plan DeepSeek V4 Pro profile intent  https://github.com/openclaw/openclaw/pull/223624
+
+=== 2026-12-15T20:05:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.077/M → in $0.085/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T20:05:55+00:00
+🛰 LiteLLM model prices — 37 new
+🔥 empiriolabs/deepseek-v4-1-flash-1214  [in $0.1125/M, out $0.45/M, 1.05M ctx]
+🔥 empiriolabs/glm-5-4  [in $1.4/M, out $4.4/M, 1.05M ctx]
+🔥 empiriolabs/minimax-m4  [in $0.6/M, out $2.325/M, 1.05M ctx]
+🔥 empiriolabs/minimax-m4-highspeed  [in $2/M, out $7.75/M, 1.05M ctx]
+🔥 empiriolabs/qwen4-35b-a3b  [in $0.057/M, out $0.339/M, 131K ctx]
+🔥 empiriolabs/qwen4-max  [in $1.5/M, out $4.5/M, 984K ctx]
+🔥 lyceum/deepseek/deepseek-v4.1-flash-1214  [in $0.33/M, out $1.3/M, 1.05M ctx]
+🔥 gemini/lyria-4  [in FREE, out FREE, 1.05M ctx]
+🔥 💲 empiriolabs/fugu-ultra-v1-0: in $7.5/M → in $5/M; out $45/M → out $30/M
+🔥 💲 empiriolabs/glm-5-1: in $0.825/M → in $0.99/M; out $3.301/M → out $3.8/M
+• empiriolabs/muse-ember-1-1  [in $0.09/M, out $0.44/M, 1.05M ctx]
+• empiriolabs/qwen-audio-3-1-understanding  [in $1.06/M, out $0.48/M, 65.5K ctx]
+• empiriolabs/step-5  [in $1/M, out $2.7/M, 1.05M ctx]
+• 💲 empiriolabs/mistral-small-4: in $0.15/M → in $0.188/M; out $0.6/M → out $0.75/M
+• 💲 empiriolabs/nova-pro-1-0: in $2.4/M → in $0.9/M; out $9.6/M → out $3.6/M
+…and 22 more
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-15T20:06:20+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Recipe][ROCm] Qwen3.8-Flash-Next: prefill CUDA graphs to 16384 tokens on MI355X (#72942)  https://github.com/vllm-project/vllm/commit/c533cbd4284fbc019305dfd16d75b2e9541ddf1c
