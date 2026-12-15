@@ -4567,3 +4567,26 @@
 🔥 How Gemini 4 is helping scientists accelerate their research  https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
 • How Meesho lets AI clear low-risk pull requests  https://openai.com/business/customer-stories/meesho-code-review-codex
 • Introducing Diffusers.js: local image, video and music generation in your browser  https://huggingface.co/blog/diffusersjs
+
+=== 2026-12-15T18:05:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 deepseek/deepseek-v3.2: out $0.38/M → out $0.42/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T18:05:56+00:00
+🛰 Vercel AI Gateway models — 2 new
+🔥 quiverai/arrow-2.5 — Arrow 2.5  [in FREE, out FREE, 131K ctx]
+• quiverai/arrow-2.5-telos — Arrow 2.5 Telos  [in $6/M, out $30/M, 131K ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-15T18:06:22+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] PR #58521 [Feat] [AMD] dsv4: Add native MXFP4 KV cache for DeepSeek-V4.1 on gfx950  https://github.com/sgl-project/sglang/pull/58521
+🔥 [sgl-project/sglang] PR #58520 [Fix] deepseek: Match the DeepSeek-V4.1 reference encoder on tool calls and turn reasoning  https://github.com/sgl-project/sglang/pull/58520
+• [sgl-project/sglang] PR #58522 [Perf] [SM120] attention: Read Qwen sparse FP4 and DeepSeek V4.1 mixed KV pages with FlashInfer  https://github.com/sgl-project/sglang/pull/58522
+
+=== 2026-12-15T18:06:25+00:00
+🛰 AI company blogs — 3 new
+🔥 How Gemini 4 is helping scientists accelerate their research  https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
+• Lyria 4: Evolving music generation into co-production  https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
+• NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs  https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
