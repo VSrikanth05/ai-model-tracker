@@ -7180,6 +7180,8 @@
  "vertex_ai/gemini-omni-1.2-flash",
  "vertex_ai/gemini-robotics-er-2-preview",
  "vertex_ai/gemini-robotics-er-2-streaming-preview",
+ "vertex_ai/gemini-transcribe-1",
+ "vertex_ai/gemini-transcribe-live-1",
  "vertex_ai/gemma-4-26b-a4b-it",
  "vertex_ai/google/gemma-4-26b-a4b-it-maas",
  "vertex_ai/grok-latest",

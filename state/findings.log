@@ -4131,3 +4131,79 @@
 🔥 - Fixed MCP tools missing or out of date for a whole session when an HTTP server's first list of them is cut off, or they change while Claude Code loads them
 …and 95 more
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-15T06:38:39+00:00
+🛰 OpenRouter models — 8 new
+🔥 deepseek/deepseek-v4.1-flash-1214:batch — DeepSeek: DeepSeek V4.1 Flash 1214 (batch)  [in $0.05/M, out $0.2/M, 1.05M ctx]
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.08/M; out $0.6/M → out $0.1/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.026/M → in $0.036/M; out $0.26/M → out $0.5/M
+🔥 💲 deepseek/deepseek-v4-pro: in $0.7522/M → in $0.6136/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 reflection/beam-1.0-501b-a23b: in $0.25/M → in $0.3/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.08/M; out $0.6/M → out $0.1/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.0765/M → in $0.09/M; out $0.2295/M → out $0.27/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T06:38:42+00:00
+🛰 LiteLLM model prices — 2 new
+• vertex_ai/gemini-transcribe-1  [in $1.25/M, out $7.5/M, 1.05M ctx]
+• vertex_ai/gemini-transcribe-live-1  [in $2.5/M, out $15/M, 32.8K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-15T06:38:44+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.1/M → in $0.3/M; out $0.4/M → out $1.2/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-15T06:38:46+00:00
+🛰 OpenCode Zen models — 1 new
+🔥 deepseek-v4.1-flash-fast — DeepSeek V4.1 Flash Fast  [1M ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-15T06:38:59+00:00
+🛰 npm CLI packages — 3 new
+🔥 @openai/codex alpha → 0.179.0-alpha.3  https://www.npmjs.com/package/@openai/codex/v/0.179.0-alpha.3
+🔥 @google/gemini-cli preview → 0.74.0-preview.1  https://www.npmjs.com/package/@google/gemini-cli/v/0.74.0-preview.1
+• @google/gemini-cli nightly → 0.75.0-nightly.20261215.ga637190d5  https://www.npmjs.com/package/@google/gemini-cli/v/0.75.0-nightly.20261215.ga637190d5
+
+=== 2026-12-15T06:39:03+00:00
+🛰 Hugging Face new repos — 2 new
+• nvidia/Alpamayo2-Edge-DFlash2  https://huggingface.co/nvidia/Alpamayo2-Edge-DFlash2
+• tencent/LIVoice-Simul-4B  https://huggingface.co/tencent/LIVoice-Simul-4B
+
+=== 2026-12-15T06:39:41+00:00
+🛰 GitHub model commits — 27 new
+🔥 [openai/openai-python] feat(api): add gpt-6.3-astra-law to Responses models (#4417)  https://github.com/openai/openai-python/commit/2119cf4d2b189a30363b1bbf40e645c4438da713
+🔥 [openai/openai-python] PR #4417 feat(api): add gpt-6.3-astra-law to Responses models  https://github.com/openai/openai-python/pull/4417
+🔥 [vllm-project/vllm] [Recipe] Add Hygon BW1100 DCU support for GLM-5.3 (#74011)  https://github.com/vllm-project/vllm/commit/a26e9c772adeca2c69d16b242b15f740b23dbbc5
+🔥 [vllm-project/vllm] PR #74492 [Bugfix][Qwen4Exp] Fit the QSA indexer prefill tile to shared memory  https://github.com/vllm-project/vllm/pull/74492
+🔥 [huggingface/transformers] PR #52093 [qwen4_moe] Fix 32.3% BF16 256-expert router boundary rounding ties and add optional CPU PLE n-gram offload  https://github.com/huggingface/transformers/pull/52093
+🔥 [ggml-org/llama.cpp] llama : enable Hadamard-folded weights for Qwen4-Exp (#34647)  https://github.com/ggml-org/llama.cpp/commit/b046a8d2de44f7be784f8db15d2c6d3252f27a36
+🔥 [ollama/ollama] qwen4: keep sorted expert batches on MLX's per-expert kernel (#20494)  https://github.com/ollama/ollama/commit/d39d880cf1b3223993fb83033cff4f31885e9bb9
+🔥 [ollama/ollama] PR #20494 qwen4: keep sorted expert batches on MLX's per-expert kernel  https://github.com/ollama/ollama/pull/20494
+🔥 [sgl-project/sglang] [Feat] [NPU] disaggregation: Enable decode radix cache for DeepSeek-V4.1 (#57049)  https://github.com/sgl-project/sglang/commit/937233929aff0759384ed0788a3368e9c8102860
+🔥 [sgl-project/sglang] [Perf] [NPU] deepseek-v4.1: Use CANN MhcPost on non-arch35 NPUs (#53273)  https://github.com/sgl-project/sglang/commit/da593fd70a89e9b2fa85f282cfbce690800f1280
+🔥 [sgl-project/sglang] [Doc] [CPU] cookbook: add Intel Xeon CPU recipes for GLM-4.5V/4.6V, DeepSeek-V3.1, Kimi-K2, and MiMo-V2-Flash (#56370)  https://github.com/sgl-project/sglang/commit/1a2e9b562a296acb40043b8d719995057cc27f50
+🔥 [sgl-project/sglang] [Feat] kv-cache: Add the fp4_e4m3_block16 KV cache for Qwen4 QSA (#55684)  https://github.com/sgl-project/sglang/commit/a793c21eefe7319cbdcd3d06583987be02964274
+🔥 [sgl-project/sglang] PR #58322 [Feat] DeepSeek-V4.1: Enable multimodal pipeline-parallel PD prefill  https://github.com/sgl-project/sglang/pull/58322
+🔥 [sgl-project/sglang] PR #58316 [Perf] [AMD] deepseek-v4.1: Opt-in fused mHC boundary on gfx942  https://github.com/sgl-project/sglang/pull/58316
+🔥 [sgl-project/sglang] PR #58315 [Fix] [AMD] deepseek-v4: Serve FP8 C4-indexer logits from the pooled block, in row chunks  https://github.com/sgl-project/sglang/pull/58315
+…and 12 more
+
+=== 2026-12-15T06:39:46+00:00
+🛰 AI company blogs — 5 new
+• Preserving human understanding in the age of superintelligence  https://openai.com/index/preserving-human-understanding
+• Is insurance the answer?  https://openai.com/index/is-insurance-the-answer
+• How teams across MIXI build software with Codex  https://openai.com/business/customer-stories/mixi-codex
+• Ollive AI keeps agents in check with the Decisions API and Codex  https://openai.com/business/customer-stories/ollive-ai-decisions-api
+• Programmatic Inference: Compiling Requests into Self-Verifying Programs  https://huggingface.co/blog/ibm-research/programmatic-inference
+
+=== 2026-12-15T06:39:48+00:00
+🛰 Anthropic news — 1 new
+• December 15, 2026
+↗ https://www.anthropic.com/news
+
+=== 2026-12-15T06:39:52+00:00
+🛰 Claude API release notes — 1 new
+🔥 You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API. This is in beta for Claude Enterprise organizations with access to project tags. See Report usage and cost by project and project tag .
+↗ https://docs.claude.com/en/release-notes/api

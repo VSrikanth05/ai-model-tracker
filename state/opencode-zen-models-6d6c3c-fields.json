@@ -397,5 +397,8 @@
  ],
  "whisper-large-v3-turbo": [
   "448"
+ ],
+ "deepseek-v4.1-flash-fast": [
+  "1000000"
  ]
 }
