@@ -4341,3 +4341,12 @@
 === 2026-12-15T11:36:22+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #74603 [Kernel][Perf] Add sm_120 tuned batch-invariant matmul configs for Qwen3-0.6B  https://github.com/vllm-project/vllm/pull/74603
+
+=== 2026-12-15T11:50:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.077/M → in $0.085/M; out $0.113/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T11:51:18+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Qwen4Exp] cleanup qwen_sparse_attention layer type (#72647)  https://github.com/vllm-project/vllm/commit/4e91ab8e1fcf1f4ce688e56bdb4534c0fa6f862d
