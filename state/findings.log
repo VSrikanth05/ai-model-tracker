@@ -4605,3 +4605,7 @@
 🔥 A more helpful creative agent in Google Flow  https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
 • The judgement bubble  https://openai.com/index/the-judgement-bubble
 • Dynamic Weird Machine Programming  https://openai.com/index/dynamic-weird-machine-programming
+
+=== 2026-12-15T18:36:36+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Bugfix][ROCm][DeepSeek-V4.1] Fix the QX8B scratch test on gfx942 (#74682)  https://github.com/vllm-project/vllm/commit/585040b5c97ea1484e398d033f86d4592a485452
