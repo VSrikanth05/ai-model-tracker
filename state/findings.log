@@ -4287,3 +4287,8 @@
 === 2026-12-15T09:36:28+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #58405 [Fix] deepseek-v4: Re-prepare LoRA batch info across SWA bounded replay tail  https://github.com/sgl-project/sglang/pull/58405
+
+=== 2026-12-15T09:50:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.111/M
+↗ https://openrouter.ai/models?order=newest
