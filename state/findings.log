@@ -4224,3 +4224,14 @@
 🔥 [sgl-project/sglang] PR #58337 [Perf] [AMD] deepseek-v4.1: Token-parallel prefill on gfx942  https://github.com/sgl-project/sglang/pull/58337
 🔥 [openclaw/openclaw] fix: let a new Google AI Ultra plan sign-in start a fresh seven days (#222950)  https://github.com/openclaw/openclaw/commit/f58b505bd57777d9eecedff6cfea9e27b861ad52
 • [sgl-project/sglang] PR #58345 [Perf] qwen3_5: Fuse GDN RMSNorm+SiLU+UE8M0 FP8 quant and use zero-copy strided views in target_verify  https://github.com/sgl-project/sglang/pull/58345
+
+=== 2026-12-15T07:35:52+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4-pro: in $0.6136/M → in $0.8882/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T07:36:31+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #74547 [Perf][MoE][SM120] Use the tuned ll_bf16 router GEMM for DeepSeek-V4.1  https://github.com/vllm-project/vllm/pull/74547
+🔥 [sgl-project/sglang] PR #58356 [Feat] lora: Support DeepSeek-V4.1 attention, compressor and MoE adapters  https://github.com/sgl-project/sglang/pull/58356
+• [vllm-project/vllm] PR #74542 [Core] Default Gemma4 to FlashInfer on SM8x when FA4 is unavailable  https://github.com/vllm-project/vllm/pull/74542
