@@ -4292,3 +4292,12 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.111/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T10:05:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.075/M → in $0.085/M; out $0.111/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T10:06:17+00:00
+🛰 GitHub model commits — 1 new
+🔥 [ggml-org/llama.cpp] PR #34791 convert : fix Qwen4 DFlash draft vocabulary export  https://github.com/ggml-org/llama.cpp/pull/34791
