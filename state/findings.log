@@ -4932,3 +4932,17 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #58559 [Perf] multimodal/cache: Serve resent DeepSeek-V4.1 screenshots from the preprocess cache  https://github.com/sgl-project/sglang/pull/58559
 • [ollama/ollama] gemma4: preserve tool parameters named after schema keywords (#20507)  https://github.com/ollama/ollama/commit/7f4a910a944002148aa8a26edb64cb7959319d21
+
+=== 2026-12-15T23:50:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.074/M; out $0.125/M → out $0.109/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T23:50:56+00:00
+🛰 Hugging Face new repos — 1 new
+🔥 nvidia/Qwen4-35B-A3B-NVFP4  https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4
+
+=== 2026-12-15T23:51:16+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #58561 [Fix] server-args: Reserve VLM memory for DeepSeek-V4.1's vision tower  https://github.com/sgl-project/sglang/pull/58561
+🔥 [openclaw/openclaw] feat(google): bind the Gemini 4 Argon thinking profile (#223576)  https://github.com/openclaw/openclaw/commit/4159b97803c6149dc74b2ef277e8ebc4214094f5
