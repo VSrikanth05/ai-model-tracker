@@ -4337,3 +4337,7 @@
 • [sgl-project/sglang] [Fix] [NPU] qwen3.5: :bug: Support ModelSlim mixed gate/up precision (#44364)  https://github.com/sgl-project/sglang/commit/525bcaafb357623c3885b936906e231c780bf086
 • [anomalyco/opencode] docs: update DeepSeek V4.1 Flash display names to 1214 (#71278)  https://github.com/anomalyco/opencode/commit/9898e5b2738acf371ff1d26baede4eea50ff8b34
 • [anomalyco/opencode] PR #71278 docs: update DeepSeek V4.1 Flash display names to 1214  https://github.com/anomalyco/opencode/pull/71278
+
+=== 2026-12-15T11:36:22+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #74603 [Kernel][Perf] Add sm_120 tuned batch-invariant matmul configs for Qwen3-0.6B  https://github.com/vllm-project/vllm/pull/74603
