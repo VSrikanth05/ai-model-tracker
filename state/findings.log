@@ -4401,3 +4401,16 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Test] [NPU] HiCache: add GLM-5.3 1P1D 16P DCP dummy case (#58444)  https://github.com/sgl-project/sglang/commit/5cd87a12cb71d413754905c440c560dcaa811499
 🔥 [BerriAI/litellm] PR #58777 feat(cost-map): add lyceum/deepseek/deepseek-v4.1-flash-1214  https://github.com/BerriAI/litellm/pull/58777
+
+=== 2026-12-15T14:05:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.077/M → in $0.085/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T14:06:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #74647 [Model Loader] Skip target-only checkpoint shards for Qwen4Exp MTP  https://github.com/vllm-project/vllm/pull/74647
+
+=== 2026-12-15T14:06:21+00:00
+🛰 AI company blogs — 1 new
+• 3 things we learned from 60 million AI interactions  https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/
