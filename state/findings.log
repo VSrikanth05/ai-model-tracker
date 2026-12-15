@@ -4791,3 +4791,32 @@
 • . Each one has an MCP client span on the Messages API and in Managed Agents sessions. The traceparent
 • that your server receives references that span.
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-15T21:20:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.074/M → in $0.085/M; out $0.108/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T21:20:55+00:00
+🛰 LiteLLM model prices — 4 new
+🔥 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot  [in $0.075/M, out $0.3/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot  [in $0.09375/M, out $0.375/M, 1.05M ctx]
+• replicate/google/gemini-transcribe-1  [in $1.25/M, out $7.5/M, ?]
+• replicate/pixverse/pixverse-v7  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-15T21:21:03+00:00
+🛰 npm CLI packages — 1 new
+🔥 @google/gemini-cli preview → 0.75.0-preview.0  https://www.npmjs.com/package/@google/gemini-cli/v/0.75.0-preview.0
+
+=== 2026-12-15T21:21:26+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #58546 [Doc] cookbook: Add the NVIDIA NVFP4 checkpoint to Qwen4-35B-A3B  https://github.com/sgl-project/sglang/pull/58546
+🔥 [sgl-project/sglang] PR #58544 [Doc] cookbook: Add computer-use guidance and per-checkpoint sampling to DeepSeek-V4.1  https://github.com/sgl-project/sglang/pull/58544
+
+=== 2026-12-15T21:21:30+00:00
+🛰 Claude API release notes — 3 new
+• API tracing now covers requests to the OpenAI-compatible endpoint , POST /v1/chat/completions
+• , with an anthropic.chat.completions.create
+• span. A destination set to Full content also receives these requests’ prompts and responses.
+↗ https://docs.claude.com/en/release-notes/api

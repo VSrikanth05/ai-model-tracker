@@ -37718,5 +37718,25 @@
   "8.8e-06",
   "4.4e-05",
   "920000"
+ ],
+ "replicate/google/gemini-transcribe-1": [
+  "1.25e-06",
+  "7.5e-06",
+  null
+ ],
+ "replicate/pixverse/pixverse-v7": [
+  null,
+  null,
+  null
+ ],
+ "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot": [
+  "7.5e-08",
+  "3e-07",
+  "1048576"
+ ],
+ "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot": [
+  "9.375e-08",
+  "3.75e-07",
+  "1048576"
  ]
 }
