@@ -4259,3 +4259,9 @@
 🛰 GitHub model commits — 2 new
 🔥 [BerriAI/litellm] PR #58755 feat(cost-map): add baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214  https://github.com/BerriAI/litellm/pull/58755
 • [sgl-project/sglang] PR #58378 [Perf] [NVIDIA] moe: Reduce SM90 MegaMoE workspace memory by 51.8% with adaptive tiling for Qwen3.5  https://github.com/sgl-project/sglang/pull/58378
+
+=== 2026-12-15T08:51:24+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] PR #58386 [Feat] [Intel] Qwen4 MoE on Intel XPU: TP2 online FP8 serving and decode monokernels  https://github.com/sgl-project/sglang/pull/58386
+• [vllm-project/vllm] PR #74567 [Performance][Multimodal] Add opt-in reduced JPEG decoding for DeepSeek V4.1  https://github.com/vllm-project/vllm/pull/74567
+• [sgl-project/sglang] PR #58383 [Feature] function_call: Stream DeepSeek V4.1 DSML tool names before arguments close  https://github.com/sgl-project/sglang/pull/58383
