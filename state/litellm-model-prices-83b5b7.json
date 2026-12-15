@@ -7205,6 +7205,7 @@
  "vertex_ai/gemini-4-hydrogen",
  "vertex_ai/gemini-4-neon",
  "vertex_ai/gemini-4-neon-cyber-permissive",
+ "vertex_ai/gemini-decision-2",
  "vertex_ai/gemini-embedding-2",
  "vertex_ai/gemini-embedding-2-preview",
  "vertex_ai/gemini-nano-banana-2.1",
