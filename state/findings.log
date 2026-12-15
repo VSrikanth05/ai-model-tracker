@@ -4249,3 +4249,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #58359 [Feat] [Ascend] qwen4_exp: Support Qwen4-35B-A3B-W4A8 on A3  https://github.com/sgl-project/sglang/pull/58359
 🔥 [sgl-project/sglang] PR #58357 [Feat] [Intel] cp: Support prefill CP on XPU for dense, DSA and Qwen4-Exp models  https://github.com/sgl-project/sglang/pull/58357
+
+=== 2026-12-15T08:21:14+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] [Model][GLM-5.3] Load ModelOpt mixed-precision checkpoints into BF16 attention and vision (#66882)  https://github.com/vllm-project/vllm/commit/93036401f68afd7d95dbd012fc8b40773fbbb144
+• [sgl-project/sglang] PR #58368 [Perf] [Intel] gemma4: Optimize TP2 SHM AllReduce and add AllReduce-RMSNorm fusion  https://github.com/sgl-project/sglang/pull/58368
