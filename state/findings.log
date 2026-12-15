@@ -4363,3 +4363,8 @@
 🔥 [sgl-project/sglang] PR #58437 [Perf] DeepSeek-V4.1/prefill: Batch incoming requests on standalone prefill workers  https://github.com/sgl-project/sglang/pull/58437
 🔥 [sgl-project/sglang] PR #58436 [Perf] [NVIDIA] DeepSeek-V4.1/decode: Shard vocabulary projections and fuse expert exchange on Hopper  https://github.com/sgl-project/sglang/pull/58436
 • [vllm-project/vllm] [Perf][MoE] Add tuned Triton FusedMoE configs for Gemma 4 26B-A4B (E=128) (#60504)  https://github.com/vllm-project/vllm/commit/6997069cefe459157c08d19c876fd0d8b14cfd4d
+
+=== 2026-12-15T12:21:34+00:00
+🛰 GitHub model commits — 2 new
+🔥 [anomalyco/opencode] docs(console): rename DeepSeek V4.1 Flash Fast/Ultra Fast to 1214 (#71306)  https://github.com/anomalyco/opencode/commit/f07f2eac5f3caac8ca4630c480b3de04e9730692
+🔥 [anomalyco/opencode] PR #71306 docs(console): rename DeepSeek V4.1 Flash Fast/Ultra Fast to 1214  https://github.com/anomalyco/opencode/pull/71306
