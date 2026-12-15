@@ -4864,3 +4864,18 @@
 • Policy principles for embedding independent evaluators in frontier AI companies
 • Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-15T22:05:53+00:00
+🛰 OpenRouter models — 2 new
+• 💲 qwen/qwen3.5-9b: in $0.074/M → in $0.085/M; out $0.108/M → out $0.125/M
+• 💲 z-ai/glm-4.7: in $0.4/M → in $0.6/M; out $1.75/M → out $2.2/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T22:05:55+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 google/gemini-decision-2 — Gemini Decision 2  [in $0.1/M, out FREE, 262K ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-15T22:06:33+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #58553 [Perf] [NVIDIA] layernorm: Route GLM-5.3 mhc_pre to FlashInfer's SM103 kernel on GB300 at the token counts where it is faster  https://github.com/sgl-project/sglang/pull/58553
