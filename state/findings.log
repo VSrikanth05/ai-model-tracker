@@ -4720,3 +4720,25 @@
 🔥 - Fixed mouse movement interrupting Claude or typing text like `35;61;29M` into the prompt in fullscreen mode on a slow connection or busy container
 …and 90 more
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-15T20:35:53+00:00
+🛰 LiteLLM model prices — 4 new
+🔥 fal_ai/kling/v4.5-preview/text-to-video  [?, ?, ?]
+🔥 fal_ai/kling/v4.5-preview/image-to-video  [?, ?, ?]
+• fal_ai/pixverse/v7/text-to-video  [?, ?, ?]
+• fal_ai/pixverse/v7/image-to-video  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-15T20:35:58+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.348  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-15T20:36:37+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [MM] Support mm_device_do_normalize for Llama 4 (#73302)  https://github.com/vllm-project/vllm/commit/8df9f239fd6905e84495d9609e17d1bd62df671c
+
+=== 2026-12-15T20:36:42+00:00
+🛰 Claude API release notes — 2 new
+🔥 API tracing is now available on Claude Models on Google Cloud (Anthropic managed) . With the roles/claude.admin
+🔥 role, add an OpenTelemetry destination in the Claude Console or with the Admin API, and the API exports spans for your requests to it. See OpenTelemetry tracing for the Claude API .
+↗ https://docs.claude.com/en/release-notes/api

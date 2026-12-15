@@ -37683,5 +37683,25 @@
   "8e-06",
   "4e-05",
   "922000"
+ ],
+ "fal_ai/kling/v4.5-preview/text-to-video": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/kling/v4.5-preview/image-to-video": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/pixverse/v7/text-to-video": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/pixverse/v7/image-to-video": [
+  null,
+  null,
+  null
  ]
 }
