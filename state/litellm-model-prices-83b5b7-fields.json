@@ -37738,5 +37738,15 @@
   "9.375e-08",
   "3.75e-07",
   "1048576"
+ ],
+ "runwayml/kling_4_5": [
+  null,
+  null,
+  null
+ ],
+ "runwayml/pixverse_v7": [
+  null,
+  null,
+  null
  ]
 }
