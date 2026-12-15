@@ -18,6 +18,7 @@
  "nvidia/NV-KERMT-70M-v2-1",
  "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
  "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+ "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
  "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec",
  "nvidia/Nemotron-3.5-Rerank-1B-BF16",
  "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
