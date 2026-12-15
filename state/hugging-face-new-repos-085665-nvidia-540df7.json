@@ -34,6 +34,7 @@
  "nvidia/Qwen3.5-0.8B-Qwen3.8-27B-Draft",
  "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
  "nvidia/Qwen3.8-27B-SoloSpec",
+ "nvidia/Qwen4-35B-NVFP4",
  "nvidia/aerial-isac-neural-mti",
  "nvidia/asenavln-4b",
  "nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec",

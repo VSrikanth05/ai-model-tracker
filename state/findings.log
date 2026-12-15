@@ -4455,3 +4455,22 @@
 === 2026-12-15T15:35:58+00:00
 🛰 Hugging Face new repos — 1 new
 • nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4  https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4
+
+=== 2026-12-15T15:49:03+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 nvidia_nim/qwen/qwen4-35b-a3b  [?, ?, 1.05M ctx]
+🔥 baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214  [in $0.3/M, out $1.2/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-15T15:49:07+00:00
+🛰 Hugging Face new repos — 1 new
+🔥 nvidia/Qwen4-35B-NVFP4  https://huggingface.co/nvidia/Qwen4-35B-NVFP4
+
+=== 2026-12-15T15:49:30+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] feat(cost-map): add nvidia_nim/qwen/qwen4-35b-a3b (#58738)  https://github.com/BerriAI/litellm/commit/fddc281d141f37b1eff1466741e609cbb378273f
+🔥 [BerriAI/litellm] feat(cost-map): add baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214 (#58755)  https://github.com/BerriAI/litellm/commit/0b2d3cade6b799cfc3173e631f207b879de60bda
+
+=== 2026-12-15T15:49:39+00:00
+🛰 AI company blogs — 1 new
+• Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation  https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm

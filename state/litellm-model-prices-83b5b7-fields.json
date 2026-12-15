@@ -37583,5 +37583,15 @@
   "2.5e-06",
   "1.5e-05",
   "32768"
+ ],
+ "nvidia_nim/qwen/qwen4-35b-a3b": [
+  null,
+  null,
+  "1048576"
+ ],
+ "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214": [
+  "3e-07",
+  "1.2e-06",
+  "1048576"
  ]
 }
