@@ -4767,3 +4767,27 @@
 🛰 GitHub model commits — 2 new
 🔥 [BerriAI/litellm] feat(databricks): add DeepSeek V4.1 Flash 1017 Fast and GPT-6.3 Astra to the cost map (#58152)  https://github.com/BerriAI/litellm/commit/85b1a7b36de5baef3f4196258da0af1d4ea93136
 🔥 [BerriAI/litellm] fix(cost-map): sync the Bedrock GPT-6.3 Astra rows with the AWS model card and add the Mantle row (#58242)  https://github.com/BerriAI/litellm/commit/471cb8beb7fae146e1d089547a0a0607ce9d296a
+
+=== 2026-12-15T21:05:52+00:00
+🛰 OpenRouter models — 1 new
+• juice/juice-1 — Juice: Juice 1  [in $4/M, out $22/M, 32K ctx]
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T21:05:55+00:00
+🛰 Vercel AI Gateway models — 2 new
+• 💲 openai/gpt-4o-mini-transcribe: in $1.25/M → in $3/M
+• 💲 openai/gpt-4o-transcribe: in $2.5/M → in $6/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-15T21:06:33+00:00
+🛰 GitHub model commits — 1 new
+• [BerriAI/litellm] feat(cost-map): add Fireworks DeepSeek V4.1 Flash 1214 Spot and US Spot rows (#58899)  https://github.com/BerriAI/litellm/commit/bfbf84bab0e65211ede6758cd0d9ebf721ea7c4f
+
+=== 2026-12-15T21:06:38+00:00
+🛰 Claude API release notes — 5 new
+• API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize
+• , tools/list
+• , and tools/call
+• . Each one has an MCP client span on the Messages API and in Managed Agents sessions. The traceparent
+• that your server receives references that span.
+↗ https://docs.claude.com/en/release-notes/api
