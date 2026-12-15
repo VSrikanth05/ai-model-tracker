@@ -37748,5 +37748,10 @@
   null,
   null,
   null
+ ],
+ "in.anthropic.claude-haiku-5-5": [
+  "1.1e-07",
+  "5.5e-07",
+  "1000000"
  ]
 }

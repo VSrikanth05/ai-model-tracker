@@ -4879,3 +4879,17 @@
 === 2026-12-15T22:06:33+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #58553 [Perf] [NVIDIA] layernorm: Route GLM-5.3 mhc_pre to FlashInfer's SM103 kernel on GB300 at the token counts where it is faster  https://github.com/sgl-project/sglang/pull/58553
+
+=== 2026-12-15T22:20:52+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 in.anthropic.claude-haiku-5-5  [in $0.11/M, out $0.55/M, 1M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-15T22:20:55+00:00
+🛰 npm CLI packages — 1 new
+• @openai/codex latest → 0.178.0  https://www.npmjs.com/package/@openai/codex/v/0.178.0
+
+=== 2026-12-15T22:21:18+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Doc] cookbook: Add computer-use guidance and per-checkpoint sampling to DeepSeek-V4.1 (#58544)  https://github.com/sgl-project/sglang/commit/7b9d2d4ee0090101088f9b5232ec83d8bdc5499a
+🔥 [BerriAI/litellm] feat(cost-map): add Bedrock in.anthropic.claude-haiku-5-5 India geo profile row (#58924)  https://github.com/BerriAI/litellm/commit/85dd0753feaac218ff56f861cabc97a740a06660
