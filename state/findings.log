@@ -4432,3 +4432,17 @@
 === 2026-12-15T15:06:28+00:00
 🛰 AI company blogs — 1 new
 • How scientists really use AI, according to new data  https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/
+
+=== 2026-12-15T15:20:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.071/M; out $0.125/M → out $0.104/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T15:21:39+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] [Qwen4] Allow the NVFP4 KV cache for any Qwen4Exp architecture name (#74467)  https://github.com/vllm-project/vllm/commit/6dc4948ac4424b4e31dc00eb5983c5a6ca09d263
+• [vllm-project/vllm] [ROCm] Enable safe AITER MoE dispatch for Qwen3.6 on gfx12 (#52869)  https://github.com/vllm-project/vllm/commit/c6e7010faa66dea9f74b923363300745d0617fea
+
+=== 2026-12-15T15:21:42+00:00
+🛰 AI company blogs — 1 new
+• Building Robust and Domain-Adapted Tabular Foundation Models  https://huggingface.co/blog/ibm-research/rad-tfm
