@@ -4502,3 +4502,8 @@
 🔥 [vllm-project/vllm] PR #74682 [Bugfix][ROCm][DeepSeek-V4.1] Fix the QX8B scratch test on gfx942  https://github.com/vllm-project/vllm/pull/74682
 🔥 [sgl-project/sglang] PR #58502 [Perf] glm5_next: Use materialize_multimodal_features and defer pre-embed feature move  https://github.com/sgl-project/sglang/pull/58502
 🔥 [BerriAI/litellm] feat(cost-map): add Fireworks DeepSeek V4.1 Flash 1214 serverless, US, and Ultra-fast rows (#58736)  https://github.com/BerriAI/litellm/commit/02a15cf6e17e1319bd56f61b8b86af20f9cb6364
+
+=== 2026-12-15T16:35:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.071/M → in $0.085/M; out $0.104/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
