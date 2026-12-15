@@ -4207,3 +4207,7 @@
 🛰 Claude API release notes — 1 new
 🔥 You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API. This is in beta for Claude Enterprise organizations with access to project tags. See Report usage and cost by project and project tag .
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-15T06:51:18+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] PR #222950 fix: let a new Google AI Ultra plan sign-in start a fresh seven days  https://github.com/openclaw/openclaw/pull/222950
