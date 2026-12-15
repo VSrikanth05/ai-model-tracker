@@ -4235,3 +4235,7 @@
 🔥 [vllm-project/vllm] PR #74547 [Perf][MoE][SM120] Use the tuned ll_bf16 router GEMM for DeepSeek-V4.1  https://github.com/vllm-project/vllm/pull/74547
 🔥 [sgl-project/sglang] PR #58356 [Feat] lora: Support DeepSeek-V4.1 attention, compressor and MoE adapters  https://github.com/sgl-project/sglang/pull/58356
 • [vllm-project/vllm] PR #74542 [Core] Default Gemma4 to FlashInfer on SM8x when FA4 is unavailable  https://github.com/vllm-project/vllm/pull/74542
+
+=== 2026-12-15T07:51:20+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #74551 [Bugfix][Multimodal] Fix GLM-5.3 incorrect video token budgets for encoder cache profiling  https://github.com/vllm-project/vllm/pull/74551
