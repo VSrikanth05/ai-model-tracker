@@ -1,7 +1,9 @@
 {
  "sent_on": "2026-12-15",
- "runs": 51,
- "new": 148,
- "errors": {},
+ "runs": 52,
+ "new": 156,
+ "errors": {
+  "VS Code extensions": 1
+ },
  "since": "15 Dec 12:10"
 }

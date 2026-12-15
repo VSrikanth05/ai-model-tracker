@@ -4626,3 +4626,18 @@
 🛰 Anthropic news — 1 new
 🔥 Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-15T19:21:26+00:00
+🛰 GitHub model commits — 3 new
+🔥 [openclaw/openclaw] PR #223590 feat(anthropic): bind high reasoning for embedded Opus and Sonnet 5  https://github.com/openclaw/openclaw/pull/223590
+🔥 [openclaw/openclaw] PR #223577 feat(vercel-ai-gateway): apply the embedded Opus 4.6 profile  https://github.com/openclaw/openclaw/pull/223577
+🔥 [openclaw/openclaw] PR #223576 feat(google): bind the Gemini 4 Argon thinking profile  https://github.com/openclaw/openclaw/pull/223576
+
+=== 2026-12-15T19:21:31+00:00
+🛰 Claude API release notes — 5 new
+🔥 The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited
+🔥 network access, such as calls with another organization’s API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes .
+• December 15, 2026
+• The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects. Setting one as a string stops terraform plan
+• . Comparing one with a string gives no error and can make Terraform change, destroy, or create resources. See the provider’s changelog for the full list and the steps.
+↗ https://docs.claude.com/en/release-notes/api
