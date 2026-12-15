@@ -4383,3 +4383,12 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #58444 [Test] [NPU] HiCache mooncake: add GLM-5.3 1P1D 16P DCP dummy case  https://github.com/sgl-project/sglang/pull/58444
 • [sgl-project/sglang] PR #58442 [Perf] [Ascend] hicache: Reuse DeepSeek V4 page slot indices across H2D layers  https://github.com/sgl-project/sglang/pull/58442
+
+=== 2026-12-15T13:05:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.076/M → in $0.085/M; out $0.112/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-15T13:06:36+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #74627 [Docs] Add Qwen3.5-4B and Qwen3-VL-8B-Instruct to batch invariance tested models  https://github.com/vllm-project/vllm/pull/74627
