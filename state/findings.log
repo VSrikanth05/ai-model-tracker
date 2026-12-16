@@ -5310,3 +5310,23 @@
 • [vllm-project/vllm] PR #74887 [Core][XPU] Enable out-of-tree specialized decode providers for Qwen3 and Qwen3.5 MoE  https://github.com/vllm-project/vllm/pull/74887
 • [sgl-project/sglang] PR #58698 [Perf] [NPU] Shard Qwen3.8-Flash-Next prefill queries for LightningIndexerV2 and GBSA  https://github.com/sgl-project/sglang/pull/58698
 • [openclaw/openclaw] feat(google): bind Gemini 3.7 Flash to its embedded profile (#224349)  https://github.com/openclaw/openclaw/commit/ce2c6508d93c60e772913e85776b8bf4b3da57a7
+
+=== 2026-12-16T08:45:12+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4-pro: in $0.5595/M → in $0.8882/M
+• meta/muse-ember-1.1 — Meta: Muse Ember 1.1  [in $0.07/M, out $0.35/M, 1.05M ctx]
+• 💲 qwen/qwen3.5-9b: in $0.074/M → in $0.085/M; out $0.108/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T08:45:45+00:00
+🛰 GitHub model commits — 10 new
+🔥 [vllm-project/vllm] [Recipe][ROCm] DeepSeek-V4.1-Flash: MI355X AgentX presets on the main nightly (InferenceX #5603) (#74797)  https://github.com/vllm-project/vllm/commit/e6722ee298fe73ea2328737dc92056d0c9112480
+🔥 [vllm-project/vllm] PR #74895 [ROCm][MoE] Opt-in overlap of the DP FP8 combine with GEMM2 by column blocks (DeepSeek-V4.1 a4w4 AITER MoE)  https://github.com/vllm-project/vllm/pull/74895
+🔥 [sgl-project/sglang] PR #58719 [Perf] [NVIDIA] DeepSeek-V4.1: Group long DSpark verify rows for SM90 FP8 scoring  https://github.com/sgl-project/sglang/pull/58719
+🔥 [sgl-project/sglang] PR #58718 [Perf] [NVIDIA] DeepSeek-V4.1: Reuse FP8 index K across SM90 decode layers  https://github.com/sgl-project/sglang/pull/58718
+🔥 [sgl-project/sglang] PR #58709 [Fix] deepseek-v4.1: Honor unknown tool forwarding in Chat Completions  https://github.com/sgl-project/sglang/pull/58709
+🔥 [BerriAI/litellm] PR #59086 feat(cost-map): add baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast  https://github.com/BerriAI/litellm/pull/59086
+• [vllm-project/vllm] PR #74901 [Model] Preserve Gemma 4 DFlash features during KV-sharing fast prefill  https://github.com/vllm-project/vllm/pull/74901
+• [sgl-project/sglang] PR #58707 [Fix] minicpmo/phi4mm: Fix server crash on concurrent and long audio requests  https://github.com/sgl-project/sglang/pull/58707
+• [sgl-project/sglang] PR #58706 [Perf] [NVIDIA] moe: Add A100 PCIe prefill configs for Qwen3-30B-A3B INT8  https://github.com/sgl-project/sglang/pull/58706
+• [openclaw/openclaw] refactor(openrouter): share the DeepSeek V4 effort default across request paths (#223811)  https://github.com/openclaw/openclaw/commit/836a653812d3365d563417faabbc898c95308e91
