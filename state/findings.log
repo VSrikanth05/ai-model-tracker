@@ -5181,3 +5181,12 @@
 • • 8 emotions supported
 • • 9 emotions supported
 ↗ https://platform.minimax.io/docs/guides/models-intro
+
+=== 2026-12-16T05:05:52+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.180.0-alpha.2  https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.2
+
+=== 2026-12-16T05:06:32+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Fix] models: Load Qwen3.5 text checkpoints with a VL prefix and skip RoPE-free layers in the Transformers backend (#50772)  https://github.com/sgl-project/sglang/commit/1497fb2d3360948962db4064be9d5f789cea9740
+• [openclaw/openclaw] PR #224207 feat(google): bind the Gemini 3.8 Flash reasoning default to an agent profile  https://github.com/openclaw/openclaw/pull/224207
