@@ -5569,3 +5569,26 @@
 🛰 AI company blogs — 2 new
 • Hugging Face Memo Series  https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
 • tokenizers v1.0.0: Faster. Correct. Everywhere.  https://huggingface.co/blog/tokenizers-v1-release
+
+=== 2026-12-16T16:05:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.067/M → in $0.085/M; out $0.099/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T16:06:34+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #58801 [Feat] multimodal: Enable router input_ids forwarding for GLM-4V / GLM-5.3-Flash image chats  https://github.com/sgl-project/sglang/pull/58801
+• [openclaw/openclaw] refactor(xai): bind the Grok 4.5 through 4.7 catalog default to one profile (#224995)  https://github.com/openclaw/openclaw/commit/17296f1bda5bb3f6fc517d7fb5d284c7978f77bb
+
+=== 2026-12-16T16:06:38+00:00
+🛰 AI company blogs — 2 new
+• Advancing frontier cyber defense with Gemini Titanium  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+• Advancing frontier cyber defense with Gemini Titanium  https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+
+=== 2026-12-16T16:06:40+00:00
+🛰 Anthropic news — 4 new
+• 292
+• Advancing the Model Hardware Standard with Arm
+• We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.
+• Dec 16, 2026
+↗ https://www.anthropic.com/news
