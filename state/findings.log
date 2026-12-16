@@ -5822,3 +5822,14 @@
 === 2026-12-16T20:06:42+00:00
 🛰 AI company blogs — 1 new
 • Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1  https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+
+=== 2026-12-16T20:21:04+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.035/M; out $0.6/M → out $0.22/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: out $0.2/M → out $0.15/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.035/M; out $0.6/M → out $0.22/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T20:21:27+00:00
+🛰 GitHub model commits — 1 new
+• [openclaw/openclaw] test(agents): cover compatible DeepSeek V4 thinking requests (#225230)  https://github.com/openclaw/openclaw/commit/ff898b19c7434b5eba43f9d9a08c0878c5252c90
