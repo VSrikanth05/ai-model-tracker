@@ -4977,3 +4977,13 @@
 🔥 [BerriAI/litellm] PR #58983 feat(cost-map): add databricks/databricks-deepseek-v4-1-flash-1214  https://github.com/BerriAI/litellm/pull/58983
 🔥 [BerriAI/litellm] PR #58979 feat(cost-map): add wandb DeepSeek-V4.1-Flash-1214 and move Nemotron-3-Ultra retirement to 2026-12-21  https://github.com/BerriAI/litellm/pull/58979
 • [ggml-org/llama.cpp] PR #34849 mtmd : batch Qwen2.5-VL equal-sized window attention  https://github.com/ggml-org/llama.cpp/pull/34849
+
+=== 2026-12-16T00:35:51+00:00
+🛰 OpenRouter models — 1 new
+🔥 google/lyria-4 — Google: Lyria 4  [in FREE, out FREE, 1.05M ctx]
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T00:35:53+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 github_copilot/kimi-k3.1-pro  [in $2/M, out $10/M, 918K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
