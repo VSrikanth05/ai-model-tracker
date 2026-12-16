@@ -4946,3 +4946,23 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #58561 [Fix] server-args: Reserve VLM memory for DeepSeek-V4.1's vision tower  https://github.com/sgl-project/sglang/pull/58561
 🔥 [openclaw/openclaw] feat(google): bind the Gemini 4 Argon thinking profile (#223576)  https://github.com/openclaw/openclaw/commit/4159b97803c6149dc74b2ef277e8ebc4214094f5
+
+=== 2026-12-16T00:05:53+00:00
+🛰 OpenRouter models — 7 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.55/M → in $0.66/M
+🔥 💲 nvidia/nemotron-3-ultra-550b-a55b: in $0.3/M → in $0.5/M; out $1.2/M → out $2.2/M
+• 💲 thinkingmachines/inkling-2-small: in $0.3/M → in $0.15/M; out $1/M → out $0.5/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.55/M → in $0.66/M
+• 💲 qwen/qwen3.5-9b: in $0.074/M → in $0.085/M; out $0.109/M → out $0.125/M
+• 💲 z-ai/glm-4.7: in $0.6/M → in $0.4/M; out $2.2/M → out $1.75/M
+• 💲 deepseek/deepseek-chat: in $0.32/M → in $0.2574/M; out $0.89/M → out $1.029/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T00:06:19+00:00
+🛰 GitHub model commits — 1 new
+• [openclaw/openclaw] feat(qwen): carry Token Plan DeepSeek V4 Pro profile intent (#223624)  https://github.com/openclaw/openclaw/commit/07f2f677c0b08eb6d505553b4db67b85970a64a5
+
+=== 2026-12-16T00:06:22+00:00
+🛰 Anthropic news — 1 new
+• December 16, 2026
+↗ https://www.anthropic.com/news
