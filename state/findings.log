@@ -5699,3 +5699,45 @@
 🔥 CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes.
 • . You can authenticate with an API key, Workload Identity Federation , or an ant
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-16T18:21:39+00:00
+🛰 npm CLI packages — 8 new
+🔥 @anthropic-ai/claude-code latest → 2.1.349  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.349
+🔥 claude-cli-design-synclistorgprojectswritefilesge   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
+🔥 claude-code-env-keys   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
+🔥 claude-in   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
+🔥 claude-cliserver   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
+🔥 claude-code.d.ts-e54bdef5.txt.zst   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
+🔥 claude-code.hostonlynativetoolsubagentstatuslinep   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
+🔥 claude-3-5-sonnet-20240620endchecker   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
+
+=== 2026-12-16T18:22:21+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #75024 [ROCm][MoE] Add tuned FP8 W8A8 block-128 MoE Triton configs for AMD Radeon R9700 (Qwen4 TP=1/TP=4 & 512E TP=2)  https://github.com/vllm-project/vllm/pull/75024
+🔥 [BerriAI/litellm] PR #59197 fix(cost-map): schedule the regular prices for Bedrock Ultrafast, Copilot MAI Code 2, Databricks Gemini 4 cache writes, and Fal Happy Wan Prime  https://github.com/BerriAI/litellm/pull/59197
+• [sgl-project/sglang] [Perf] multimodal: Encode a long Qwen3-VL video by frame group when the cache cannot hold it (#57313)  https://github.com/sgl-project/sglang/commit/002735cb4dd8e961c84de065d691ad6c37ef84fc
+
+=== 2026-12-16T18:22:25+00:00
+🛰 Claude models overview — 1 new
+•  Choosing a model  Pricing  Migration guide
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-16T18:22:28+00:00
+🛰 Claude Code changelog — 87 new
+🔥 - Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues
+🔥 - Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin`
+🔥 - Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call
+🔥 - Added `CLAUDE_CODE_WEB_SEARCH_MODEL` to choose the model that runs web searches and summarizes the results
+🔥 - Fixed messages failing on Amazon Bedrock and Google Cloud's Agent Platform when no Opus model was available and `deniedModels` blocked Sonnet (regression in 2.1.348)
+🔥 - Fixed a resumed session sometimes running a command or edit again after Claude Code was killed or crashed in the middle of a reply: Claude is now told that it may have run already
+🔥 - Fixed Claude Code turning written unicode escapes such as `\u00e9` into characters in files, edits and commands
+🔥 - Fixed Claude replacing a long conversation with a summary on your return after you had turned idle compaction off (anthropics/claude-code#108089)
+🔥 - Fixed Claude overwriting an edit that you had saved in a small file when you @-mentioned other lines of that file, in a resumed session or after a formatter hook ran
+🔥 - Fixed several lines pasted into an answer to Claude's question showing as one line with `�` between them
+🔥 - Fixed Claude sometimes applying a queued request to a file that you opened in the IDE after sending the request
+🔥 - Fixed Claude sometimes ignoring a request typed right after a pasted email that ends in a quoted line, in the desktop app and VS Code (regression in 2.1.347)
+🔥 - Fixed Ctrl+C at an idle prompt stopping background agents for good: Claude can now resume them when you ask, also after `claude --resume`
+🔥 - Fixed cloud session restarts leaving background agents stopped if you had written to Claude since they started, and making nested agents and forked skills start over
+🔥 - Fixed skills and agents not loading from trusted folders listed in `permissions.additionalDirectories` in `.claude/settings.local.json`
+…and 72 more
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
