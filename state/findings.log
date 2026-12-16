@@ -5783,3 +5783,23 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.067/M → in $0.085/M; out $0.098/M → out $0.125/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T19:50:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.067/M; out $0.125/M → out $0.098/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T19:51:15+00:00
+🛰 npm CLI packages — 1 new
+🔥 @anthropic-ai/claude-code latest → 2.1.350  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.350
+
+=== 2026-12-16T19:51:53+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #75046 [Recipe][ROCm] ShardQ on GLM-5.3  https://github.com/vllm-project/vllm/pull/75046
+🔥 [ollama/ollama] PR #20592 mlxrunner: leave a qwen4 head that is not 8-bit to the target  https://github.com/ollama/ollama/pull/20592
+• [openclaw/openclaw] PR #225230 test(agents): cover compatible DeepSeek V4 thinking requests  https://github.com/openclaw/openclaw/pull/225230
+
+=== 2026-12-16T19:51:58+00:00
+🛰 Claude Code changelog — 1 new
+• ## 2.1.350
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
