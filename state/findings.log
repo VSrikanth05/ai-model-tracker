@@ -5098,3 +5098,17 @@
 🔥 [vllm-project/vllm] PR #74797 [Recipe][ROCm] DeepSeek-V4.1-Flash: MI355X AgentX presets on the main nightly (InferenceX #5603)  https://github.com/vllm-project/vllm/pull/74797
 🔥 [BerriAI/litellm] PR #59021 feat(cost-map): add azure/gpt-6.3-astra with Data Zone rows  https://github.com/BerriAI/litellm/pull/59021
 • [ollama/ollama] PR #20561 model/parsers: keep qwen3.5 thinking open for quoted close tags  https://github.com/ollama/ollama/pull/20561
+
+=== 2026-12-16T03:35:51+00:00
+🛰 LiteLLM model prices — 4 new
+🔥 azure/gpt-6.3-astra  [in $8/M, out $40/M, 922K ctx]
+🔥 azure/us/gpt-6.3-astra  [in $8.8/M, out $44/M, 922K ctx]
+🔥 azure/eu/gpt-6.3-astra  [in $8.8/M, out $44/M, 922K ctx]
+🔥 azure/apac/gpt-6.3-astra  [in $8.8/M, out $44/M, 922K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-16T03:36:14+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] [Refactor] [Ascend] deepseek-v4: Separate device layout and checkpoint handling from the shared model (#53221)  https://github.com/sgl-project/sglang/commit/0b35e1ce134449279cea2d647ee9aec4f72f0e9d
+🔥 [BerriAI/litellm] feat(cost-map): add azure/gpt-6.3-astra with Data Zone rows (#59021)  https://github.com/BerriAI/litellm/commit/237c22d149462f74a028868085c7af04a55f668c
+• [sgl-project/sglang] PR #58617 [Fix] multimodal: Build a PixtralProcessor for bare-tekken Mistral3 checkpoints  https://github.com/sgl-project/sglang/pull/58617
