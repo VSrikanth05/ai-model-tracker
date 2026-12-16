@@ -5493,3 +5493,8 @@
 === 2026-12-16T14:36:27+00:00
 🛰 GitHub model commits — 1 new
 🔥 [ggml-org/llama.cpp] PR #34916 qwen4exp : reject PLE metadata with overlapping head ranges  https://github.com/ggml-org/llama.cpp/pull/34916
+
+=== 2026-12-16T14:50:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.074/M → in $0.085/M; out $0.108/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
