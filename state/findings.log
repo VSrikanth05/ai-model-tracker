@@ -5673,3 +5673,29 @@
 • activities now record only the scheme, host, and any port of each destination URL, such as https://collector.example.com
 • . Activities recorded before this change keep the whole URL.
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-16T18:06:01+00:00
+🛰 VS Code extensions — 72 new
+🔥 saoudrizwan.claude-dev 4.1.29  https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev
+🔥 kimi-k3-us-spot   (in saoudrizwan.claude-dev 4.1.29 code)
+🔥 deepseek-v4.1-flash-1214   (in saoudrizwan.claude-dev 4.1.29 code)
+🔥 deepseek-v4p1-flash-1214   (in saoudrizwan.claude-dev 4.1.29 code)
+🔥 kimi-k3p1-pro-ultrafast   (in saoudrizwan.claude-dev 4.1.29 code)
+🔥 glm-5p3-flash-us   (in saoudrizwan.claude-dev 4.1.29 code)
+🔥 glm-5p3-flex-spot   (in saoudrizwan.claude-dev 4.1.29 code)
+🔥 kimi-pro-latest   (in saoudrizwan.claude-dev 4.1.29 code)
+🔥 deepseek-v4p1-flash-1214-us   (in saoudrizwan.claude-dev 4.1.29 code)
+🔥 deepseek-v4p1-flash-1017-flex-spot   (in saoudrizwan.claude-dev 4.1.29 code)
+🔥 glm-5p3-us-spot   (in saoudrizwan.claude-dev 4.1.29 code)
+🔥 minimax-m4   (in saoudrizwan.claude-dev 4.1.29 code)
+🔥 glm-5.3-flash-tee   (in saoudrizwan.claude-dev 4.1.29 code)
+🔥 minimax-m4-highspeed   (in saoudrizwan.claude-dev 4.1.29 code)
+🔥 glm-5p3-flash-flex   (in saoudrizwan.claude-dev 4.1.29 code)
+…and 57 more
+
+=== 2026-12-16T18:06:53+00:00
+🛰 Claude API release notes — 3 new
+🔥 We’ve launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io , run cargo add anthropic
+🔥 CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes.
+• . You can authenticate with an API key, Workload Identity Federation , or an ant
+↗ https://docs.claude.com/en/release-notes/api
