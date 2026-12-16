@@ -5761,3 +5761,20 @@
 === 2026-12-16T18:50:54+00:00
 🛰 VS Code extensions — 1 new
 🔥 anthropic.claude-code 2.1.349  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-16T19:06:00+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.035/M; out $0.6/M → out $0.22/M
+• 💲 juice/juice-1: in $4/M → in $3.2/M; out $22/M → out $17.6/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.035/M; out $0.6/M → out $0.22/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.09/M → in $0.0765/M; out $0.27/M → out $0.2295/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T19:06:03+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 langchain/raven-1 — Raven 1  [in FREE, out FREE, 5M ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-16T19:06:35+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #75040 [ROCm][Perf][GLM-5.3-Flash] Wider head tiles for the FP8 sparse MLA prefill on gfx942  https://github.com/vllm-project/vllm/pull/75040

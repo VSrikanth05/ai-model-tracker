@@ -242,6 +242,7 @@
  "klingai/kling-v3.0-i2v",
  "klingai/kling-v3.0-motion-control",
  "klingai/kling-v3.0-t2v",
+ "langchain/raven-1",
  "liquid/d1.2",
  "liquid/d1.2-ultra",
  "liquid/d1.3-ultra",
