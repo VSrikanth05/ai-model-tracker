@@ -5640,3 +5640,10 @@
 === 2026-12-16T17:06:34+00:00
 🛰 AI company blogs — 1 new
 • How Brex is testing Daybreak to speed up security reviews  https://openai.com/business/customer-stories/brex-daybreak-security-reviews
+
+=== 2026-12-16T17:21:13+00:00
+🛰 GitHub model commits — 4 new
+🔥 [sgl-project/sglang] PR #58822 [Perf] [AMD] GLM5.3: Take the EAGLE verify argmax on LM-head vocab shards on ROCm  https://github.com/sgl-project/sglang/pull/58822
+🔥 [sgl-project/sglang] PR #58821 [Fix] deepseek-v4.1: Honor unknown tool forwarding in the standalone parser  https://github.com/sgl-project/sglang/pull/58821
+🔥 [sgl-project/sglang] PR #58820 [Fix] deepseek-v4.1: Honor assistant prefix requests in Chat Completions  https://github.com/sgl-project/sglang/pull/58820
+🔥 [sgl-project/sglang] PR #58819 [Fix] deepseek-v4.1: Match the grammar gate to the recipe thinking default  https://github.com/sgl-project/sglang/pull/58819
