@@ -5303,3 +5303,10 @@
 === 2026-12-16T07:36:25+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [CI][XPU] Run EC filesystem tiering with Qwen3-VL-2B (#74265)  https://github.com/vllm-project/vllm/commit/2fdeb2533b240bfac6883b5a5efd3d5024e9acd8
+
+=== 2026-12-16T07:51:14+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] PR #74885 [Feature][Model] Support use_thp for Qwen4Exp PLE and Flash Engram host tables  https://github.com/vllm-project/vllm/pull/74885
+• [vllm-project/vllm] PR #74887 [Core][XPU] Enable out-of-tree specialized decode providers for Qwen3 and Qwen3.5 MoE  https://github.com/vllm-project/vllm/pull/74887
+• [sgl-project/sglang] PR #58698 [Perf] [NPU] Shard Qwen3.8-Flash-Next prefill queries for LightningIndexerV2 and GBSA  https://github.com/sgl-project/sglang/pull/58698
+• [openclaw/openclaw] feat(google): bind Gemini 3.7 Flash to its embedded profile (#224349)  https://github.com/openclaw/openclaw/commit/ce2c6508d93c60e772913e85776b8bf4b3da57a7
