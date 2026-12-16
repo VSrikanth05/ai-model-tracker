@@ -5047,3 +5047,8 @@
 === 2026-12-16T01:36:15+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Perf] [NPU] moe/glm5: Fuse clamped SwiGLU with npu_clipped_swiglu in MoE and fix NPU ViT compile crash (#56222)  https://github.com/sgl-project/sglang/commit/12d5c674b130956a66b87b0eb7fc9b52c3972532
+
+=== 2026-12-16T01:50:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.076/M → in $0.085/M; out $0.112/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
