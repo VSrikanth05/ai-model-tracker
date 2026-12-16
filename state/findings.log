@@ -5414,3 +5414,14 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #74939 [Bugfix][Fast Start] Fix DeepSeek-V4.1 pre-processed weight loading compatibility  https://github.com/vllm-project/vllm/pull/74939
 • [sgl-project/sglang] PR #58743 [Fix] function_call: Ignore quoted braces in Llama 3.2 Python tool arguments  https://github.com/sgl-project/sglang/pull/58743
+
+=== 2026-12-16T11:36:14+00:00
+🛰 GitHub model commits — 3 new
+🔥 [ggml-org/llama.cpp] convert : fix Qwen4 DFlash draft vocabulary export (#34791)  https://github.com/ggml-org/llama.cpp/commit/e24105dc935c74598eb405540d3b7b37a68df1c3
+🔥 [sgl-project/sglang] PR #58744 [Fix] decisions: Score Qwen4 prompts from the native encoder ids  https://github.com/sgl-project/sglang/pull/58744
+🔥 [BerriAI/litellm] PR #59122 feat(cost-map): add deepinfra/deepseek-ai/DeepSeek-V4.1-Flash-1214  https://github.com/BerriAI/litellm/pull/59122
+
+=== 2026-12-16T11:36:17+00:00
+🛰 Anthropic news — 1 new
+• Dec 10, 2026 Updating the alignment and AI R&D risk assessments from our August Risk Report
+↗ https://www.anthropic.com/news
