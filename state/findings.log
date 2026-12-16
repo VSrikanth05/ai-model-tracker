@@ -5390,3 +5390,12 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.074/M; out $0.125/M → out $0.108/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T10:50:50+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.074/M → in $0.085/M; out $0.108/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T10:51:20+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #74935 [Bugfix][MLA] Run the MLA memory profile hooks for DeepSeek-V3.2  https://github.com/vllm-project/vllm/pull/74935
