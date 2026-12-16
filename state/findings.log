@@ -5299,3 +5299,7 @@
 🔥 [sgl-project/sglang] PR #58690 [Fix] deepseek-v4.1: Preserve split Unicode characters before string stops  https://github.com/sgl-project/sglang/pull/58690
 • [vllm-project/vllm] PR #74883 [MM][CG] Support audio encoder CUDA graph for Qwen2-Audio  https://github.com/vllm-project/vllm/pull/74883
 • [openclaw/openclaw] feat(zai): source GLM 5.4 catalog reasoning from its embedded profile (#224313)  https://github.com/openclaw/openclaw/commit/a5c5aaad1eed241f1c67e53a43bea6a3563544e7
+
+=== 2026-12-16T07:36:25+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [CI][XPU] Run EC filesystem tiering with Qwen3-VL-2B (#74265)  https://github.com/vllm-project/vllm/commit/2fdeb2533b240bfac6883b5a5efd3d5024e9acd8
