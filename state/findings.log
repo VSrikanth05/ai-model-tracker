@@ -5750,3 +5750,14 @@
 === 2026-12-16T18:36:34+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #58833 [Fix] encoder: Make audio work in EPD for Qwen2-Audio and Qwen3-ASR  https://github.com/sgl-project/sglang/pull/58833
+
+=== 2026-12-16T18:50:51+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.036/M → in $0.15/M; out $0.5/M → out $0.6/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.036/M → in $0.15/M; out $0.5/M → out $0.6/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.067/M; out $0.125/M → out $0.098/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T18:50:54+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.349  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
