@@ -5545,3 +5545,27 @@
 🔥 [BerriAI/litellm] feat(cost-map): add together_ai DeepSeek-V4.1-Flash-1214 and its spot tier at Together's API prices (#59039)  https://github.com/BerriAI/litellm/commit/a81a037ecfe53ade0ccf30fccf68f6c18e6fc299
 🔥 [BerriAI/litellm] PR #59147 test(e2e): move the Claude Code matrix to GPT-6.3 Astra on Azure OpenAI  https://github.com/BerriAI/litellm/pull/59147
 • [openclaw/openclaw] PR #225016 refactor(profiles): attribute Mistral GLM 5.3 reasoning defaults  https://github.com/openclaw/openclaw/pull/225016
+
+=== 2026-12-16T15:50:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.067/M; out $0.125/M → out $0.099/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T15:50:54+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast  [in $0.6/M, out $2.4/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-16T15:51:29+00:00
+🛰 GitHub model commits — 6 new
+🔥 [vllm-project/vllm] PR #74992 [Security][Frontend] Prevent reserved-token injection in DeepSeek-V4 chat template  https://github.com/vllm-project/vllm/pull/74992
+🔥 [sgl-project/sglang] PR #58800 [Perf] [NPU] deepseek-v4.1: Shard prefill indexer rows across TP on Ascend A2  https://github.com/sgl-project/sglang/pull/58800
+🔥 [openclaw/openclaw] test(anthropic): distinguish Opus 4.8 listed and request defaults (#224985)  https://github.com/openclaw/openclaw/commit/e118e9016b99b0c0b83ae68a18275072202da24c
+🔥 [openclaw/openclaw] PR #225021 refactor(zai): share the GLM-5.2 effort default across request paths  https://github.com/openclaw/openclaw/pull/225021
+🔥 [BerriAI/litellm] feat(cost-map): add baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast (#59086)  https://github.com/BerriAI/litellm/commit/69f3fa761bf62506b828414bbb4dac1e7f07e377
+• [openclaw/openclaw] feat(google): bind Gemini 3.6 Flash to its embedded reasoning profile (#224986)  https://github.com/openclaw/openclaw/commit/bc024f20d116071a2c39ea2a6de308ba629d2cfe
+
+=== 2026-12-16T15:51:32+00:00
+🛰 AI company blogs — 2 new
+• Hugging Face Memo Series  https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
+• tokenizers v1.0.0: Faster. Correct. Everywhere.  https://huggingface.co/blog/tokenizers-v1-release
