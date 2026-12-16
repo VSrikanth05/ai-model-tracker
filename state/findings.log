@@ -5065,3 +5065,9 @@
 🔥 [BerriAI/litellm] PR #59008 fix(bedrock): count tokens for grok-4.6, Kimi K2.5 and DeepSeek R1 like their bills  https://github.com/BerriAI/litellm/pull/59008
 • [ollama/ollama] model/renderers: align DeepSeek V4.1 publisher templates (#20493)  https://github.com/ollama/ollama/commit/d8bc10b78c07e57919ea0cf375c924c65c6a0346
 • [ollama/ollama] PR #20559 mlxrunner: honor the configured DeepSeek V4.1 context length  https://github.com/ollama/ollama/pull/20559
+
+=== 2026-12-16T02:21:15+00:00
+🛰 GitHub model commits — 3 new
+🔥 [openclaw/openclaw] feat(anthropic): bind high reasoning for embedded Opus and Sonnet 5 (#223590)  https://github.com/openclaw/openclaw/commit/14628fe15f5591809d2496cb778b709488c0054d
+🔥 [openclaw/openclaw] feat(qwen): use the Token Plan profile for Qwen4 Max (#223625)  https://github.com/openclaw/openclaw/commit/2a1d2403ae580eaf47893987cbb9d6797951f59e
+🔥 [BerriAI/litellm] fix(bedrock): count tokens for grok-4.6, Kimi K2.5 and DeepSeek R1 like their bills (#59008)  https://github.com/BerriAI/litellm/commit/d872220c16f0ffcbfce694767e8666aca069f7b9
