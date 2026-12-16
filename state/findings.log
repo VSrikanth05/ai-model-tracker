@@ -5652,3 +5652,24 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #58829 [Fix] deepseek-v4.1: Respect parallel_tool_calls=false in recipe output  https://github.com/sgl-project/sglang/pull/58829
 🔥 [sgl-project/sglang] PR #58826 [Fix] deepseek-v4.1: Suppress DSML when declared tools are disabled  https://github.com/sgl-project/sglang/pull/58826
+
+=== 2026-12-16T17:50:52+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.036/M; out $0.6/M → out $0.5/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.036/M; out $0.6/M → out $0.5/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T17:51:29+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] PR #59184 feat(cost-map): add opencode_go/deepseek-v4.1-flash-fast  https://github.com/BerriAI/litellm/pull/59184
+• [sgl-project/sglang] [Perf] multimodal/glm4v: Skip redundant tokenization and unused mRoPE (#55855)  https://github.com/sgl-project/sglang/commit/fb193ec062122f5e94069f386ab70f2e2715aa9e
+
+=== 2026-12-16T17:51:33+00:00
+🛰 Claude API release notes — 6 new
+🔥 OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11
+🔥 beta header. See Migrate from the beta .
+• In the Compliance API Activity Feed , platform_telemetry_destination_created
+• and platform_telemetry_destination_updated
+• activities now record only the scheme, host, and any port of each destination URL, such as https://collector.example.com
+• . Activities recorded before this change keep the whole URL.
+↗ https://docs.claude.com/en/release-notes/api
