@@ -5778,3 +5778,8 @@
 === 2026-12-16T19:06:35+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #75040 [ROCm][Perf][GLM-5.3-Flash] Wider head tiles for the FP8 sparse MLA prefill on gfx942  https://github.com/vllm-project/vllm/pull/75040
+
+=== 2026-12-16T19:20:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.067/M → in $0.085/M; out $0.098/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
