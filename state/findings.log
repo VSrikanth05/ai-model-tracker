@@ -5700,29 +5700,29 @@
 • . You can authenticate with an API key, Workload Identity Federation , or an ant
 ↗ https://docs.claude.com/en/release-notes/api
 
-=== 2026-12-16T18:21:39+00:00
+=== 2026-12-16T18:23:32+00:00
 🛰 npm CLI packages — 8 new
 🔥 @anthropic-ai/claude-code latest → 2.1.349  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.349
+🔥 claude-3-5-sonnet-20240620endchecker   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
 🔥 claude-cli-design-synclistorgprojectswritefilesge   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
 🔥 claude-code-env-keys   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
 🔥 claude-in   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
-🔥 claude-cliserver   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
 🔥 claude-code.d.ts-e54bdef5.txt.zst   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
+🔥 claude-cliserver   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
 🔥 claude-code.hostonlynativetoolsubagentstatuslinep   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
-🔥 claude-3-5-sonnet-20240620endchecker   (in @anthropic-ai/claude-code-linux-x64 2.1.349 code)
 
-=== 2026-12-16T18:22:21+00:00
+=== 2026-12-16T18:24:04+00:00
 🛰 GitHub model commits — 3 new
 🔥 [vllm-project/vllm] PR #75024 [ROCm][MoE] Add tuned FP8 W8A8 block-128 MoE Triton configs for AMD Radeon R9700 (Qwen4 TP=1/TP=4 & 512E TP=2)  https://github.com/vllm-project/vllm/pull/75024
 🔥 [BerriAI/litellm] PR #59197 fix(cost-map): schedule the regular prices for Bedrock Ultrafast, Copilot MAI Code 2, Databricks Gemini 4 cache writes, and Fal Happy Wan Prime  https://github.com/BerriAI/litellm/pull/59197
 • [sgl-project/sglang] [Perf] multimodal: Encode a long Qwen3-VL video by frame group when the cache cannot hold it (#57313)  https://github.com/sgl-project/sglang/commit/002735cb4dd8e961c84de065d691ad6c37ef84fc
 
-=== 2026-12-16T18:22:25+00:00
+=== 2026-12-16T18:24:09+00:00
 🛰 Claude models overview — 1 new
 •  Choosing a model  Pricing  Migration guide
 ↗ https://docs.claude.com/en/docs/about-claude/models/overview
 
-=== 2026-12-16T18:22:28+00:00
+=== 2026-12-16T18:24:13+00:00
 🛰 Claude Code changelog — 87 new
 🔥 - Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues
 🔥 - Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin`
