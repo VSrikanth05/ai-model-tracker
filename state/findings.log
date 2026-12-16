@@ -5484,3 +5484,12 @@
 🛰 GitHub model commits — 2 new
 • [huggingface/transformers] PR #52155 Fix RoPE warnings when loading Qwen2-VL and Qwen2.5-VL checkpoints saved with v4  https://github.com/huggingface/transformers/pull/52155
 • [ggml-org/llama.cpp] PR #34914 deepseek41 : rebuild the small-batch mask when the window mask changes  https://github.com/ggml-org/llama.cpp/pull/34914
+
+=== 2026-12-16T14:35:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.074/M; out $0.125/M → out $0.108/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T14:36:27+00:00
+🛰 GitHub model commits — 1 new
+🔥 [ggml-org/llama.cpp] PR #34916 qwen4exp : reject PLE metadata with overlapping head ranges  https://github.com/ggml-org/llama.cpp/pull/34916
