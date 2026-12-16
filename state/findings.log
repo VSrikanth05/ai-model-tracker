@@ -5404,3 +5404,13 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-35b-a3b: in $0.15/M → in $0.065/M; out $1/M → out $0.75/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T11:20:52+00:00
+🛰 OpenCode Zen models — 1 new
+• gemini-decision-2 — Gemini Decision 2  [262K ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-16T11:21:15+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #74939 [Bugfix][Fast Start] Fix DeepSeek-V4.1 pre-processed weight loading compatibility  https://github.com/vllm-project/vllm/pull/74939
+• [sgl-project/sglang] PR #58743 [Fix] function_call: Ignore quoted braces in Llama 3.2 Python tool arguments  https://github.com/sgl-project/sglang/pull/58743
