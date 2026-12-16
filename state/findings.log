@@ -5605,3 +5605,15 @@
 🔥 [sgl-project/sglang] PR #58809 [Perf] [NPU] glm5_next: Support online W8A8 INT8 quantization for KDA projections  https://github.com/sgl-project/sglang/pull/58809
 🔥 [BerriAI/litellm] test(e2e): exercise GPT-6.3 Astra on Azure OpenAI in Claude Code (#59147)  https://github.com/BerriAI/litellm/commit/e41ccafbc95d94a9ebd8cf9f13a8925299dd7b3f
 • [openclaw/openclaw] refactor(profiles): attribute Mistral GLM 5.3 reasoning defaults (#225016)  https://github.com/openclaw/openclaw/commit/b11c5018a75926e1c59ea4db7b7f03ec3fd0c0a4
+
+=== 2026-12-16T16:36:36+00:00
+🛰 GitHub model commits — 3 new
+🔥 [BerriAI/litellm] chore(cost-map): databricks gemini-4-hydrogen accepts image, audio, and video input (#59154)  https://github.com/BerriAI/litellm/commit/97d1d1b888bc5b18dd23a00778d2118e543d4cf8
+🔥 [BerriAI/litellm] PR #59154 chore(cost-map): databricks gemini-4-hydrogen accepts image, audio, and video input  https://github.com/BerriAI/litellm/pull/59154
+• [sgl-project/sglang] PR #58812 [Fix] function_call: Preserve large integer literals in Qwen3 Coder and Granite number arguments  https://github.com/sgl-project/sglang/pull/58812
+
+=== 2026-12-16T16:36:40+00:00
+🛰 Claude API release notes — 2 new
+🔥 We’ve launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.
+🔥 You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up to 10 test users, and then publish it for review. See Set up and publish your sign-in app .
+↗ https://docs.claude.com/en/release-notes/api
