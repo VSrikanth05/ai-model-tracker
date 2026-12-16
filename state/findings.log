@@ -5126,3 +5126,16 @@
 🔥 [sgl-project/sglang] PR #58626 [Feat] [AMD] dsa: Add MXFP4 KV-cache pool and HiCache support for GLM-5.3  https://github.com/sgl-project/sglang/pull/58626
 🔥 [BerriAI/litellm] PR #59030 fix(cost-map): make Sail DeepSeek V4.1 Flash cache reads free on Flex  https://github.com/BerriAI/litellm/pull/59030
 • [sgl-project/sglang] PR #58624 [Feat] [NPU] Enable optional INT8 indexing for DeepSeek V4.1 on Ascend A3  https://github.com/sgl-project/sglang/pull/58624
+
+=== 2026-12-16T04:05:53+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.3/M → in $0.15/M; out $1.2/M → out $0.6/M
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+• 💲 ~deepseek/deepseek-pro-latest: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.3/M → in $0.15/M; out $1.2/M → out $0.6/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.071/M; out $0.125/M → out $0.104/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T04:06:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #74818 [Perf][Qwen4Exp] Skip redundant QSA decode scoring for fully visible rows  https://github.com/vllm-project/vllm/pull/74818
