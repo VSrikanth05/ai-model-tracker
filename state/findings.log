@@ -5330,3 +5330,7 @@
 • [sgl-project/sglang] PR #58707 [Fix] minicpmo/phi4mm: Fix server crash on concurrent and long audio requests  https://github.com/sgl-project/sglang/pull/58707
 • [sgl-project/sglang] PR #58706 [Perf] [NVIDIA] moe: Add A100 PCIe prefill configs for Qwen3-30B-A3B INT8  https://github.com/sgl-project/sglang/pull/58706
 • [openclaw/openclaw] refactor(openrouter): share the DeepSeek V4 effort default across request paths (#223811)  https://github.com/openclaw/openclaw/commit/836a653812d3365d563417faabbc898c95308e91
+
+=== 2026-12-16T08:51:17+00:00
+🛰 GitHub model commits — 1 new
+• [huggingface/transformers] [serge] Fix 1 integration test for model `qwen3` failing with `huggingface_hub.errors.RepositoryNotFoundError: N Client (#52039)  https://github.com/huggingface/transformers/commit/059605b4f0cd63075dc74f1af32c2744a5685e0e
