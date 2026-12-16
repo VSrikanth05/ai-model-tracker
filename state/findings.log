@@ -5242,3 +5242,8 @@
 🔥 [vllm-project/vllm] [fix] fix GLM5Next KV-scale name remapping for checkpoint compatibility (#68855)  https://github.com/vllm-project/vllm/commit/5a6706eb7264f6906bc32e39863abf7625d59605
 🔥 [sgl-project/sglang] PR #58655 [Perf] [AMD] dsa: Free decode memory for GLM-5.x DCP under PD  https://github.com/sgl-project/sglang/pull/58655
 • [openclaw/openclaw] feat(google): bind the Gemini 3.8 Flash reasoning default to an agent profile (#224207)  https://github.com/openclaw/openclaw/commit/84bb6feeb7d6130e3c709ade2a151cf8aa1b62e6
+
+=== 2026-12-16T06:20:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.074/M; out $0.125/M → out $0.108/M
+↗ https://openrouter.ai/models?order=newest
