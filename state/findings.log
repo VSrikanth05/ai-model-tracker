@@ -5036,3 +5036,14 @@
 === 2026-12-16T01:21:40+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] feat(cost-map): add databricks/databricks-deepseek-v4-1-flash-1214 (#58983)  https://github.com/BerriAI/litellm/commit/916e7e142d0e60fd249bb3fce6cb09efb662dd99
+
+=== 2026-12-16T01:35:51+00:00
+🛰 LiteLLM model prices — 3 new
+🔥 azure_ai/FW-Kimi-K3.1-Pro  [in $2.5/M, out $12.5/M, 1.05M ctx]
+• zoom_ai/voice-agent  [?, ?, ?]
+• zoom_ai/voice-agent-byol  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-16T01:36:15+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Perf] [NPU] moe/glm5: Fuse clamped SwiGLU with npu_clipped_swiglu in MoE and fix NPU ViT compile crash (#56222)  https://github.com/sgl-project/sglang/commit/12d5c674b130956a66b87b0eb7fc9b52c3972532

@@ -37778,5 +37778,20 @@
   "3e-07",
   "1.2e-06",
   "1000000"
+ ],
+ "zoom_ai/voice-agent": [
+  null,
+  null,
+  null
+ ],
+ "zoom_ai/voice-agent-byol": [
+  null,
+  null,
+  null
+ ],
+ "azure_ai/FW-Kimi-K3.1-Pro": [
+  "2.5e-06",
+  "1.25e-05",
+  "1048576"
  ]
 }
