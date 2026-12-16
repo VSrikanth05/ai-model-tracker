@@ -4966,3 +4966,14 @@
 🛰 Anthropic news — 1 new
 • December 16, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-16T00:20:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 upstage/solar-mini-4-5: in $0.01/M → in $0.03/M; out $0.04/M → out $0.12/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T00:21:25+00:00
+🛰 GitHub model commits — 3 new
+🔥 [BerriAI/litellm] PR #58983 feat(cost-map): add databricks/databricks-deepseek-v4-1-flash-1214  https://github.com/BerriAI/litellm/pull/58983
+🔥 [BerriAI/litellm] PR #58979 feat(cost-map): add wandb DeepSeek-V4.1-Flash-1214 and move Nemotron-3-Ultra retirement to 2026-12-21  https://github.com/BerriAI/litellm/pull/58979
+• [ggml-org/llama.cpp] PR #34849 mtmd : batch Qwen2.5-VL equal-sized window attention  https://github.com/ggml-org/llama.cpp/pull/34849
