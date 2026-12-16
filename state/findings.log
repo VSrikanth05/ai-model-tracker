@@ -5112,3 +5112,17 @@
 🔥 [sgl-project/sglang] [Refactor] [Ascend] deepseek-v4: Separate device layout and checkpoint handling from the shared model (#53221)  https://github.com/sgl-project/sglang/commit/0b35e1ce134449279cea2d647ee9aec4f72f0e9d
 🔥 [BerriAI/litellm] feat(cost-map): add azure/gpt-6.3-astra with Data Zone rows (#59021)  https://github.com/BerriAI/litellm/commit/237c22d149462f74a028868085c7af04a55f668c
 • [sgl-project/sglang] PR #58617 [Fix] multimodal: Build a PixtralProcessor for bare-tekken Mistral3 checkpoints  https://github.com/sgl-project/sglang/pull/58617
+
+=== 2026-12-16T03:50:58+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 💲 meta/muse-ember-1.1: in FREE → in $0.07/M; out FREE → out $0.35/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-16T03:51:21+00:00
+🛰 GitHub model commits — 6 new
+🔥 [vllm-project/vllm] PR #74816 [Bugfix][Parser] Preserve inline parameter tags in Qwen4 tool arguments  https://github.com/vllm-project/vllm/pull/74816
+🔥 [vllm-project/vllm] PR #74814 [Kernel][Qwen4] Add int8_per_token_head KV cache to the QSA backend  https://github.com/vllm-project/vllm/pull/74814
+🔥 [sgl-project/sglang] [Test] [NPU] glm5.3: update the GLM-5.3 and GLM-5.3-Flash NPU test cases (#57271)  https://github.com/sgl-project/sglang/commit/c1afbba7d9a2711c2327c6a013842196f9ed14dd
+🔥 [sgl-project/sglang] PR #58626 [Feat] [AMD] dsa: Add MXFP4 KV-cache pool and HiCache support for GLM-5.3  https://github.com/sgl-project/sglang/pull/58626
+🔥 [BerriAI/litellm] PR #59030 fix(cost-map): make Sail DeepSeek V4.1 Flash cache reads free on Flex  https://github.com/BerriAI/litellm/pull/59030
+• [sgl-project/sglang] PR #58624 [Feat] [NPU] Enable optional INT8 indexing for DeepSeek V4.1 on Ascend A3  https://github.com/sgl-project/sglang/pull/58624
