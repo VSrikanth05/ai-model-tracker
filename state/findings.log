@@ -5425,3 +5425,8 @@
 🛰 Anthropic news — 1 new
 • Dec 10, 2026 Updating the alignment and AI R&D risk assessments from our August Risk Report
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-16T11:51:29+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #58749 [Feat] sglang-processor: Render GLM-5.3-Flash image chats with placeholders  https://github.com/sgl-project/sglang/pull/58749
+• [ollama/ollama] PR #20579 model/parsers: repair duplicated gemma4 string delimiter before closing brackets  https://github.com/ollama/ollama/pull/20579
