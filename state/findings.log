@@ -5086,3 +5086,15 @@
 🔥 [sgl-project/sglang] [Doc] cookbook: Add the NVIDIA NVFP4 checkpoint to Qwen4-35B-A3B (#58546)  https://github.com/sgl-project/sglang/commit/dc5de9605c5ba1fbf796f97e93947472cd4e251c
 • [ollama/ollama] mlxrunner: honor the configured DeepSeek V4.1 context length (#20559)  https://github.com/ollama/ollama/commit/7086413f31c9bf8e58a8319835cb0e24bbd946f3
 • [openclaw/openclaw] PR #224026 fix(qwen): carry Token Plan Qwen 3.8 Max profile reasoning through provider selection  https://github.com/openclaw/openclaw/pull/224026
+
+=== 2026-12-16T03:20:52+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.036/M → in $0.045/M; out $0.5/M → out $0.25/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T03:21:17+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] PR #74799 [Perf][GLM-5.3] Enable specialized decode on Hopper, 15.3% E2E Throughput Improvement  https://github.com/vllm-project/vllm/pull/74799
+🔥 [vllm-project/vllm] PR #74797 [Recipe][ROCm] DeepSeek-V4.1-Flash: MI355X AgentX presets on the main nightly (InferenceX #5603)  https://github.com/vllm-project/vllm/pull/74797
+🔥 [BerriAI/litellm] PR #59021 feat(cost-map): add azure/gpt-6.3-astra with Data Zone rows  https://github.com/BerriAI/litellm/pull/59021
+• [ollama/ollama] PR #20561 model/parsers: keep qwen3.5 thinking open for quoted close tags  https://github.com/ollama/ollama/pull/20561
