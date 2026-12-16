@@ -5146,3 +5146,8 @@
 🔥 [sgl-project/sglang] PR #58628 [Feat] [AMD] dsa: Enable GLM-5.3 MXFP4 KV-cache serving  https://github.com/sgl-project/sglang/pull/58628
 🔥 [openclaw/openclaw] feat(vercel-ai-gateway): apply the embedded Opus 4.6 profile (#223577)  https://github.com/openclaw/openclaw/commit/d385d830909d03ae0ebaa49d72f63e6ff5066515
 🔥 [BerriAI/litellm] PR #59039 feat(cost-map): add together_ai DeepSeek-V4.1-Flash-1214 and its spot tier at Together's API prices  https://github.com/BerriAI/litellm/pull/59039
+
+=== 2026-12-16T04:36:01+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.074/M → in $0.085/M; out $0.108/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
