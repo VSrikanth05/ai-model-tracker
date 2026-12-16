@@ -5461,3 +5461,7 @@
 === 2026-12-16T13:27:23+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] feat(zai): apply GLM 5.3 profile to exact Flash variants (#224819)  https://github.com/openclaw/openclaw/commit/f8084fa3cfb3467a17d2dfa6ef771122f1769b51
+
+=== 2026-12-16T13:36:40+00:00
+🛰 GitHub model commits — 1 new
+• [openclaw/openclaw] feat(xai): bind Grok 4.3 chat reasoning to its catalog profile (#224829)  https://github.com/openclaw/openclaw/commit/e62703646f18f32c51acb3bbf9a19729d15cbad4
