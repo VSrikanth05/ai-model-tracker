@@ -5292,3 +5292,10 @@
 === 2026-12-16T07:21:19+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #74872 [ROCm][Perf] DeepSeek-V4.1: reuse the gathered compressed KV across layers in prefill  https://github.com/vllm-project/vllm/pull/74872
+
+=== 2026-12-16T07:35:14+00:00
+🛰 GitHub model commits — 4 new
+🔥 [sgl-project/sglang] PR #58691 [Feat] deepseek-v4.1: Support no_stop_trim for Responses tool calls  https://github.com/sgl-project/sglang/pull/58691
+🔥 [sgl-project/sglang] PR #58690 [Fix] deepseek-v4.1: Preserve split Unicode characters before string stops  https://github.com/sgl-project/sglang/pull/58690
+• [vllm-project/vllm] PR #74883 [MM][CG] Support audio encoder CUDA graph for Qwen2-Audio  https://github.com/vllm-project/vllm/pull/74883
+• [openclaw/openclaw] feat(zai): source GLM 5.4 catalog reasoning from its embedded profile (#224313)  https://github.com/openclaw/openclaw/commit/a5c5aaad1eed241f1c67e53a43bea6a3563544e7
