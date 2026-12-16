@@ -5282,3 +5282,13 @@
 🔥 [sgl-project/sglang] PR #58678 [Feat] sail: PD disaggregation with MTP for GLM-5.3-Flash DSA  https://github.com/sgl-project/sglang/pull/58678
 • [sgl-project/sglang] PR #58679 [Refactor] [NPU] DeepSeek V4: reuse shared mhc_post  https://github.com/sgl-project/sglang/pull/58679
 • [openclaw/openclaw] PR #224349 feat(google): bind Gemini 3.7 Flash to its embedded profile  https://github.com/openclaw/openclaw/pull/224349
+
+=== 2026-12-16T07:20:53+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro: in $0.4902/M → in $0.5595/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.074/M; out $0.125/M → out $0.108/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T07:21:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #74872 [ROCm][Perf] DeepSeek-V4.1: reuse the gathered compressed KV across layers in prefill  https://github.com/vllm-project/vllm/pull/74872
