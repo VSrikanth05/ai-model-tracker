@@ -5190,3 +5190,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Fix] models: Load Qwen3.5 text checkpoints with a VL prefix and skip RoPE-free layers in the Transformers backend (#50772)  https://github.com/sgl-project/sglang/commit/1497fb2d3360948962db4064be9d5f789cea9740
 • [openclaw/openclaw] PR #224207 feat(google): bind the Gemini 3.8 Flash reasoning default to an agent profile  https://github.com/openclaw/openclaw/pull/224207
+
+=== 2026-12-16T05:21:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #58640 [Feat] [AMD] pd: Support GLM-5.x DSA DCP decodes on ROCm Mooncake  https://github.com/sgl-project/sglang/pull/58640
