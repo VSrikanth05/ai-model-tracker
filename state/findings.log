@@ -5358,3 +5358,8 @@
 🔥 [sgl-project/sglang] PR #58730 [Fix] sglang-processor: Honor enable_thinking and thinking_mode when rendering DeepSeek-V4 / V4.1  https://github.com/sgl-project/sglang/pull/58730
 • [vllm-project/vllm] PR #74915 [Perf][CUDA] Overlap Hopper FP8 projections with Qwen3.5 sequence parallelism  https://github.com/vllm-project/vllm/pull/74915
 • [openclaw/openclaw] feat(baseten): source DeepSeek V4.1 Flash thinking from a profile (#223933)  https://github.com/openclaw/openclaw/commit/94e6ad61ef6c0c2b70d1058fd5dc52cde6f62683
+
+=== 2026-12-16T09:51:18+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #74923 [Bugfix][Qwen4Exp] Store SM120 lm_head zero bias on ParallelLMHead instead of functools.cache  https://github.com/vllm-project/vllm/pull/74923
+• [sgl-project/sglang] PR #58733 [CI] [AMD] mi355x: Restore DeepSeek V4 Pro FP8 EP16 accuracy  https://github.com/sgl-project/sglang/pull/58733
