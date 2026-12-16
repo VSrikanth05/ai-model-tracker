@@ -5531,3 +5531,17 @@
 🛰 MiniMax models intro — 1 new
 • • 480P / 768P / 1080P
 ↗ https://platform.minimax.io/docs/guides/models-intro
+
+=== 2026-12-16T15:35:53+00:00
+🛰 LiteLLM model prices — 3 new
+🔥 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214  [in $0.24/M, out $0.96/M, 1.05M ctx]
+🔥 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot  [in $0.06/M, out $0.24/M, 1.05M ctx]
+🔥 💲 meta/muse-ember-1.1: in FREE → in $0.07/M; out FREE → out $0.35/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-16T15:36:20+00:00
+🛰 GitHub model commits — 4 new
+🔥 [openclaw/openclaw] refactor(zai): derive GLM-5.3 plugin defaults from the selected profile (#224980)  https://github.com/openclaw/openclaw/commit/6eb42fb1f0bece639c8471dd4c5769318e70edad
+🔥 [BerriAI/litellm] feat(cost-map): add together_ai DeepSeek-V4.1-Flash-1214 and its spot tier at Together's API prices (#59039)  https://github.com/BerriAI/litellm/commit/a81a037ecfe53ade0ccf30fccf68f6c18e6fc299
+🔥 [BerriAI/litellm] PR #59147 test(e2e): move the Claude Code matrix to GPT-6.3 Astra on Azure OpenAI  https://github.com/BerriAI/litellm/pull/59147
+• [openclaw/openclaw] PR #225016 refactor(profiles): attribute Mistral GLM 5.3 reasoning defaults  https://github.com/openclaw/openclaw/pull/225016

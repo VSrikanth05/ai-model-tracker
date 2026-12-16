@@ -37270,8 +37270,8 @@
   "131072"
  ],
  "meta/muse-ember-1.1": [
-  "0.0",
-  "0.0",
+  "7e-08",
+  "3.5e-07",
   "1048576"
  ],
  "nvidia_nim/thinkingmachines/inkling-2-mini": [
@@ -37813,5 +37813,15 @@
   "8.8e-06",
   "4.4e-05",
   "922000"
+ ],
+ "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214": [
+  "2.4e-07",
+  "9.6e-07",
+  "1048576"
+ ],
+ "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot": [
+  "6e-08",
+  "2.4e-07",
+  "1048576"
  ]
 }
