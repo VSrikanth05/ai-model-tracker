@@ -5071,3 +5071,18 @@
 🔥 [openclaw/openclaw] feat(anthropic): bind high reasoning for embedded Opus and Sonnet 5 (#223590)  https://github.com/openclaw/openclaw/commit/14628fe15f5591809d2496cb778b709488c0054d
 🔥 [openclaw/openclaw] feat(qwen): use the Token Plan profile for Qwen4 Max (#223625)  https://github.com/openclaw/openclaw/commit/2a1d2403ae580eaf47893987cbb9d6797951f59e
 🔥 [BerriAI/litellm] fix(bedrock): count tokens for grok-4.6, Kimi K2.5 and DeepSeek R1 like their bills (#59008)  https://github.com/BerriAI/litellm/commit/d872220c16f0ffcbfce694767e8666aca069f7b9
+
+=== 2026-12-16T02:36:01+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.071/M → in $0.085/M; out $0.104/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T02:36:03+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.179.0-alpha.5  https://www.npmjs.com/package/@openai/codex/v/0.179.0-alpha.5
+
+=== 2026-12-16T02:36:24+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] [Doc] cookbook: Add the NVIDIA NVFP4 checkpoint to Qwen4-35B-A3B (#58546)  https://github.com/sgl-project/sglang/commit/dc5de9605c5ba1fbf796f97e93947472cd4e251c
+• [ollama/ollama] mlxrunner: honor the configured DeepSeek V4.1 context length (#20559)  https://github.com/ollama/ollama/commit/7086413f31c9bf8e58a8319835cb0e24bbd946f3
+• [openclaw/openclaw] PR #224026 fix(qwen): carry Token Plan Qwen 3.8 Max profile reasoning through provider selection  https://github.com/openclaw/openclaw/pull/224026
