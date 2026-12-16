@@ -5399,3 +5399,8 @@
 === 2026-12-16T10:51:20+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #74935 [Bugfix][MLA] Run the MLA memory profile hooks for DeepSeek-V3.2  https://github.com/vllm-project/vllm/pull/74935
+
+=== 2026-12-16T11:05:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-35b-a3b: in $0.15/M → in $0.065/M; out $1/M → out $0.75/M
+↗ https://openrouter.ai/models?order=newest
