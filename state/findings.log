@@ -5452,3 +5452,12 @@
 • [openclaw/openclaw] feat(baseten): source GLM 5.2 thinking from a shared profile (#224815)  https://github.com/openclaw/openclaw/commit/47e41e0d254f9b369c4ca480359456d8e49995b0
 • [openclaw/openclaw] PR #224829 feat(xai): bind Grok 4.3 chat reasoning to its catalog profile  https://github.com/openclaw/openclaw/pull/224829
 • [openclaw/openclaw] PR #224819 feat(zai): apply GLM 5.3 profile to exact Flash variants  https://github.com/openclaw/openclaw/pull/224819
+
+=== 2026-12-16T13:26:47+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.074/M → in $0.085/M; out $0.108/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T13:27:23+00:00
+🛰 GitHub model commits — 1 new
+• [openclaw/openclaw] feat(zai): apply GLM 5.3 profile to exact Flash variants (#224819)  https://github.com/openclaw/openclaw/commit/f8084fa3cfb3467a17d2dfa6ef771122f1769b51
