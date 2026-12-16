@@ -5508,3 +5508,26 @@
 === 2026-12-16T15:06:36+00:00
 🛰 GitHub model commits — 1 new
 🔥 [openclaw/openclaw] PR #224980 refactor(zai): derive GLM-5.3 plugin defaults from the selected profile  https://github.com/openclaw/openclaw/pull/224980
+
+=== 2026-12-16T15:20:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.074/M → in $0.085/M; out $0.108/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T15:21:19+00:00
+🛰 GitHub model commits — 4 new
+🔥 [ggml-org/llama.cpp] qwen4 : Qwen4-35B-A3B - fix Dflash2 support (#33695)  https://github.com/ggml-org/llama.cpp/commit/6d44fea7edb4770532ca2e11ddb2b9cc37841959
+🔥 [openclaw/openclaw] PR #224985 test(anthropic): distinguish Opus 4.8 listed and request defaults  https://github.com/openclaw/openclaw/pull/224985
+• [openclaw/openclaw] PR #224995 refactor(xai): bind the Grok 4.5 through 4.7 catalog default to one profile  https://github.com/openclaw/openclaw/pull/224995
+• [openclaw/openclaw] PR #224986 feat(google): bind Gemini 3.6 Flash to its embedded reasoning profile  https://github.com/openclaw/openclaw/pull/224986
+
+=== 2026-12-16T15:21:24+00:00
+🛰 MiniMax pricing — 2 new
+• 1080P
+• $0.16
+↗ https://platform.minimax.io/docs/pricing/overview
+
+=== 2026-12-16T15:21:26+00:00
+🛰 MiniMax models intro — 1 new
+• • 480P / 768P / 1080P
+↗ https://platform.minimax.io/docs/guides/models-intro
