@@ -5430,3 +5430,25 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #58749 [Feat] sglang-processor: Render GLM-5.3-Flash image chats with placeholders  https://github.com/sgl-project/sglang/pull/58749
 • [ollama/ollama] PR #20579 model/parsers: repair duplicated gemma4 string delimiter before closing brackets  https://github.com/ollama/ollama/pull/20579
+
+=== 2026-12-16T13:13:37+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.074/M; out $0.125/M → out $0.108/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T13:14:08+00:00
+🛰 GitHub model commits — 14 new
+🔥 [vllm-project/vllm] PR #74965 [Bugfix][Qwen4] Load Qwen4VLProcessor, preserve outer video wrapper, and fix EVS M-RoPE recompute  https://github.com/vllm-project/vllm/pull/74965
+🔥 [sgl-project/sglang] [Doc] [NPU] cookbook: Add Ascend A3 and A5 launch recipes for DeepSeek-V4.1-Flash-1214 (#58774)  https://github.com/sgl-project/sglang/commit/cce6c72b7396f2fc7153000ae42ae41a3a8f653b
+🔥 [sgl-project/sglang] [Perf] [NVIDIA] qwen4: Port the SM120 single-request stack from the qwen4 branch (#58344)  https://github.com/sgl-project/sglang/commit/5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4
+🔥 [sgl-project/sglang] PR #58774 [Doc] [NPU] cookbook: Add Ascend A3 and A5 launch recipes for DeepSeek-V4.1-Flash-1214  https://github.com/sgl-project/sglang/pull/58774
+• [vllm-project/vllm] PR #74967 [Bugfix][Structured Decisions] Fix Clef media cache, video bounds, Qwen3.5 hooks, and head autocast  https://github.com/vllm-project/vllm/pull/74967
+• [vllm-project/vllm] PR #74960 [XPU] Register Qwen3.5 fused MoE as an in-tree decode provider  https://github.com/vllm-project/vllm/pull/74960
+• [vllm-project/vllm] PR #74952 [Bugfix][Model] Load Qwen3.5 text-only pooling checkpoints  https://github.com/vllm-project/vllm/pull/74952
+• [vllm-project/vllm] PR #74951 [Bugfix][Frontend] Preserve DeepSeek V4.1 grounding tokens in replayed tool arguments  https://github.com/vllm-project/vllm/pull/74951
+• [ollama/ollama] PR #20581 model/renderers: preserve extra tool schema keywords for gemma4  https://github.com/ollama/ollama/pull/20581
+• [sgl-project/sglang] PR #58777 [Fix] openai: Match DeepSeek V3.2 tool results to calls by ID  https://github.com/sgl-project/sglang/pull/58777
+• [sgl-project/sglang] PR #58756 [Fix] function_call: normalize Python-dict literals in Llama32Detector streaming  https://github.com/sgl-project/sglang/pull/58756
+• [openclaw/openclaw] feat(baseten): source GLM 5.2 thinking from a shared profile (#224815)  https://github.com/openclaw/openclaw/commit/47e41e0d254f9b369c4ca480359456d8e49995b0
+• [openclaw/openclaw] PR #224829 feat(xai): bind Grok 4.3 chat reasoning to its catalog profile  https://github.com/openclaw/openclaw/pull/224829
+• [openclaw/openclaw] PR #224819 feat(zai): apply GLM 5.3 profile to exact Flash variants  https://github.com/openclaw/openclaw/pull/224819
