@@ -5194,3 +5194,30 @@
 === 2026-12-16T05:21:22+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #58640 [Feat] [AMD] pd: Support GLM-5.x DSA DCP decodes on ROCm Mooncake  https://github.com/sgl-project/sglang/pull/58640
+
+=== 2026-12-16T05:36:14+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #59053 fix(cost map): retire the undated gpt-4o-search-preview and gpt-4o-mini-search-preview rows with their snapshots  https://github.com/BerriAI/litellm/pull/59053
+
+=== 2026-12-16T05:36:20+00:00
+🛰 MiniMax pricing — 7 new
+• • Supports T2A v2 and T2A Async v2 API
+• • Supports all HD and Turbo speech models
+• All HD and Turbo speech models
+• Check the supported models, included points, and how long the package lasts. Audio Packages support all HD and Turbo speech models. View Audio Packages · View Usage Rules
+• Music-2.5+ (Retired)
+• Music-2.5 (Retired)
+• Music-2.0 (Retired)
+↗ https://platform.minimax.io/docs/pricing/overview
+
+=== 2026-12-16T05:36:22+00:00
+🛰 MiniMax models intro — 8 new
+• MiniMax-H3-Highspeed
+• Balances generation quality and speed
+• • 480P / 768P
+• MiniMax-H3-Lite
+• Lightweight variant of MiniMax-H3
+• MiniMax-H3-Max
+• Fast generation variant of MiniMax-H3
+• • 5–15s
+↗ https://platform.minimax.io/docs/guides/models-intro
