@@ -37773,5 +37773,10 @@
   null,
   null,
   null
+ ],
+ "databricks/databricks-deepseek-v4-1-flash-1214": [
+  "3e-07",
+  "1.2e-06",
+  "1000000"
  ]
 }

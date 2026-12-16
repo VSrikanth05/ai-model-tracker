@@ -5018,3 +5018,21 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #74773 [Bugfix][Qwen4Exp] Round split-K QSA workspace allocation to power-of-two rows  https://github.com/vllm-project/vllm/pull/74773
 • [openclaw/openclaw] PR #223933 feat(baseten): source DeepSeek V4.1 Flash thinking from a profile  https://github.com/openclaw/openclaw/pull/223933
+
+=== 2026-12-16T01:20:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.074/M; out $0.125/M → out $0.109/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-16T01:20:54+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 databricks/databricks-deepseek-v4-1-flash-1214  [in $0.3/M, out $1.2/M, 1M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-16T01:21:01+00:00
+🛰 npm CLI packages — 1 new
+• @google/gemini-cli nightly → 0.76.0-nightly.20261216.g92fd5619b  https://www.npmjs.com/package/@google/gemini-cli/v/0.76.0-nightly.20261216.g92fd5619b
+
+=== 2026-12-16T01:21:40+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] feat(cost-map): add databricks/databricks-deepseek-v4-1-flash-1214 (#58983)  https://github.com/BerriAI/litellm/commit/916e7e142d0e60fd249bb3fce6cb09efb662dd99
