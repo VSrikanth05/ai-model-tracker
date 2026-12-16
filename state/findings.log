@@ -5617,3 +5617,8 @@
 🔥 We’ve launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.
 🔥 You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up to 10 test users, and then publish it for review. See Set up and publish your sign-in app .
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-16T16:51:34+00:00
+🛰 GitHub model commits — 2 new
+🔥 [openclaw/openclaw] refactor(zai): share the GLM-5.2 effort default across request paths (#225021)  https://github.com/openclaw/openclaw/commit/60268aee2c9c27dbe89772fce3a32bf215c6f1b4
+• [sgl-project/sglang] PR #58814 [Fix] function_call: Stream the arguments of a Python-dict Llama 3.2 tool call  https://github.com/sgl-project/sglang/pull/58814
