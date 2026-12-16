@@ -6045,8 +6045,8 @@
   null
  ],
  "sail/moonshotai/Kimi-K3": [
-  "2.5e-06",
-  "1.25e-05",
+  "1.5e-06",
+  "1e-05",
   "1048576"
  ],
  "sail/zai-org/GLM-5.3": [
@@ -6056,7 +6056,7 @@
  ],
  "sail/zai-org/GLM-5.3-Flash": [
   "1.1e-07",
-  "3.5e-07",
+  "5e-07",
   "1048576"
  ],
  "sail/deepseek-ai/DeepSeek-V4-Pro-0813": [
@@ -37827,6 +37827,21 @@
  "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast": [
   "6e-07",
   "2.4e-06",
+  "1048576"
+ ],
+ "sail/deepseek-ai/DeepSeek-V4.1-Flash-1017": [
+  "9e-08",
+  "3e-07",
+  "1048576"
+ ],
+ "sail/deepseek-ai/DeepSeek-V4.1-Flash-1214": [
+  "9e-08",
+  "3e-07",
+  "1048576"
+ ],
+ "vertex_ai/meta/muse-ember-1.1": [
+  "7e-08",
+  "3.5e-07",
   "1048576"
  ]
 }

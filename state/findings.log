@@ -5622,3 +5622,21 @@
 🛰 GitHub model commits — 2 new
 🔥 [openclaw/openclaw] refactor(zai): share the GLM-5.2 effort default across request paths (#225021)  https://github.com/openclaw/openclaw/commit/60268aee2c9c27dbe89772fce3a32bf215c6f1b4
 • [sgl-project/sglang] PR #58814 [Fix] function_call: Stream the arguments of a Python-dict Llama 3.2 tool call  https://github.com/sgl-project/sglang/pull/58814
+
+=== 2026-12-16T17:05:52+00:00
+🛰 LiteLLM model prices — 5 new
+🔥 sail/deepseek-ai/DeepSeek-V4.1-Flash-1017  [in $0.09/M, out $0.3/M, 1.05M ctx]
+🔥 sail/deepseek-ai/DeepSeek-V4.1-Flash-1214  [in $0.09/M, out $0.3/M, 1.05M ctx]
+🔥 💲 sail/moonshotai/Kimi-K3: in $2.5/M → in $1.5/M; out $12.5/M → out $10/M
+🔥 💲 sail/zai-org/GLM-5.3-Flash: out $0.35/M → out $0.5/M
+• vertex_ai/meta/muse-ember-1.1  [in $0.07/M, out $0.35/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-16T17:06:30+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] PR #59160 test(cost): add tier 1 cost tracking cases for gpt-6.3-astra on azure and bedrock_mantle  https://github.com/BerriAI/litellm/pull/59160
+• [vllm-project/vllm] [Bugfix][MLA] Run the MLA memory profile hooks for DeepSeek-V3.2 (#74935)  https://github.com/vllm-project/vllm/commit/d85892a64f90a9df1c03af975ee7010fee535c6d
+
+=== 2026-12-16T17:06:34+00:00
+🛰 AI company blogs — 1 new
+• How Brex is testing Daybreak to speed up security reviews  https://openai.com/business/customer-stories/brex-daybreak-security-reviews
