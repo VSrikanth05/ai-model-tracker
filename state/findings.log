@@ -6037,3 +6037,12 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.074/M → in $0.085/M; out $0.109/M → out $0.125/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T07:50:56+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.074/M; out $0.125/M → out $0.109/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T07:51:36+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #75182 [Bugfix][Model] Load Qwen3.5 pooling checkpoints saved by Transformers  https://github.com/vllm-project/vllm/pull/75182
