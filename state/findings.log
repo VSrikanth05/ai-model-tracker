@@ -6368,3 +6368,17 @@
 === 2026-12-17T17:51:21+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #59456 fix(cost-map): rolling model metadata and deprecation audit (2026-12-17, chatgpt/gpt-5.5 successor)  https://github.com/BerriAI/litellm/pull/59456
+
+=== 2026-12-17T18:05:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.076/M; out $0.125/M → out $0.112/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T18:06:28+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] fix(cost-map): point chatgpt/gpt-5.5 successor_model at chatgpt/gpt-6.2-sol (#59456)  https://github.com/BerriAI/litellm/commit/b30b84f9e3de328bfc6eddcbf25b8b5e5998b162
+• [openclaw/openclaw] feat(mistral): add Mistral 5 Flash and Nano support  https://github.com/openclaw/openclaw/commit/f67c4e79b39a86ad81a5f2d3af1b3c5d2b1a6830
+
+=== 2026-12-17T18:06:31+00:00
+🛰 AI company blogs — 1 new
+• Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch  https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
