@@ -6147,3 +6147,14 @@
 === 2026-12-17T14:36:25+00:00
 🛰 AI company blogs — 1 new
 • What artists taught us about creative tools in 2026  https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/
+
+=== 2026-12-17T14:50:54+00:00
+🛰 OpenRouter models — 2 new
+• 💲 qwen/qwen3.8-27b: in $0.45/M → in $0.04/M; out $3/M → out $1.35/M
+• 💲 qwen/qwen3.5-9b: in $0.076/M → in $0.085/M; out $0.112/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T14:51:22+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #75287 [Bugfix][CI] Fix CPU-Qwen4Exp Model Tests  https://github.com/vllm-project/vllm/pull/75287
+• [openclaw/openclaw] PR #226104 fix(openrouter): resolve short DeepSeek V4 aliases before profile selection  https://github.com/openclaw/openclaw/pull/226104
