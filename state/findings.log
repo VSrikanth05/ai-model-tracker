@@ -6175,3 +6175,16 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] [Rust Frontend] List developer-message tools in the Qwen4 prompt (#75205)  https://github.com/vllm-project/vllm/commit/70fcde83c3c0e886f3c28bc92d62b78d776702a2
 🔥 [BerriAI/litellm] PR #59428 test(translation): add azure gpt-6.3-astra coverage  https://github.com/BerriAI/litellm/pull/59428
+
+=== 2026-12-17T15:35:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.076/M; out $0.125/M → out $0.112/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T15:36:28+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #59430 test(e2e): move the Claude Code matrix to GPT-6.3 Astra on Bedrock Mantle  https://github.com/BerriAI/litellm/pull/59430
+
+=== 2026-12-17T15:36:31+00:00
+🛰 AI company blogs — 1 new
+• SmolSwarm: learning to collaborate through self-distillation  https://huggingface.co/blog/smolswarm
