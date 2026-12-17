@@ -5965,3 +5965,13 @@
 • [sgl-project/sglang] PR #58942 [Perf] dllm: Partition Gemma4Renoise denoising across TP ranks  https://github.com/sgl-project/sglang/pull/58942
 • [BerriAI/litellm] fix(cost-map): lower Baseten DeepSeek V4.1 Flash 1214 prices to match the Models API (#59350)  https://github.com/BerriAI/litellm/commit/02a52f7bfba94f0067c2bca9f841c64114d834af
 …and 1 more
+
+=== 2026-12-17T05:35:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.073/M; out $0.125/M → out $0.107/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T05:36:19+00:00
+🛰 GitHub model commits — 2 new
+• [openclaw/openclaw] fix(venice): select GPT-5 prompt guidance for Sol (#225519)  https://github.com/openclaw/openclaw/commit/ee2027691b739827989a663db8372c8d883fbed4
+• [openclaw/openclaw] PR #225632 fix(huggingface): mark DeepSeek V3.1 and GPT-OSS 120B as reasoning models  https://github.com/openclaw/openclaw/pull/225632
