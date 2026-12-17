@@ -6243,3 +6243,43 @@
 🔥 Claude Haiku 5.5 
 …and 81 more
 ↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-17T16:21:00+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.076/M → in $0.085/M; out $0.112/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T16:21:03+00:00
+🛰 LiteLLM model prices — 4 new
+🔥 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex  [in $0.075/M, out $0.3/M, 1.05M ctx]
+• fal_ai/meta/muse-video-2/image-to-video  [?, ?, ?]
+• fal_ai/meta/muse-video-2/reference-to-video  [?, ?, ?]
+• fal_ai/meta/muse-video-2/text-to-video  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-17T16:21:35+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] [Bugfix][CI] Fix CPU-Qwen4Exp Model Tests (#75287)  https://github.com/vllm-project/vllm/commit/639cb0b00624ea36480ee84b1448b0093bf01056
+🔥 [ggml-org/llama.cpp] model: merge qkv_gate and ssm_beta_alpha for qwen35moe as well (#35001)  https://github.com/ggml-org/llama.cpp/commit/1c22f13f157f9c11f285ad1e645c8ce60ba8c2fb
+• [sgl-project/sglang] PR #59149 [Perf] [NPU] attention: Overlap DeepSeek V4.1 attention preparation during target verification  https://github.com/sgl-project/sglang/pull/59149
+• [openclaw/openclaw] PR #226152 feat(mistral): add Mistral 5 Flash and Nano support  https://github.com/openclaw/openclaw/pull/226152
+
+=== 2026-12-17T16:21:40+00:00
+🛰 Claude API release notes — 49 new
+🔥 Skip to content  Claude Platform Docs
+🔥  Build with Claude Build
+🔥 Claude models Compare the models and choose one Messages API Direct access to the models Managed Agents Agents that run on managed infrastructure
+🔥 Claude Fable 5.2 For demanding reasoning and long-horizon agentic work Claude Opus 5.5 For long-running agentic coding and knowledge work Claude Sonnet 5.5 The best combination of speed and intelligence Claude Haiku 5.5 For high-volume, latency-sensitive tasks such as classification, extraction, and
+🔥 Administering Claude Connect to the Admin API
+🔥 Admin API Workspaces User management Plugins API Claude Tag API Organization webhooks (beta) User profiles Claude Platform OAuth Linked billing Sign users in with Claude
+🔥 Data residency Access Transparency Human Review Safety Cases Encryption keys (CMEK) Inference hooks Compliance API IP allowlisting (beta) IP allowlist API
+🔥 Python TypeScript C# Go Java PHP Ruby Rust (beta)
+🔥 CLI Terraform provider Claude API skill
+🔥 Overview Beta headers Errors
+🔥 API credits for subscribers Authentication options Using the CLI Scripting and automation Manage resources as code Connect to a Managed Agents session Middleware Python TypeScript C# Go Java PHP Ruby Rust (beta) Apple Foundation Models OpenAI SDK compatibility Authentication Operations How the provi
+🔥  Discuss with Claude Open as Markdown  Share page Link copied
+•  Administration Admin
+•  Resources
+•  API reference
+…and 34 more
+↗ https://docs.claude.com/en/release-notes/api

@@ -38008,5 +38008,25 @@
   "2.1e-08",
   "0.0",
   null
+ ],
+ "fal_ai/meta/muse-video-2/image-to-video": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/meta/muse-video-2/reference-to-video": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/meta/muse-video-2/text-to-video": [
+  null,
+  null,
+  null
+ ],
+ "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex": [
+  "7.5e-08",
+  "3e-07",
+  "1048576"
  ]
 }
