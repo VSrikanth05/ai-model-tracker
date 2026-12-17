@@ -6023,3 +6023,12 @@
 🔥 [sgl-project/sglang] [Feat] qwen4-exp: Add local and auto/manual remote Engram storage (#47673)  https://github.com/sgl-project/sglang/commit/c7c5f214ae039c762a9b3217ba63f2d27abaef25
 🔥 [openclaw/openclaw] fix(google): select Gemini 4 Carbon for API key setup and aliases (#225667)  https://github.com/openclaw/openclaw/commit/91d13a9a86294da3f48552042175cada9ce46a67
 🔥 [BerriAI/litellm] PR #59361 fix(cost-map): mark gpt-6.3-astra as taking video input  https://github.com/BerriAI/litellm/pull/59361
+
+=== 2026-12-17T07:20:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.074/M; out $0.125/M → out $0.109/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T07:21:18+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #75178 [Recipe][ROCm] DeepSeek-V4.1-Flash: MI355X AgentX on nightly 124544149 with lpt_2d EPLB and PD 2048 (InferenceX #5603)  https://github.com/vllm-project/vllm/pull/75178
