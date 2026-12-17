@@ -6283,3 +6283,33 @@
 •  API reference
 …and 34 more
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-17T16:35:52+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.076/M; out $0.125/M → out $0.112/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T16:35:55+00:00
+🛰 LiteLLM model prices — 12 new
+🔥 crusoe/deepseek-ai/DeepSeek-V4.1-Flash  [in $0.29/M, out $1.2/M, 1.05M ctx]
+🔥 crusoe/deepseek-ai/DeepSeek-V4.1-Flash-1214  [in $0.29/M, out $1.2/M, 1.05M ctx]
+🔥 crusoe/zai-org/GLM-5.3  [in $1.4/M, out $4.4/M, 786K ctx]
+🔥 crusoe/zai-org/GLM-5.3-Flash  [in $0.15/M, out $0.5/M, 1.05M ctx]
+🔥 crusoe/zai-org/GLM-5.4  [in $1.4/M, out $4.4/M, 1.05M ctx]
+• cohere/parse-v5.1  [?, ?, 8.19K ctx]
+• crusoe/google/gemma-4-31b-it  [in $0.14/M, out $0.4/M, 260K ctx]
+• crusoe/nvidia/Nemotron-3-Nano-Omni-Reasoning-30B-A3B  [in $0.3/M, out $1.83/M, 262K ctx]
+• crusoe/nvidia/Nemotron-3.5-Lightning-30B-A3B  [in $0.05/M, out $0.2/M, 262K ctx]
+• crusoe/nvidia/NVIDIA-Nemotron-3.5-Super-VL  [in $0.1/M, out $0.4/M, 1.05M ctx]
+• crusoe/Qwen/Qwen3.8-27B  [in $0.25/M, out $2/M, 262K ctx]
+• 💲 crusoe/openai/gpt-oss-120b: in $0.8/M → in $0.05/M; out $0.8/M → out $0.25/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-17T16:36:01+00:00
+🛰 Hugging Face new repos — 2 new
+🔥 mistralai/NemoChonk-Nano-95B-A7B-Preview  https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+🔥 mistralai/NemoChonk-Flash-422B-A24B-Preview  https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
+
+=== 2026-12-17T16:36:38+00:00
+🛰 AI company blogs — 1 new
+• Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness  https://huggingface.co/blog/mapping-evaluation-ecosystem
