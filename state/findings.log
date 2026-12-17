@@ -6129,3 +6129,21 @@
 === 2026-12-17T13:52:52+00:00
 🛰 AI company blogs — 1 new
 • PerfectTed is making AI everyone’s advantage  https://openai.com/business/customer-stories/perfectted
+
+=== 2026-12-17T14:35:53+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 z-ai/glm-5.3-flash: in $0.074/M → in $0.042/M; out $0.24/M → out $0.184/M
+• 💲 radixark/daisyrose-27b: in $0.15/M → in $0.2/M; out $1.875/M → out $2.5/M
+• 💲 ~z-ai/glm-flash-latest: in $0.074/M → in $0.042/M; out $0.24/M → out $0.184/M
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.45/M; out $1.35/M → out $3/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.076/M; out $0.125/M → out $0.112/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T14:36:21+00:00
+🛰 GitHub model commits — 2 new
+• [huggingface/transformers] PR #52201 Fix the Qwen3-VL usage example in the docs  https://github.com/huggingface/transformers/pull/52201
+• [openclaw/openclaw] fix(openai): respect prepared GPT-5 personality settings (#226035)  https://github.com/openclaw/openclaw/commit/b560ebfe27304a26c3c9facc464a51818751d0fc
+
+=== 2026-12-17T14:36:25+00:00
+🛰 AI company blogs — 1 new
+• What artists taught us about creative tools in 2026  https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/
