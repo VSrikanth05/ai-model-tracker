@@ -6046,3 +6046,44 @@
 === 2026-12-17T07:51:36+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #75182 [Bugfix][Model] Load Qwen3.5 pooling checkpoints saved by Transformers  https://github.com/vllm-project/vllm/pull/75182
+
+=== 2026-12-17T08:05:58+00:00
+🛰 OpenRouter models — 2 new
+• 💲 reflection/beam-1.0-501b-a23b: in $0.26/M → in $0.125/M; out $1/M → out $0.4/M
+• 💲 qwen/qwen3.5-9b: in $0.074/M → in $0.085/M; out $0.109/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T08:06:20+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #59030 [Fix] sglang-processor: Validate DeepSeek-V4/V4.1 message tools before tool_choice filtering  https://github.com/sgl-project/sglang/pull/59030
+🔥 [sgl-project/sglang] PR #59015 [Feat] [Ascend] moe: Add DeepGEMM MegaMoE for GLM-5.2  https://github.com/sgl-project/sglang/pull/59015
+
+=== 2026-12-17T08:06:24+00:00
+🛰 MiniMax pricing — 7 new
+• US Hosting (by partners)
+• $4.65
+• $0.075
+• $2.40
+• $9.30
+• US Hosting (by partners) : Dedicated U.S.-based inference endpoint ( api-us.minimax.io
+• , pay-as-you-go only). View details .
+↗ https://platform.minimax.io/docs/pricing/overview
+
+=== 2026-12-17T08:06:26+00:00
+🛰 MiniMax models intro — 15 new
+🔥 MiniMax-M4 running on U.S.-based inference infrastructure (by partners) via api-us.minimax.io
+🔥 ( model="MiniMax-M4"
+🔥 MiniMax-M4-Highspeed running on U.S.-based inference infrastructure (by partners) via api-us.minimax.io
+🔥 ( model="MiniMax-M4-Highspeed"
+🔥 Supports MiniMax-M4
+🔥 and MiniMax-M4-Highspeed
+• US Hosting (by partners)
+• ). Pay-as-you-go only.
+• ), ~2–3x output speed. Pay-as-you-go only.
+• MiniMax M4 — U.S. Hosting (by partners) ( api-us.minimax.io
+• via the dedicated U.S. endpoint api-us.minimax.io
+• (pay-as-you-go only; see Pricing Overview ).
+• Requests sent to api-us.minimax.io
+• are decrypted in the United States and routed exclusively to inference infrastructure within the United States.
+• Zero Data Retention (ZDR) is enabled by default for this endpoint.
+↗ https://platform.minimax.io/docs/guides/models-intro
