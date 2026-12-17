@@ -6188,3 +6188,17 @@
 === 2026-12-17T15:36:31+00:00
 🛰 AI company blogs — 1 new
 • SmolSwarm: learning to collaborate through self-distillation  https://huggingface.co/blog/smolswarm
+
+=== 2026-12-17T15:50:57+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.034/M → in $0.15/M; out $0.46/M → out $0.6/M
+🔥 💲 moonshotai/kimi-k3.1-pro:batch: in $0.372/M → in $0.7/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.045/M → in $0.1/M; out $0.25/M → out $0.4/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.034/M → in $0.15/M; out $0.46/M → out $0.6/M
+• 💲 qwen/qwen3.5-9b: in $0.076/M → in $0.085/M; out $0.112/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T15:51:31+00:00
+🛰 GitHub model commits — 2 new
+• [openclaw/openclaw] fix(openrouter): resolve short DeepSeek V4 aliases before profile selection (#226104)  https://github.com/openclaw/openclaw/commit/fc981cc0f42879be35507bc4474d27814926e847
+• [BerriAI/litellm] PR #59431 chore(cost-map): add fireworks_ai DeepSeek V4.1 Flash 1214 Flex router at the billed rate  https://github.com/BerriAI/litellm/pull/59431
