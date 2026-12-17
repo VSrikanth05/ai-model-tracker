@@ -22940,7 +22940,7 @@
   "65536"
  ],
  "typesafe/jev-preview": [
-  "4.2e-08",
+  "2.1e-08",
   "0.0",
   "65536"
  ],
@@ -23857,7 +23857,7 @@
  "global.zai.glm-5.3": [
   "1.68e-06",
   "5.28e-06",
-  "1000000"
+  "872000"
  ],
  "bedrock/glm-latest": [
   null,
@@ -23867,7 +23867,7 @@
  "us.zai.glm-5.3": [
   "1.848e-06",
   "5.808e-06",
-  "1000000"
+  "872000"
  ],
  "amazon.nova-2-5-sonic": [
   "3.3e-07",
@@ -37843,5 +37843,160 @@
   "7e-08",
   "3.5e-07",
   "1048576"
+ ],
+ "fal_ai/tripo3d/h3.5/text-to-3d": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/tripo3d/h3.5/image-to-3d": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/tripo3d/h3.5/multiview-to-3d": [
+  null,
+  null,
+  null
+ ],
+ "vercel_ai_gateway/typesafe-ai/jev-1.16.0": [
+  "2.1e-08",
+  "0.0",
+  "32000"
+ ],
+ "typesafe/jev-1.16.0": [
+  "2.1e-08",
+  "0.0",
+  "65536"
+ ],
+ "meta/muse-image-2.0": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/meta/muse-image-2": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/meta/muse-image-2/edit": [
+  null,
+  null,
+  null
+ ],
+ "gemini/gemini-live-1": [
+  "7.5e-07",
+  "4.5e-06",
+  "131072"
+ ],
+ "gemini/gemini-live-duplex-1": [
+  "1.5e-06",
+  "7.5e-06",
+  null
+ ],
+ "anthropic_google_cloud/claude-fable-5-2": [
+  "8e-06",
+  "4e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-fable-5-1": [
+  "1e-05",
+  "5e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-fable-5": [
+  "1e-05",
+  "5e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-mythos-5-2": [
+  "8e-06",
+  "4e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-mythos-5-1": [
+  "1e-05",
+  "5e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-mythos-5": [
+  "1e-05",
+  "5e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-opus-5-5": [
+  "4e-06",
+  "2e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-opus-5": [
+  "5e-06",
+  "2.5e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-opus-4-8": [
+  "5e-06",
+  "2.5e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-opus-4-7": [
+  "5e-06",
+  "2.5e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-opus-4-6": [
+  "5e-06",
+  "2.5e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-opus-4-5-20251101": [
+  "5e-06",
+  "2.5e-05",
+  "200000"
+ ],
+ "anthropic_google_cloud/claude-sonnet-5-5": [
+  "2e-06",
+  "1e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-sonnet-5": [
+  "2e-06",
+  "1e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-sonnet-4-6": [
+  "3e-06",
+  "1.5e-05",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-haiku-5-5": [
+  "1e-07",
+  "5e-07",
+  "1000000"
+ ],
+ "anthropic_google_cloud/claude-haiku-4-5-20251001": [
+  "1e-06",
+  "5e-06",
+  "200000"
+ ],
+ "anthropic_google_cloud/claude-fable-latest": [
+  null,
+  null,
+  null
+ ],
+ "anthropic_google_cloud/claude-opus-latest": [
+  null,
+  null,
+  null
+ ],
+ "anthropic_google_cloud/claude-sonnet-latest": [
+  null,
+  null,
+  null
+ ],
+ "anthropic_google_cloud/claude-haiku-latest": [
+  null,
+  null,
+  null
  ]
 }

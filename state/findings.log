@@ -5833,3 +5833,80 @@
 === 2026-12-16T20:21:27+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] test(agents): cover compatible DeepSeek V4 thinking requests (#225230)  https://github.com/openclaw/openclaw/commit/ff898b19c7434b5eba43f9d9a08c0878c5252c90
+
+=== 2026-12-17T00:36:35+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: out $0.22/M → out $0.46/M
+🔥 💲 deepseek/deepseek-v4-pro: in $0.7335/M → in $0.6322/M
+• 💲 reflection/beam-1.0-501b-a23b: in $0.3/M → in $0.26/M
+• 💲 ~deepseek/deepseek-flash-latest: out $0.22/M → out $0.46/M
+• 💲 qwen/qwen3.5-397b-a17b: in $0.6/M → in $0.45/M; out $3.6/M → out $3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T00:36:37+00:00
+🛰 LiteLLM model prices — 34 new
+🔥 vercel_ai_gateway/typesafe-ai/jev-1.16.0  [in $0.021/M, out FREE, 32K ctx]
+🔥 typesafe/jev-1.16.0  [in $0.021/M, out FREE, 65.5K ctx]
+🔥 anthropic_google_cloud/claude-fable-5-2  [in $8/M, out $40/M, 1M ctx]
+🔥 anthropic_google_cloud/claude-fable-5-1  [in $10/M, out $50/M, 1M ctx]
+🔥 anthropic_google_cloud/claude-fable-5  [in $10/M, out $50/M, 1M ctx]
+🔥 anthropic_google_cloud/claude-mythos-5-2  [in $8/M, out $40/M, 1M ctx]
+🔥 anthropic_google_cloud/claude-mythos-5-1  [in $10/M, out $50/M, 1M ctx]
+🔥 anthropic_google_cloud/claude-mythos-5  [in $10/M, out $50/M, 1M ctx]
+🔥 anthropic_google_cloud/claude-opus-5-5  [in $4/M, out $20/M, 1M ctx]
+🔥 anthropic_google_cloud/claude-opus-5  [in $5/M, out $25/M, 1M ctx]
+🔥 anthropic_google_cloud/claude-opus-4-8  [in $5/M, out $25/M, 1M ctx]
+🔥 anthropic_google_cloud/claude-opus-4-7  [in $5/M, out $25/M, 1M ctx]
+🔥 anthropic_google_cloud/claude-opus-4-6  [in $5/M, out $25/M, 1M ctx]
+🔥 anthropic_google_cloud/claude-opus-4-5-20251101  [in $5/M, out $25/M, 200K ctx]
+🔥 anthropic_google_cloud/claude-sonnet-5-5  [in $2/M, out $10/M, 1M ctx]
+…and 19 more
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-17T00:36:39+00:00
+🛰 Vercel AI Gateway models — 2 new
+🔥 typesafe-ai/jev-1.16.0 — Jev 1.16.0  [in $0.021/M, out FREE, 32K ctx]
+• meta/muse-image-2.0 — Muse Image 2.0  [?, ?, 0K ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-17T00:37:07+00:00
+🛰 npm CLI packages — 3 new
+🔥 @anthropic-ai/claude-code latest → 2.1.351  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.351
+🔥 @anthropic-ai/claude-code next → 2.1.351  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.351
+🔥 o4-no4   (in @anthropic-ai/claude-code-linux-x64 2.1.351 code)
+
+=== 2026-12-17T00:37:14+00:00
+🛰 VS Code extensions — 2 new
+🔥 anthropic.claude-code 2.1.351  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+🔥 saoudrizwan.claude-dev 4.1.30  https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev
+
+=== 2026-12-17T00:37:44+00:00
+🛰 GitHub model commits — 11 new
+🔥 [vllm-project/vllm] PR #75065 [ROCm][Perf] Enable ShardQ for GLM-5.3-Flash on gfx942  https://github.com/vllm-project/vllm/pull/75065
+🔥 [BerriAI/litellm] fix(cost-map): schedule the regular prices for Bedrock Ultrafast, Copilot MAI Code 2, Databricks Gemini 4 cache writes, and Fal Happy Wan Prime (#59197)  https://github.com/BerriAI/litellm/commit/5e2bf2ff6e5f018699d46e6e1e808c60f125e22f
+• [vllm-project/vllm] [Bugfix][Qwen3-Omni] Pass prefix to thinker lm_head so quant configs match it (#62043)  https://github.com/vllm-project/vllm/commit/d61fe4ec6515811f8f970929294318cff5bbb3ef
+• [vllm-project/vllm] PR #75079 [Perf][MoE] Let auto pad sub-block FP8 TP shards for FlashInfer TRT-LLM: +10-13% tok/s on Qwen3.8-Flash-Next-FP8  https://github.com/vllm-project/vllm/pull/75079
+• [vllm-project/vllm] PR #75073 [Perf] SM100/SM103 skinny GEMM plans for Llama-3.1-8B and 3-token Qwen3-32B: -10% TPOT at 1-2 requests  https://github.com/vllm-project/vllm/pull/75073
+• [vllm-project/vllm] PR #75068 [Test][Multimodal] Check Qwen2.5-VL video metadata after prefix-cache stripping  https://github.com/vllm-project/vllm/pull/75068
+• [sgl-project/sglang] [Fix] [AMD] qwen3_5: Apply online MXFP4 GDN only to quantized checkpoints (#56410)  https://github.com/sgl-project/sglang/commit/d470851ee754346973536b9ce58a489baf59714a
+• [sgl-project/sglang] PR #58870 [Fix] function_call: Honor additionalProperties types for GLM-4.7 tool arguments  https://github.com/sgl-project/sglang/pull/58870
+• [sgl-project/sglang] PR #58864 [Fix] gemma4: Parse tool calls with a shortened opening marker  https://github.com/sgl-project/sglang/pull/58864
+• [BerriAI/litellm] fix(cost-map): set Bedrock GLM 5.3 max input tokens to 872000 (#59260)  https://github.com/BerriAI/litellm/commit/2a0d95a48bea2f84aead2ba350cb869dc6320271
+• [BerriAI/litellm] fix(openai): stop applying GPT-5 parameter rules to other models behind a gpt-5 gateway path (#59235)  https://github.com/BerriAI/litellm/commit/40e3d9af127f1c43cf1315e95d286b33a2e8813a
+
+=== 2026-12-17T00:37:49+00:00
+🛰 Anthropic news — 1 new
+• December 17, 2026
+↗ https://www.anthropic.com/news
+
+=== 2026-12-17T00:37:52+00:00
+🛰 Claude API release notes — 3 new
+🔥 The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See Include chat and session tags in a report .
+🔥 The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the experimental-claude-tag-2026-10-21
+🔥 beta header. See Manage a Claude Tag Bundle’s repositories and Manage a Claude Tag Bundle’s plugins .
+↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-17T00:37:55+00:00
+🛰 Claude Code changelog — 1 new
+• ## 2.1.351
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
