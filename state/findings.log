@@ -6339,3 +6339,23 @@
 • 293
 • Dec 17, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-17T17:36:15+00:00
+🛰 GitHub model commits — 7 new
+🔥 [BerriAI/litellm] PR #59451 fix(cost-map): rolling model metadata and deprecation audit (2026-12-17, chatgpt/gpt-5.5 successor)  https://github.com/BerriAI/litellm/pull/59451
+• [vllm-project/vllm] PR #75326 [WIP][Model] Add Mistral 5 NemoChonk (Nano and Flash)  https://github.com/vllm-project/vllm/pull/75326
+• [huggingface/transformers] Fix RoPE warnings when loading Qwen2-VL and Qwen2.5-VL checkpoints saved with v4 (#52155)  https://github.com/huggingface/transformers/commit/c2934cb8cb5ef93b16283836ed812d187ed6a18c
+• [ggml-org/llama.cpp] PR #35025 model: add Mistral 5 (NemoChonk Nano 95B / Flash 422B) support  https://github.com/ggml-org/llama.cpp/pull/35025
+• [vercel/ai] feat(provider/mistral,gateway): add Mistral 5 Flash and Nano model IDs (#26385)  https://github.com/vercel/ai/commit/8918723330088780a115c0d03ff1ac858b84a991
+• [vercel/ai] PR #26386 Backport (release-v6.0): add Mistral 5 Flash and Nano model IDs  https://github.com/vercel/ai/pull/26386
+• [vercel/ai] PR #26385 feat(provider/mistral,gateway): add Mistral 5 Flash and Nano model IDs  https://github.com/vercel/ai/pull/26385
+
+=== 2026-12-17T17:36:17+00:00
+🛰 AI company blogs — 1 new
+• Global post-election report  https://openai.com/index/global-post-election-report
+
+=== 2026-12-17T17:36:19+00:00
+🛰 Anthropic news — 2 new
+🔥 Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2
+• Science
+↗ https://www.anthropic.com/news

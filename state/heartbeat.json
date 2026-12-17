@@ -1,7 +1,7 @@
 {
  "sent_on": "2026-12-17",
- "runs": 25,
- "new": 304,
+ "runs": 26,
+ "new": 314,
  "errors": {
   "npm CLI packages": 1
  },
