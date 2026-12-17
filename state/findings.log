@@ -6087,3 +6087,45 @@
 • are decrypted in the United States and routed exclusively to inference infrastructure within the United States.
 • Zero Data Retention (ZDR) is enabled by default for this endpoint.
 ↗ https://platform.minimax.io/docs/guides/models-intro
+
+=== 2026-12-17T13:52:09+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+• 💲 ~deepseek/deepseek-pro-latest: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+• 💲 qwen/qwen3.8-27b: in $0.035/M → in $0.04/M; out $1.5/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T13:52:14+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 databricks/system.ai.typesafeai-jev-1-16-0  [in $0.021/M, out FREE, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-17T13:52:19+00:00
+🛰 Hugging Face new repos — 4 new
+• google/gmr-v4  https://huggingface.co/google/gmr-v4
+• google/glr-v4  https://huggingface.co/google/glr-v4
+• google/gnm-expression-mapper-v4  https://huggingface.co/google/gnm-expression-mapper-v4
+• google/gnm-v4  https://huggingface.co/google/gnm-v4
+
+=== 2026-12-17T13:52:47+00:00
+🛰 GitHub model commits — 24 new
+🔥 [vllm-project/vllm] PR #75272 [RL] Align Qwen4 prefill scheduling and TP4 decode graphs  https://github.com/vllm-project/vllm/pull/75272
+🔥 [vllm-project/vllm] PR #75271 [ROCm][Perf][GLM-5.3-Flash] Split K in the indexer's FP32 head gate GEMM on gfx1250  https://github.com/vllm-project/vllm/pull/75271
+🔥 [vllm-project/vllm] PR #75249 [Perf][Qwen4Exp] Skip QSA scoring and top-k when all visible blocks fit  https://github.com/vllm-project/vllm/pull/75249
+🔥 [ggml-org/llama.cpp] PR #35001 model: merge qkv_gate and ssm_beta_alpha for qwen35moe as well  https://github.com/ggml-org/llama.cpp/pull/35001
+🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Reduce peak memory in the Torch prefill indexer (#56180)  https://github.com/sgl-project/sglang/commit/34738607505518c4abfd8e7357eaf07b3b1ac3f2
+🔥 [sgl-project/sglang] [Feat] [NPU] deepseek-v4.1: Capture low-ratio sources and attention in the prefill graph (#52427)  https://github.com/sgl-project/sglang/commit/9ce4db9c2200319a0c1c2c892837b85ede3015fd
+🔥 [sgl-project/sglang] [Fix] deepseek-v4: Match fused compressor slots to live prefill rows (#58525)  https://github.com/sgl-project/sglang/commit/b5a62454c03257e880a61107b6ae2df280e4cc89
+🔥 [sgl-project/sglang] PR #59122 [Fix] mem_cache: price the c4 indexer rows at MXFP4 under --enable-deepseek-v4-fp4-indexer  https://github.com/sgl-project/sglang/pull/59122
+🔥 [sgl-project/sglang] PR #59109 [Fix] [AMD] mono-kernel: Pin sgl-amd-mono at ba75a45 so DeepSeek-V4.1 DSpark captures its draft graphs (backport #52533)  https://github.com/sgl-project/sglang/pull/59109
+🔥 [openclaw/openclaw] fix(amazon-bedrock-mantle): preserve configured Claude 5.5 prices (#225488)  https://github.com/openclaw/openclaw/commit/6fb831b86ab6de3906f44e4c7549ca9ba1149513
+• [vllm-project/vllm] [Bugfix][Rust Frontend] Serve Qwen2.5-VL checkpoints matched by model type (#73697)  https://github.com/vllm-project/vllm/commit/8c77b783680ee805ab20d23df775c21be739b317
+• [vllm-project/vllm] [Bugfix][Frontend] Preserve DeepSeek V4.1 grounding tokens in replayed tool arguments (#74951)  https://github.com/vllm-project/vllm/commit/8d681637ea60939ec47110194cdafba08d0bdd1b
+• [vllm-project/vllm] [CPU] Add Qwen3.8-Flash-Next CPU backend (#57294)  https://github.com/vllm-project/vllm/commit/ece69698e0240e4303d72f6f2a9b179c562321e3
+• [huggingface/transformers] Fix device alignment in the Qwen3-ASR audio encoder when `device_map=… (#51607)  https://github.com/huggingface/transformers/commit/6426e34ef5d9b9e31cc349a0c57b8b94699df651
+• [ggml-org/llama.cpp] mtmd : fix crash on very short voice clips (qwen3tts) (#34993)  https://github.com/ggml-org/llama.cpp/commit/e13eac1060c28076abfaa27faadbf0c28f81589b
+…and 9 more
+
+=== 2026-12-17T13:52:52+00:00
+🛰 AI company blogs — 1 new
+• PerfectTed is making AI everyone’s advantage  https://openai.com/business/customer-stories/perfectted
