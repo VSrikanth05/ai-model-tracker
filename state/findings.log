@@ -5975,3 +5975,13 @@
 🛰 GitHub model commits — 2 new
 • [openclaw/openclaw] fix(venice): select GPT-5 prompt guidance for Sol (#225519)  https://github.com/openclaw/openclaw/commit/ee2027691b739827989a663db8372c8d883fbed4
 • [openclaw/openclaw] PR #225632 fix(huggingface): mark DeepSeek V3.1 and GPT-OSS 120B as reasoning models  https://github.com/openclaw/openclaw/pull/225632
+
+=== 2026-12-17T05:50:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.073/M → in $0.085/M; out $0.107/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T05:51:19+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Feat] lora: Support DeepSeek-V4.1 attention, compressor and MoE adapters (#58356)  https://github.com/sgl-project/sglang/commit/86f61c25f7530ebba53485e41e0e86576fe319db
+• [sgl-project/sglang] [Doc] [Intel] cookbook: Add Intel Arc B-Series (BMG) configs for Qwen3.8-27B, Wan-Animate-2, and Qwen-Image-2.1 (#56779)  https://github.com/sgl-project/sglang/commit/938c8c7cf6e905bcfee6ffc59eede3188ebd577d
