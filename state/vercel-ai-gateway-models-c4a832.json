@@ -297,6 +297,8 @@
  "mistral/ministral-14b",
  "mistral/ministral-3b",
  "mistral/ministral-8b",
+ "mistral/mistral-5-flash",
+ "mistral/mistral-5-nano",
  "mistral/mistral-embed",
  "mistral/mistral-large-3",
  "mistral/mistral-large-4",

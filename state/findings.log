@@ -6202,3 +6202,44 @@
 🛰 GitHub model commits — 2 new
 • [openclaw/openclaw] fix(openrouter): resolve short DeepSeek V4 aliases before profile selection (#226104)  https://github.com/openclaw/openclaw/commit/fc981cc0f42879be35507bc4474d27814926e847
 • [BerriAI/litellm] PR #59431 chore(cost-map): add fireworks_ai DeepSeek V4.1 Flash 1214 Flex router at the billed rate  https://github.com/BerriAI/litellm/pull/59431
+
+=== 2026-12-17T16:05:52+00:00
+🛰 OpenRouter models — 7 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.034/M; out $0.6/M → out $0.46/M
+🔥 💲 moonshotai/kimi-k3.1-pro:batch: in $0.7/M → in $0.372/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.1/M → in $0.045/M; out $0.4/M → out $0.25/M
+• mistralai/mistral-5-flash — Mistral: Mistral 5 Flash  [in $0.105/M, out $0.3/M, 1.05M ctx]
+• mistralai/mistral-5-nano — Mistral: Mistral 5 Nano  [in $0.0525/M, out $0.15/M, 1.05M ctx]
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.034/M; out $0.6/M → out $0.46/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.076/M; out $0.125/M → out $0.112/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T16:05:54+00:00
+🛰 Vercel AI Gateway models — 2 new
+• mistral/mistral-5-flash — Mistral 5 Flash  [in $0.21/M, out $0.6/M, 1.05M ctx]
+• mistral/mistral-5-nano — Mistral 5 Nano  [in $0.105/M, out $0.3/M, 1.05M ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-17T16:06:27+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #59146 [Feat] [Apple] mps: Load packed MLX affine INT4 checkpoints for Qwen3  https://github.com/sgl-project/sglang/pull/59146
+
+=== 2026-12-17T16:06:31+00:00
+🛰 Claude models overview — 96 new
+🔥 Skip to content  Claude Platform Docs
+🔥  Build with Claude Build
+🔥 Claude models Compare the models and choose one Messages API Direct access to the models Managed Agents Agents that run on managed infrastructure
+🔥 Claude Fable 5.2 For demanding reasoning and long-horizon agentic work Claude Opus 5.5 For long-running agentic coding and knowledge work Claude Sonnet 5.5 The best combination of speed and intelligence Claude Haiku 5.5 For high-volume, latency-sensitive tasks such as classification, extraction, and
+🔥 Administering Claude Connect to the Admin API
+🔥 Admin API Workspaces User management Plugins API Claude Tag API Organization webhooks (beta) User profiles Claude Platform OAuth Linked billing Sign users in with Claude
+🔥 Data residency Access Transparency Human Review Safety Cases Encryption keys (CMEK) Inference hooks Compliance API IP allowlisting (beta) IP allowlist API
+🔥 Python TypeScript C# Go Java PHP Ruby Rust (beta)
+🔥 CLI Terraform provider Claude API skill
+🔥 Overview Beta headers Errors
+🔥  Claude models 
+🔥 Claude Fable 5.2 
+🔥 Claude Opus 5.5 
+🔥 Claude Sonnet 5.5 
+🔥 Claude Haiku 5.5 
+…and 81 more
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
