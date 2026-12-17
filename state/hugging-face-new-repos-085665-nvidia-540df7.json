@@ -6,6 +6,7 @@
  "nvidia/BioReason-Pro-2-9B-SFT",
  "nvidia/CodonFM-Encodon-5B-CDWT-v1",
  "nvidia/CodonFM-Encodon-5B-v1",
+ "nvidia/DenseReward",
  "nvidia/EgoHand-v2-EA",
  "nvidia/Halos-Safety-Reasoner",
  "nvidia/Ising-Decoder-ColorCode-Experimental-Ultra",

@@ -37590,8 +37590,8 @@
   "1048576"
  ],
  "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214": [
-  "3e-07",
-  "1.2e-06",
+  "2.5e-07",
+  "1e-06",
   "1048576"
  ],
  "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1214": [
@@ -37825,8 +37825,8 @@
   "1048576"
  ],
  "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast": [
-  "6e-07",
-  "2.4e-06",
+  "5e-07",
+  "2e-06",
   "1048576"
  ],
  "sail/deepseek-ai/DeepSeek-V4.1-Flash-1017": [
@@ -37998,5 +37998,10 @@
   null,
   null,
   null
+ ],
+ "fireworks_ai/accounts/fireworks/models/minimax-m4": [
+  "8e-07",
+  "3.1e-06",
+  "1048576"
  ]
 }

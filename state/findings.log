@@ -5910,3 +5910,58 @@
 🛰 Claude Code changelog — 1 new
 • ## 2.1.351
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-17T05:20:58+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 nvidia/nemotron-3-ultra-550b-a55b: in $0.5/M → in $0.3/M; out $2.2/M → out $1.2/M
+🔥 💲 deepseek/deepseek-v4-pro: in $0.6322/M → in $0.8882/M
+🔥 💲 z-ai/glm-5.1: in $0.9394/M → in $1.4/M; out $2.952/M → out $4.4/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T05:21:00+00:00
+🛰 LiteLLM model prices — 3 new
+🔥 fireworks_ai/accounts/fireworks/models/minimax-m4  [in $0.8/M, out $3.1/M, 1.05M ctx]
+🔥 💲 baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214: in $0.3/M → in $0.25/M; out $1.2/M → out $1/M
+🔥 💲 baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast: in $0.6/M → in $0.5/M; out $2.4/M → out $2/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-17T05:21:02+00:00
+🛰 Vercel AI Gateway models — 3 new
+• google/gemini-live-1 — Gemini Live 1  [in $0.75/M, out $4.5/M, 0K ctx]
+• google/gemini-live-duplex-1 — Gemini Live Duplex 1  [in $1.5/M, out $7.5/M, 0K ctx]
+• meta/muse-video-2.0 — Muse Video 2.0  [?, ?, 0K ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-17T05:21:04+00:00
+🛰 OpenCode Zen models — 2 new
+• muse-image-2.0 — Muse Image 2  [0K ctx]
+• muse-video-2.0 — Muse Video 2  [0K ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-17T05:21:10+00:00
+🛰 npm CLI packages — 1 new
+• @google/gemini-cli nightly → 0.76.0-nightly.20261217.g34a994f4e  https://www.npmjs.com/package/@google/gemini-cli/v/0.76.0-nightly.20261217.g34a994f4e
+
+=== 2026-12-17T05:21:13+00:00
+🛰 Hugging Face new repos — 1 new
+• nvidia/DenseReward  https://huggingface.co/nvidia/DenseReward
+
+=== 2026-12-17T05:21:36+00:00
+🛰 GitHub model commits — 16 new
+🔥 [vllm-project/vllm] [ROCm][Disagg][CI] Add GLM-5.3 MXFP4 and Kimi-K3.1-Pro to MoRIIO model catalog (#72607)  https://github.com/vllm-project/vllm/commit/325637cc94e7b4cb69e71472cec2949a132ec4de
+🔥 [vllm-project/vllm] [Recipe][ROCm] Qwen4-35B-A3B: prefill CUDA graphs and probabilistic MTP drafts for agentic traffic on MI355X (#73077)  https://github.com/vllm-project/vllm/commit/0e10d76774d61b61ddbcdcb6d97d4317b2278b32
+🔥 [vllm-project/vllm] [Recipe][ROCm] Qwen4-35B-A3B: capture prefill CUDA graphs up to 8192 tokens on MI355X (#74463)  https://github.com/vllm-project/vllm/commit/905e7a6cbab0cea11c366c7466df2c6a9e34bed9
+🔥 [ggml-org/llama.cpp] PR #34959 qwen4exp : two prompt tokens per K/V row list  https://github.com/ggml-org/llama.cpp/pull/34959
+🔥 [sgl-project/sglang] PR #58948 [Doc] [AMD] cookbook/DeepSeek-V4: Run the MI355X DSpark low-latency recipe on the monokernel  https://github.com/sgl-project/sglang/pull/58948
+🔥 [sgl-project/sglang] PR #58945 [Perf] [NVIDIA] moe: Tune H20 BF16 Triton MoE for Qwen4-35B-A3B at TP8  https://github.com/sgl-project/sglang/pull/58945
+🔥 [sgl-project/sglang] PR #58930 [Fix] qwen4_exp: Gather CP-sharded aux hidden states before logits  https://github.com/sgl-project/sglang/pull/58930
+🔥 [sgl-project/sglang] PR #58929 [Fix] dsv41: Fix DeepSeek-V4.1-Flash-1214 short-prompt output collapse by masking 22 BOS-sink MoE experts for non-BOS tokens  https://github.com/sgl-project/sglang/pull/58929
+🔥 [sgl-project/sglang] PR #58925 [Doc] [NPU] cookbook: Document Ascend Docker setup for DeepSeek-V4.1 Flash-1214  https://github.com/sgl-project/sglang/pull/58925
+• [vllm-project/vllm] [Bugfix] Do not initialize CUDA when importing Qwen3.5 models (#74099)  https://github.com/vllm-project/vllm/commit/9ccb0961074f804ac2ee55ae4cfa8cfb3db3cd24
+• [vllm-project/vllm] PR #75141 [Perf] Add SM100 skinny GEMM plans for Mistral-Small-24B, Mistral-Nemo-12B and Llama-3.2-3B / Phi-4-mini (-9 to -16 % decode TPOT at 1-2 requests)  https://github.com/vllm-project/vllm/pull/75141
+• [vllm-project/vllm] PR #75107 [Perf][Kernel] SM100 block-FP8 CUTLASS: non-swap-AB tiles at 16 < M <= 64 (+21-24 % decode tok/s, Qwen3.6-27B-FP8 on B300)  https://github.com/vllm-project/vllm/pull/75107
+• [huggingface/transformers] PR #52181 Speed up the PyTorch Gated DeltaNet backward pass in Qwen3-Next and derived models  https://github.com/huggingface/transformers/pull/52181
+• [sgl-project/sglang] PR #58942 [Perf] dllm: Partition Gemma4Renoise denoising across TP ranks  https://github.com/sgl-project/sglang/pull/58942
+• [BerriAI/litellm] fix(cost-map): lower Baseten DeepSeek V4.1 Flash 1214 prices to match the Models API (#59350)  https://github.com/BerriAI/litellm/commit/02a52f7bfba94f0067c2bca9f841c64114d834af
+…and 1 more
