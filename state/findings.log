@@ -5985,3 +5985,16 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Feat] lora: Support DeepSeek-V4.1 attention, compressor and MoE adapters (#58356)  https://github.com/sgl-project/sglang/commit/86f61c25f7530ebba53485e41e0e86576fe319db
 • [sgl-project/sglang] [Doc] [Intel] cookbook: Add Intel Arc B-Series (BMG) configs for Qwen3.8-27B, Wan-Animate-2, and Qwen-Image-2.1 (#56779)  https://github.com/sgl-project/sglang/commit/938c8c7cf6e905bcfee6ffc59eede3188ebd577d
+
+=== 2026-12-17T06:05:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.071/M; out $0.125/M → out $0.105/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T06:06:16+00:00
+🛰 GitHub model commits — 5 new
+🔥 [sgl-project/sglang] PR #58969 [CI] [AMD] agentx: Declare the DRAM pool of the GLM-5.2 TP4 HiCache points  https://github.com/sgl-project/sglang/pull/58969
+• [sgl-project/sglang] [Perf] glm47: Reduce full-assistant grammar overhead via batched masks, thinking fast path, and shared metadata (#40970)  https://github.com/sgl-project/sglang/commit/1f632366e41e6e52867a07c58094ea5fd1b1b174
+• [sgl-project/sglang] [Doc] [Intel] cookbook: add validated BMG recipes for Llama-3.1-70B and Llama-3.3-70B (#56774)  https://github.com/sgl-project/sglang/commit/71e96a1e95ea32b42bdd5be8454b53e0bb36e32a
+• [sgl-project/sglang] PR #58971 [Perf] eplb: Balance DeepSeek V4.1 decode experts by covariance and preserve CUDA graph replay  https://github.com/sgl-project/sglang/pull/58971
+• [openclaw/openclaw] fix(huggingface): mark DeepSeek V3.1 and GPT-OSS 120B as reasoning models (#225632)  https://github.com/openclaw/openclaw/commit/85a7505b84b21234f489d790e32199a60c058776
