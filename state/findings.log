@@ -6382,3 +6382,9 @@
 === 2026-12-17T18:06:31+00:00
 🛰 AI company blogs — 1 new
 • Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch  https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
+
+=== 2026-12-17T18:20:57+00:00
+🛰 OpenRouter models — 2 new
+• 💲 qwen/qwen3.8-27b: in $0.45/M → in $0.04/M; out $3/M → out $1.35/M
+• 💲 qwen/qwen3.5-9b: in $0.076/M → in $0.085/M; out $0.112/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
