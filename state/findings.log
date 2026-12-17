@@ -6012,3 +6012,14 @@
 🔥 [openclaw/openclaw] PR #225667 fix(google): use Gemini 4 Carbon for API key setup and aliases  https://github.com/openclaw/openclaw/pull/225667
 • [vllm-project/vllm] [Bugfix][Model] Initialize marker embeddings for Qwen3.5 encoder-only pruning (#73785)  https://github.com/vllm-project/vllm/commit/33adfb3a5d32c7e1367051bc2c3c7431957ea277
 • [sgl-project/sglang] [Perf] [NPU] attention: Capture DeepSeek V4.1 DSpark verify metadata in NPUGraph (#54913)  https://github.com/sgl-project/sglang/commit/c0143da24eeb3e9deb22359a6a6dec5fb8830fae
+
+=== 2026-12-17T06:35:58+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 qwen/qwen4-35b-a3b: in $0.024/M → in $0.02/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T06:36:27+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] [Feat] qwen4-exp: Add local and auto/manual remote Engram storage (#47673)  https://github.com/sgl-project/sglang/commit/c7c5f214ae039c762a9b3217ba63f2d27abaef25
+🔥 [openclaw/openclaw] fix(google): select Gemini 4 Carbon for API key setup and aliases (#225667)  https://github.com/openclaw/openclaw/commit/91d13a9a86294da3f48552042175cada9ce46a67
+🔥 [BerriAI/litellm] PR #59361 fix(cost-map): mark gpt-6.3-astra as taking video input  https://github.com/BerriAI/litellm/pull/59361
