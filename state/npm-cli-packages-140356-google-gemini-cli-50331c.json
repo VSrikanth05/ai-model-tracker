@@ -3,6 +3,7 @@
  "latest@0.72.1",
  "latest@0.73.0",
  "latest@0.74.0",
+ "latest@0.74.1",
  "nightly@0.73.0-nightly.20261206.g8ba1fdb29",
  "nightly@0.73.0-nightly.20261207.g8ba1fdb29",
  "nightly@0.73.0-nightly.20261208.g1de1add13",
@@ -18,5 +19,6 @@
  "preview@0.73.0-preview.2",
  "preview@0.74.0-preview.0",
  "preview@0.74.0-preview.1",
- "preview@0.75.0-preview.0"
+ "preview@0.75.0-preview.0",
+ "preview@0.75.0-preview.1"
 ]

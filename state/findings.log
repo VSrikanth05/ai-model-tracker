@@ -6431,3 +6431,67 @@
 🔥 - Fixed being signed out when another program starts Claude Code and stops it right after its first answer, while your login is being renewed
 …and 98 more
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-17T22:38:36+00:00
+🛰 OpenRouter models — 6 new
+🔥 💲 z-ai/glm-5.3-flash: in $0.042/M → in $0.074/M; out $0.184/M → out $0.24/M
+• 💲 ~z-ai/glm-flash-latest: in $0.042/M → in $0.074/M; out $0.184/M → out $0.24/M
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.45/M; out $1.35/M → out $3/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.09/M → in $0.0765/M; out $0.27/M → out $0.2295/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.065/M; out $0.125/M → out $0.095/M
+• 💲 deepseek/deepseek-v3.2: out $0.38/M → out $0.42/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T22:38:38+00:00
+🛰 LiteLLM model prices — 5 new
+• mistral/mistral-5-flash  [in $0.21/M, out $0.6/M, 1.05M ctx]
+• mistral/mistral-5-0-flash  [in $0.21/M, out $0.6/M, 1.05M ctx]
+• mistral/mistral-5-nano  [in $0.105/M, out $0.3/M, 1.05M ctx]
+• mistral/mistral-5-0-nano  [in $0.105/M, out $0.3/M, 1.05M ctx]
+• meta/muse-realtime-voice-1.0  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-17T22:38:52+00:00
+🛰 npm CLI packages — 3 new
+🔥 @openai/codex alpha → 0.180.0-alpha.3  https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.3
+🔥 @google/gemini-cli preview → 0.75.0-preview.1  https://www.npmjs.com/package/@google/gemini-cli/v/0.75.0-preview.1
+• @google/gemini-cli latest → 0.74.1  https://www.npmjs.com/package/@google/gemini-cli/v/0.74.1
+
+=== 2026-12-17T22:38:54+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.352  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-17T22:39:17+00:00
+🛰 GitHub model commits — 14 new
+🔥 [vllm-project/vllm] PR #75361 [Model][Qwen4Exp] Serve disk-offloaded PLE tables from the weight cache  https://github.com/vllm-project/vllm/pull/75361
+🔥 [vllm-project/vllm] PR #75342 [Bugfix][Qwen4Exp] Don't read the QSA ring from the null block  https://github.com/vllm-project/vllm/pull/75342
+🔥 [ollama/ollama] mlxrunner: leave a qwen4 head that is not 8-bit to the target (#20592)  https://github.com/ollama/ollama/commit/2dc9fcfd056a0f92b3abb3dd73fb206da931741c
+🔥 [sgl-project/sglang] PR #59191 [Doc] cookbook: Add RTX PRO 6000 speculative concurrency crossover and quantization benchmarks for Qwen4-35B-A3B  https://github.com/sgl-project/sglang/pull/59191
+🔥 [sgl-project/sglang] PR #59186 [CI] [AMD] test: Drop internal dashboard references from GLM-5.3 test docstrings  https://github.com/sgl-project/sglang/pull/59186
+🔥 [sgl-project/sglang] PR #59169 [Feat] multimodal: Enable MediaArtifactCacheMixin for MiniMax-M3, GLM-4V/5.3, Inkling2, and DeepSeek-V4.1  https://github.com/sgl-project/sglang/pull/59169
+🔥 [BerriAI/litellm] Add Mistral 5 Flash and Nano preview rows to the cost map (#59527)  https://github.com/BerriAI/litellm/commit/e54bd5e8a825d00d47b93c6ea81f17c4a40e9ea5
+🔥 [BerriAI/litellm] PR #59535 fix(bedrock): keep enabled thinking on Claude 4.6 when a clear_thinking edit is sent  https://github.com/BerriAI/litellm/pull/59535
+🔥 [BerriAI/litellm] PR #59527 feat(cost map): add Mistral 5 Flash and Nano preview rows  https://github.com/BerriAI/litellm/pull/59527
+• [vllm-project/vllm] [Docs] Add Qwen3.5-4B and Qwen3-VL-8B-Instruct to batch invariance tested models (#74627)  https://github.com/vllm-project/vllm/commit/bb010d53f2d2e0bcf50cd1e081af8796d8f98d2c
+• [vllm-project/vllm] PR #75364 [Bugfix][DeepSeek V4.1] Keep Engram peer pointers out of module buffers  https://github.com/vllm-project/vllm/pull/75364
+• [huggingface/transformers] PR #52217 [`Mistral 5 Nemochonk`] Add models  https://github.com/huggingface/transformers/pull/52217
+• [sgl-project/sglang] [Doc] cookbook: Recommend --enable-strict-thinking for Qwen3.8-Flash-Next coding agents (#58138)  https://github.com/sgl-project/sglang/commit/25f3a2c048b130985f2c90342fcb4c61f66a224f
+• [sgl-project/sglang] PR #59180 [Fix] function_call: Read None as null for nullable Qwen3-Coder arguments  https://github.com/sgl-project/sglang/pull/59180
+
+=== 2026-12-17T22:39:20+00:00
+🛰 AI company blogs — 1 new
+🔥 Adding segmentation and text-free pointing to vLLM for Molmo 3  https://huggingface.co/blog/allenai/molmo3-vllm
+
+=== 2026-12-17T22:39:23+00:00
+🛰 Claude API release notes — 4 new
+🔥 Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards to your customers and the platforms where it’s available .
+🔥 We’ve added the data controls API, in beta. It sets the Cloud Storage buckets and Cloud KMS keys that Enterprise Frontier Safeguards uses for your project on Google Cloud’s Agent Platform. Setting a key or bucket needs Anthropic’s approval. See Set a project’s keys and buckets .
+• December 17, 2026
+• November 24, 2026
+↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-17T22:39:27+00:00
+🛰 AI Studio code — 2 new
+• gemini-auth-keys
+• gemini-decision-2
+↗ https://aistudio.google.com/
