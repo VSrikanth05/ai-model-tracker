@@ -6388,3 +6388,46 @@
 • 💲 qwen/qwen3.8-27b: in $0.45/M → in $0.04/M; out $3/M → out $1.35/M
 • 💲 qwen/qwen3.5-9b: in $0.076/M → in $0.085/M; out $0.112/M → out $0.125/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T18:50:47+00:00
+🛰 npm CLI packages — 11 new
+🔥 @anthropic-ai/claude-code latest → 2.1.352  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.352
+🔥 claude-plugins-officialsignature   (in @anthropic-ai/claude-code-linux-x64 2.1.352 code)
+🔥 claude-code-memory-asked-from   (in @anthropic-ai/claude-code-linux-x64 2.1.352 code)
+🔥 claude-code.d.ts-97ca7bef.txt.zst   (in @anthropic-ai/claude-code-linux-x64 2.1.352 code)
+🔥 o2-tpqha2x   (in @anthropic-ai/claude-code-linux-x64 2.1.352 code)
+🔥 claude-lsremote-heldoccupanterrorplugin   (in @anthropic-ai/claude-code-linux-x64 2.1.352 code)
+🔥 claude-in-chromethe   (in @anthropic-ai/claude-code-linux-x64 2.1.352 code)
+🔥 claude-sandbox-noreplacea   (in @anthropic-ai/claude-code-linux-x64 2.1.352 code)
+🔥 claude-code.hostonlynativetooleintrsubagentstatus   (in @anthropic-ai/claude-code-linux-x64 2.1.352 code)
+🔥 gemini-cliport-forward   (in @anthropic-ai/claude-code-linux-x64 2.1.352 code)
+🔥 claude-runner-fetch---no-tags   (in @anthropic-ai/claude-code-linux-x64 2.1.352 code)
+
+=== 2026-12-17T18:51:12+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #75337 [Bugfix][Qwen4Exp] Drop the early PDL trigger in the small-M HC up-gate mix  https://github.com/vllm-project/vllm/pull/75337
+• [openclaw/openclaw] PR #226241 refactor(profiles): source Mistral 5 reasoning from one chat profile  https://github.com/openclaw/openclaw/pull/226241
+
+=== 2026-12-17T18:51:15+00:00
+🛰 AI company blogs — 1 new
+• Mistral 5. Nano and Flash  https://mistral.ai/news/mistral-5/
+
+=== 2026-12-17T18:51:18+00:00
+🛰 Claude Code changelog — 113 new
+🔥 - Added fast mode (`/fast`) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused
+🔥 - Added Rust to the `/claude-api` skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL
+🔥 - Added a warning at startup when `CLAUDE_CONFIG_DIR` starts with `~`: it isn't expanded, so each project gets its own config folder
+🔥 - Added warnings to `/doctor` and `claude doctor` when macOS's file-watching service uses too much memory or your shell is slow to start even without its startup files
+🔥 - Fixed Claude in Chrome replacing a page you were filling in more often than before when you asked for another website after `/compact` (regression in 2.1.349)
+🔥 - Fixed `builtin: not found` lines in Bash output when `CLAUDE_CODE_SHELL` is a wrapper script that starts a plain `sh` (regression in 2.1.348)
+🔥 - Fixed npm updates replacing a working Claude Code with one that doesn't start when the download was cut off
+🔥 - Fixed a message being lost when you sent it after `/clear` while Claude was working
+🔥 - Fixed Claude being told that a command or edit was rejected when you pressed Esc after it had started, which could make it do the work twice
+🔥 - Fixed workflow agents starting over from the beginning after a usage limit reset, or when you resumed the workflow; they can now continue from where they stopped
+🔥 - Fixed `claude -p` results holding only the last part of Claude's answer, or nothing when the reply ends in thinking (anthropics/claude-code#117290, anthropics/claude-code#117229)
+🔥 - Fixed `claude purge` deleting the sessions of another project with a similar path, such as `my_app` when purging `my-app`; any memory that the two share is still deleted
+🔥 - Fixed a background copy made with `claude --bg --resume ` losing its conversation when restarted before its first turn
+🔥 - Fixed Claude Desktop sessions overwriting the signed-in account in `~/.claude.json`, which could switch a terminal or VS Code session on the same machine to another account or organization
+🔥 - Fixed being signed out when another program starts Claude Code and stops it right after its first answer, while your login is being renewed
+…and 98 more
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
