@@ -6318,3 +6318,16 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.076/M → in $0.085/M; out $0.112/M → out $0.125/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-17T17:06:00+00:00
+🛰 Hugging Face new repos — 1 new
+• google/embeddinggemma-biomed  https://huggingface.co/google/embeddinggemma-biomed
+
+=== 2026-12-17T17:06:25+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #59156 [Perf] gemma4: Shard tied embed_tokens with VocabParallelEmbedding  https://github.com/sgl-project/sglang/pull/59156
+
+=== 2026-12-17T17:06:27+00:00
+🛰 AI company blogs — 2 new
+• Try the new Google Finance app on iOS for real-time market data and instant insights.  https://blog.google/products-and-platforms/products/search/google-finance-ios-app/
+• Introducing EmbeddingGemma for Biomedicine  https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/
