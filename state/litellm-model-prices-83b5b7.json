@@ -7284,6 +7284,7 @@
  "vertex_ai/gemini-decision-2",
  "vertex_ai/gemini-embedding-2",
  "vertex_ai/gemini-embedding-2-preview",
+ "vertex_ai/gemini-helium",
  "vertex_ai/gemini-nano-banana-2.1",
  "vertex_ai/gemini-nano-banana-3",
  "vertex_ai/gemini-omni-1.1-flash",

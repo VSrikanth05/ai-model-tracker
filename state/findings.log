@@ -6891,3 +6891,32 @@
 === 2026-12-18T16:36:32+00:00
 🛰 AI company blogs — 1 new
 🔥 Introducing Gemini Helium  https://deepmind.google/blog/introducing-gemini-helium/
+
+=== 2026-12-18T16:50:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.071/M → in $0.085/M; out $0.104/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T16:51:00+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 vertex_ai/gemini-helium  [in $1.5/M, out $7.5/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-18T16:51:02+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 google/gemini-helium — Gemini Helium  [in $1.5/M, out $7.5/M, 1.05M ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-18T16:51:39+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #75639 [CI][Tests] Run the Qwen3.5-35B KV-offload GSM8K entries on the FP8 checkpoint  https://github.com/vllm-project/vllm/pull/75639
+
+=== 2026-12-18T16:51:44+00:00
+🛰 Claude models overview — 1 new
+🔥 Admin API Workspaces User management Plugins API Claude Tag API Organization webhooks (beta) Linked cloud accounts User profiles Claude Platform OAuth Linked billing Sign users in with Claude
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-18T16:51:46+00:00
+🛰 Claude API release notes — 1 new
+🔥 Admin API Workspaces User management Plugins API Claude Tag API Organization webhooks (beta) Linked cloud accounts User profiles Claude Platform OAuth Linked billing Sign users in with Claude
+↗ https://docs.claude.com/en/release-notes/api
