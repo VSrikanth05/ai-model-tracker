@@ -6535,3 +6535,24 @@
 🛰 Anthropic news — 1 new
 • December 18, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-18T03:15:45+00:00
+🛰 OpenRouter models — 4 new
+• 💲 mistralai/mistral-5-flash: in $0.105/M → in $0.084/M; out $0.3/M → out $0.24/M
+• 💲 mistralai/mistral-5-nano: in $0.0525/M → in $0.042/M; out $0.15/M → out $0.12/M
+• 💲 google/gemma-4-31b-it: in $0.2/M → in $0.084/M; out $0.4/M → out $0.252/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.076/M; out $0.125/M → out $0.112/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T03:15:48+00:00
+🛰 Vercel AI Gateway models — 1 new
+• meta/muse-realtime-voice-1.0 — Muse Realtime Voice 1.0  [?, ?, 0K ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-18T03:16:24+00:00
+🛰 GitHub model commits — 5 new
+• [vllm-project/vllm] PR #75421 [Perf][Qwen3.5] No Triton JIT during serving for the Gemma norm-quant and checkpoint export kernels (first-request TTFT 187 -> 67 ms)  https://github.com/vllm-project/vllm/pull/75421
+• [sgl-project/sglang] PR #59254 [Doc] [NPU] qwen3-next: add Ascend NPU deployment section to cookbook  https://github.com/sgl-project/sglang/pull/59254
+• [sgl-project/sglang] PR #59241 [Fix] lora: Forward get_hidden_dim in Qwen3.5 text wrapper  https://github.com/sgl-project/sglang/pull/59241
+• [openclaw/openclaw] improve: recommend Mistral 5 Flash in the model shortlist  https://github.com/openclaw/openclaw/commit/3bce0ea999c54be6123ebda4765e3f2163195696
+• [openclaw/openclaw] PR #226619 improve: recommend Mistral 5 Flash in the model shortlist  https://github.com/openclaw/openclaw/pull/226619
