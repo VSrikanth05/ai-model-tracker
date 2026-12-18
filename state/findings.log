@@ -7060,3 +7060,16 @@
 🛰 ChatGPT web app code — 1 new
 🔥 gpt-6.2-sol
 ↗ https://chatgpt.com/
+
+=== 2026-12-18T18:50:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.051/M → in $0.061/M; out $0.075/M → out $0.09/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T18:51:30+00:00
+🛰 GitHub model commits — 5 new
+🔥 [BerriAI/litellm] PR #59774 fix(cost-map): show Azure and Azure AI gpt-6-luna in the Decision Model Garden  https://github.com/BerriAI/litellm/pull/59774
+🔥 [vercel/ai] chore(examples): update anthropic reasoning chatbot examples to claude-sonnet-5-5 (#26476)  https://github.com/vercel/ai/commit/32c240d5f4b35e6f2f016011345c3943bef084a2
+🔥 [vercel/ai] PR #26476 chore(examples): update anthropic reasoning chatbot examples to claude-sonnet-5-5  https://github.com/vercel/ai/pull/26476
+• [sgl-project/sglang] [Fix] VLM: Bound token-space Qwen3-VL video GPU preprocessing by time chunks (#57288)  https://github.com/sgl-project/sglang/commit/bccb72ee1647160ff8b14958eaaa91b667773e69
+• [sgl-project/sglang] [Doc] cookbook: Add Mistral 5 (Nano and Flash) deployment cookbook (#59462)  https://github.com/sgl-project/sglang/commit/0b94cf75c00d132d76dcf49b8f18009cf97d1d25
