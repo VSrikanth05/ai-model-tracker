@@ -6633,3 +6633,9 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Fix] [AMD] aiter: DeepSeek-V4 TP4's shared-expert down_proj at M=177..192 takes a CK kernel that accepts a column-major x_scale (#56663)  https://github.com/sgl-project/sglang/commit/7186d906a983d35efa2e65f0e41d80ab0f33a8fc
 • [sgl-project/sglang] PR #59310 [Fix] hf_transformers: Preserve untied output heads for Qwen3-VL MoE and Gemma 3  https://github.com/sgl-project/sglang/pull/59310
+
+=== 2026-12-18T08:06:34+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] [ROCm][Perf][Qwen4Exp] QSA: FP8 K/V sparse attention launch table for 128-CU gfx950 (MI350P) (#70126)  https://github.com/vllm-project/vllm/commit/c9bfc2731f9eabbb3594c31aa43f5100c0884e2e
+• [sgl-project/sglang] PR #59320 [Fix] Initialize absent KV rows before quantizing the Gemma 4 assistant  https://github.com/sgl-project/sglang/pull/59320
+• [sgl-project/sglang] PR #59317 [Fix] Initialize absent KV rows before quantizing the Gemma 4 assistant  https://github.com/sgl-project/sglang/pull/59317
