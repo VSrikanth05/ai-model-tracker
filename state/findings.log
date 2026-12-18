@@ -7299,3 +7299,28 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.05/M → in $0.067/M; out $0.073/M → out $0.099/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T23:51:11+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.034/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: in $0.014/M → in $0.05/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.034/M
+• 💲 qwen/qwen3.5-9b: in $0.067/M → in $0.039/M; out $0.099/M → out $0.057/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T23:51:39+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #75714 [XPU][Model][SpecDecode] Enable Qwen4Exp DFlash/DSpark on Intel XPU  https://github.com/vllm-project/vllm/pull/75714
+• [vllm-project/vllm] PR #75716 [Model] Rename Mistral Large 5 to Mistral 5  https://github.com/vllm-project/vllm/pull/75716
+• [sgl-project/sglang] PR #59513 [Perf] [Hopper] Optimize Qwen3.5 multi-item scoring  https://github.com/sgl-project/sglang/pull/59513
+
+=== 2026-12-18T23:51:42+00:00
+🛰 AI company blogs — 1 new
+• Qodo reviews code 1.5x as fast with 50% fewer tokens  https://openai.com/business/customer-stories/qodo
+
+=== 2026-12-18T23:51:46+00:00
+🛰 Claude models overview — 3 new
+🔥 App Attest Workload Identity Federation Manage with the Admin API WIF reference AWS Use WIF with Google Cloud Microsoft Entra ID GitHub Actions Kubernetes SPIFFE Okta Developer API keys Get an API key Claude Fable 5.2 What's new in Claude Fable 5.2 Prompting Claude Fable 5.2 Claude Fable 5.2 and Cla
+• Structured outputs 
+• Tool use 
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
