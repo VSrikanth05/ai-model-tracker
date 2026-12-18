@@ -6819,3 +6819,7 @@
 === 2026-12-18T15:36:36+00:00
 🛰 GitHub model commits — 1 new
 🔥 [huggingface/transformers] PR #52248 Make DeepSeek-V4's hyper-connection and hyper head kernelizable  https://github.com/huggingface/transformers/pull/52248
+
+=== 2026-12-18T15:51:34+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #59437 [Perf] [AMD] glm5: gfx942 kernel for the GLM-5 Next DSA decode q_a / kv_a RMSNorm + fp8 quant (1.72-1.95x, bit-identical)  https://github.com/sgl-project/sglang/pull/59437
