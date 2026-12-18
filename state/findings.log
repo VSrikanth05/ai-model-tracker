@@ -6823,3 +6823,38 @@
 === 2026-12-18T15:51:34+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #59437 [Perf] [AMD] glm5: gfx942 kernel for the GLM-5 Next DSA decode q_a / kv_a RMSNorm + fp8 quant (1.72-1.95x, bit-identical)  https://github.com/sgl-project/sglang/pull/59437
+
+=== 2026-12-18T16:05:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.071/M; out $0.125/M → out $0.104/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T16:05:56+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 💲 quiverai/arrow-2.5: in FREE → in $4/M; out FREE → out $20/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-18T16:06:28+00:00
+🛰 MiniMax pricing — 17 new
+🔥 Preview Price
+🔥 Voice is charged on first use in Text to Speech ; preview text is charged at creation.
+🔥 Voice is charged on first use in Text to Speech ; optional preview text is charged at cloning.
+• Audio Automatic Speech Recognition
+• Text to Speech
+• Voice Management
+• Recharge Now Automatic Speech Recognition
+• Speech to Text
+• asr-1.0
+• Synchronous Text to Speech
+• Async Text to Speech
+• Voice Price
+• $3 / voice
+• $30 / M characters
+• Voice Cloning
+…and 2 more
+↗ https://platform.minimax.io/docs/pricing/overview
+
+=== 2026-12-18T16:06:31+00:00
+🛰 AI Studio code — 1 new
+🔥 gemini-helium
+↗ https://aistudio.google.com/
