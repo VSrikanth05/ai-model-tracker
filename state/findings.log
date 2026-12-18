@@ -6858,3 +6858,23 @@
 🛰 AI Studio code — 1 new
 🔥 gemini-helium
 ↗ https://aistudio.google.com/
+
+=== 2026-12-18T16:20:58+00:00
+🛰 OpenRouter models — 2 new
+• 💲 google/gemma-4-31b-it: in $0.1/M → in $0.2/M; out $0.34/M → out $0.4/M
+• 💲 qwen/qwen3.5-9b: in $0.071/M → in $0.085/M; out $0.104/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T16:21:00+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot  [in $0.0375/M, out $0.15/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-18T16:21:45+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #75631 [Perf][Qwen4Exp] Add SM86 skinny GEMM plans for Qwen4-35B-A3B  https://github.com/vllm-project/vllm/pull/75631
+• [BerriAI/litellm] feat(cost-map): add fireworks_ai DeepSeek V4.1 Flash 1214 Flex Spot router (#59608)  https://github.com/BerriAI/litellm/commit/98d4c0ad3b067755291076319f23cfbbc3573580
+
+=== 2026-12-18T16:21:48+00:00
+🛰 AI company blogs — 1 new
+• Introducing GPT-Live-1.2 with full-duplex video  https://openai.com/index/introducing-gpt-live-1-2
