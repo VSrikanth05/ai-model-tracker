@@ -6920,3 +6920,16 @@
 🛰 Claude API release notes — 1 new
 🔥 Admin API Workspaces User management Plugins API Claude Tag API Organization webhooks (beta) Linked cloud accounts User profiles Claude Platform OAuth Linked billing Sign users in with Claude
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-18T17:06:20+00:00
+🛰 OpenRouter models — 4 new
+🔥 google/gemini-helium — Google: Gemini Helium  [in $1.5/M, out $7.5/M, 1.05M ctx]
+🔥 ~google/gemini-helium-latest — Google: Gemini Helium Latest  [in $1.5/M, out $7.5/M, 1.05M ctx]
+• 💲 nvidia/nemotron-3.5-lightning: in $0.03/M → in $0.02/M; out $0.15/M → out $0.096/M; 1.05M ctx → 262K ctx
+• 💲 meta/muse-glimmer-30b: in $0.13/M → in $0.3/M; out $0.9/M → out $1.2/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T17:06:51+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] PR #59702 test(cost): recapture Azure Responses usage shape for gpt-6-luna and gpt-6.1-terra  https://github.com/BerriAI/litellm/pull/59702
+• [vllm-project/vllm] PR #75652 [Test] Bound Llama-4 RoPE length and DeepSeek-V3 routed experts in fusions_e2e  https://github.com/vllm-project/vllm/pull/75652
