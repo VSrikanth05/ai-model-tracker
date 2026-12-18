@@ -6713,3 +6713,13 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.068/M → in $0.081/M; out $0.1/M → out $0.119/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T12:21:19+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] PR #59672 chore(cost-map): source databricks-glm-5-4 from the Databricks pricing page  https://github.com/BerriAI/litellm/pull/59672
+• [vllm-project/vllm] [Rust Frontend] Render DeepSeek V4 and V4.1 developer messages as deepseek-recipe does (#75493)  https://github.com/vllm-project/vllm/commit/4bbd036282fb1cb127e85f9fcb28bc37030e14c2
+
+=== 2026-12-18T12:21:34+00:00
+🛰 Grok web app code — 1 new
+🔥 neon-lit
+↗ https://grok.com/
