@@ -7221,3 +7221,15 @@
 🔥 moonshotai/kimi-k3:tee — MoonshotAI: Kimi K3 (TEE)  [in $1.85/M, out $9.5/M, 1.05M ctx]
 🔥 ~moonshotai/kimi-latest:tee — MoonshotAI: Kimi Latest (TEE)  [in $1.85/M, out $9.5/M, 1.05M ctx]
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T22:05:58+00:00
+🛰 LiteLLM model prices — 2 new
+• fal_ai/bytedance/seedance-2.6/text-to-video  [?, ?, ?]
+• fal_ai/bytedance/seedance-2.6/image-to-video  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-18T22:06:00+00:00
+🛰 OpenCode Zen models — 2 new
+🔥 gemini-helium — Gemini Helium  [1.05M ctx]
+• muse-ember-1.1 — Muse Ember 1.1  [1.05M ctx]
+↗ https://opencode.ai/docs/zen
