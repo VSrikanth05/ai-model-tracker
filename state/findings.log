@@ -6739,3 +6739,13 @@
 • [vllm-project/vllm] PR #75595 [Spec Decode][MRV2] Enable draft early exit for Gemma 4 MTP  https://github.com/vllm-project/vllm/pull/75595
 • [sgl-project/sglang] PR #59407 [Perf] [AMD] quantization/fp8: Qwen3.5 linear-attention projections up to M 256 in the gfx942 fused block-scale GEMM  https://github.com/sgl-project/sglang/pull/59407
 • [openclaw/openclaw] PR #227117 fix: show the context handoff divider while the new model's first turn runs  https://github.com/openclaw/openclaw/pull/227117
+
+=== 2026-12-18T13:35:57+00:00
+🛰 OpenRouter models — 2 new
+• 💲 google/gemma-4-31b-it: in $0.2/M → in $0.1/M; out $0.4/M → out $0.34/M
+• 💲 qwen/qwen3.5-9b: in $0.075/M → in $0.085/M; out $0.111/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T13:36:28+00:00
+🛰 AI company blogs — 1 new
+🔥 The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level  https://huggingface.co/blog/qwen4-harness-adapters
