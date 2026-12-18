@@ -18185,8 +18185,8 @@
   "65536"
  ],
  "novita/qwen/qwen-mt-plus": [
-  "2.5e-07",
-  "7.5e-07",
+  "2.59e-07",
+  "7.75e-07",
   "16384"
  ],
  "novita/baidu/ernie-4.5-vl-28b-a3b": [
@@ -38105,6 +38105,41 @@
   "1048576"
  ],
  "meta/muse-realtime-voice-1.0": [
+  null,
+  null,
+  null
+ ],
+ "novita/deepseek/deepseek-v4.1-flash": [
+  "3e-07",
+  "1.2e-06",
+  "1048576"
+ ],
+ "novita/deepseek/deepseek-v4.1-flash-1214": [
+  "3e-07",
+  "1.2e-06",
+  "1048576"
+ ],
+ "novita/zai-org/glm-5.4": [
+  "1.4e-06",
+  "4.4e-06",
+  "1048576"
+ ],
+ "novita/qwen/qwen4-max": [
+  "1.413e-06",
+  "4.24e-06",
+  "1000000"
+ ],
+ "novita/moonshotai/kimi-k3.1-pro": [
+  "2e-06",
+  "1e-05",
+  "1048576"
+ ],
+ "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast": [
+  "4.8e-07",
+  "1.92e-06",
+  "1048576"
+ ],
+ "fal_ai/pixelcut/expand": [
   null,
   null,
   null

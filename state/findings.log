@@ -6556,3 +6556,70 @@
 • [sgl-project/sglang] PR #59241 [Fix] lora: Forward get_hidden_dim in Qwen3.5 text wrapper  https://github.com/sgl-project/sglang/pull/59241
 • [openclaw/openclaw] improve: recommend Mistral 5 Flash in the model shortlist  https://github.com/openclaw/openclaw/commit/3bce0ea999c54be6123ebda4765e3f2163195696
 • [openclaw/openclaw] PR #226619 improve: recommend Mistral 5 Flash in the model shortlist  https://github.com/openclaw/openclaw/pull/226619
+
+=== 2026-12-18T06:57:47+00:00
+🛰 OpenRouter models — 15 new
+🔥 💲 qwen/qwen4-35b-a3b: in $0.02/M → in $0.06/M; out $0.15/M → out $0.36/M
+🔥 💲 qwen/qwen4-35b-a3b:tee: in $0.029/M → in $0.036/M; out $0.175/M → out $0.22/M
+• 💲 amazon/ergo-1.0: in $1/M → in $0.78/M; out $3/M → out $2.34/M
+• 💲 amazon/ergo-1.0:tee: in $0.6375/M → in $0.85/M; out $1.988/M → out $2.65/M
+• 💲 thinkingmachines/inkling-2-mini: in $0.06/M → in $0.02475/M; out $0.24/M → out $0.099/M
+• 💲 thinkingmachines/inkling-2-mini:tee: in $0.0241/M → in $0.06/M; out $0.0965/M → out $0.24/M
+• 💲 qwen/qwen3.8-27b: in $0.45/M → in $0.04/M; out $3/M → out $1.35/M
+• 💲 qwen/qwen3.8-27b:tee: in $0.06/M → in $0.075/M; out $1.25/M → out $1.56/M
+• 💲 qwen/qwen3.6-27b:tee: in $0.249/M → in $0.31/M; out $2.43/M → out $3.04/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.0765/M → in $0.03288/M; out $0.2295/M → out $0.1206/M
+• 💲 google/gemma-4-26b-a4b-it:tee: in $0.032/M → in $0.04/M; out $0.117/M → out $0.146/M
+• 💲 google/gemma-4-31b-it: in $0.084/M → in $0.2/M; out $0.252/M → out $0.4/M
+• 💲 google/gemma-4-31b-it:tee: in $0.096/M → in $0.12/M; out $0.296/M → out $0.37/M
+• 💲 qwen/qwen3.5-9b: in $0.076/M → in $0.063/M; out $0.112/M → out $0.092/M
+• 💲 qwen/qwen3.5-27b:tee: in $0.18/M → in $0.225/M; out $1.5/M → out $1.88/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T06:57:49+00:00
+🛰 LiteLLM model prices — 7 new
+🔥 novita/deepseek/deepseek-v4.1-flash  [in $0.3/M, out $1.2/M, 1.05M ctx]
+🔥 novita/deepseek/deepseek-v4.1-flash-1214  [in $0.3/M, out $1.2/M, 1.05M ctx]
+🔥 novita/zai-org/glm-5.4  [in $1.4/M, out $4.4/M, 1.05M ctx]
+🔥 novita/qwen/qwen4-max  [in $1.413/M, out $4.24/M, 1M ctx]
+🔥 novita/moonshotai/kimi-k3.1-pro  [in $2/M, out $10/M, 1.05M ctx]
+🔥 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast  [in $0.48/M, out $1.92/M, 1.05M ctx]
+• fal_ai/pixelcut/expand  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-18T06:57:51+00:00
+🛰 Vercel AI Gateway models — 2 new
+🔥 deepseek/deepseek-v4.1-flash-1214-fast — DeepSeek V4.1 Flash 1214 Fast  [in $0.5/M, out $2/M, 1.05M ctx]
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.3/M → in $0.25/M; out $1.2/M → out $1/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-18T06:57:54+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.180.0-alpha.5  https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.5
+
+=== 2026-12-18T06:57:58+00:00
+🛰 Hugging Face new repos — 1 new
+🔥 tencent/Qwen4-35B-A3B-DSpine2-b8  https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8
+
+=== 2026-12-18T06:58:30+00:00
+🛰 GitHub model commits — 18 new
+🔥 [vllm-project/vllm] [Model Loader] Skip target-only checkpoint shards for Qwen4Exp MTP (#74647)  https://github.com/vllm-project/vllm/commit/9a36bb3be166e1bda7ee159f654f61c2c8a3afe3
+🔥 [vllm-project/vllm] PR #75464 [SM120][DeepSeek-V4.1] Enable V4.1 inline MXFP8 and NVFP4 KV cache layouts  https://github.com/vllm-project/vllm/pull/75464
+🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Recompute MoE shard counts for eager SWA tails (#56529)  https://github.com/sgl-project/sglang/commit/29db6cf7d1c8c5e87c8e334bac90daa2f1b27846
+🔥 [sgl-project/sglang] [Feat] [Intel] GLM-5.3-Flash: [1/N] Support KDA decode and target verify on CPU (#54628)  https://github.com/sgl-project/sglang/commit/ed76b4ef376879f2e0b61d8078761549f29eb865
+🔥 [sgl-project/sglang] [Doc] [NPU] cookbook: Document Ascend Docker setup for DeepSeek-V4.1 Flash-1214 (#58925)  https://github.com/sgl-project/sglang/commit/627ebb25dd1a91fe8bb1f57a540e543ed2a89569
+🔥 [sgl-project/sglang] PR #59295 [Fix] [NVIDIA] hc_mix: Keep Qwen4 BF16 outputs consistent across SM90 verify batch sizes  https://github.com/sgl-project/sglang/pull/59295
+🔥 [sgl-project/sglang] PR #59281 [Fix] qwen4: Resolve tool parameters from root schema references  https://github.com/sgl-project/sglang/pull/59281
+🔥 [sgl-project/sglang] PR #59280 [Fix] qwen4: Preserve CRLF inside tool arguments  https://github.com/sgl-project/sglang/pull/59280
+🔥 [openclaw/openclaw] feat: show Gemini tool activity sooner on the Google AI Ultra plan (#226718)  https://github.com/openclaw/openclaw/commit/96e71e1baf42597988d69024fdfd4a6a433c734f
+🔥 [BerriAI/litellm] feat(cost-map): add together_ai DeepSeek-V4.1-Flash-1214-fast at Together's API price (#59606)  https://github.com/BerriAI/litellm/commit/9d595297c4cec3f16f960cbe598bdb1ce9d880b1
+• [vllm-project/vllm] PR #75493 [Rust Frontend] Render DeepSeek V4 and V4.1 developer messages as deepseek-recipe does  https://github.com/vllm-project/vllm/pull/75493
+• [vllm-project/vllm] PR #75460 [Perf][Model] Fuse Gemma4 MoE decoder norms and add H200 FP8 MoE config  https://github.com/vllm-project/vllm/pull/75460
+• [sgl-project/sglang] [Fix] [Intel] gemma4: Fix router RMSNorm scaling on CPU (#55186)  https://github.com/sgl-project/sglang/commit/704670cdc9e60c13772bfc50020ec3e349715444
+• [sgl-project/sglang] [Perf] [AMD] qwen3.5: Fuse self-attn prepare on gfx950 (norm+RoPE+gate) (#45529)  https://github.com/sgl-project/sglang/commit/fffc4505ff82ff5d6e221854ee78591147460cdb
+• [sgl-project/sglang] PR #59290 [Feat] mistral_large_5: Support Mistral 5 NemoChonk (Nano and Flash)  https://github.com/sgl-project/sglang/pull/59290
+…and 3 more
+
+=== 2026-12-18T06:58:34+00:00
+🛰 AI company blogs — 1 new
+• Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters  https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
