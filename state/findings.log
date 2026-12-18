@@ -7029,3 +7029,18 @@
 🛰 LiteLLM model prices — 1 new
 • gpt-live-1.2  [?, ?, ?]
 ↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-18T18:20:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.073/M → in $0.051/M; out $0.107/M → out $0.075/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T18:21:00+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 gemini/gemini-helium  [in $1.5/M, out $7.5/M, 1.05M ctx]
+🔥 gemini/gemini-4-helium  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-18T18:21:30+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #59460 [Fix] AITER: Honor the Gemma 4 sliding-window boundary  https://github.com/sgl-project/sglang/pull/59460

@@ -38163,5 +38163,15 @@
   null,
   null,
   null
+ ],
+ "gemini/gemini-helium": [
+  "1.5e-06",
+  "7.5e-06",
+  "1048576"
+ ],
+ "gemini/gemini-4-helium": [
+  null,
+  null,
+  null
  ]
 }
