@@ -6649,3 +6649,19 @@
 === 2026-12-18T08:21:24+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #75521 [Bugfix][Rust Frontend] Write no turn for a tools-only developer message in Ergo, GLM-5 and Inkling2  https://github.com/vllm-project/vllm/pull/75521
+
+=== 2026-12-18T08:36:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #59328 [CI] [AMD] nightly-benchmark: Bring back DeepSeek-V4-Pro's 1k1k-tp4 and 8k1k-tp4 cells  https://github.com/sgl-project/sglang/pull/59328
+
+=== 2026-12-18T08:36:38+00:00
+🛰 Gemini web app code — 8 new
+• gemini-full-app-root
+• gemini-for-business
+• gemini-app
+• gemini-spark
+• gemini-shell-backdrop-slot
+• gemini-chat-draft-conversation-deleted
+• gemini-composer-focus
+• gemini-composer-ready
+↗ https://gemini.google.com/
