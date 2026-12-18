@@ -6815,3 +6815,7 @@
 🛰 LiteLLM model prices — 1 new
 • azure/gpt-live-1.1  [?, ?, ?]
 ↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-18T15:36:36+00:00
+🛰 GitHub model commits — 1 new
+🔥 [huggingface/transformers] PR #52248 Make DeepSeek-V4's hyper-connection and hyper head kernelizable  https://github.com/huggingface/transformers/pull/52248
