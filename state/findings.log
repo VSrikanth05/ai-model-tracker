@@ -7125,3 +7125,39 @@
 🛰 AI company blogs — 2 new
 • Staying in the loop: Measuring human oversight of agent-mediated AI research  https://openai.com/index/human-oversight-of-ai-research
 • Google’s 2026 year in review: Research breakthroughs for the agentic era  https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/
+
+=== 2026-12-18T20:35:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.043/M → in $0.061/M; out $0.063/M → out $0.09/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T20:36:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #59795 feat(cost-map): add databricks/databricks-deepseek-v4-1-flash-1214-fast  https://github.com/BerriAI/litellm/pull/59795
+
+=== 2026-12-18T20:36:33+00:00
+🛰 Claude API release notes — 3 new
+🔥 We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21
+🔥 beta header, Claude receives the images that a tool returns, and the response includes them in the mcp_tool_result
+• block. See Get images from MCP tools .
+↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-18T20:36:36+00:00
+🛰 Claude Code changelog — 138 new
+🔥 - Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn
+🔥 - Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off
+🔥 - Added retirement warnings for Claude Opus 4.1, which retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026; use `/model` to switch
+🔥 - Added a Claude in Chrome section to `claude doctor` that shows when your organization's policy disables it and names the policy key
+🔥 - Added `claude doctor` warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed `sandbox.enabled: false` that turns off your own sandbox setting
+🔥 - Fixed subagents starting in an empty folder after the folder Claude Code was started in is renamed or removed (regression in 2.1.348)
+🔥 - Fixed Claude overwriting your saved edits to a small file after you @-mentioned other lines of it, and to a Jupyter notebook that you saved while Claude was reading it
+🔥 - Fixed `claude purge` deleting memory and other files shared with a similarly named project (it now leaves and lists them), and skipping some subfolders' sessions
+🔥 - Fixed sandboxed commands losing the end of an HTTPS download when the server closes the connection first, as it does for Python's `urllib` (anthropics/claude-code#99650)
+🔥 - Fixed Claude missing finished background commands and agent results when you stop background agents with Ctrl+X Ctrl+K
+🔥 - Fixed `claude -p` and the SDK returning an empty result when a reply switched to a fallback model partway through
+🔥 - Fixed `structured_output` missing from `claude -p --output-format json --json-schema` when background work or another session's message started a later turn
+🔥 - Fixed every later message in a conversation failing with an API error after Claude made a tool call with very deeply nested input
+🔥 - Fixed Claude writing made-up tool calls and test results when all tools are turned off with `--tools ""`
+🔥 - Fixed Claude being told you refused every queued tool call when you said No to one, and, in the desktop app and VS Code, that you refused a running call when you denied another
+…and 123 more
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
