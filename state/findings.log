@@ -7161,3 +7161,21 @@
 🔥 - Fixed Claude being told you refused every queued tool call when you said No to one, and, in the desktop app and VS Code, that you refused a running call when you denied another
 …and 123 more
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-18T20:50:58+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 databricks/databricks-deepseek-v4-1-flash-1214-fast  [in $0.3/M, out $1.2/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-18T20:51:33+00:00
+🛰 npm CLI packages — 2 new
+🔥 @anthropic-ai/claude-code latest → 2.1.353  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.353
+🔥 @anthropic-ai/claude-code stable → 2.1.352  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.352
+
+=== 2026-12-18T20:51:35+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.353  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-18T20:51:58+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] feat(cost-map): add databricks/databricks-deepseek-v4-1-flash-1214-fast (#59795)  https://github.com/BerriAI/litellm/commit/cfd32acf59388233081f9078f0925543eb10b3cd
