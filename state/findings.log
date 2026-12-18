@@ -7104,3 +7104,13 @@
 === 2026-12-18T19:21:20+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] [Model][SpecDecode] Enable auxiliary hidden states and DSpark/DFlash speculative decoding for Qwen4Exp (#72364)  https://github.com/vllm-project/vllm/commit/d49ef3b98ddafe8477e8c084160f97823c92e6d8
+
+=== 2026-12-18T19:37:25+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.061/M → in $0.043/M; out $0.09/M → out $0.063/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T19:37:53+00:00
+🛰 Claude models overview — 1 new
+• Log in
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
