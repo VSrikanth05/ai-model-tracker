@@ -6878,3 +6878,16 @@
 === 2026-12-18T16:21:48+00:00
 🛰 AI company blogs — 1 new
 • Introducing GPT-Live-1.2 with full-duplex video  https://openai.com/index/introducing-gpt-live-1-2
+
+=== 2026-12-18T16:35:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.071/M; out $0.125/M → out $0.104/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T16:36:29+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #75635 [Bugfix][Model] Preserve the nested LM head prefix in Qwen3-VL  https://github.com/vllm-project/vllm/pull/75635
+
+=== 2026-12-18T16:36:32+00:00
+🛰 AI company blogs — 1 new
+🔥 Introducing Gemini Helium  https://deepmind.google/blog/introducing-gemini-helium/
