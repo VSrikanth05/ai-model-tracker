@@ -6789,3 +6789,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #59428 [Feat] speculative: Support multi-stream HC native MTP prefill capture (Qwen4Exp & DeepSeek-V4)  https://github.com/sgl-project/sglang/pull/59428
 🔥 [sgl-project/sglang] PR #59427 [Feat] qwen4_exp: Support DFlash auxiliary hidden state source selection (--return-aux-hidden-state-source)  https://github.com/sgl-project/sglang/pull/59427
+
+=== 2026-12-18T14:50:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.067/M; out $0.125/M → out $0.099/M
+↗ https://openrouter.ai/models?order=newest
