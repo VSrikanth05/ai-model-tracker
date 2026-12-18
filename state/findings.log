@@ -6703,3 +6703,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #75572 [Perf][Qwen4] Bound NVIDIA QSA decode logits workspace  https://github.com/vllm-project/vllm/pull/75572
 • [sgl-project/sglang] PR #59389 [Perf] [NVIDIA] moe: Add H20 Triton 3.9.0 MoE configs for Qwen3.8-Flash-Next FP8 at TP2  https://github.com/sgl-project/sglang/pull/59389
+
+=== 2026-12-18T11:50:56+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.068/M; out $0.125/M → out $0.1/M
+↗ https://openrouter.ai/models?order=newest
