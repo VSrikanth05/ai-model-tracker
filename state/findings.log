@@ -7073,3 +7073,13 @@
 🔥 [vercel/ai] PR #26476 chore(examples): update anthropic reasoning chatbot examples to claude-sonnet-5-5  https://github.com/vercel/ai/pull/26476
 • [sgl-project/sglang] [Fix] VLM: Bound token-space Qwen3-VL video GPU preprocessing by time chunks (#57288)  https://github.com/sgl-project/sglang/commit/bccb72ee1647160ff8b14958eaaa91b667773e69
 • [sgl-project/sglang] [Doc] cookbook: Add Mistral 5 (Nano and Flash) deployment cookbook (#59462)  https://github.com/sgl-project/sglang/commit/0b94cf75c00d132d76dcf49b8f18009cf97d1d25
+
+=== 2026-12-18T19:05:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.061/M → in $0.043/M; out $0.09/M → out $0.063/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T19:06:00+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 gemini/gemini-4-helium-eap  [in $1.5/M, out $7.5/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
