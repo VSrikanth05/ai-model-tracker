@@ -7193,3 +7193,25 @@
 === 2026-12-18T21:06:21+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [CI] [AMD] agentx: Declare the DRAM pool of the GLM-5.2 TP4 HiCache points (#58969)  https://github.com/sgl-project/sglang/commit/e588da5fd37927266d0427c63491d06218a6dd4a
+
+=== 2026-12-18T21:20:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it:tee: in $0.04/M → in $0.032/M; out $0.146/M → out $0.117/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T21:20:56+00:00
+🛰 LiteLLM model prices — 4 new
+• runwayml/seedance2_6  [?, ?, ?]
+• runwayml/krea_image_3  [?, ?, ?]
+• runwayml/fish_s2_1_pro  [?, ?, ?]
+• runwayml/fish_drama_3  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-18T21:21:26+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #59493 [Fix] deepseek-v4: Reserve speculative decode-ahead headroom in RoPE tables  https://github.com/sgl-project/sglang/pull/59493
+
+=== 2026-12-18T21:21:30+00:00
+🛰 Claude API release notes — 1 new
+• Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches organizations gradually. Update any Plugins API code that treats the newest version as served. See Versions and the served version .
+↗ https://docs.claude.com/en/release-notes/api
