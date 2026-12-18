@@ -6977,3 +6977,45 @@
 === 2026-12-18T17:36:47+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Model] Add Mistral 5 NemoChonk (Nano and Flash) (#75326)  https://github.com/vllm-project/vllm/commit/ca8a384c54e9f6dd680e9c79d8026667dd28de05
+
+=== 2026-12-18T17:50:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.06/M; out $0.125/M → out $0.088/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T17:50:58+00:00
+🛰 Vercel AI Gateway models — 1 new
+• bytedance/seedance-2.6 — Seedance 2.6  [?, ?, 0K ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-18T17:51:18+00:00
+🛰 npm CLI packages — 18 new
+🔥 @anthropic-ai/claude-code next → 2.1.353  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.353
+🔥 claude-s-chat-search-and-memory-to-build-on-previ   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+🔥 o3-du3   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+🔥 claude-ai-external-tokenpromo-credit-usageunusabl   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+🔥 claude-copy-check-microsoft   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+🔥 claude-seat-values.jsonprompt-audit   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+🔥 claude-code-upload-laneprenormalizedmodeltengu   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+🔥 claude-code-login   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+🔥 claude-threadsthreads   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+🔥 claude-seat-keyno-jqclear-itemweb   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+🔥 claude-empty-otel   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+🔥 claude-ship-watchingtengu   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+🔥 claude-code.d.ts-394a0c73.txt.zst   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+🔥 claude-ship.mdcertified   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+🔥 claude-code-snapshot-started   (in @anthropic-ai/claude-code-linux-x64 2.1.353 code)
+…and 3 more
+
+=== 2026-12-18T17:51:42+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] PR #75659 [ROCm][Model] Support NVFP4 Qwen4Exp PLE tables on ROCm  https://github.com/vllm-project/vllm/pull/75659
+🔥 [sgl-project/sglang] PR #59449 [Doc] cookbook: Add verified AMD MI300X / MI325X section for Qwen4-35B-A3B  https://github.com/sgl-project/sglang/pull/59449
+• [vllm-project/vllm] PR #75662 [Model] Strands Decider decision models on Gemma 4  https://github.com/vllm-project/vllm/pull/75662
+• [huggingface/transformers] Fix the Qwen3-VL usage example in the docs (#52201)  https://github.com/huggingface/transformers/commit/15f9708b6a884e96465446607346695bc6c07b03
+
+=== 2026-12-18T17:51:46+00:00
+🛰 Claude API release notes — 2 new
+🔥 The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3 (recommended) or P-384 now. The Claude API will require TLS 1.3 in the future. If you pin our certificat
+• December 18, 2026
+↗ https://docs.claude.com/en/release-notes/api
