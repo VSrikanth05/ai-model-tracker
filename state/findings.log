@@ -7094,3 +7094,13 @@
 🔥 [BerriAI/litellm] PR #59777 fix(cost-map): add the web search price to claude-haiku-4-5  https://github.com/BerriAI/litellm/pull/59777
 • [vllm-project/vllm] PR #75682 [Model] Mistral 5 NemoChonk Nano on DGX Spark  https://github.com/vllm-project/vllm/pull/75682
 • [vllm-project/vllm] PR #75680 [Build] Bump FlashMLA for the SM100 sparse MQA kernels (Mistral 5)  https://github.com/vllm-project/vllm/pull/75680
+
+=== 2026-12-18T19:20:56+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.034/M → in $0.15/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.034/M → in $0.15/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T19:21:20+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Model][SpecDecode] Enable auxiliary hidden states and DSpark/DFlash speculative decoding for Qwen4Exp (#72364)  https://github.com/vllm-project/vllm/commit/d49ef3b98ddafe8477e8c084160f97823c92e6d8
