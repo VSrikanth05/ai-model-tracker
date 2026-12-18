@@ -6628,3 +6628,8 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.063/M → in $0.085/M; out $0.092/M → out $0.125/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T07:35:22+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Fix] [AMD] aiter: DeepSeek-V4 TP4's shared-expert down_proj at M=177..192 takes a CK kernel that accepts a column-major x_scale (#56663)  https://github.com/sgl-project/sglang/commit/7186d906a983d35efa2e65f0e41d80ab0f33a8fc
+• [sgl-project/sglang] PR #59310 [Fix] hf_transformers: Preserve untied output heads for Qwen3-VL MoE and Gemma 3  https://github.com/sgl-project/sglang/pull/59310
