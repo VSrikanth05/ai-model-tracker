@@ -6676,3 +6676,16 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Fix] server-args: Reserve VLM memory for DeepSeek-V4.1's vision tower (#58561)  https://github.com/sgl-project/sglang/commit/99420f1ad6be9c46c4b953b60d09c37ba66c63a8
 • [sgl-project/sglang] PR #59341 [Perf] [AMD] gdn: gfx942 kernels for the Qwen3.5 GDN packed decode (1.13-1.46x, bit-identical)  https://github.com/sgl-project/sglang/pull/59341
+
+=== 2026-12-18T10:05:54+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+• 💲 ~deepseek/deepseek-pro-latest: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+• 💲 qwen/qwen3.5-9b: in $0.072/M → in $0.083/M; out $0.107/M → out $0.122/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T10:06:20+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] PR #59358 [Perf] spec: Verify Qwen4ExpForConditionalGeneration on vocab-sharded logits  https://github.com/sgl-project/sglang/pull/59358
+• [huggingface/transformers] PR #52237 Fix Qwen3ASR feature extraction test for numpy 2.4  https://github.com/huggingface/transformers/pull/52237
+• [openclaw/openclaw] refactor(xai): keep the Grok 4.3 reasoning default in sync with its profile (#226914)  https://github.com/openclaw/openclaw/commit/263fa1820c8fc2b27630dc95af863d40853f572b
