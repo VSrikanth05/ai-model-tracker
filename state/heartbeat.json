@@ -1,7 +1,7 @@
 {
  "sent_on": "2026-12-18",
- "runs": 6,
- "new": 6,
+ "runs": 7,
+ "new": 9,
  "errors": {
   "MiniMax models intro": 1
  },
