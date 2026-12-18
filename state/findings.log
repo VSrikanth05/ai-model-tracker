@@ -7252,3 +7252,21 @@
 === 2026-12-18T22:36:21+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Bugfix][Spec Decode] Don't swap the Gemma4 MTP draft into the target's VllmConfig (#56936)  https://github.com/vllm-project/vllm/commit/a3b7c249ee8923e2c1382d20953c7dcead7d295e
+
+=== 2026-12-18T22:50:57+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 qwen/qwen4-35b-a3b: in $0.06/M → in $0.02/M; out $0.36/M → out $0.15/M
+🔥 💲 qwen/qwen4-35b-a3b:tee: in $0.036/M → in $0.029/M; out $0.22/M → out $0.175/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.03288/M → in $0.05625/M; out $0.1206/M → out $0.1688/M
+• 💲 google/gemma-4-31b-it:tee: in $0.12/M → in $0.096/M; out $0.37/M → out $0.296/M; 131K ctx → 262K ctx
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.05/M; out $0.125/M → out $0.073/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T22:51:30+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #59509 [Perf] [AMD] hyperconnection: Enable the fused Qwen4-Exp HC sites by default on gfx950  https://github.com/sgl-project/sglang/pull/59509
+🔥 [sgl-project/sglang] PR #59505 [Fix] qwen4: Support LoRA adapters on Qwen4ExpForConditionalGeneration  https://github.com/sgl-project/sglang/pull/59505
+
+=== 2026-12-18T22:51:34+00:00
+🛰 AI company blogs — 1 new
+• From better models to faster inference with Etched  https://openai.com/index/faster-inference-with-etched
