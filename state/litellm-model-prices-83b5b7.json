@@ -443,6 +443,7 @@
  "azure/gpt-image-2.5-flare",
  "azure/gpt-image-2.5-sunburst",
  "azure/gpt-live-1",
+ "azure/gpt-live-1.1",
  "azure/gpt-live-transcribe",
  "azure/gpt-luna-latest",
  "azure/gpt-mini-latest",
