@@ -7179,3 +7179,17 @@
 === 2026-12-18T20:51:58+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] feat(cost-map): add databricks/databricks-deepseek-v4-1-flash-1214-fast (#59795)  https://github.com/BerriAI/litellm/commit/cfd32acf59388233081f9078f0925543eb10b3cd
+
+=== 2026-12-18T21:05:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.065/M → in $0.085/M; out $0.095/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T21:05:59+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 github_copilot/gemini-helium  [in $1.5/M, out $7.5/M, 200K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-18T21:06:21+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [CI] [AMD] agentx: Declare the DRAM pool of the GLM-5.2 TP4 HiCache points (#58969)  https://github.com/sgl-project/sglang/commit/e588da5fd37927266d0427c63491d06218a6dd4a
