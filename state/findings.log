@@ -6758,3 +6758,13 @@
 === 2026-12-18T13:51:18+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #75599 [ROCm][Perf] GLM-5.3 KDA: run draft-verify rows on AITER's fused decode  https://github.com/vllm-project/vllm/pull/75599
+
+=== 2026-12-18T14:05:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.075/M → in $0.085/M; out $0.111/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T14:06:40+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #59423 [CI] base-c: Move DeepSeek-V4.1-Flash MMMU-Pro GB300 test to extra-b  https://github.com/sgl-project/sglang/pull/59423
+• [sgl-project/sglang] [Perf] [NVIDIA] moe: Speed up Qwen3-30B-A3B and Qwen3.6-35B-A3B FP8 decode on H100 by 4% (#57302)  https://github.com/sgl-project/sglang/commit/1b5f5ede5872faee09f8cc1dba4938322f381d34
