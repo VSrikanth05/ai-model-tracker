@@ -6933,3 +6933,37 @@
 🛰 GitHub model commits — 2 new
 🔥 [BerriAI/litellm] PR #59702 test(cost): recapture Azure Responses usage shape for gpt-6-luna and gpt-6.1-terra  https://github.com/BerriAI/litellm/pull/59702
 • [vllm-project/vllm] PR #75652 [Test] Bound Llama-4 RoPE length and DeepSeek-V3 routed experts in fusions_e2e  https://github.com/vllm-project/vllm/pull/75652
+
+=== 2026-12-18T17:20:58+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.034/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.034/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.06/M; out $0.125/M → out $0.088/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T17:21:01+00:00
+🛰 OpenCode Zen models — 1 new
+• jev-1.16 — Jev 1.16  [64K ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-18T17:21:42+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Perf][GLM-5.3] Enable specialized decode on Hopper, 15.3% E2E Throughput Improvement (#74799)  https://github.com/vllm-project/vllm/commit/955e8a33cfa8a478f9af149878bbac5791a8bb76
+
+=== 2026-12-18T17:21:45+00:00
+🛰 AI company blogs — 2 new
+• How we built Intelligent UI in ChatGPT  https://openai.com/index/how-we-built-intelligent-ui
+• Market beyond your means  https://openai.com/index/market-beyond-your-means
+
+=== 2026-12-18T17:21:49+00:00
+🛰 Claude models overview — 3 new
+🔥 Current Claude models excel at reasoning, coding, multilingual tasks, long-context handling, honesty, and image processing. For general and model-specific prompting guidance, see Prompting best practices .
+🔥 Claude’s engaging responses suit applications that need rich, human-like interactions. If you prefer shorter responses, use prompt engineering to guide the model toward the length you want.
+🔥 When migrating from a previous model generation, you might notice larger improvements in overall performance. If you’re on Claude Opus 5 or earlier, see the Claude Opus 5.5 migration guide .
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-18T17:21:51+00:00
+🛰 Claude API release notes — 2 new
+🔥 beta header for significantly faster output token generation at premium pricing. Pricing, rate limits, and waitlist access are the same as for Claude Opus 4.6 fast mode.
+• parameter. Fast mode is up to 2.5x as fast at premium pricing. Access at launch is through a waitlist.
+↗ https://docs.claude.com/en/release-notes/api
