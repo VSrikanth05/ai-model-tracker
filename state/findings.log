@@ -6768,3 +6768,14 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #59423 [CI] base-c: Move DeepSeek-V4.1-Flash MMMU-Pro GB300 test to extra-b  https://github.com/sgl-project/sglang/pull/59423
 • [sgl-project/sglang] [Perf] [NVIDIA] moe: Speed up Qwen3-30B-A3B and Qwen3.6-35B-A3B FP8 decode on H100 by 4% (#57302)  https://github.com/sgl-project/sglang/commit/1b5f5ede5872faee09f8cc1dba4938322f381d34
+
+=== 2026-12-18T14:20:56+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.034/M → in $0.15/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.034/M → in $0.15/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.067/M; out $0.125/M → out $0.099/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T14:21:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #59425 [Feat] [XPU] deepseek-v4.1: Enable DeepSeek-V4.1 XPU serving  https://github.com/sgl-project/sglang/pull/59425
