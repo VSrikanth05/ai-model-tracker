@@ -118,6 +118,7 @@
  "google/gemini-4-neon",
  "google/gemini-4-neon:batch",
  "google/gemini-helium",
+ "google/gemini-helium:batch",
  "google/gemini-nano-banana-2.1",
  "google/gemini-nano-banana-2.1:batch",
  "google/gemini-nano-banana-3",

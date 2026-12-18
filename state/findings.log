@@ -7044,3 +7044,19 @@
 === 2026-12-18T18:21:30+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #59460 [Fix] AITER: Honor the Gemma 4 sliding-window boundary  https://github.com/sgl-project/sglang/pull/59460
+
+=== 2026-12-18T18:36:17+00:00
+🛰 OpenRouter models — 1 new
+🔥 google/gemini-helium:batch — Google: Gemini Helium (batch)  [in $0.75/M, out $3.75/M, 1.05M ctx]
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T18:36:49+00:00
+🛰 GitHub model commits — 3 new
+• [ollama/ollama] mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import (#20649)  https://github.com/ollama/ollama/commit/3ff49771672c37a6fb897adfd882c0d5961f82a1
+• [sgl-project/sglang] PR #59465 [Feat] mistral5: Add Day-0 support for Mistral 5 (Nano 95B/7B and Flash 422B/24B)  https://github.com/sgl-project/sglang/pull/59465
+• [sgl-project/sglang] PR #59462 [Doc] cookbook: Add Mistral 5 (Nano and Flash) deployment cookbook  https://github.com/sgl-project/sglang/pull/59462
+
+=== 2026-12-18T18:37:03+00:00
+🛰 ChatGPT web app code — 1 new
+🔥 gpt-6.2-sol
+↗ https://chatgpt.com/
