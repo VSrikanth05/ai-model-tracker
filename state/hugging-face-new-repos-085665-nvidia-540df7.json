@@ -24,6 +24,7 @@
  "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec",
  "nvidia/Nemotron-3.5-Rerank-1B-BF16",
  "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
+ "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
  "nvidia/Nemotron-Labs-Sigma-distill-3B-nfe16",
  "nvidia/Nemotron-Labs-Sigma-distill-3B-nfe4",
  "nvidia/Nemotron-Labs-Sigma-distill-3B-nfe8",

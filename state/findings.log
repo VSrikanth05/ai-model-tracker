@@ -7284,3 +7284,13 @@
 === 2026-12-18T23:06:35+00:00
 🛰 GitHub model commits — 1 new
 • [ggml-org/llama.cpp] PR #35163 vocab : fix Unicode case splitting for GPT4O and TEKKEN  https://github.com/ggml-org/llama.cpp/pull/35163
+
+=== 2026-12-18T23:20:58+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: in $0.018/M → in $0.014/M; out $0.19/M → out $0.152/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.05/M; out $0.125/M → out $0.073/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T23:21:04+00:00
+🛰 Hugging Face new repos — 1 new
+• nvidia/Nemotron-Labs-Cascade-3-30B-A3B  https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
