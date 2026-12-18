@@ -6749,3 +6749,12 @@
 === 2026-12-18T13:36:28+00:00
 🛰 AI company blogs — 1 new
 🔥 The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level  https://huggingface.co/blog/qwen4-harness-adapters
+
+=== 2026-12-18T13:50:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.111/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T13:51:18+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #75599 [ROCm][Perf] GLM-5.3 KDA: run draft-verify rows on AITER's fused decode  https://github.com/vllm-project/vllm/pull/75599
