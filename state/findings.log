@@ -7215,3 +7215,9 @@
 🛰 Claude API release notes — 1 new
 • Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches organizations gradually. Update any Plugins API code that treats the newest version as served. See Versions and the served version .
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-18T21:51:14+00:00
+🛰 OpenRouter models — 2 new
+🔥 moonshotai/kimi-k3:tee — MoonshotAI: Kimi K3 (TEE)  [in $1.85/M, out $9.5/M, 1.05M ctx]
+🔥 ~moonshotai/kimi-latest:tee — MoonshotAI: Kimi Latest (TEE)  [in $1.85/M, out $9.5/M, 1.05M ctx]
+↗ https://openrouter.ai/models?order=newest
