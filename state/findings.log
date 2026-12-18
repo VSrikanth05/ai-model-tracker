@@ -6495,3 +6495,43 @@
 • gemini-auth-keys
 • gemini-decision-2
 ↗ https://aistudio.google.com/
+
+=== 2026-12-18T01:49:35+00:00
+🛰 OpenRouter models — 9 new
+🔥 deepseek/deepseek-v4.1-flash-1214:tee — DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)  [in $0.6/M, out $1.45/M, 1.05M ctx]
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
+• 💲 thinkingmachines/inkling-2-mini: in $0.075/M → in $0.06/M; out $0.3/M → out $0.24/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
+• 💲 ~deepseek/deepseek-flash-latest:tee: in $0.3/M → in $0.6/M; out $1.2/M → out $1.45/M
+• 💲 qwen/qwen3.5-9b: in $0.065/M → in $0.085/M; out $0.095/M → out $0.125/M
+• 💲 z-ai/glm-4.7: in $0.4/M → in $0.6/M; out $1.75/M → out $2.2/M
+• 💲 deepseek/deepseek-chat: in $0.2574/M → in $0.32/M; out $1.029/M → out $0.89/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T01:49:43+00:00
+🛰 npm CLI packages — 2 new
+• @openai/codex latest → 0.179.0  https://www.npmjs.com/package/@openai/codex/v/0.179.0
+• @google/gemini-cli nightly → 0.76.0-nightly.20261218.gd2cc59adf  https://www.npmjs.com/package/@google/gemini-cli/v/0.76.0-nightly.20261218.gd2cc59adf
+
+=== 2026-12-18T01:50:06+00:00
+🛰 GitHub model commits — 10 new
+🔥 [vllm-project/vllm] [Bugfix][Qwen4Exp] Don't read the QSA ring from the null block (#75342)  https://github.com/vllm-project/vllm/commit/e4ea001a6e71a23a6525966d4fa562d72d642157
+🔥 [vllm-project/vllm] PR #75390 [GDN][Qwen4] Add tensor-core chunked prefill kernels  https://github.com/vllm-project/vllm/pull/75390
+🔥 [ggml-org/llama.cpp] qwen4exp : reject PLE metadata with overlapping head ranges (#34916)  https://github.com/ggml-org/llama.cpp/commit/858a5fe92ce14f6609dedddaec987290147a7cac
+🔥 [ollama/ollama] mlxrunner: Qwen4 and 3.8 flash next MXFP8 projection, connection and shared expert kernels (#20339)  https://github.com/ollama/ollama/commit/51c2b71db54538a2d806e826d1e0b33c9caee93a
+🔥 [sgl-project/sglang] [Feat] processor: Lower DeepSeek-V4/V4.1 forced tool calls and strict tools to their xgrammar model tags (#56831)  https://github.com/sgl-project/sglang/commit/795997887236586f965c1422fc89622acbc207fb
+🔥 [sgl-project/sglang] PR #59212 [Doc] [AMD] glm-5.3: PD disaggregation on MI355X with the SGLang router  https://github.com/sgl-project/sglang/pull/59212
+• [vllm-project/vllm] [Kernel][Perf] Add H20 block-FP8 fused MoE config for E=512,N=128 (Qwen3.5-397B-A17B-FP8 TP8, up to 2.0x) (#62148)  https://github.com/vllm-project/vllm/commit/5731bb19fdff750350acb0fd1e3ed955db2ce764
+• [vllm-project/vllm] PR #75400 [Model][ROCm] Mistral5 nemochonk gfx950  https://github.com/vllm-project/vllm/pull/75400
+• [ollama/ollama] PR #20649 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import  https://github.com/ollama/ollama/pull/20649
+• [sgl-project/sglang] PR #59227 [Perf] [AMD] quantization/fp8: Fused preshuffled block-scale GEMM for Qwen3.5 linear-attention projections on gfx942  https://github.com/sgl-project/sglang/pull/59227
+
+=== 2026-12-18T01:50:08+00:00
+🛰 AI company blogs — 1 new
+• Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents  https://huggingface.co/blog/nvidia/nemotron-decide-handoff
+
+=== 2026-12-18T01:50:10+00:00
+🛰 Anthropic news — 1 new
+• December 18, 2026
+↗ https://www.anthropic.com/news
