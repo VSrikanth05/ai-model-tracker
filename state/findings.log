@@ -6623,3 +6623,8 @@
 === 2026-12-18T06:58:34+00:00
 🛰 AI company blogs — 1 new
 • Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters  https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
+
+=== 2026-12-18T07:06:13+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.063/M → in $0.085/M; out $0.092/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
