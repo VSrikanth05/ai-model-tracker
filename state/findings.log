@@ -7083,3 +7083,14 @@
 🛰 LiteLLM model prices — 1 new
 🔥 gemini/gemini-4-helium-eap  [in $1.5/M, out $7.5/M, 1.05M ctx]
 ↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-18T19:14:36+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.043/M → in $0.061/M; out $0.063/M → out $0.09/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T19:15:09+00:00
+🛰 GitHub model commits — 3 new
+🔥 [BerriAI/litellm] PR #59777 fix(cost-map): add the web search price to claude-haiku-4-5  https://github.com/BerriAI/litellm/pull/59777
+• [vllm-project/vllm] PR #75682 [Model] Mistral 5 NemoChonk Nano on DGX Spark  https://github.com/vllm-project/vllm/pull/75682
+• [vllm-project/vllm] PR #75680 [Build] Bump FlashMLA for the SM100 sparse MQA kernels (Mistral 5)  https://github.com/vllm-project/vllm/pull/75680
