@@ -6665,3 +6665,14 @@
 • gemini-composer-focus
 • gemini-composer-ready
 ↗ https://gemini.google.com/
+
+=== 2026-12-18T09:56:07+00:00
+🛰 OpenRouter models — 2 new
+• 💲 qwen/qwen3.6-27b: in $0.32/M → in $0.45/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.072/M; out $0.125/M → out $0.107/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T09:56:30+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Fix] server-args: Reserve VLM memory for DeepSeek-V4.1's vision tower (#58561)  https://github.com/sgl-project/sglang/commit/99420f1ad6be9c46c4b953b60d09c37ba66c63a8
+• [sgl-project/sglang] PR #59341 [Perf] [AMD] gdn: gfx942 kernels for the Qwen3.5 GDN packed decode (1.13-1.46x, bit-identical)  https://github.com/sgl-project/sglang/pull/59341
