@@ -6698,3 +6698,8 @@
 === 2026-12-18T10:51:23+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #75567 [XPU] Support Mistral 5 NemoChonk Nano on Intel XPU  https://github.com/vllm-project/vllm/pull/75567
+
+=== 2026-12-18T11:21:21+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #75572 [Perf][Qwen4] Bound NVIDIA QSA decode logits workspace  https://github.com/vllm-project/vllm/pull/75572
+• [sgl-project/sglang] PR #59389 [Perf] [NVIDIA] moe: Add H20 Triton 3.9.0 MoE configs for Qwen3.8-Flash-Next FP8 at TP2  https://github.com/sgl-project/sglang/pull/59389
