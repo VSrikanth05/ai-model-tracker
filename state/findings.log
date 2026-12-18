@@ -6723,3 +6723,19 @@
 🛰 Grok web app code — 1 new
 🔥 neon-lit
 ↗ https://grok.com/
+
+=== 2026-12-18T13:20:58+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: out $0.5/M → out $0.55/M
+• 💲 ~deepseek/deepseek-flash-latest: out $0.5/M → out $0.55/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.111/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T13:21:35+00:00
+🛰 GitHub model commits — 6 new
+🔥 [sgl-project/sglang] PR #59402 [Perf] paged-experts: Use HC-aware pre-copy for Qwen4 single-row decode  https://github.com/sgl-project/sglang/pull/59402
+🔥 [BerriAI/litellm] chore(cost-map): source databricks-glm-5-4 from the Databricks pricing page (#59672)  https://github.com/BerriAI/litellm/commit/b5625adb0536421c0763b1bbc8ecff4bec30e019
+• [vllm-project/vllm] [Perf][Qwen 3.5][XPU]  MXFP8 AG+GEMM for residual SP (#74115)  https://github.com/vllm-project/vllm/commit/9d96fcd5760a4a0074caddcc058838662ade2de9
+• [vllm-project/vllm] PR #75595 [Spec Decode][MRV2] Enable draft early exit for Gemma 4 MTP  https://github.com/vllm-project/vllm/pull/75595
+• [sgl-project/sglang] PR #59407 [Perf] [AMD] quantization/fp8: Qwen3.5 linear-attention projections up to M 256 in the gfx942 fused block-scale GEMM  https://github.com/sgl-project/sglang/pull/59407
+• [openclaw/openclaw] PR #227117 fix: show the context handoff divider while the new model's first turn runs  https://github.com/openclaw/openclaw/pull/227117
