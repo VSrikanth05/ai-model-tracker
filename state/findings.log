@@ -6694,3 +6694,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #59371 [Fix] deepseek-v4.1: Capture request-local indexer top-k for rollout replay  https://github.com/sgl-project/sglang/pull/59371
 • [huggingface/transformers] Fix Qwen3ASR feature extraction test for numpy 2.4 (#52237)  https://github.com/huggingface/transformers/commit/be11e566b25152efb49a0abf3817e4d275451cd2
+
+=== 2026-12-18T10:51:23+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #75567 [XPU] Support Mistral 5 NemoChonk Nano on Intel XPU  https://github.com/vllm-project/vllm/pull/75567
