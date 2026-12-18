@@ -6794,3 +6794,13 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.067/M; out $0.125/M → out $0.099/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T15:05:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 deepseek/deepseek-chat: in $0.32/M → in $0.2574/M; out $0.89/M → out $1.029/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-18T15:06:31+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #75612 [MoE] Fuse the DeepSeek-V4 shared expert into Rubin MegaMoE  https://github.com/vllm-project/vllm/pull/75612
+• [openclaw/openclaw] fix: show the context handoff divider while the new model's first turn runs (#227117)  https://github.com/openclaw/openclaw/commit/ce88d97dfc93325a15252208bdb96b67986431ec
