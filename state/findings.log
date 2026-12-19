@@ -7623,3 +7623,12 @@
 🛰 Gemini web app code — 1 new
 • gemini-chat-history-crust-anchor
 ↗ https://gemini.google.com/
+
+=== 2026-12-19T08:05:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.053/M; out $0.125/M → out $0.077/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T08:06:33+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #59609 [Feat] qwen3_5: Support --language-model-only for dense and MoE checkpoints  https://github.com/sgl-project/sglang/pull/59609
