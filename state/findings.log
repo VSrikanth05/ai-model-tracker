@@ -7821,3 +7821,10 @@
 • 💲 ~deepseek/deepseek-flash-latest: in $0.034/M → in $0.019/M; out $0.6/M → out $0.095/M
 • 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.052/M; out $0.125/M → out $0.076/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T18:06:28+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] PR #75862 [SM120] Qwen4-35B-A3B coalesced-K QSA, deterministic Humming MoE, low-latency GEMM, HC tuning, and batch invariance  https://github.com/vllm-project/vllm/pull/75862
+🔥 [sgl-project/sglang] PR #59706 [SM120] Qwen4-35B-A3B tuned RTX PRO 6000 Triton MoE configs and deterministic Humming W8A16/W4A16 support  https://github.com/sgl-project/sglang/pull/59706
+• [sgl-project/sglang] [Refactor] diffusion: let Qwen3-VL text encoders run on srt's Qwen3LLMModel (#53169)  https://github.com/sgl-project/sglang/commit/e0a9f8f71412a8f282153da2e3914bbb978eeadb
+• [BerriAI/litellm] PR #59957 fix(cost-map): mark logprobs unsupported on four Gemini 4 AI Studio rows  https://github.com/BerriAI/litellm/pull/59957
