@@ -7757,3 +7757,8 @@
 🛰 OpenRouter models — 1 new
 • 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T15:21:27+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #59671 [Fix] function_call: Handle non-JSON literals and reset buffer on error in Glm47MoeDetector  https://github.com/sgl-project/sglang/pull/59671
+• [sgl-project/sglang] PR #59674 [Fix] rotary: Fix off-by-one long-table threshold in Phi3LongRoPEScaledRotaryEmbedding  https://github.com/sgl-project/sglang/pull/59674
