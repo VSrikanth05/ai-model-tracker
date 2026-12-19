@@ -7638,3 +7638,16 @@
 • meta/muse-glimmer-1.5 — Meta: Muse Glimmer 1.5  [in $0.3/M, out $1.2/M, 1.05M ctx]
 • 💲 qwen/qwen3.5-9b: in $0.053/M → in $0.085/M; out $0.077/M → out $0.125/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T08:36:14+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.034/M → in $0.15/M; out $0.75/M → out $0.6/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: out $0.19/M → out $0.15/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.034/M → in $0.15/M; out $0.75/M → out $0.6/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.053/M; out $0.125/M → out $0.077/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T08:36:36+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #59615 [Perf] [AMD] dsa: gfx942 GLM-5.3-Flash sparse decode kernel for the TileLang path (1.23-1.52x, bit-identical)  https://github.com/sgl-project/sglang/pull/59615
+• [ggml-org/llama.cpp] PR #35198 chat : accept optional Gemma 4 tool arguments in any order  https://github.com/ggml-org/llama.cpp/pull/35198
