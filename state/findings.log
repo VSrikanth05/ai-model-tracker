@@ -7499,3 +7499,14 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #59549 [Perf] [NVIDIA] moe: Add L20 block-FP8 Triton configs for Qwen4-35B-A3B (TP1/TP2/TP4)  https://github.com/sgl-project/sglang/pull/59549
 • [vllm-project/vllm] PR #75742 [Frontend][Perf] Encode clean DeepSeek V4.1 prompts in spans  https://github.com/vllm-project/vllm/pull/75742
+
+=== 2026-12-19T03:35:56+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.034/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: out $0.15/M → out $0.19/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.034/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T03:36:36+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #59554 [Bugfix] Guard Gemma/Gemma3 RMSNorm against empty batches before dispatch  https://github.com/sgl-project/sglang/pull/59554
