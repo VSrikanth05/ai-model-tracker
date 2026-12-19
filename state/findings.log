@@ -7779,3 +7779,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #59685 [Perf] [AMD] mhc: gfx942 GLM-5.3-Flash mHC kernels at decode sizes, bit-identical to aiter (1.28-1.32x before MLP, 1.10-1.15x before attention)  https://github.com/sgl-project/sglang/pull/59685
 • [sgl-project/sglang] PR #59684 [Perf] [Ascend] moe: Fuse dynamic EPLB routing for DeepSeek V4.1  https://github.com/sgl-project/sglang/pull/59684
+
+=== 2026-12-19T16:05:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.046/M; out $0.125/M → out $0.068/M
+↗ https://openrouter.ai/models?order=newest
