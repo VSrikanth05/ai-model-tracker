@@ -7694,3 +7694,14 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.06/M; out $0.125/M → out $0.088/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T11:06:12+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.034/M → in $0.15/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: out $0.19/M → out $0.15/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.034/M → in $0.15/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T11:06:41+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #59637 [Fix] deepseek-v4.1: Apply grammars when the prompt already closed thinking  https://github.com/sgl-project/sglang/pull/59637
