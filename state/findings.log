@@ -7453,3 +7453,23 @@
 🛰 OpenRouter models — 1 new
 • 💲 openai/gpt-oss-120b: in $0.09/M → in $0.037/M; out $0.36/M → out $0.17/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T02:20:58+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.034/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: in $0.05/M → in $0.042/M; out $0.15/M → out $0.168/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.034/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T02:21:00+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 💲 databricks/databricks-deepseek-v4-1-flash-1214: in $0.3/M → in $0.25/M; out $1.2/M → out $1/M
+🔥 💲 databricks/databricks-deepseek-v4-1-flash-1214-fast: in $0.3/M → in $0.5/M; out $1.2/M → out $2/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-19T02:21:40+00:00
+🛰 GitHub model commits — 4 new
+🔥 [sgl-project/sglang] PR #59536 [Perf] [AMD] KDA: GLM-5.3-Flash KDA decode 1.23-1.64x on gfx942 at 1-64 requests per GPU  https://github.com/sgl-project/sglang/pull/59536
+🔥 [sgl-project/sglang] PR #59534 [Perf] [AMD] quantization: GLM-5.3-Flash o_proj BF16 GEMM 1.15-1.73x at decode M on gfx942, faster than the best public H100 number at M=1  https://github.com/sgl-project/sglang/pull/59534
+🔥 [BerriAI/litellm] fix(pricing): sync databricks deepseek-v4-1-flash-1214, gpt-6-3-astra, and jev-1-16 prices (#59836)  https://github.com/BerriAI/litellm/commit/0862d514db51561b85e7dd9b0764c3d407c35d3a
+• [vllm-project/vllm] [GLM 5.3 Flash Perf] TP 8 support for specialized decode kernel on Blackwell, 32.2% E2E Throughput Improvement (#69443)  https://github.com/vllm-project/vllm/commit/561f672f37291aba63730ca5a997852747b9693b
