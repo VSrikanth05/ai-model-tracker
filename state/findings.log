@@ -7324,3 +7324,20 @@
 • Structured outputs 
 • Tool use 
 ↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-19T00:05:56+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.039/M → in $0.085/M; out $0.057/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T00:06:28+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] [ROCm][Perf][Qwen4Exp] QSA sparse attention: stop at the last selected index (#73048)  https://github.com/vllm-project/vllm/commit/63ccf8103bda838e2fbc03659f192569d4e46a98
+🔥 [sgl-project/sglang] PR #59514 [Kernel] glm53-fp8kv-rubin: add the DEP16 decode JIT headers (route_warp_nvfp4_stage, splitk_add_rmsnorm, 3-arg megamoe_epilogue)  https://github.com/sgl-project/sglang/pull/59514
+• [vllm-project/vllm] PR #75718 [Bugfix][Spec Decode] Mistral 5 MTP: feed the shortcut MoE the pre-attention residual  https://github.com/vllm-project/vllm/pull/75718
+• [ggml-org/llama.cpp] PR #35167 model : set layer inputs in gemma3  https://github.com/ggml-org/llama.cpp/pull/35167
+
+=== 2026-12-19T00:06:31+00:00
+🛰 Anthropic news — 1 new
+• December 19, 2026
+↗ https://www.anthropic.com/news
