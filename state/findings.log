@@ -7602,3 +7602,8 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.053/M; out $0.125/M → out $0.077/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T07:36:37+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #59598 [Perf] glm5_next: Fuse gated output norm during target verify  https://github.com/sgl-project/sglang/pull/59598
+🔥 [anomalyco/opencode] PR #73426 docs(console): add GLM 5.3 Fast and Kimi K3.1 Pro Fast to Zen  https://github.com/anomalyco/opencode/pull/73426
