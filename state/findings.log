@@ -7736,3 +7736,7 @@
 === 2026-12-19T14:06:38+00:00
 🛰 GitHub model commits — 1 new
 • [ollama/ollama] PR #20690 server: record the rewritten Llama 3 metadata layer on create  https://github.com/ollama/ollama/pull/20690
+
+=== 2026-12-19T14:21:19+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Model] Mistral 5 NemoChonk Nano on DGX Spark and RTX Blackwell (#75682)  https://github.com/vllm-project/vllm/commit/a6768a2ac6de2f22e2f4e48140feda967ecb6cac
