@@ -7705,3 +7705,12 @@
 === 2026-12-19T11:06:41+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #59637 [Fix] deepseek-v4.1: Apply grammars when the prompt already closed thinking  https://github.com/sgl-project/sglang/pull/59637
+
+=== 2026-12-19T11:21:15+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.063/M → in $0.085/M; out $0.093/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T11:21:37+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #75791 [ROCm][Perf][GLM-5.3] Run the KDA f_b/g_b gate GEMMs as one batched GEMM on gfx942  https://github.com/vllm-project/vllm/pull/75791
