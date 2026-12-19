@@ -7510,3 +7510,8 @@
 === 2026-12-19T03:36:36+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #59554 [Bugfix] Guard Gemma/Gemma3 RMSNorm against empty batches before dispatch  https://github.com/sgl-project/sglang/pull/59554
+
+=== 2026-12-19T04:05:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.06/M; out $0.125/M → out $0.088/M
+↗ https://openrouter.ai/models?order=newest
