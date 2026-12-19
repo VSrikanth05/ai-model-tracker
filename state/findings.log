@@ -7845,3 +7845,23 @@
 🛰 Vercel AI Gateway models — 1 new
 • meta/muse-glimmer-1.5 — Muse Glimmer 1.5  [in $0.3/M, out $1.2/M, 1.05M ctx]
 ↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-19T21:11:48+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.052/M → in $0.06/M; out $0.076/M → out $0.088/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T21:11:50+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast  [in $0.15/M, out $0.5/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-19T21:12:10+00:00
+🛰 GitHub model commits — 7 new
+🔥 [BerriAI/litellm] feat(cost-map): add fireworks_ai GLM 5.3 Flash Ultra-fast router (#60015)  https://github.com/BerriAI/litellm/commit/c7c1ab48c877d9d208136413424ef7b34d7d4d25
+🔥 [BerriAI/litellm] PR #60015 feat(cost-map): add fireworks_ai GLM 5.3 Flash Ultra-fast router  https://github.com/BerriAI/litellm/pull/60015
+• [vllm-project/vllm] PR #75873 [Perf][MoE] Add RTX PRO 6000 Blackwell Workstation Edition FP8 fused MoE configs for Qwen3.5-35B-A3B and MiniMax-M2.5 (E=256, N=512/384)  https://github.com/vllm-project/vllm/pull/75873
+• [ggml-org/llama.cpp] vocab : fix Unicode case splitting for GPT4O and TEKKEN (#35163)  https://github.com/ggml-org/llama.cpp/commit/517de4be6d22b2a9d6612a384d8d4520ba519cd5
+• [sgl-project/sglang] [Refactor] diffusion: let Qwen3-VL text encoders keep only srt's implementation (#53493)  https://github.com/sgl-project/sglang/commit/e9fdeed256ed4e1e73c4783c3b7abb16becd6b83
+• [sgl-project/sglang] [Perf] dllm: Generalize CPU-GPU overlap scheduling to LowConfidence, JointThreshold, Gemma4Renoise and new dllm algorithms (#58734)  https://github.com/sgl-project/sglang/commit/51db2dd8a1adf89ca8dae52d7b7a7bb9417c1c2d
+• [sgl-project/sglang] PR #59716 [Perf] models: Enable fused RoPE+KV store for Qwen2, Qwen2-MoE, Llama  https://github.com/sgl-project/sglang/pull/59716

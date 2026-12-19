@@ -38233,5 +38233,10 @@
   null,
   null,
   null
+ ],
+ "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast": [
+  "1.5e-07",
+  "5e-07",
+  "1048576"
  ]
 }
