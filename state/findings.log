@@ -7809,3 +7809,8 @@
 === 2026-12-19T17:21:18+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #75856 [Model][ROCm] Enable Mistral 5 NemoChonk Nano on gfx942 (MI300X)  https://github.com/vllm-project/vllm/pull/75856
+
+=== 2026-12-19T17:36:06+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.052/M → in $0.085/M; out $0.076/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
