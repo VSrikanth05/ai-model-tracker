@@ -7732,3 +7732,7 @@
 • [sgl-project/sglang] [Perf] [Ascend] hicache: Reuse DeepSeek V4 page slot indices across H2D layers (#58442)  https://github.com/sgl-project/sglang/commit/ba3f1e93271cf554d1ea73f6a259dfe6f68d4d35
 • [sgl-project/sglang] PR #59661 [Perf] [AMD] deepseek_v2: gfx942 MLA v-absorb bmm for DeepSeek-V3/R1 decode at M 1-64, bit-identical (1.84-2.61x with o_proj)  https://github.com/sgl-project/sglang/pull/59661
 • [sgl-project/sglang] PR #59660 [Perf] [AMD] deepseek_v2: gfx942 DeepSeek-V3/R1 MoE layer at 64 / 128 decode tokens per GPU behind SGLANG_FMOE_DSR1_L64=1 (1.19-1.26x, faster than the H100 SXM physical limit)  https://github.com/sgl-project/sglang/pull/59660
+
+=== 2026-12-19T14:06:38+00:00
+🛰 GitHub model commits — 1 new
+• [ollama/ollama] PR #20690 server: record the rewritten Llama 3 metadata layer on create  https://github.com/ollama/ollama/pull/20690
