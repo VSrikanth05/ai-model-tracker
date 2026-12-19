@@ -7762,3 +7762,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #59671 [Fix] function_call: Handle non-JSON literals and reset buffer on error in Glm47MoeDetector  https://github.com/sgl-project/sglang/pull/59671
 • [sgl-project/sglang] PR #59674 [Fix] rotary: Fix off-by-one long-table threshold in Phi3LongRoPEScaledRotaryEmbedding  https://github.com/sgl-project/sglang/pull/59674
+
+=== 2026-12-19T15:36:06+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.046/M; out $0.125/M → out $0.068/M
+↗ https://openrouter.ai/models?order=newest
