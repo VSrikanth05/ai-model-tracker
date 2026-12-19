@@ -7473,3 +7473,12 @@
 🔥 [sgl-project/sglang] PR #59534 [Perf] [AMD] quantization: GLM-5.3-Flash o_proj BF16 GEMM 1.15-1.73x at decode M on gfx942, faster than the best public H100 number at M=1  https://github.com/sgl-project/sglang/pull/59534
 🔥 [BerriAI/litellm] fix(pricing): sync databricks deepseek-v4-1-flash-1214, gpt-6-3-astra, and jev-1-16 prices (#59836)  https://github.com/BerriAI/litellm/commit/0862d514db51561b85e7dd9b0764c3d407c35d3a
 • [vllm-project/vllm] [GLM 5.3 Flash Perf] TP 8 support for specialized decode kernel on Blackwell, 32.2% E2E Throughput Improvement (#69443)  https://github.com/vllm-project/vllm/commit/561f672f37291aba63730ca5a997852747b9693b
+
+=== 2026-12-19T02:35:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.06/M; out $0.125/M → out $0.088/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T02:36:39+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #59858 fix(pricing): correct azure eu and apac gpt-6.3-astra regional surcharge to 20%  https://github.com/BerriAI/litellm/pull/59858
