@@ -7814,3 +7814,10 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.052/M → in $0.085/M; out $0.076/M → out $0.125/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T17:50:58+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.034/M → in $0.019/M; out $0.6/M → out $0.095/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.034/M → in $0.019/M; out $0.6/M → out $0.095/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.052/M; out $0.125/M → out $0.076/M
+↗ https://openrouter.ai/models?order=newest
