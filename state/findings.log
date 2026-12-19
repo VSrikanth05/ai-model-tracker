@@ -7350,3 +7350,18 @@
 • 💲 google/gemma-3-27b-it: out $0.16/M → out $0.45/M
 • 💲 deepseek/deepseek-chat: in $0.2574/M → in $0.32/M; out $1.029/M → out $0.89/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T00:35:56+00:00
+🛰 OpenRouter models — 2 new
+• amazon/ergo-1.0:batch — Amazon Ergo (batch)  [in $0.5/M, out $1.5/M, 1.05M ctx]
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.06/M; out $0.125/M → out $0.088/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T00:36:22+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] PR #59836 fix(pricing): sync databricks deepseek-v4-1-flash-1214, gpt-6-3-astra, and jev-1-16 prices  https://github.com/BerriAI/litellm/pull/59836
+🔥 [BerriAI/litellm] PR #59833 feat(cost-map): add wandb Qwen4-35B-A3B and DeepSeek-V4.1-Flash-1214  https://github.com/BerriAI/litellm/pull/59833
+
+=== 2026-12-19T00:36:24+00:00
+🛰 AI company blogs — 1 new
+• How a small wealth firm puts ChatGPT, Codex, and dots to work  https://openai.com/business/customer-stories/abundance-wealth-counselors
