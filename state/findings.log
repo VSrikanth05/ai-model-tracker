@@ -7597,3 +7597,8 @@
 === 2026-12-19T06:51:26+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Bugfix][Model] Fix mixed images and prompt embeddings in Qwen3-VL and Cohere Compass (#75729)  https://github.com/vllm-project/vllm/commit/0de17f47d85b047f4180db3d5ef06b12ae884fb5
+
+=== 2026-12-19T07:20:56+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.053/M; out $0.125/M → out $0.077/M
+↗ https://openrouter.ai/models?order=newest
