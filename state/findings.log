@@ -7719,3 +7719,16 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.049/M; out $0.125/M → out $0.072/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T13:40:34+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.049/M → in $0.085/M; out $0.072/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T13:41:03+00:00
+🛰 GitHub model commits — 5 new
+🔥 [sgl-project/sglang] PR #59645 [WIP][Perf] DeepSeek-V4.1-Flash GB300 AgentX optimization bundle (sidebranch integration)  https://github.com/sgl-project/sglang/pull/59645
+🔥 [sgl-project/sglang] PR #59642 [Perf] [GH200] DeepSeek-v4.1-Flash-1214: Support pinned CPU memory for MoE weight staging and Engram copies  https://github.com/sgl-project/sglang/pull/59642
+• [sgl-project/sglang] [Perf] [Ascend] hicache: Reuse DeepSeek V4 page slot indices across H2D layers (#58442)  https://github.com/sgl-project/sglang/commit/ba3f1e93271cf554d1ea73f6a259dfe6f68d4d35
+• [sgl-project/sglang] PR #59661 [Perf] [AMD] deepseek_v2: gfx942 MLA v-absorb bmm for DeepSeek-V3/R1 decode at M 1-64, bit-identical (1.84-2.61x with o_proj)  https://github.com/sgl-project/sglang/pull/59661
+• [sgl-project/sglang] PR #59660 [Perf] [AMD] deepseek_v2: gfx942 DeepSeek-V3/R1 MoE layer at 64 / 128 decode tokens per GPU behind SGLANG_FMOE_DSR1_L64=1 (1.19-1.26x, faster than the H100 SXM physical limit)  https://github.com/sgl-project/sglang/pull/59660
