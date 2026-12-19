@@ -7554,3 +7554,16 @@
 === 2026-12-19T05:21:27+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] PR #227774 fix(agents): drop redundant confirmation line from GPT-5 profile  https://github.com/openclaw/openclaw/pull/227774
+
+=== 2026-12-19T06:05:58+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.034/M; out $0.6/M → out $0.75/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: out $0.15/M → out $0.19/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.034/M; out $0.6/M → out $0.75/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.06/M; out $0.125/M → out $0.088/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T06:06:21+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #75758 [Model] Gemma 4: allow weight offloading of per-layer embeddings  https://github.com/vllm-project/vllm/pull/75758
+• [sgl-project/sglang] PR #59581 [Perf] [AMD] moe: Extend the gfx950 small-M router and fused MoE to Qwen3.8-Flash's hidden 2560  https://github.com/sgl-project/sglang/pull/59581
