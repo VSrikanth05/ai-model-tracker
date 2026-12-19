@@ -7494,3 +7494,8 @@
 === 2026-12-19T03:06:35+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Model] Rename Mistral Large 5 to Mistral 5 (#75716)  https://github.com/vllm-project/vllm/commit/f29d4b85cbd206a23d36fe7f145f739351011f82
+
+=== 2026-12-19T03:21:24+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #59549 [Perf] [NVIDIA] moe: Add L20 block-FP8 Triton configs for Qwen4-35B-A3B (TP1/TP2/TP4)  https://github.com/sgl-project/sglang/pull/59549
+• [vllm-project/vllm] PR #75742 [Frontend][Perf] Encode clean DeepSeek V4.1 prompts in spans  https://github.com/vllm-project/vllm/pull/75742
