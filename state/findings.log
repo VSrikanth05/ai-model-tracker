@@ -7789,3 +7789,12 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.046/M → in $0.07/M; out $0.068/M → out $0.103/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T17:07:39+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.07/M → in $0.085/M; out $0.103/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T17:08:01+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #75854 [Bugfix][Multimodal] Preserve Qwen3-VL M-RoPE positions across pruned video chunks  https://github.com/vllm-project/vllm/pull/75854
