@@ -38218,5 +38218,15 @@
   null,
   null,
   null
+ ],
+ "wandb/Qwen/Qwen4-35B-A3B": [
+  "6e-08",
+  "3.6e-07",
+  "1048576"
+ ],
+ "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214": [
+  "1.5e-07",
+  "6e-07",
+  "1049000"
  ]
 }

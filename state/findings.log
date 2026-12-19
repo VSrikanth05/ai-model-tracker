@@ -7382,3 +7382,18 @@
 • November 15, 2026
 • The Compliance API Activity Feed now returns placeholders for some details of activities that belong to a member’s account. Those already recorded for members on a domain you have not verified show placeholders for the IP address, user agent, and setting values. Verifying the domain restores most of
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-19T01:05:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T01:06:00+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 wandb/Qwen/Qwen4-35B-A3B  [in $0.06/M, out $0.36/M, 1.05M ctx]
+🔥 wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214  [in $0.15/M, out $0.6/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-19T01:06:28+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] feat(cost-map): add wandb Qwen4-35B-A3B and DeepSeek-V4.1-Flash-1214 (#59833)  https://github.com/BerriAI/litellm/commit/80681716019b1095ec40d58284bcdfc2d0897ac5
