@@ -7607,3 +7607,19 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #59598 [Perf] glm5_next: Fuse gated output norm during target verify  https://github.com/sgl-project/sglang/pull/59598
 🔥 [anomalyco/opencode] PR #73426 docs(console): add GLM 5.3 Fast and Kimi K3.1 Pro Fast to Zen  https://github.com/anomalyco/opencode/pull/73426
+
+=== 2026-12-19T07:47:49+00:00
+🛰 OpenRouter models — 2 new
+🔥 qwen/qwen4-35b-a3b:batch — Qwen: Qwen4 35B A3B (batch)  [in $0.03/M, out $0.18/M, 1.05M ctx]
+• 💲 qwen/qwen3.5-9b: in $0.053/M → in $0.085/M; out $0.077/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T07:48:17+00:00
+🛰 GitHub model commits — 2 new
+🔥 [anomalyco/opencode] docs(console): add GLM 5.3 Fast and Kimi K3.1 Pro Fast to Zen (#73426)  https://github.com/anomalyco/opencode/commit/656fb2468a408cf49ae3a0cb800946d71a3c710f
+• [sgl-project/sglang] PR #59604 [ROCm] Honor non-greedy sampling for Gemma 4 Frozen-KV MTP  https://github.com/sgl-project/sglang/pull/59604
+
+=== 2026-12-19T07:48:24+00:00
+🛰 Gemini web app code — 1 new
+• gemini-chat-history-crust-anchor
+↗ https://gemini.google.com/
