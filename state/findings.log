@@ -7665,3 +7665,8 @@
 === 2026-12-19T09:36:26+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #59622 [Perf] [AMD] qwen3_5: Run GDN decode as AITER's fused kernel on gfx950  https://github.com/sgl-project/sglang/pull/59622
+
+=== 2026-12-19T09:50:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.053/M → in $0.084/M; out $0.077/M → out $0.124/M
+↗ https://openrouter.ai/models?order=newest
