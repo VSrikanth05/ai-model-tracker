@@ -7482,3 +7482,11 @@
 === 2026-12-19T02:36:39+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #59858 fix(pricing): correct azure eu and apac gpt-6.3-astra regional surcharge to 20%  https://github.com/BerriAI/litellm/pull/59858
+
+=== 2026-12-19T02:51:17+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.034/M → in $0.15/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: in $0.042/M → in $0.05/M; out $0.168/M → out $0.15/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.034/M → in $0.15/M
+• 💲 qwen/qwen3.5-9b: in $0.06/M → in $0.085/M; out $0.088/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
