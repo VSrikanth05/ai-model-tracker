@@ -7651,3 +7651,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #59615 [Perf] [AMD] dsa: gfx942 GLM-5.3-Flash sparse decode kernel for the TileLang path (1.23-1.52x, bit-identical)  https://github.com/sgl-project/sglang/pull/59615
 • [ggml-org/llama.cpp] PR #35198 chat : accept optional Gemma 4 tool arguments in any order  https://github.com/ggml-org/llama.cpp/pull/35198
+
+=== 2026-12-19T08:50:56+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.053/M → in $0.085/M; out $0.077/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
