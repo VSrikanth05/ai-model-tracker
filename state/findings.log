@@ -7397,3 +7397,14 @@
 === 2026-12-19T01:06:28+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] feat(cost-map): add wandb Qwen4-35B-A3B and DeepSeek-V4.1-Flash-1214 (#59833)  https://github.com/BerriAI/litellm/commit/80681716019b1095ec40d58284bcdfc2d0897ac5
+
+=== 2026-12-19T01:20:57+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 z-ai/glm-5.1: in $1.4/M → in $0.94/M; out $4.4/M → out $2.95/M
+🔥 💲 z-ai/glm-5: in $1/M → in $0.6/M; out $3.2/M → out $1.92/M
+• 💲 z-ai/glm-4.7: in $0.6/M → in $0.4/M; out $2.2/M → out $1.75/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T01:21:31+00:00
+🛰 GitHub model commits — 1 new
+• [ggml-org/llama.cpp] PR #35174 chat: accept Gemma 4 tool-call arguments in any order  https://github.com/ggml-org/llama.cpp/pull/35174
