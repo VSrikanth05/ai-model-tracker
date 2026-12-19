@@ -7835,3 +7835,13 @@
 • 💲 ~deepseek/deepseek-flash-latest: in $0.019/M → in $0.034/M; out $0.095/M → out $0.6/M
 • 💲 qwen/qwen3.5-9b: in $0.052/M → in $0.085/M; out $0.076/M → out $0.125/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T18:35:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.052/M; out $0.125/M → out $0.076/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-19T18:36:00+00:00
+🛰 Vercel AI Gateway models — 1 new
+• meta/muse-glimmer-1.5 — Muse Glimmer 1.5  [in $0.3/M, out $1.2/M, 1.05M ctx]
+↗ https://vercel.com/ai-gateway/models
