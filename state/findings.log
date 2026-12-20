@@ -8029,3 +8029,7 @@
 • minimax-h3-highspeed — MiniMax H3 Highspeed  [0K ctx]
 • minimax-h3-lite — MiniMax H3 Lite  [0K ctx]
 ↗ https://opencode.ai/docs/zen
+
+=== 2026-12-20T17:21:26+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #60061 test(cost): drop latency_checkpoint from Azure gpt-6-luna and gpt-6.1-terra chat usage fixtures  https://github.com/BerriAI/litellm/pull/60061
