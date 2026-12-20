@@ -7987,3 +7987,10 @@
 🔥 [vllm-project/vllm] PR #76003 [ROCm][Perf][GLM-5.3-Flash] MTP verify steps in the gfx942 specialized decode  https://github.com/vllm-project/vllm/pull/76003
 🔥 [BerriAI/litellm] PR #60057 fix(models): add audio input support metadata for Azure gpt-6.3-astra  https://github.com/BerriAI/litellm/pull/60057
 • [vllm-project/vllm] PR #76004 [Bugfix][Model] Honor attention_bias for the Qwen3 MoE output projection  https://github.com/vllm-project/vllm/pull/76004
+
+=== 2026-12-20T15:20:57+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: out $0.15/M → out $0.2/M
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.071/M; out $0.125/M → out $0.105/M
+↗ https://openrouter.ai/models?order=newest
