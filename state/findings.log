@@ -8021,3 +8021,11 @@
 === 2026-12-20T16:36:38+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #59945 [Fix] function_call: Keep DeepSeek-V3 text that shares a streamed chunk with the tool calls  https://github.com/sgl-project/sglang/pull/59945
+
+=== 2026-12-20T16:50:56+00:00
+🛰 OpenCode Zen models — 4 new
+• minimax-h3-image — MiniMax H3 Image  [0K ctx]
+• minimax-h3-video — MiniMax H3  [0K ctx]
+• minimax-h3-highspeed — MiniMax H3 Highspeed  [0K ctx]
+• minimax-h3-lite — MiniMax H3 Lite  [0K ctx]
+↗ https://opencode.ai/docs/zen

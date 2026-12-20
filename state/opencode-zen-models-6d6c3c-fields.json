@@ -433,5 +433,17 @@
  ],
  "nemotron-3.5-super-vl": [
   "262144"
+ ],
+ "minimax-h3-image": [
+  "0"
+ ],
+ "minimax-h3-video": [
+  "0"
+ ],
+ "minimax-h3-highspeed": [
+  "0"
+ ],
+ "minimax-h3-lite": [
+  "0"
  ]
 }
