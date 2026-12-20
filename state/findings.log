@@ -8038,3 +8038,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [BerriAI/litellm] PR #60063 fix(cost-map): stop Azure gpt-6.3-astra from reporting audio and video input  https://github.com/BerriAI/litellm/pull/60063
 • [vllm-project/vllm] PR #76033 [Perf][Mistral5] Fused LayerNorm + MXFP8 quant Triton kernel for indexer q_input_norm  https://github.com/vllm-project/vllm/pull/76033
+
+=== 2026-12-20T18:50:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.071/M; out $0.125/M → out $0.105/M
+↗ https://openrouter.ai/models?order=newest
