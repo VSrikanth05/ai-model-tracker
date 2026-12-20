@@ -8098,3 +8098,8 @@
 === 2026-12-20T21:06:20+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #59968 [Fix] rerank: Stabilize Qwen3-VL scores for very small label probabilities  https://github.com/sgl-project/sglang/pull/59968
+
+=== 2026-12-20T21:20:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.075/M → in $0.085/M; out $0.11/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
