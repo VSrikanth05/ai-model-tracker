@@ -7970,3 +7970,9 @@
 === 2026-12-20T14:21:25+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] fix(google): restrict adaptive thinking to Gemini 2.5 models (#228797)  https://github.com/openclaw/openclaw/commit/d991e7a43d6e41f2431727d7fff8d0a5e865b823
+
+=== 2026-12-20T14:36:01+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 z-ai/glm-5.1:tee: in $0.94/M → in $1.25/M; out $2.95/M → out $4/M
+• 💲 qwen/qwen3.5-9b: in $0.071/M → in $0.085/M; out $0.105/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
