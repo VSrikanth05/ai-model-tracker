@@ -7957,3 +7957,7 @@
 === 2026-12-20T13:21:15+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Model][Perf] Support encoder data parallel for Pixtral and Mistral 3+ (#71968)  https://github.com/vllm-project/vllm/commit/ecf22de82cda5a58ca66a0881f8ed9740a7e98a8
+
+=== 2026-12-20T13:36:22+00:00
+🛰 GitHub model commits — 1 new
+• [openclaw/openclaw] PR #228797 fix(google): restrict adaptive thinking to Gemini 2.5 models  https://github.com/openclaw/openclaw/pull/228797
