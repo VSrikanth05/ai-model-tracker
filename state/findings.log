@@ -8078,3 +8078,8 @@
 🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: out $0.2/M → out $0.1/M
 • 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.07/M; out $0.125/M → out $0.104/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-20T20:35:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.07/M → in $0.085/M; out $0.104/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
