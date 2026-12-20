@@ -7905,3 +7905,31 @@
 🛰 Anthropic news — 1 new
 • December 20, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-20T10:31:09+00:00
+🛰 OpenRouter models — 2 new
+• 💲 amazon/ergo-1.0: in $0.78/M → in $1/M; out $2.34/M → out $3/M
+• 💲 qwen/qwen3.5-35b-a3b: in $0.15/M → in $0.065/M; out $1/M → out $0.75/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-20T10:31:12+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 bivia/dec-1  [in $0.042/M, out FREE, ?]
+🔥 bivia/bivia  [in $0.042/M, out FREE, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-20T10:31:14+00:00
+🛰 OpenCode Zen models — 3 new
+• minimax-m3.1-flash — MiniMax M3.1 Flash  [1M ctx]
+• hy4 — Hy4  [1.05M ctx]
+• nemotron-3.5-super-vl — Nemotron 3.5 Super VL  [262K ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-20T10:31:41+00:00
+🛰 GitHub model commits — 6 new
+🔥 [vllm-project/vllm] PR #75958 [ROCm][Perf][GLM-5.3-Flash] Specialized decode on gfx942 (MI325X)  https://github.com/vllm-project/vllm/pull/75958
+🔥 [vllm-project/vllm] PR #75946 [Perf][Mistral5] Run the GDP decay/beta projection on ll_bf16_gemm on SM12x  https://github.com/vllm-project/vllm/pull/75946
+🔥 [openclaw/openclaw] feat(google): default new AI Ultra plan setup to Gemini Helium (#228682)  https://github.com/openclaw/openclaw/commit/8c7b7b3a1f9a5073da2d9aa80a62fab52e0f2631
+🔥 [openclaw/openclaw] PR #228682 feat: select Gemini Helium for new Google AI Ultra plan setups  https://github.com/openclaw/openclaw/pull/228682
+• [huggingface/transformers] PR #52274 Fix Gemma 4 export graph depending on PYTHONHASHSEED  https://github.com/huggingface/transformers/pull/52274
+• [ollama/ollama] PR #20702 llm: disable HIP graphs for Gemma 4 31B on Linux gfx1150  https://github.com/ollama/ollama/pull/20702

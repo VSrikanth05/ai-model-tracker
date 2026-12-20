@@ -1901,6 +1901,8 @@
  "bigmodel/glm-5.3-flash",
  "bigmodel/glm-5.3-flashx",
  "bing_grounding/search",
+ "bivia/bivia",
+ "bivia/dec-1",
  "black_forest_labs/flux-dev",
  "black_forest_labs/flux-kontext-max",
  "black_forest_labs/flux-kontext-pro",
