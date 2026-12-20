@@ -8094,3 +8094,7 @@
 🔥 [sgl-project/sglang] [Feat] qwen4_exp: Support --language-model-only (#51663)  https://github.com/sgl-project/sglang/commit/0f4e0ebe8a7277b052e07812850515306bf21149
 🔥 [sgl-project/sglang] [Fix] [AMD] qwen4_exp: Split the PLE prefill short conv under the int32 limit (#46421)  https://github.com/sgl-project/sglang/commit/14bd51687802f10283954416686e03af2aa5b285
 • [openclaw/openclaw] PR #228984 fix(mistral): honor larger output budgets for Mistral 5 and hosted GLM  https://github.com/openclaw/openclaw/pull/228984
+
+=== 2026-12-20T21:06:20+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #59968 [Fix] rerank: Stabilize Qwen3-VL scores for very small label probabilities  https://github.com/sgl-project/sglang/pull/59968
