@@ -8136,3 +8136,11 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.11/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-20T22:50:54+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.180.0-alpha.12  https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.12
+
+=== 2026-12-20T22:51:24+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #76062 [Model] Enable EPLB for Mistral 5 with MTP  https://github.com/vllm-project/vllm/pull/76062
