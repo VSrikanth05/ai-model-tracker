@@ -7976,3 +7976,14 @@
 🔥 💲 z-ai/glm-5.1:tee: in $0.94/M → in $1.25/M; out $2.95/M → out $4/M
 • 💲 qwen/qwen3.5-9b: in $0.071/M → in $0.085/M; out $0.105/M → out $0.125/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-20T15:05:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-3-4b-it: in $0.05/M → in $0.04/M; out $0.1/M → out $0.05/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-20T15:06:20+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #76003 [ROCm][Perf][GLM-5.3-Flash] MTP verify steps in the gfx942 specialized decode  https://github.com/vllm-project/vllm/pull/76003
+🔥 [BerriAI/litellm] PR #60057 fix(models): add audio input support metadata for Azure gpt-6.3-astra  https://github.com/BerriAI/litellm/pull/60057
+• [vllm-project/vllm] PR #76004 [Bugfix][Model] Honor attention_bias for the Qwen3 MoE output projection  https://github.com/vllm-project/vllm/pull/76004
