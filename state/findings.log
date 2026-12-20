@@ -7934,13 +7934,13 @@
 • [huggingface/transformers] PR #52274 Fix Gemma 4 export graph depending on PYTHONHASHSEED  https://github.com/huggingface/transformers/pull/52274
 • [ollama/ollama] PR #20702 llm: disable HIP graphs for Gemma 4 31B on Linux gfx1150  https://github.com/ollama/ollama/pull/20702
 
-=== 2026-12-20T12:50:45+00:00
+=== 2026-12-20T12:51:35+00:00
 🛰 OpenRouter models — 2 new
 🔥 💲 moonshotai/kimi-k2.5: in $0.6/M → in $0.5/M; out $3/M → out $2.5/M
 • 💲 qwen/qwen3.5-35b-a3b: in $0.065/M → in $0.15/M; out $0.75/M → out $1/M
 ↗ https://openrouter.ai/models?order=newest
 
-=== 2026-12-20T12:51:07+00:00
+=== 2026-12-20T12:51:57+00:00
 🛰 GitHub model commits — 6 new
 🔥 [vllm-project/vllm] PR #75964 [ROCm][Perf][GLM-5.3-Flash] Run the indexer's hidden_states projections as one GEMM (#73488 + load fix)  https://github.com/vllm-project/vllm/pull/75964
 🔥 [openclaw/openclaw] fix(runway): honor audio settings for Veo 3.1 videos (#228753)  https://github.com/openclaw/openclaw/commit/681714d735597d65a109822a0c5a409b72b1c1da
