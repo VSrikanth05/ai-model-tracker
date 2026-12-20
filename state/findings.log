@@ -7994,3 +7994,12 @@
 • 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
 • 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.071/M; out $0.125/M → out $0.105/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-20T15:35:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.071/M → in $0.085/M; out $0.105/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-20T15:36:28+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] fix(google): default Gemini 4 Hydrogen and Helium to high thinking across Google providers (#228465)  https://github.com/openclaw/openclaw/commit/ff43730c675bab22c0da3daf71fce61ecc5e27f8
