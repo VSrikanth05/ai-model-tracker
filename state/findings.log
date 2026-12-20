@@ -7948,3 +7948,12 @@
 • [sgl-project/sglang] PR #59893 [Fix] moe: Keep TBO routing rows aligned on padded idle ranks in Qwen3-MoE and MiMo-V2  https://github.com/sgl-project/sglang/pull/59893
 • [openclaw/openclaw] PR #228767 fix(mistral): estimate usage costs for GLM 5.3 aliases  https://github.com/openclaw/openclaw/pull/228767
 • [openclaw/openclaw] PR #228760 fix(mistral): correct cached input estimates for GLM 5.4  https://github.com/openclaw/openclaw/pull/228760
+
+=== 2026-12-20T13:20:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-35b-a3b: in $0.15/M → in $0.065/M; out $1/M → out $0.75/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-20T13:21:15+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Model][Perf] Support encoder data parallel for Pixtral and Mistral 3+ (#71968)  https://github.com/vllm-project/vllm/commit/ecf22de82cda5a58ca66a0881f8ed9740a7e98a8
