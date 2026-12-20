@@ -8003,3 +8003,7 @@
 === 2026-12-20T15:36:28+00:00
 🛰 GitHub model commits — 1 new
 🔥 [openclaw/openclaw] fix(google): default Gemini 4 Hydrogen and Helium to high thinking across Google providers (#228465)  https://github.com/openclaw/openclaw/commit/ff43730c675bab22c0da3daf71fce61ecc5e27f8
+
+=== 2026-12-20T15:49:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #76015 [Model][Spec Decode] Relay Qwen4Exp auxiliary states across pipeline stages  https://github.com/vllm-project/vllm/pull/76015
