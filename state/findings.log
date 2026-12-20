@@ -7878,3 +7878,30 @@
 • [sgl-project/sglang] [Fix] [XPU] models: Fix MiniMax-M2 qk-norm, Llama-4 vision detection, LTX-2 vocoder and diffusers video task type (#56300)  https://github.com/sgl-project/sglang/commit/4dce738efa779d568a2434ac6c8007aaf2ee4a8f
 • [sgl-project/sglang] PR #59774 [Fix] [Ascend] moe: Chunk oversized DeepSeek V4.1 fused prefill across EP ranks  https://github.com/sgl-project/sglang/pull/59774
 • [sgl-project/sglang] PR #59754 [Perf] [Ascend] dspark: Fuse uniform verify input preparation for DeepSeek V4.1  https://github.com/sgl-project/sglang/pull/59754
+
+=== 2026-12-20T04:49:55+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: out $0.4/M → out $0.294/M
+🔥 💲 moonshotai/kimi-k2.5: in $0.5/M → in $0.6/M; out $2.5/M → out $3/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 qwen/qwen3.5-35b-a3b: in $0.065/M → in $0.15/M; out $0.75/M → out $1/M
+• 💲 google/gemma-3-27b-it: out $0.16/M → out $0.45/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-20T04:50:34+00:00
+🛰 GitHub model commits — 10 new
+🔥 [vllm-project/vllm] PR #75914 [Perf][Qwen4Exp] Move disk-backed PLE row gathering off the critical path  https://github.com/vllm-project/vllm/pull/75914
+🔥 [sgl-project/sglang] PR #59816 [Feat] [NPU] deepseek-v4.1: Support decoder tail graphs and bounded replay with prefill CP  https://github.com/sgl-project/sglang/pull/59816
+🔥 [sgl-project/sglang] PR #59794 [Doc] [AMD] glm-5.3-flash: Add the MI355X MXFP4 AgentX launch measured in InferenceX  https://github.com/sgl-project/sglang/pull/59794
+🔥 [anomalyco/opencode] PR #73702 fix(core): tell Google AI Ultra users to verify their account instead of reporting no eligible plan  https://github.com/anomalyco/opencode/pull/73702
+🔥 [anomalyco/opencode] PR #73694 fix(core): tell Google AI Ultra users to verify their account instead of reporting no eligible plan  https://github.com/anomalyco/opencode/pull/73694
+• [vllm-project/vllm] PR #75924 [CI][Test] Add missing activation clamp field to DeepSeek V4.1 Marlin test config  https://github.com/vllm-project/vllm/pull/75924
+• [vllm-project/vllm] PR #75921 [Recipe] Add the Qwen3.5-4B AWQ INT8/INT4 variant  https://github.com/vllm-project/vllm/pull/75921
+• [vllm-project/vllm] PR #75901 [Bugfix][Multimodal] Reject unknown source fps in GLM-4.6V sampling  https://github.com/vllm-project/vllm/pull/75901
+• [huggingface/transformers] PR #52273 [serge] Fix 1 integration test for model `glm4_moe_lite` failing with `torch.OutOfMemoryError: CUDA out of memory. Tried  https://github.com/huggingface/transformers/pull/52273
+• [sgl-project/sglang] PR #59801 [Perf] mistral5: Verify GDP MTP drafts without per-token state snapshots on Hopper  https://github.com/sgl-project/sglang/pull/59801
+
+=== 2026-12-20T04:50:37+00:00
+🛰 Anthropic news — 1 new
+• December 20, 2026
+↗ https://www.anthropic.com/news
