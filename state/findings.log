@@ -8108,3 +8108,12 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.11/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-20T21:50:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.075/M → in $0.085/M; out $0.11/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-20T21:51:34+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #59969 [Perf] [AMD] deepseek: gfx942 DeepSeek-V3/R1 MoE routing, sorting and FP8 quant at 1-24 tokens (bit-identical, 1.28x per MoE layer at 1 token)  https://github.com/sgl-project/sglang/pull/59969
