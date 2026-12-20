@@ -8012,3 +8012,12 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.071/M; out $0.125/M → out $0.105/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-20T16:35:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.071/M → in $0.085/M; out $0.105/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-20T16:36:38+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #59945 [Fix] function_call: Keep DeepSeek-V3 text that shares a streamed chunk with the tool calls  https://github.com/sgl-project/sglang/pull/59945
