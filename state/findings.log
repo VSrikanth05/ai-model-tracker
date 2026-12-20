@@ -8144,3 +8144,8 @@
 === 2026-12-20T22:51:24+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #76062 [Model] Enable EPLB for Mistral 5 with MTP  https://github.com/vllm-project/vllm/pull/76062
+
+=== 2026-12-20T22:54:38+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.075/M → in $0.085/M; out $0.11/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
