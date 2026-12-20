@@ -8033,3 +8033,8 @@
 === 2026-12-20T17:21:26+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #60061 test(cost): drop latency_checkpoint from Azure gpt-6-luna and gpt-6.1-terra chat usage fixtures  https://github.com/BerriAI/litellm/pull/60061
+
+=== 2026-12-20T17:36:24+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] PR #60063 fix(cost-map): stop Azure gpt-6.3-astra from reporting audio and video input  https://github.com/BerriAI/litellm/pull/60063
+• [vllm-project/vllm] PR #76033 [Perf][Mistral5] Fused LayerNorm + MXFP8 quant Triton kernel for indexer q_input_norm  https://github.com/vllm-project/vllm/pull/76033
