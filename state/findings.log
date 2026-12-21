@@ -9018,3 +9018,26 @@
 === 2026-12-21T23:36:17+00:00
 🛰 Hugging Face new repos — 1 new
 🔥 nvidia/Qwen4-35B-A3B-FP4-Local  https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local
+
+=== 2026-12-21T23:51:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #76578 [Refactor] Split DeepSeek-V4 attention into projections and a reusable core  https://github.com/vllm-project/vllm/pull/76578
+
+=== 2026-12-21T23:51:22+00:00
+🛰 Claude models overview — 2 new
+🔥 If you’re unsure which model to use, start with Claude Opus 5.6 for most workloads. Use Claude Fable 5.2 for demanding reasoning and long-horizon agentic work, or when your evals on Claude Opus 5.6 at higher effort still fall short. All current models support text and image input, text output, multi
+• Older models might still be available, but where possible, you should default to the latest models . To move to a newer model, see Migration guides . For retirement dates, see Model deprecations .
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-21T23:51:24+00:00
+🛰 Claude API release notes — 9 new
+🔥 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. To check which dates apply on other platforms, see Model deprecations .
+🔥 ), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. To check which dates apply on other platforms, see Model deprecations .
+🔥 ) returns a 400 error. Thinking blocks are tied to the model and the conversation. On the Claude API and Claude Models on Google Cloud (Google managed), the earlier computer_20251124
+🔥 computer use tool isn’t accepted. The advisor tool rejects Claude Opus 4.8, Claude Opus 4.7, and Claude Sonnet 5 as advisors. See Claude Sonnet 5.5 for specifications. For model-specific prompting patterns, see Prompting Claude Sonnet 5.5 .
+🔥 ), a model for long-running agentic coding and knowledge work. It has a 1M token context window , 128k max output tokens, and always-on adaptive thinking , at $4 / $20 USD per MTok (Claude Opus 5 is $5 / $25 USD). Claude Opus 5.5 is available on the Claude API, Claude in Amazon Bedrock , Claude Plat
+🔥 with strict tool use . On the Claude API and Claude Models on Google Cloud (Google managed), computer use on this model requires the computer_toolset_20260801
+• toolset. The earlier computer_20251124
+• tool returns a 400 error there. On Amazon Bedrock, computer_20251124
+• keeps working.
+↗ https://docs.claude.com/en/release-notes/api
