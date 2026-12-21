@@ -38318,5 +38318,40 @@
   "2e-06",
   "1e-05",
   "1000000"
+ ],
+ "us-gov.anthropic.claude-opus-5-6": [
+  "4.8e-06",
+  "2.4e-05",
+  "1000000"
+ ],
+ "bedrock/us-gov-east-1/anthropic.claude-opus-5-6": [
+  "4.8e-06",
+  "2.4e-05",
+  "1000000"
+ ],
+ "bedrock/us-gov-west-1/anthropic.claude-opus-5-6": [
+  "4.8e-06",
+  "2.4e-05",
+  "1000000"
+ ],
+ "us-gov.anthropic.claude-sonnet-5-6": [
+  "2.4e-06",
+  "1.2e-05",
+  "1000000"
+ ],
+ "bedrock/us-gov-east-1/anthropic.claude-sonnet-5-6": [
+  "2.4e-06",
+  "1.2e-05",
+  "1000000"
+ ],
+ "bedrock/us-gov-west-1/anthropic.claude-sonnet-5-6": [
+  "2.4e-06",
+  "1.2e-05",
+  "1000000"
+ ],
+ "in.anthropic.claude-sonnet-5-6": [
+  "2.2e-06",
+  "1.1e-05",
+  "1000000"
  ]
 }

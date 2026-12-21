@@ -8915,3 +8915,22 @@
 🛰 AI company blogs — 2 new
 🔥 Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak  https://openai.com/index/introducing-gpt-6-2-cyber
 • Firmware Vulnerability Research With Codex  https://openai.com/business/learn/firmware-vulnerability-research-with-codex
+
+=== 2026-12-21T21:20:56+00:00
+🛰 LiteLLM model prices — 7 new
+🔥 us-gov.anthropic.claude-opus-5-6  [in $4.8/M, out $24/M, 1M ctx]
+🔥 bedrock/us-gov-east-1/anthropic.claude-opus-5-6  [in $4.8/M, out $24/M, 1M ctx]
+🔥 bedrock/us-gov-west-1/anthropic.claude-opus-5-6  [in $4.8/M, out $24/M, 1M ctx]
+🔥 us-gov.anthropic.claude-sonnet-5-6  [in $2.4/M, out $12/M, 1M ctx]
+🔥 bedrock/us-gov-east-1/anthropic.claude-sonnet-5-6  [in $2.4/M, out $12/M, 1M ctx]
+🔥 bedrock/us-gov-west-1/anthropic.claude-sonnet-5-6  [in $2.4/M, out $12/M, 1M ctx]
+🔥 in.anthropic.claude-sonnet-5-6  [in $2.2/M, out $11/M, 1M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-21T21:20:59+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.180.0-alpha.19  https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.19
+
+=== 2026-12-21T21:21:31+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] feat(cost-map): add Bedrock GovCloud and India rows for Claude Opus 5.6 and Claude Sonnet 5.6 (#60243)  https://github.com/BerriAI/litellm/commit/182a761f7cb991b1044ad6a32719536649ad6ed0
