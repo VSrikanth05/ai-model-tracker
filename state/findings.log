@@ -8636,3 +8636,16 @@
 🛰 GitHub model commits — 2 new
 🔥 [openclaw/openclaw] fix: avoid GPT-6.2 max reasoning errors on Chat Completions  https://github.com/openclaw/openclaw/commit/9d2dcd4ddfd488d9e28e8307904a8578748ee5fb
 • [ggml-org/llama.cpp] server : use the language of /v1/audio/transcriptions for Qwen3-ASR (#34309)  https://github.com/ggml-org/llama.cpp/commit/50283ac0e2d0eb3ff3b7b12cbf24cb46ffad9abb
+
+=== 2026-12-21T18:02:05+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #60283 [Perf] [AMD] glm5: Speed up MXFP4 decode and bring up GLM-5.3  https://github.com/sgl-project/sglang/pull/60283
+🔥 [sgl-project/sglang] PR #60282 [Feat] lora: Support MXFP4 W4A16 on Blackwell and optimize DeepSeek-V4.1 replay  https://github.com/sgl-project/sglang/pull/60282
+
+=== 2026-12-21T18:02:09+00:00
+🛰 Anthropic news — 4 new
+🔥 Updating Claude’s constitution
+🔥 We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.
+• 295
+• Dec 21, 2026
+↗ https://www.anthropic.com/news
