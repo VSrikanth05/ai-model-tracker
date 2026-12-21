@@ -8671,3 +8671,13 @@
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-9b: in $0.073/M → in $0.081/M; out $0.108/M → out $0.119/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T19:05:55+00:00
+🛰 OpenRouter models — 2 new
+• subquadratic/subq-savant-1.5 — Subquadratic: SubQ Savant 1.5  [in $0.05/M, out $0.25/M, 4.19M ctx]
+• 💲 google/gemma-4-26b-a4b-it: in $0.075/M → in $0.06375/M; out $0.225/M → out $0.1913/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T19:06:18+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #60221 feat(cost-map): add gpt-6.3-astra-law from the OpenAI pricing page  https://github.com/BerriAI/litellm/pull/60221
