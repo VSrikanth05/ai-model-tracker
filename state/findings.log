@@ -8621,3 +8621,18 @@
 === 2026-12-21T17:21:37+00:00
 🛰 AI company blogs — 1 new
 • From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano  https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
+
+=== 2026-12-21T17:36:01+00:00
+🛰 Vercel AI Gateway models — 1 new
+• subquadratic/subq-savant-1.5 — SubQ Savant 1.5  [in $0.05/M, out $0.25/M, 4.19M ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-21T17:36:03+00:00
+🛰 OpenCode Zen models — 1 new
+• 💲 grok-voice-tts-1.0: 15K ctx → 60K ctx
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-21T17:36:29+00:00
+🛰 GitHub model commits — 2 new
+🔥 [openclaw/openclaw] fix: avoid GPT-6.2 max reasoning errors on Chat Completions  https://github.com/openclaw/openclaw/commit/9d2dcd4ddfd488d9e28e8307904a8578748ee5fb
+• [ggml-org/llama.cpp] server : use the language of /v1/audio/transcriptions for Qwen3-ASR (#34309)  https://github.com/ggml-org/llama.cpp/commit/50283ac0e2d0eb3ff3b7b12cbf24cb46ffad9abb
