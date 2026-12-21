@@ -8329,3 +8329,14 @@
 🛰 GitHub model commits — 2 new
 • [sgl-project/sglang] PR #60028 [Perf] [NVIDIA] moe: Add H100 Triton MoE config for DeepSeek-V2-Lite (E=64, N=1408)  https://github.com/sgl-project/sglang/pull/60028
 • [sgl-project/sglang] PR #60025 [Fix] qwen3_moe: load routed experts stacked as in transformers v5  https://github.com/sgl-project/sglang/pull/60025
+
+=== 2026-12-21T04:51:14+00:00
+🛰 Vercel AI Gateway models — 2 new
+• 💲 subquadratic/subq-savant-1.4: in $0.1/M → in $0.05/M; out $0.5/M → out $0.25/M
+• 💲 subquadratic/subq-snap-1.3: in $0.04/M → in $0.02/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-21T04:51:42+00:00
+🛰 GitHub model commits — 2 new
+🔥 [openclaw/openclaw] PR #229240 fix: keep long Gemini 4 Neon tool calls active with a Google API key  https://github.com/openclaw/openclaw/pull/229240
+• [BerriAI/litellm] PR #60126 feat(antirefusal): add DeepSeek V4.1 Flash Chat Completions  https://github.com/BerriAI/litellm/pull/60126
