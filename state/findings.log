@@ -8963,3 +8963,14 @@
 🔥 [BerriAI/litellm] feat(cost-map): add azure_ai Claude Opus 5.6 and Claude Sonnet 5.6 rows (#60242)  https://github.com/BerriAI/litellm/commit/ddd50148ac1c1cb9e4ab6b124a12b3688b489468
 🔥 [BerriAI/litellm] PR #60250 fix(cost-map): stop sending between_tools to Bedrock GovCloud and India Sonnet 5.6  https://github.com/BerriAI/litellm/pull/60250
 • [vllm-project/vllm] PR #76559 [ROCm][Perf][MoE] Add fused_moe config for Qwen3.5-35B-A3B TP1 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76559
+
+=== 2026-12-21T22:06:00+00:00
+🛰 Vercel AI Gateway models — 1 new
+• 💲 mistral/voxtral-mini-tts-3: in $16/M → in $13/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-21T22:06:43+00:00
+🛰 GitHub model commits — 3 new
+🔥 [ggml-org/llama.cpp] PR #35463 opencl: sparse flash attention for the n_kv_max hint (qwen4exp)  https://github.com/ggml-org/llama.cpp/pull/35463
+🔥 [sgl-project/sglang] PR #60317 [Feature] function_call: qwen4 parser streams tool-call arguments (opt-in)  https://github.com/sgl-project/sglang/pull/60317
+🔥 [openclaw/openclaw] feat: support Claude Opus 5.6 and Sonnet 5.6  https://github.com/openclaw/openclaw/commit/8342f46bb2fda199552d450ee0febfe16df14fd4
