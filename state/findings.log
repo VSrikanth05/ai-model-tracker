@@ -8666,3 +8666,8 @@
 === 2026-12-21T18:36:24+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Fix] moe: Keep TBO routing rows aligned on padded idle ranks in Qwen3-MoE and MiMo-V2 (#59893)  https://github.com/sgl-project/sglang/commit/d567be5bf0bb09441b17edc1011e570fe5572703
+
+=== 2026-12-21T18:50:56+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.073/M → in $0.081/M; out $0.108/M → out $0.119/M
+↗ https://openrouter.ai/models?order=newest
