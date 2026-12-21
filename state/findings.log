@@ -8404,3 +8404,20 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] PR #76146 [ROCm][Perf][MoE] Add fused_moe config for DeepSeek-V2-Lite / Moonlight-16B-A3B (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76146
 • [vllm-project/vllm] PR #76144 [ROCm][Perf][MoE] Add fused_moe config for Qwen3-Coder-480B-A35B TP8 (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76144
+
+=== 2026-12-21T06:51:17+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.11/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T06:51:20+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.180.0-alpha.15  https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.15
+
+=== 2026-12-21T06:51:49+00:00
+🛰 GitHub model commits — 5 new
+🔥 [sgl-project/sglang] PR #60082 [Perf] [AMD] deepseek-v4.1: Enable BF16 Mega-MHC fusion on gfx1250  https://github.com/sgl-project/sglang/pull/60082
+• [vllm-project/vllm] PR #76151 [ROCm][Perf][MoE] Add fused_moe config for Qwen3-Next-80B-A3B TP4 (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76151
+• [vllm-project/vllm] PR #76150 [Model] Honor max_video_tokens in Qwen2-VL memory profiling  https://github.com/vllm-project/vllm/pull/76150
+• [sgl-project/sglang] PR #60081 [Perf] [AMD] dspark: Optimize DeepSeek V4.1 Flash draft projections on gfx1250  https://github.com/sgl-project/sglang/pull/60081
+• [sgl-project/sglang] PR #60073 [Feat] model_loader: Separate weight transforms from runtime binding for new models  https://github.com/sgl-project/sglang/pull/60073
