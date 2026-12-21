@@ -8379,3 +8379,18 @@
 • [vllm-project/vllm] PR #76121 [ROCm][Perf][MoE] Add fused_moe config for GLM-4.5-Air TP4 (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76121
 • [vllm-project/vllm] PR #76120 [ROCm][Perf][MoE] Add fused_moe config for Qwen3-235B-A22B TP8 (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76120
 • [vllm-project/vllm] PR #76119 [ROCm][Perf][MoE] Add fused_moe config for Qwen3-30B-A3B (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76119
+
+=== 2026-12-21T06:20:56+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.05625/M → in $0.075/M; out $0.1688/M → out $0.225/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.11/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T06:21:29+00:00
+🛰 GitHub model commits — 4 new
+• [vllm-project/vllm] PR #76136 [ROCm][Perf][MoE] Add fused_moe config for Qwen3-Next-80B-A3B TP2 (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76136
+• [vllm-project/vllm] PR #76135 [ROCm][Perf][MoE] Add fused_moe config for GLM-4.5-Air TP2 (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76135
+• [vllm-project/vllm] PR #76134 [ROCm][Perf][MoE] Add fused_moe config for Qwen3-235B-A22B TP4 (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76134
+• [sgl-project/sglang] [Perf] multimodal: split a deferred long Qwen3-VL video on a single GPU (#57319)  https://github.com/sgl-project/sglang/commit/1ba8d2902bd9398c0606ed414bb6addc954b787e
