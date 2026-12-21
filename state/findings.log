@@ -8495,3 +8495,9 @@
 === 2026-12-21T11:51:17+00:00
 🛰 GitHub model commits — 1 new
 • [huggingface/transformers] PR #52300 Avoid NumPy 2.0 `__array__` copy-keyword deprecation in the GLM-4V processors  https://github.com/huggingface/transformers/pull/52300
+
+=== 2026-12-21T12:06:22+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] PR #60190 [Fix] deepseek-v4.1: Accept thinking content parts in assistant history  https://github.com/sgl-project/sglang/pull/60190
+• [ggml-org/llama.cpp] PR #35401 chat : end DeepSeek V3.2's non-thinking prompt with a bare `</think>`  https://github.com/ggml-org/llama.cpp/pull/35401
+• [sgl-project/sglang] PR #60189 [Fix] [AMD] qwen3_5: Restore gfx115x row padding for packed GDN input projection  https://github.com/sgl-project/sglang/pull/60189
