@@ -8587,3 +8587,8 @@
 === 2026-12-21T15:06:29+00:00
 🛰 GitHub model commits — 1 new
 • [huggingface/transformers] Add Qwen3 to the GGUF loading path (#51173)  https://github.com/huggingface/transformers/commit/aac47011a3a89f8ab6e69b77fefb534512e210b4
+
+=== 2026-12-21T16:20:58+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 moonshotai/kimi-k2.7-code: in $0.63/M → in $0.8892/M; out $3.5/M → out $4.3/M
+↗ https://openrouter.ai/models?order=newest
