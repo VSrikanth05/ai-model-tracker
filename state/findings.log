@@ -8223,3 +8223,13 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Feat] [CPU] DeepSeek-V4.1-Flash: [1/N] Add fused_sqrtsoftplus_topk_cpu kernel (#57200)  https://github.com/sgl-project/sglang/commit/b11f9127d200aca760c35918b29d55bd8ea56983
 • [sgl-project/sglang] [Feat] [Intel] glm4: Enable GLM4-series CPU inference (#48578)  https://github.com/sgl-project/sglang/commit/889dc0f4a40a95680973ec82df3cab4560687c67
+
+=== 2026-12-21T01:36:15+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Feat] [Intel] GLM-5.3-Flash: [2/N] Support sigmoid activation in fused_rmsnorm_gated_cpu (#54917)  https://github.com/sgl-project/sglang/commit/94063318dc41fdd8ee6762033dedebcdabacea67
+• [vllm-project/vllm] PR #76072 [Perf][DeepSeek V4.1] Add opt-in SM80 prefill kernels for Flash TP8  https://github.com/vllm-project/vllm/pull/76072
+
+=== 2026-12-21T01:36:19+00:00
+🛰 Claude models overview — 1 new
+🔥 App Attest Workload Identity Federation Manage with the Admin API WIF reference AWS Use WIF with Google Cloud Microsoft Entra ID GitHub Actions Kubernetes SPIFFE Okta Developer API keys Get an API key Claude Fable 5.2 What's new in Claude Fable 5.2 Prompting Claude Fable 5.2 Claude Fable 5.2 and Cla
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
