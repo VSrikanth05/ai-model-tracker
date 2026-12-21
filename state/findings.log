@@ -8527,3 +8527,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #60204 [Perf] [NPU] glm5: Overlap NoPE-MLA prep with DSA indexer on alt stream on Ascend 950  https://github.com/sgl-project/sglang/pull/60204
 • [sgl-project/sglang] [Fix] [NPU] diffusion: Refresh MiniMax-H3 Ascend consistency GT for srt Qwen3-VL encoder (#60195)  https://github.com/sgl-project/sglang/commit/2e5040ad19270eeb5e1f873c81a4ebcc37c11a16
+
+=== 2026-12-21T13:06:38+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #60211 [Feat] [AMD] mega_moe: MegaMoE on gfx942 via aiter MegaMoE Gfx942 Fp8 for Qwen3 / Qwen3.5 / Qwen3-Next  https://github.com/sgl-project/sglang/pull/60211
