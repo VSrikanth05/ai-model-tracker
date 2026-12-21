@@ -8900,3 +8900,18 @@
 === 2026-12-21T20:51:24+00:00
 🛰 AI company blogs — 1 new
 • Google’s 70 most helpful tips and prompts of 2026  https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/
+
+=== 2026-12-21T21:06:02+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.073/M → in $0.081/M; out $0.108/M → out $0.119/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T21:06:29+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] PR #60244 feat(cost-map): add openai gpt-6.2-cyber  https://github.com/BerriAI/litellm/pull/60244
+🔥 [BerriAI/litellm] PR #60243 feat(cost-map): add Bedrock GovCloud and India rows for Claude Opus 5.6 and Claude Sonnet 5.6  https://github.com/BerriAI/litellm/pull/60243
+
+=== 2026-12-21T21:06:32+00:00
+🛰 AI company blogs — 2 new
+🔥 Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak  https://openai.com/index/introducing-gpt-6-2-cyber
+• Firmware Vulnerability Research With Codex  https://openai.com/business/learn/firmware-vulnerability-research-with-codex
