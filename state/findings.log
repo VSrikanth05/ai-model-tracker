@@ -8178,3 +8178,25 @@
 • 💲 google/gemma-3-4b-it: in $0.04/M → in $0.05/M; out $0.05/M → out $0.1/M
 • 💲 google/gemma-3-27b-it: out $0.45/M → out $0.16/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T00:50:56+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.180.0-alpha.13  https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.13
+
+=== 2026-12-21T00:51:17+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Perf][GLM-5.3] Extend GLM low-latency BF16 GEMM table on SM103 (#64504)  https://github.com/vllm-project/vllm/commit/81668ca6e597e03ca6c495f215aabd0dbdcc3017
+
+=== 2026-12-21T00:51:20+00:00
+🛰 Claude models overview — 1 new
+🔥 App Attest Workload Identity Federation Manage with the Admin API WIF reference AWS Use WIF with Google Cloud Microsoft Entra ID GitHub Actions Kubernetes SPIFFE Okta Developer API keys Get an API key Claude Fable 5.2 What's new in Claude Fable 5.2 Prompting Claude Fable 5.2 Claude Fable 5.2 and Cla
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-21T00:51:23+00:00
+🛰 Claude API release notes — 5 new
+🔥 If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry. Fallback with fast mode says what to set for speed
+• , the categories where we measure low volumes of false positives. Mid-stream refusals were already billed. Refusals billed under this change are charged like any other request, at the rates of the model that ran it. Refusals before any output in other categories are still not billed, and fallback cr
+• block before a tool call. See Progress updates .
+• to receive readable thinking summaries. The raw chain of thought is never returned; pass thinking blocks back unchanged in multi-turn conversations on the same model. See Display defaults by model .
+• preserved for multi-turn continuity. Billing is unchanged. Learn more in Display values .
+↗ https://docs.claude.com/en/release-notes/api
