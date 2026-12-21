@@ -8549,3 +8549,15 @@
 === 2026-12-21T13:51:21+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [CI][Test] Add missing activation clamp field to DeepSeek V4.1 Marlin test config (#75924)  https://github.com/vllm-project/vllm/commit/3eabfc615d5c51c484b446ec334e1c7e7d2941ac
+
+=== 2026-12-21T14:06:36+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] [Bugfix][Fast Start] Fix DeepSeek-V4.1 pre-processed weight loading compatibility (#74939)  https://github.com/vllm-project/vllm/commit/5c87bb10d76cc34c1d13049ad57cc01800f75c39
+• [vllm-project/vllm] PR #76355 [Docs] Document MobileLLM-R1/R1.5 support via Llama4ForCausalLM  https://github.com/vllm-project/vllm/pull/76355
+• [sgl-project/sglang] PR #60219 [Perf] multimodal: Enable frame-group video encoding for Qwen3.5 and Qwen3-VL-MoE  https://github.com/sgl-project/sglang/pull/60219
+
+=== 2026-12-21T14:06:39+00:00
+🛰 AI company blogs — 3 new
+• Introducing OpenAI Voyager  https://openai.com/index/voyager
+• GPT-Ada helps physicists make progress on decades-old problems  https://openai.com/index/gpt-ada-physics
+• The next generation of game development  https://openai.com/index/next-generation-game-development
