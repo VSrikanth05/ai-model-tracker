@@ -8491,3 +8491,7 @@
 === 2026-12-21T11:36:37+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #60182 [Perf] [NPU] attention: Keep DeepSeek V4.1 replay sequence lengths on device  https://github.com/sgl-project/sglang/pull/60182
+
+=== 2026-12-21T11:51:17+00:00
+🛰 GitHub model commits — 1 new
+• [huggingface/transformers] PR #52300 Avoid NumPy 2.0 `__array__` copy-keyword deprecation in the GLM-4V processors  https://github.com/huggingface/transformers/pull/52300
