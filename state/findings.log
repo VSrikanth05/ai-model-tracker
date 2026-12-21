@@ -8501,3 +8501,15 @@
 🔥 [sgl-project/sglang] PR #60190 [Fix] deepseek-v4.1: Accept thinking content parts in assistant history  https://github.com/sgl-project/sglang/pull/60190
 • [ggml-org/llama.cpp] PR #35401 chat : end DeepSeek V3.2's non-thinking prompt with a bare `</think>`  https://github.com/ggml-org/llama.cpp/pull/35401
 • [sgl-project/sglang] PR #60189 [Fix] [AMD] qwen3_5: Restore gfx115x row padding for packed GDN input projection  https://github.com/sgl-project/sglang/pull/60189
+
+=== 2026-12-21T12:20:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.11/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T12:21:20+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] PR #76265 [ROCm][Perf][GLM-5.3-Flash] Capture prefill CUDA graphs by default  https://github.com/vllm-project/vllm/pull/76265
+🔥 [sgl-project/sglang] PR #60192 [Fix] qwen4: Apply grammars when the prompt already closed thinking  https://github.com/sgl-project/sglang/pull/60192
+🔥 [sgl-project/sglang] PR #60191 [Fix] deepseek-v4.1: Parse a continuation of text parts as the answer  https://github.com/sgl-project/sglang/pull/60191
+• [vllm-project/vllm] PR #76272 [Bugfix][Rust Frontend] Parse Gemma 4 numbers with an exponent  https://github.com/vllm-project/vllm/pull/76272
