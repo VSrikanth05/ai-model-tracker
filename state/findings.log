@@ -8277,3 +8277,12 @@
 🛰 GitHub model commits — 2 new
 • [sgl-project/sglang] [Fix] openai: Match DeepSeek V3.2 tool results to calls by ID (#58777)  https://github.com/sgl-project/sglang/commit/529e09e81b6903134dd9031f2fdf33a83f07befd
 • [sgl-project/sglang] PR #60001 [Fix] embedding: Gather Qwen3 sequence shards before pooling  https://github.com/sgl-project/sglang/pull/60001
+
+=== 2026-12-21T03:20:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.11/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T03:21:16+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #76085 [ROCm][Perf][Qwen4Exp] --monokernel: serve the split plan on MI300X (gfx942)  https://github.com/vllm-project/vllm/pull/76085
