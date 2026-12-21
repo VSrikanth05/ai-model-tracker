@@ -8865,3 +8865,27 @@
 🔥 [anomalyco/opencode] PR #74719 docs(console): add Claude Opus 5.6 and Claude Sonnet 5.6 to Zen models  https://github.com/anomalyco/opencode/pull/74719
 • [vllm-project/vllm] PR #76532 [ROCm][Perf][MoE] Add fused_moe config for Llama-4-Maverick TP4 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76532
 • [vllm-project/vllm] PR #76531 [ROCm][Perf][MoE] Add fused_moe config for Llama-4-Scout TP1 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76531
+
+=== 2026-12-21T20:35:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.073/M → in $0.081/M; out $0.108/M → out $0.119/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T20:35:57+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 claude-opus-5-6  [in $4/M, out $20/M, 1M ctx]
+🔥 claude-sonnet-5-6  [in $2/M, out $10/M, 1M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-21T20:36:00+00:00
+🛰 OpenCode Zen models — 2 new
+🔥 claude-opus-5-6 — Claude Opus 5.6  [1M ctx]
+🔥 claude-sonnet-5-6 — Claude Sonnet 5.6  [1M ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-21T20:36:33+00:00
+🛰 GitHub model commits — 4 new
+🔥 [sgl-project/sglang] PR #60294 [Docker] glm53-fp8kv-rubin: pin sgl-nvidia-mega to the GLM-5.3 TP16 C=1 fixes  https://github.com/sgl-project/sglang/pull/60294
+🔥 [BerriAI/litellm] feat(anthropic): add claude-opus-5-6 and claude-sonnet-5-6 to the cost map (#60229)  https://github.com/BerriAI/litellm/commit/109cb6974e6a37c969228e2d61073e5e5810c02e
+🔥 [BerriAI/litellm] PR #60235 fix(cost-map): point Claude latest aliases at 5.6 and stop sending between_tools to Sonnet 5.6  https://github.com/BerriAI/litellm/pull/60235
+🔥 [anomalyco/opencode] docs(console): add Claude Opus 5.6 and Claude Sonnet 5.6 to Zen models (#74719)  https://github.com/anomalyco/opencode/commit/2a87ce3e5c6c467428aea6711012bc04c7621511
