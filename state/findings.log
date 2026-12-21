@@ -8681,3 +8681,23 @@
 === 2026-12-21T19:06:18+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #60221 feat(cost-map): add gpt-6.3-astra-law from the OpenAI pricing page  https://github.com/BerriAI/litellm/pull/60221
+
+=== 2026-12-21T19:20:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.073/M → in $0.081/M; out $0.108/M → out $0.119/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T19:21:00+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 gpt-6.3-astra-law  [in $8/M, out $40/M, 922K ctx]
+🔥 chatgpt/gpt-6.3-astra-law  [?, ?, 922K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-21T19:21:02+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 deepseek/deepseek-v4.1-flash-1214-ultrafast — DeepSeek V4.1 Flash 1214 Ultrafast  [in $0.375/M, out $1.5/M, 1.05M ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-21T19:21:27+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] feat(cost-map): add gpt-6.3-astra-law from the OpenAI pricing page (#60221)  https://github.com/BerriAI/litellm/commit/747ef141ea5443db8b3b47094b89f99779c54aea
