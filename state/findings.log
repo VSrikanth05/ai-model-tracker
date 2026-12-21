@@ -9008,3 +9008,13 @@
 === 2026-12-21T23:06:25+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Fix] qwen3.5: resolve Mamba cache strategy before attention defaults (#57450)  https://github.com/sgl-project/sglang/commit/8e80e5343527fd8a510de65bad00cec7e515f2b5
+
+=== 2026-12-21T23:36:12+00:00
+🛰 Vercel AI Gateway models — 2 new
+• mistral/voxtral-mini-transcribe-realtime-3.1 — Voxtral Mini Transcribe Realtime 3.1  [?, ?, ?]
+• openai/gpt-live-1.2 — GPT-Live 1.2  [?, ?, 0K ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-21T23:36:17+00:00
+🛰 Hugging Face new repos — 1 new
+🔥 nvidia/Qwen4-35B-A3B-FP4-Local  https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local

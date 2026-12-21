@@ -2918,5 +2918,15 @@
   "0",
   null,
   null
+ ],
+ "mistral/voxtral-mini-transcribe-realtime-3.1": [
+  null,
+  null,
+  null
+ ],
+ "openai/gpt-live-1.2": [
+  null,
+  null,
+  "0"
  ]
 }
