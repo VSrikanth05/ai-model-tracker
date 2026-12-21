@@ -14527,7 +14527,7 @@
  "together_ai/deepseek-ai/DeepSeek-V4.1-Flash": [
   "3e-07",
   "1.2e-06",
-  "1000000"
+  "1048576"
  ],
  "together_ai/deepseek-ai/DeepSeek-V4-Pro-0813": [
   "1.32e-06",
@@ -24267,7 +24267,7 @@
  "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017": [
   "3e-07",
   "1.2e-06",
-  "1000000"
+  "1048576"
  ],
  "meta/muse-image-1.0": [
   null,
@@ -36402,7 +36402,7 @@
  "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast": [
   "6e-07",
   "2.4e-06",
-  "1000000"
+  "1048576"
  ],
  "fal_ai/recraft/vectorize/pro": [
   null,
@@ -37805,13 +37805,13 @@
   "922000"
  ],
  "azure/eu/gpt-6.3-astra": [
-  "8.8e-06",
-  "4.4e-05",
+  "9.6e-06",
+  "4.8e-05",
   "922000"
  ],
  "azure/apac/gpt-6.3-astra": [
-  "8.8e-06",
-  "4.4e-05",
+  "9.6e-06",
+  "4.8e-05",
   "922000"
  ],
  "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214": [
@@ -38258,5 +38258,15 @@
   null,
   null,
   null
+ ],
+ "friendliai/zai-org/GLM-5.4": [
+  "1.4e-06",
+  "4.4e-06",
+  "1048576"
+ ],
+ "fireworks_ai/accounts/fireworks/models/ultramarine-1-flash": [
+  "1.5e-07",
+  "5e-07",
+  "1048576"
  ]
 }
