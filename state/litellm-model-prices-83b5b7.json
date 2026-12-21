@@ -3733,6 +3733,8 @@
  "fal_ai/speridlabs/iris-z/text-to-image",
  "fal_ai/speridlabs/iris-z/text-to-rgbd",
  "fal_ai/tbc/mischief-1/image-to-video",
+ "fal_ai/tbc/mischief/mischief-1/image-to-video",
+ "fal_ai/tbc/mischief/mischief-2/image-to-video",
  "fal_ai/tripo3d/h3.1/image-to-3d",
  "fal_ai/tripo3d/h3.1/multiview-to-3d",
  "fal_ai/tripo3d/h3.1/text-to-3d",

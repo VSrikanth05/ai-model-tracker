@@ -8440,3 +8440,26 @@
 🛰 OpenRouter models — 1 new
 🔥 💲 z-ai/glm-5.3: in $0.0697/M → in $0.0774/M; out $1.4/M → out $1.554/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T08:46:49+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 ~moonshotai/kimi-pro-latest: in $0.207/M → in $0.2298/M; out $8.1/M → out $8.991/M
+🔥 💲 moonshotai/kimi-k3.1-pro: in $0.207/M → in $0.2298/M; out $8.1/M → out $8.991/M
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.11/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T08:46:52+00:00
+🛰 LiteLLM model prices — 2 new
+• fal_ai/tbc/mischief/mischief-1/image-to-video  [?, ?, ?]
+• fal_ai/tbc/mischief/mischief-2/image-to-video  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-21T08:47:30+00:00
+🛰 GitHub model commits — 7 new
+🔥 [vllm-project/vllm] PR #76181 [Bugfix] Forward inverse flag in DeepseekV4ScalingRotaryEmbedding HIP/XPU paths  https://github.com/vllm-project/vllm/pull/76181
+🔥 [sgl-project/sglang] PR #60125 [Fix] deepseek-v4.1: Add an opt-in cap for the prefill Indexer score tile budget  https://github.com/sgl-project/sglang/pull/60125
+• [vllm-project/vllm] PR #76195 [ROCm][Perf][MoE] Add fused_moe config for Llama-4-Scout TP2 (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76195
+• [vllm-project/vllm] PR #76193 [ROCm][Perf][MoE] Add fused_moe config for Llama-4-Scout TP4 (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76193
+• [vllm-project/vllm] PR #76187 [ROCm][Perf][MoE] Add fused_moe config for Qwen3-Next-80B-A3B TP4 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76187
+• [vllm-project/vllm] PR #76186 [ROCm][Perf][MoE] Add fused_moe config for Qwen3-Next-80B-A3B TP2 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76186
+• [vllm-project/vllm] PR #76184 [ROCm][Perf][MoE] Add fused_moe config for Qwen3-Next-80B-A3B (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76184
