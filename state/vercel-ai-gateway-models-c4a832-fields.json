@@ -2903,5 +2903,20 @@
   "0",
   null,
   null
+ ],
+ "mistral/voxtral-mini-transcribe-3.1": [
+  "0",
+  null,
+  null
+ ],
+ "mistral/voxtral-mini-tts-3.1": [
+  "0.000013",
+  null,
+  null
+ ],
+ "mistral/voxtral-small-transcribe-3.1": [
+  "0",
+  null,
+  null
  ]
 }

@@ -8974,3 +8974,24 @@
 🔥 [ggml-org/llama.cpp] PR #35463 opencl: sparse flash attention for the n_kv_max hint (qwen4exp)  https://github.com/ggml-org/llama.cpp/pull/35463
 🔥 [sgl-project/sglang] PR #60317 [Feature] function_call: qwen4 parser streams tool-call arguments (opt-in)  https://github.com/sgl-project/sglang/pull/60317
 🔥 [openclaw/openclaw] feat: support Claude Opus 5.6 and Sonnet 5.6  https://github.com/openclaw/openclaw/commit/8342f46bb2fda199552d450ee0febfe16df14fd4
+
+=== 2026-12-21T22:21:00+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 bedrock/claude_platform/claude-opus-5-6  [in $4/M, out $20/M, 1M ctx]
+🔥 bedrock/claude_platform/claude-sonnet-5-6  [in $2/M, out $10/M, 1M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-21T22:21:02+00:00
+🛰 Vercel AI Gateway models — 3 new
+🔥 mistral/voxtral-mini-transcribe-3.1 — Voxtral Mini Transcribe 3.1  [in FREE, ?, ?]
+🔥 mistral/voxtral-small-transcribe-3.1 — Voxtral Small Transcribe 3.1  [in FREE, ?, ?]
+• mistral/voxtral-mini-tts-3.1 — Voxtral Mini TTS 3.1  [in $13/M, ?, ?]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-21T22:21:31+00:00
+🛰 GitHub model commits — 5 new
+🔥 [ggml-org/llama.cpp] PR #35464 opencl: optimization of Qwen4 prefill and narrow-batch matmuls on Adreno GPUs  https://github.com/ggml-org/llama.cpp/pull/35464
+🔥 [sgl-project/sglang] PR #60318 [Fix] function_call: Preserve Qwen4 argument types in unions with a false schema  https://github.com/sgl-project/sglang/pull/60318
+🔥 [BerriAI/litellm] feat(cost-map): add Claude Platform on AWS rows for Claude Opus 5.6 and Claude Sonnet 5.6 (#60241)  https://github.com/BerriAI/litellm/commit/014bb3255559ab986112c11ebf70c966d9510613
+🔥 [vercel/ai] PR #26609 fix(anthropic,amazon-bedrock): handle numeric and array limits in Claude 5.6 strict tools  https://github.com/vercel/ai/pull/26609
+• [vllm-project/vllm] [Quantization][Humming] Support QuantizedActivation fusion for Humming linears and Qwen3.5 norms (#76110)  https://github.com/vllm-project/vllm/commit/10977f19be583297463b66a1989cdd710d92f390
