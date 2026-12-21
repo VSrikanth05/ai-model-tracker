@@ -8169,3 +8169,12 @@
 🛰 Anthropic news — 1 new
 • December 21, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-21T00:20:57+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 moonshotai/kimi-k2.5: in $0.5/M → in $0.6/M; out $2.5/M → out $3/M
+• 💲 nvidia/nemotron-3.5-lightning: in $0.02/M → in $0.025/M
+• 💲 qwen/qwen3-235b-a22b-2507: in $0.09/M → in $0.14/M; out $0.55/M → out $0.8/M
+• 💲 google/gemma-3-4b-it: in $0.04/M → in $0.05/M; out $0.05/M → out $0.1/M
+• 💲 google/gemma-3-27b-it: out $0.45/M → out $0.16/M
+↗ https://openrouter.ai/models?order=newest
