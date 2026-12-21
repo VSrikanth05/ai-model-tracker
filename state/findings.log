@@ -8421,3 +8421,13 @@
 • [vllm-project/vllm] PR #76150 [Model] Honor max_video_tokens in Qwen2-VL memory profiling  https://github.com/vllm-project/vllm/pull/76150
 • [sgl-project/sglang] PR #60081 [Perf] [AMD] dspark: Optimize DeepSeek V4.1 Flash draft projections on gfx1250  https://github.com/sgl-project/sglang/pull/60081
 • [sgl-project/sglang] PR #60073 [Feat] model_loader: Separate weight transforms from runtime binding for new models  https://github.com/sgl-project/sglang/pull/60073
+
+=== 2026-12-21T07:05:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.075/M → in $0.085/M; out $0.11/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T07:06:20+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #60089 [Perf] [AMD] deepseek-v4.1: Reuse HIP graphs for prefill wo_a on gfx1250  https://github.com/sgl-project/sglang/pull/60089
+🔥 [sgl-project/sglang] PR #60088 [Perf] [AMD] deepseek-v4.1: Fuse target VERIFY metadata on gfx1250  https://github.com/sgl-project/sglang/pull/60088
