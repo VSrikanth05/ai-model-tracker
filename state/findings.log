@@ -8431,3 +8431,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #60089 [Perf] [AMD] deepseek-v4.1: Reuse HIP graphs for prefill wo_a on gfx1250  https://github.com/sgl-project/sglang/pull/60089
 🔥 [sgl-project/sglang] PR #60088 [Perf] [AMD] deepseek-v4.1: Fuse target VERIFY metadata on gfx1250  https://github.com/sgl-project/sglang/pull/60088
+
+=== 2026-12-21T07:21:21+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #60096 [Feat] [Intel] GLM-5.3-Flash: [5/N] Support KDA prefill and optimize GDN/KDA on CPU  https://github.com/sgl-project/sglang/pull/60096
