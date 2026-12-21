@@ -8945,3 +8945,21 @@
 🔥 [BerriAI/litellm] feat(cost-map): add openai gpt-6.2-cyber (#60244)  https://github.com/BerriAI/litellm/commit/1a4bef6927ca82d9f0d2153e0ec198359cd305b0
 🔥 [BerriAI/litellm] fix(cost-map)!: point Claude latest aliases at 5.6 and stop sending between_tools to Sonnet 5.6 (#60235)  https://github.com/BerriAI/litellm/commit/14d115ffc8d296a12c67b1c1b3c54cb32d1837a5
 🔥 [anomalyco/opencode] PR #74753 feat(ai): support Claude Opus 5.6 and Sonnet 5.6 API changes  https://github.com/anomalyco/opencode/pull/74753
+
+=== 2026-12-21T21:50:56+00:00
+🛰 OpenRouter models — 2 new
+🔥 openai/gpt-6.2-cyber — OpenAI: GPT-6.2 Cyber  [in $40/M, out $200/M, 1.05M ctx]
+• 💲 qwen/qwen3.5-9b: in $0.073/M → in $0.081/M; out $0.108/M → out $0.119/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T21:50:58+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 azure_ai/claude-opus-5-6  [in $4/M, out $20/M, 1M ctx]
+🔥 azure_ai/claude-sonnet-5-6  [in $2/M, out $10/M, 1M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-21T21:51:44+00:00
+🛰 GitHub model commits — 3 new
+🔥 [BerriAI/litellm] feat(cost-map): add azure_ai Claude Opus 5.6 and Claude Sonnet 5.6 rows (#60242)  https://github.com/BerriAI/litellm/commit/ddd50148ac1c1cb9e4ab6b124a12b3688b489468
+🔥 [BerriAI/litellm] PR #60250 fix(cost-map): stop sending between_tools to Bedrock GovCloud and India Sonnet 5.6  https://github.com/BerriAI/litellm/pull/60250
+• [vllm-project/vllm] PR #76559 [ROCm][Perf][MoE] Add fused_moe config for Qwen3.5-35B-A3B TP1 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76559
