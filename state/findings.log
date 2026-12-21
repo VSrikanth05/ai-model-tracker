@@ -8561,3 +8561,12 @@
 • Introducing OpenAI Voyager  https://openai.com/index/voyager
 • GPT-Ada helps physicists make progress on decades-old problems  https://openai.com/index/gpt-ada-physics
 • The next generation of game development  https://openai.com/index/next-generation-game-development
+
+=== 2026-12-21T14:21:09+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.11/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T14:21:40+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #76377 [Bugfix][Multimodal] Qwen3-VL: keep configured video pixel aliases out of HF calls  https://github.com/vllm-project/vllm/pull/76377
