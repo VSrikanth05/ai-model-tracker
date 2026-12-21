@@ -8839,3 +8839,29 @@
 🔥 On Claude Models on Google Cloud (Google managed) , we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing, set speed: "fast"
 • on a Messages API request. Google Cloud sets the prices .
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-21T20:20:57+00:00
+🛰 LiteLLM model prices — 6 new
+🔥 anthropic.claude-opus-5-6  [in $4/M, out $20/M, 1M ctx]
+🔥 global.anthropic.claude-opus-5-6  [in $4/M, out $20/M, 1M ctx]
+🔥 us.anthropic.claude-opus-5-6  [in $4.4/M, out $22/M, 1M ctx]
+🔥 anthropic.claude-sonnet-5-6  [in $2/M, out $10/M, 1M ctx]
+🔥 global.anthropic.claude-sonnet-5-6  [in $2/M, out $10/M, 1M ctx]
+🔥 us.anthropic.claude-sonnet-5-6  [in $2.2/M, out $11/M, 1M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-21T20:20:59+00:00
+🛰 Vercel AI Gateway models — 6 new
+🔥 deepgram/nova-3 — Nova-3  [in FREE, ?, ?]
+🔥 deepgram/nova-3-medical — Nova-3 Medical  [in FREE, ?, ?]
+• deepgram/aura-2 — Aura-2  [in $30/M, ?, ?]
+• deepgram/flux-general-en — Flux General (English)  [?, ?, ?]
+• deepgram/flux-general-multi — Flux General (Multilingual)  [?, ?, ?]
+• deepgram/flux-tts — Flux TTS  [in $45/M, ?, ?]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-21T20:21:24+00:00
+🛰 GitHub model commits — 3 new
+🔥 [anomalyco/opencode] PR #74719 docs(console): add Claude Opus 5.6 and Claude Sonnet 5.6 to Zen models  https://github.com/anomalyco/opencode/pull/74719
+• [vllm-project/vllm] PR #76532 [ROCm][Perf][MoE] Add fused_moe config for Llama-4-Maverick TP4 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76532
+• [vllm-project/vllm] PR #76531 [ROCm][Perf][MoE] Add fused_moe config for Llama-4-Scout TP1 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76531

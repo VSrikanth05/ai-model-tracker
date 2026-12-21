@@ -38278,5 +38278,35 @@
   null,
   null,
   "922000"
+ ],
+ "anthropic.claude-opus-5-6": [
+  "4e-06",
+  "2e-05",
+  "1000000"
+ ],
+ "global.anthropic.claude-opus-5-6": [
+  "4e-06",
+  "2e-05",
+  "1000000"
+ ],
+ "us.anthropic.claude-opus-5-6": [
+  "4.4e-06",
+  "2.2e-05",
+  "1000000"
+ ],
+ "anthropic.claude-sonnet-5-6": [
+  "2e-06",
+  "1e-05",
+  "1000000"
+ ],
+ "global.anthropic.claude-sonnet-5-6": [
+  "2e-06",
+  "1e-05",
+  "1000000"
+ ],
+ "us.anthropic.claude-sonnet-5-6": [
+  "2.2e-06",
+  "1.1e-05",
+  "1000000"
  ]
 }

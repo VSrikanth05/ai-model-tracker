@@ -2873,5 +2873,35 @@
   "0.000001",
   "0.000005",
   "1000000"
+ ],
+ "deepgram/aura-2": [
+  "0.00003",
+  null,
+  null
+ ],
+ "deepgram/flux-general-en": [
+  null,
+  null,
+  null
+ ],
+ "deepgram/flux-general-multi": [
+  null,
+  null,
+  null
+ ],
+ "deepgram/flux-tts": [
+  "0.000045",
+  null,
+  null
+ ],
+ "deepgram/nova-3": [
+  "0",
+  null,
+  null
+ ],
+ "deepgram/nova-3-medical": [
+  "0",
+  null,
+  null
  ]
 }
