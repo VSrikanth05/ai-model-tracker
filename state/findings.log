@@ -8237,3 +8237,13 @@
 === 2026-12-21T01:51:22+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #59986 [Perf] [AMD] hyperconnection: Tune the Qwen4 prefill HC up projection on gfx115x  https://github.com/sgl-project/sglang/pull/59986
+
+=== 2026-12-21T01:59:40+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.11/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T01:59:42+00:00
+🛰 Vercel AI Gateway models — 1 new
+🔥 💲 google/gemini-4-neon-fast: in $5.4/M → in $6/M; out $27/M → out $30/M
+↗ https://vercel.com/ai-gateway/models
