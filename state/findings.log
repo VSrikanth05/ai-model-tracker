@@ -8531,3 +8531,12 @@
 === 2026-12-21T13:06:38+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #60211 [Feat] [AMD] mega_moe: MegaMoE on gfx942 via aiter MegaMoE Gfx942 Fp8 for Qwen3 / Qwen3.5 / Qwen3-Next  https://github.com/sgl-project/sglang/pull/60211
+
+=== 2026-12-21T13:20:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.11/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T13:21:20+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #60214 [Feat] [NPU] deepseek-v4.1: Support decoder SWA bounded replay  https://github.com/sgl-project/sglang/pull/60214
