@@ -8487,3 +8487,7 @@
 • [vllm-project/vllm] PR #76235 [ROCm][Perf][MoE] Add fused_moe config for GLM-4.5-Air TP4 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76235
 • [vllm-project/vllm] PR #76233 [ROCm][Perf][MoE] Add fused_moe config for GLM-4.5-Air TP2 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76233
 • [vllm-project/vllm] PR #76232 [ROCm][Perf][MoE] Add fused_moe config for GLM-4.5-Air TP1 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76232
+
+=== 2026-12-21T11:36:37+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #60182 [Perf] [NPU] attention: Keep DeepSeek V4.1 replay sequence lengths on device  https://github.com/sgl-project/sglang/pull/60182
