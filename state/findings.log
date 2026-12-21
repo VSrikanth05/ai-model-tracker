@@ -8286,3 +8286,15 @@
 === 2026-12-21T03:21:16+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #76085 [ROCm][Perf][Qwen4Exp] --monokernel: serve the split plan on MI300X (gfx942)  https://github.com/vllm-project/vllm/pull/76085
+
+=== 2026-12-21T03:35:55+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: out $0.6/M → out $0.35/M
+• 💲 ~deepseek/deepseek-flash-latest: out $0.6/M → out $0.35/M
+• 💲 qwen/qwen3.5-9b: in $0.075/M → in $0.085/M; out $0.11/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T03:36:19+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #76089 [Model Loader] Skip target-only checkpoint shards for DeepSeek-V4 DSpark  https://github.com/vllm-project/vllm/pull/76089
+• [sgl-project/sglang] PR #60007 [Feat] weight_cache: Load dense Qwen3 VMM snapshots through SnapshotLoader  https://github.com/sgl-project/sglang/pull/60007
