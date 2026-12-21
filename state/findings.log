@@ -8934,3 +8934,14 @@
 === 2026-12-21T21:21:31+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] feat(cost-map): add Bedrock GovCloud and India rows for Claude Opus 5.6 and Claude Sonnet 5.6 (#60243)  https://github.com/BerriAI/litellm/commit/182a761f7cb991b1044ad6a32719536649ad6ed0
+
+=== 2026-12-21T21:35:55+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 gpt-6.2-cyber  [in $40/M, out $200/M, 922K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-21T21:36:26+00:00
+🛰 GitHub model commits — 3 new
+🔥 [BerriAI/litellm] feat(cost-map): add openai gpt-6.2-cyber (#60244)  https://github.com/BerriAI/litellm/commit/1a4bef6927ca82d9f0d2153e0ec198359cd305b0
+🔥 [BerriAI/litellm] fix(cost-map)!: point Claude latest aliases at 5.6 and stop sending between_tools to Sonnet 5.6 (#60235)  https://github.com/BerriAI/litellm/commit/14d115ffc8d296a12c67b1c1b3c54cb32d1837a5
+🔥 [anomalyco/opencode] PR #74753 feat(ai): support Claude Opus 5.6 and Sonnet 5.6 API changes  https://github.com/anomalyco/opencode/pull/74753
