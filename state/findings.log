@@ -8365,3 +8365,17 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #76117 [Bugfix][ROCm][GLM-5.3-Flash] Keep the FNUZ NaN byte out of the indexer query on gfx942  https://github.com/vllm-project/vllm/pull/76117
 🔥 [vllm-project/vllm] PR #76116 [CPU] Qwen4Exp: run QSA sparse attention on AVX512-BF16 CPUs without AMX  https://github.com/vllm-project/vllm/pull/76116
+
+=== 2026-12-21T05:51:04+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: out $0.35/M → out $0.6/M
+• 💲 ~deepseek/deepseek-flash-latest: out $0.35/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T05:51:40+00:00
+🛰 GitHub model commits — 5 new
+• [vllm-project/vllm] PR #76126 [ROCm][Perf][MoE] Add fused_moe config for Qwen3-Next-80B-A3B (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76126
+• [vllm-project/vllm] PR #76124 [ROCm][Perf][MoE] Add fused_moe config for Qwen3-Coder-480B-A35B TP4 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76124
+• [vllm-project/vllm] PR #76121 [ROCm][Perf][MoE] Add fused_moe config for GLM-4.5-Air TP4 (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76121
+• [vllm-project/vllm] PR #76120 [ROCm][Perf][MoE] Add fused_moe config for Qwen3-235B-A22B TP8 (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76120
+• [vllm-project/vllm] PR #76119 [ROCm][Perf][MoE] Add fused_moe config for Qwen3-30B-A3B (bf16) on MI300X  https://github.com/vllm-project/vllm/pull/76119
