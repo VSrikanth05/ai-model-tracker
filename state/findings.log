@@ -8617,3 +8617,7 @@
 🔥 friendliai/zai-org/GLM-5.4  [in $1.4/M, out $4.4/M, 1.05M ctx]
 🔥 fireworks_ai/accounts/fireworks/models/ultramarine-1-flash  [in $0.15/M, out $0.5/M, 1.05M ctx]
 ↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-21T17:21:37+00:00
+🛰 AI company blogs — 1 new
+• From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano  https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
