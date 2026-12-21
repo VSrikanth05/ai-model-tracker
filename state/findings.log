@@ -8233,3 +8233,7 @@
 🛰 Claude models overview — 1 new
 🔥 App Attest Workload Identity Federation Manage with the Admin API WIF reference AWS Use WIF with Google Cloud Microsoft Entra ID GitHub Actions Kubernetes SPIFFE Okta Developer API keys Get an API key Claude Fable 5.2 What's new in Claude Fable 5.2 Prompting Claude Fable 5.2 Claude Fable 5.2 and Cla
 ↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-21T01:51:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #59986 [Perf] [AMD] hyperconnection: Tune the Qwen4 prefill HC up projection on gfx115x  https://github.com/sgl-project/sglang/pull/59986
