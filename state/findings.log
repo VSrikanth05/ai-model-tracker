@@ -8513,3 +8513,12 @@
 🔥 [sgl-project/sglang] PR #60192 [Fix] qwen4: Apply grammars when the prompt already closed thinking  https://github.com/sgl-project/sglang/pull/60192
 🔥 [sgl-project/sglang] PR #60191 [Fix] deepseek-v4.1: Parse a continuation of text parts as the answer  https://github.com/sgl-project/sglang/pull/60191
 • [vllm-project/vllm] PR #76272 [Bugfix][Rust Frontend] Parse Gemma 4 numbers with an exponent  https://github.com/vllm-project/vllm/pull/76272
+
+=== 2026-12-21T12:35:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.075/M → in $0.085/M; out $0.11/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T12:36:30+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #60195 [Fix] [NPU] diffusion: Refresh MiniMax-H3 Ascend consistency GT for srt Qwen3-VL encoder  https://github.com/sgl-project/sglang/pull/60195
