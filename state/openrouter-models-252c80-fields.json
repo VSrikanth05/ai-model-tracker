@@ -1275,7 +1275,7 @@
   "1050000"
  ],
  "deepseek/deepseek-v4-pro": [
-  "0.00000080627",
+  "0.00000079613",
   "0.0000015652",
   "1048576"
  ],
@@ -1945,8 +1945,8 @@
   "262144"
  ],
  "cognitivecomputations/dolphin-mistral-24b-venice-edition": [
-  "0.0000002",
-  "0.0000009",
+  "0.0000001",
+  "0.00000045",
   "128000"
  ],
  "tngtech/deepseek-r1t2-chimera": [

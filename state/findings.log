@@ -8807,3 +8807,35 @@
 • We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.
 • 296
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-21T20:06:02+00:00
+🛰 OpenRouter models — 1 new
+• 💲 cognitivecomputations/dolphin-mistral-24b-venice-edition: in $0.2/M → in $0.1/M; out $0.9/M → out $0.45/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T20:06:05+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.354  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-21T20:06:46+00:00
+🛰 GitHub model commits — 3 new
+🔥 [BerriAI/litellm] feat(cost-map): add Bedrock Claude Opus 5.6 and Claude Sonnet 5.6 rows (#60228)  https://github.com/BerriAI/litellm/commit/53646e372a1114ec89638909921ab3c4dac5875c
+🔥 [BerriAI/litellm] PR #60229 feat(anthropic): add claude-opus-5-6 and claude-sonnet-5-6 to the cost map  https://github.com/BerriAI/litellm/pull/60229
+🔥 [BerriAI/litellm] PR #60228 feat(cost-map): add Bedrock Claude Opus 5.6 and Claude Sonnet 5.6 rows  https://github.com/BerriAI/litellm/pull/60228
+
+=== 2026-12-21T20:06:50+00:00
+🛰 Claude models overview — 2 new
+🔥 global.anthropic.claude-opus-5-6
+🔥 global.anthropic.claude-sonnet-5-6
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-21T20:06:52+00:00
+🛰 Claude API release notes — 7 new
+🔥 ), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock ( bedrock-runtime
+🔥 ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . To get started, see What’s new in Claude Opus 5.6 and Prompting Claude Opus 5.6 .
+🔥 ), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input and $10 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock ( bedrock-runtime
+🔥 ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . To get started, see What’s new in Claude Sonnet 5.6 and Prompting Claude Sonnet 5.6 .
+🔥 On Claude Models on Google Cloud (Anthropic managed) , we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing , set speed: "fast"
+🔥 On Claude Models on Google Cloud (Google managed) , we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing, set speed: "fast"
+• on a Messages API request. Google Cloud sets the prices .
+↗ https://docs.claude.com/en/release-notes/api
