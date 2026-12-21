@@ -8764,3 +8764,46 @@
 🔥 - Changed terminal and VS Code sessions moved to Sonnet 5.6 on Amazon Bedrock to start in auto mode if no mode is set; set `disableAutoMode` to `"disable"` to stop it
 …and 146 more
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-21T19:50:58+00:00
+🛰 OpenRouter models — 2 new
+🔥 anthropic/claude-opus-5.6 — Anthropic: Claude Opus 5.6  [in $4/M, out $20/M, 1M ctx]
+🔥 anthropic/claude-sonnet-5.6 — Anthropic: Claude Sonnet 5.6  [in $2/M, out $10/M, 1M ctx]
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T19:51:00+00:00
+🛰 Vercel AI Gateway models — 4 new
+🔥 anthropic/claude-opus-5.6 — Claude Opus 5.6  [in $4/M, out $20/M, 1M ctx]
+🔥 anthropic/claude-opus-5.6-batch — Claude Opus 5.6 (Batch)  [in $2/M, out $10/M, 1M ctx]
+🔥 anthropic/claude-sonnet-5.6 — Claude Sonnet 5.6  [in $2/M, out $10/M, 1M ctx]
+🔥 anthropic/claude-sonnet-5.6-batch — Claude Sonnet 5.6 (Batch)  [in $1/M, out $5/M, 1M ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-21T19:51:28+00:00
+🛰 npm CLI packages — 13 new
+🔥 @anthropic-ai/claude-code latest → 2.1.354  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.354
+🔥 claude-opus-4-7claude   (in @anthropic-ai/claude-code-linux-x64 2.1.354 code)
+🔥 claude-opus-5-5opus   (in @anthropic-ai/claude-code-linux-x64 2.1.354 code)
+🔥 claude-sonnet-5-6original   (in @anthropic-ai/claude-code-linux-x64 2.1.354 code)
+🔥 claude-staging.aierr   (in @anthropic-ai/claude-code-linux-x64 2.1.354 code)
+🔥 claude-proactiveskill   (in @anthropic-ai/claude-code-linux-x64 2.1.354 code)
+🔥 claude-code-url-handler.desktoptengu   (in @anthropic-ai/claude-code-linux-x64 2.1.354 code)
+🔥 claude-sonnet-5-6azure   (in @anthropic-ai/claude-code-linux-x64 2.1.354 code)
+🔥 claude-opus-5-6   (in @anthropic-ai/claude-code-linux-x64 2.1.354 code)
+🔥 gemini-cgeneral-generategeneratigeneric-gent-setg   (in @anthropic-ai/claude-code-linux-x64 2.1.354 code)
+🔥 claude-code.d.ts-49630be7.txt.zst   (in @anthropic-ai/claude-code-linux-x64 2.1.354 code)
+🔥 claude-seat-keyno-jqyou   (in @anthropic-ai/claude-code-linux-x64 2.1.354 code)
+🔥 claude-opus-5-6may   (in @anthropic-ai/claude-code-linux-x64 2.1.354 code)
+
+=== 2026-12-21T19:51:52+00:00
+🛰 Anthropic news — 9 new
+🔥 Dec 21, 2026 Introducing Claude Opus 5.6 and Claude Sonnet 5.6
+🔥 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.
+🔥 Dec 17, 2026 Introducing Claude Conjectures
+🔥 Dec 21, 2026 Sharing our current approach to aligning Claude
+🔥 Dec 21, 2026 Updating Claude’s constitution
+🔥 Introducing Claude Opus 5.6 and Claude Sonnet 5.6
+• Alignment
+• We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.
+• 296
+↗ https://www.anthropic.com/news
