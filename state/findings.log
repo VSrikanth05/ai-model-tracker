@@ -8995,3 +8995,12 @@
 🔥 [BerriAI/litellm] feat(cost-map): add Claude Platform on AWS rows for Claude Opus 5.6 and Claude Sonnet 5.6 (#60241)  https://github.com/BerriAI/litellm/commit/014bb3255559ab986112c11ebf70c966d9510613
 🔥 [vercel/ai] PR #26609 fix(anthropic,amazon-bedrock): handle numeric and array limits in Claude 5.6 strict tools  https://github.com/vercel/ai/pull/26609
 • [vllm-project/vllm] [Quantization][Humming] Support QuantizedActivation fusion for Humming linears and Qwen3.5 norms (#76110)  https://github.com/vllm-project/vllm/commit/10977f19be583297463b66a1989cdd710d92f390
+
+=== 2026-12-21T22:35:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.073/M → in $0.083/M; out $0.108/M → out $0.122/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T22:36:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #60262 feat(cost-map): add Vertex AI Claude Opus 5.6 and Claude Sonnet 5.6 rows  https://github.com/BerriAI/litellm/pull/60262
