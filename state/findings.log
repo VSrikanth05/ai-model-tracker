@@ -8298,3 +8298,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #76089 [Model Loader] Skip target-only checkpoint shards for DeepSeek-V4 DSpark  https://github.com/vllm-project/vllm/pull/76089
 • [sgl-project/sglang] PR #60007 [Feat] weight_cache: Load dense Qwen3 VMM snapshots through SnapshotLoader  https://github.com/sgl-project/sglang/pull/60007
+
+=== 2026-12-21T03:50:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.085/M → in $0.075/M; out $0.125/M → out $0.11/M
+↗ https://openrouter.ai/models?order=newest
