@@ -8247,3 +8247,9 @@
 🛰 Vercel AI Gateway models — 1 new
 🔥 💲 google/gemini-4-neon-fast: in $5.4/M → in $6/M; out $27/M → out $30/M
 ↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-21T02:20:56+00:00
+🛰 OpenRouter models — 2 new
+• thinkingmachines/inkling-2-small:tee — Thinking Machines: Inkling 2 Small (TEE)  [in $0.3/M, out $1/M, 524K ctx]
+• 💲 qwen/qwen3.5-9b: in $0.075/M → in $0.085/M; out $0.11/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
