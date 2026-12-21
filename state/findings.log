@@ -8355,3 +8355,13 @@
 🔥 [sgl-project/sglang] [Feat] [CPU] DeepSeek-V4.1-Flash: [2/N] Add interleaved apply_rotary_emb_cpu kernel (#57213)  https://github.com/sgl-project/sglang/commit/eaf39e07984afcac70706ab8f0f9c7efd1d1fa77
 🔥 [sgl-project/sglang] PR #60044 [Feat] [Intel] GLM-5.3-Flash: [4/N] Add mHC CPU kernels  https://github.com/sgl-project/sglang/pull/60044
 • [vllm-project/vllm] PR #76110 [Quantization][Humming] Support QuantizedActivation fusion for Humming linears and Qwen3.5 norms  https://github.com/vllm-project/vllm/pull/76110
+
+=== 2026-12-21T05:35:56+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-9b: in $0.075/M → in $0.085/M; out $0.11/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T05:36:18+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #76117 [Bugfix][ROCm][GLM-5.3-Flash] Keep the FNUZ NaN byte out of the indexer query on gfx942  https://github.com/vllm-project/vllm/pull/76117
+🔥 [vllm-project/vllm] PR #76116 [CPU] Qwen4Exp: run QSA sparse attention on AVX512-BF16 CPUs without AMX  https://github.com/vllm-project/vllm/pull/76116
