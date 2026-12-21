@@ -8268,3 +8268,7 @@
 === 2026-12-21T02:36:24+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #76078 [Recipe][ROCm] DeepSeek-V4.1-Flash: MI355X AgentX DEP8 to 1280 with lpt_2d EPLB and Router 0.1.18.1 (InferenceX #5416)  https://github.com/vllm-project/vllm/pull/76078
+
+=== 2026-12-21T02:51:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Recipe][ROCm] DeepSeek-V4.1-Flash: MI355X AgentX DEP8 to 1280 with lpt_2d EPLB and Router 0.1.18.1 (InferenceX #5416) (#76078)  https://github.com/vllm-project/vllm/commit/a1b3ddb89685dc20bcec214a3f174030c3f6bc0f
