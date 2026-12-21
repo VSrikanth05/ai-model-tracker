@@ -8592,3 +8592,22 @@
 🛰 OpenRouter models — 1 new
 🔥 💲 moonshotai/kimi-k2.7-code: in $0.63/M → in $0.8892/M; out $3.5/M → out $4.3/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T16:50:57+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 moonshotai/kimi-k2.7-code: in $0.8892/M → in $0.63/M; out $4.3/M → out $3.5/M
+• 💲 qwen/qwen3.5-9b: in $0.077/M → in $0.085/M; out $0.113/M → out $0.125/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-21T16:51:23+00:00
+🛰 Claude models overview — 1 new
+🔥 Admin API Workspaces User management Plugins API Claude Academy enrollments Claude Tag API Organization webhooks (beta) Linked cloud accounts User profiles Claude Platform OAuth Linked billing Sign users in with Claude
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-21T16:51:25+00:00
+🛰 Claude API release notes — 4 new
+🔥 Admin API Workspaces User management Plugins API Claude Academy enrollments Claude Tag API Organization webhooks (beta) Linked cloud accounts User profiles Claude Platform OAuth Linked billing Sign users in with Claude
+🔥 Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them. The endpoint takes an Enterprise Admin API key with the read:academy
+🔥 scope. It isn’t available to organizations with HIPAA readiness enabled. See Read Claude Academy enrollments with the Admin API .
+• December 21, 2026
+↗ https://docs.claude.com/en/release-notes/api
