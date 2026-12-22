@@ -9411,3 +9411,12 @@
 === 2026-12-22T13:51:25+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] [CI] Disable FlashInfer autotuning in the DeepSeek-V4.1 model share test (#76859)  https://github.com/vllm-project/vllm/commit/8baaada02f8e4187ee5b21fbb0b38290eedbb304
+
+=== 2026-12-22T14:06:24+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #76881 [Perf][GLM-5.3-Flash] Avoid materializing K-pool prefill windows on NVIDIA  https://github.com/vllm-project/vllm/pull/76881
+🔥 [openclaw/openclaw] PR #230421 fix: let Test & use retry saved Claude and GPT-6.3 Astra sign-ins  https://github.com/openclaw/openclaw/pull/230421
+
+=== 2026-12-22T14:06:29+00:00
+🛰 AI company blogs — 1 new
+• Bringing real-time security oversight to AI agents  https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
