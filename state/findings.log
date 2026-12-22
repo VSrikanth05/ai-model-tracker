@@ -9397,3 +9397,9 @@
 === 2026-12-22T13:06:20+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #76863 [Rust Frontend][Multimodal] Replace Qwen3-VL's outer video markers  https://github.com/vllm-project/vllm/pull/76863
+
+=== 2026-12-22T13:21:19+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] PR #60561 [Doc] [Ascend] deepseek-v4.1: Add Flash deployment best practices with DSpark  https://github.com/sgl-project/sglang/pull/60561
+• [ggml-org/llama.cpp] convert: fix GLM-4 eps and context length on HF-format checkpoints (#33780)  https://github.com/ggml-org/llama.cpp/commit/e1061363c575ac2b46e9604781fe54113d575d27
+• [ollama/ollama] PR #20801 model/parsers: preserve large integer tool arguments in DeepSeek V4.1  https://github.com/ollama/ollama/pull/20801
