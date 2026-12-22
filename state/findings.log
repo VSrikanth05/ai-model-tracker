@@ -9624,3 +9624,18 @@
 === 2026-12-22T19:07:17+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] fix(ollama): keep image support when downloading Gemma 4 on a new server (#230614)  https://github.com/openclaw/openclaw/commit/d84857383cadec0ddb479c6c0c353decf0dcb316
+
+=== 2026-12-22T19:21:28+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #60653 chore(cost-map): update Mistral GLM-5.4 cached pricing and Bedrock GovCloud Claude token_count_model  https://github.com/BerriAI/litellm/pull/60653
+
+=== 2026-12-22T19:21:31+00:00
+🛰 AI company blogs — 1 new
+🔥 The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra  https://openai.com/index/chatgpt-financial-services-updates
+
+=== 2026-12-22T19:21:35+00:00
+🛰 Claude API release notes — 3 new
+🔥 The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the experimental-claude-tag-2026-10-21
+🔥 beta header. Existing Enterprise Admin API keys with the write:claude_tag
+🔥 scope can make these changes. See Manage a Claude Tag Bundle’s credentials and Manage a Claude Tag Bundle’s domains .
+↗ https://docs.claude.com/en/release-notes/api
