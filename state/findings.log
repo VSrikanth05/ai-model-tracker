@@ -9684,3 +9684,15 @@
 === 2026-12-22T20:36:21+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #60629 [Doc] [AMD] cookbook: Fix GLM-4.x and DeepSeek-V4 FP8 commands that fail at startup  https://github.com/sgl-project/sglang/pull/60629
+
+=== 2026-12-22T20:50:55+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: out $0.141/M → out $0.174/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T20:50:58+00:00
+🛰 LiteLLM model prices — 3 new
+• fal_ai/ideogram/v4.6/layerize  [?, ?, ?]
+• fal_ai/mirelo-ai/sfx2.1/video-to-video  [?, ?, ?]
+• fal_ai/mirelo-ai/sfx2.1/video-to-video/mono  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
