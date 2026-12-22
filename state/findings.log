@@ -9403,3 +9403,11 @@
 🔥 [sgl-project/sglang] PR #60561 [Doc] [Ascend] deepseek-v4.1: Add Flash deployment best practices with DSpark  https://github.com/sgl-project/sglang/pull/60561
 • [ggml-org/llama.cpp] convert: fix GLM-4 eps and context length on HF-format checkpoints (#33780)  https://github.com/ggml-org/llama.cpp/commit/e1061363c575ac2b46e9604781fe54113d575d27
 • [ollama/ollama] PR #20801 model/parsers: preserve large integer tool arguments in DeepSeek V4.1  https://github.com/ollama/ollama/pull/20801
+
+=== 2026-12-22T13:51:00+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.180.0-alpha.26  https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.26
+
+=== 2026-12-22T13:51:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [CI] Disable FlashInfer autotuning in the DeepSeek-V4.1 model share test (#76859)  https://github.com/vllm-project/vllm/commit/8baaada02f8e4187ee5b21fbb0b38290eedbb304
