@@ -9274,3 +9274,7 @@
 === 2026-12-22T07:36:32+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #60483 [Feat] [NPU] attention: Add opt-in fused FlashMLA decode for DeepSeek-V4.1  https://github.com/sgl-project/sglang/pull/60483
+
+=== 2026-12-22T08:06:24+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Bugfix][Rust Frontend] Parse Gemma 4 numbers with an exponent (#76272)  https://github.com/vllm-project/vllm/commit/e1f1522a6fc149398ae5ac9067b1d54292342537
