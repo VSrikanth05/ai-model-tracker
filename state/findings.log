@@ -9115,3 +9115,16 @@
 🛰 Claude models overview — 1 new
 🔥 App Attest Workload Identity Federation Manage with the Admin API WIF reference AWS Use WIF with Google Cloud Microsoft Entra ID GitHub Actions Kubernetes SPIFFE Okta Developer API keys Get an API key Claude Fable 5.2 What's new in Claude Fable 5.2 Prompting Claude Fable 5.2 Claude Fable 5.2 and Cla
 ↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-22T01:20:57+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 moonshotai/kimi-k2.7-code: in $0.63/M → in $0.8892/M; out $3.5/M → out $4.3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T01:21:18+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Perf] [NPU] qwen3.8-flash-next: Optimize sparse attention and prefill on A3 (#52107)  https://github.com/sgl-project/sglang/commit/cb7bfd2992eb5e979d0071c29d524e976ce724b7
+
+=== 2026-12-22T01:21:20+00:00
+🛰 AI company blogs — 1 new
+🔥 Hebbia gets the right answer in 40% fewer steps with GPT-6.3  https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra
