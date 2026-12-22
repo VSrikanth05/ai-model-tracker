@@ -9373,3 +9373,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [ggml-org/llama.cpp] opencl: sparse flash attention for the n_kv_max hint (qwen4exp) (#35463)  https://github.com/ggml-org/llama.cpp/commit/a174399404ab4b8f12e85a8bd2e0a3588ca8dc21
 🔥 [sgl-project/sglang] PR #60546 [Fix] [AMD] deepseek-v4.1: Fix server startup crash on ROCm after #45729  https://github.com/sgl-project/sglang/pull/60546
+
+=== 2026-12-22T11:21:29+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #60549 [Perf] qwen4: Enable fused PLE N-gram hash for prefill and optimize kernel  https://github.com/sgl-project/sglang/pull/60549
+• [ollama/ollama] PR #20794 model/parsers: repair Gemma 4 tool calls with a trailing extra string delimiter  https://github.com/ollama/ollama/pull/20794
