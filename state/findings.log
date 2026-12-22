@@ -9387,3 +9387,9 @@
 === 2026-12-22T12:36:33+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #76855 [Bugfix][Rust Frontend] Preserve literal think tags in Qwen3 output  https://github.com/vllm-project/vllm/pull/76855
+
+=== 2026-12-22T12:51:30+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #76859 [CI] Disable FlashInfer autotuning in the DeepSeek-V4.1 model share test  https://github.com/vllm-project/vllm/pull/76859
+🔥 [openclaw/openclaw] PR #230369 fix(github-copilot): stop reporting a model change for gpt-5.6-sol-fast  https://github.com/openclaw/openclaw/pull/230369
+• [vllm-project/vllm] PR #76861 [Perf][Mistral5] Fuse the TP all-reduce with the wide residual for BF16 streams  https://github.com/vllm-project/vllm/pull/76861
