@@ -9383,3 +9383,7 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] PR #76840 [Bugfix][Rust Frontend] Stop Gemma 4 key parsing at object boundaries  https://github.com/vllm-project/vllm/pull/76840
 • [vllm-project/vllm] PR #76839 [Bugfix][Rust Frontend] Handle nested empty Gemma4 tool argument objects  https://github.com/vllm-project/vllm/pull/76839
+
+=== 2026-12-22T12:36:33+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #76855 [Bugfix][Rust Frontend] Preserve literal think tags in Qwen3 output  https://github.com/vllm-project/vllm/pull/76855
