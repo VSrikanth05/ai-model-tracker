@@ -9430,3 +9430,11 @@
 🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.034/M → in $0.15/M; out $0.46/M → out $0.6/M
 • 💲 ~deepseek/deepseek-flash-latest: in $0.034/M → in $0.15/M; out $0.46/M → out $0.6/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T14:51:20+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Fix] function_call: Keep literal <|tool_call> mentions in Gemma4 prose (#57523)  https://github.com/sgl-project/sglang/commit/bf29d819e0bd7ed2c2e9c9ee7d257168c4fb5430
+
+=== 2026-12-22T14:51:23+00:00
+🛰 AI company blogs — 1 new
+• Opening an OpenAI Office in Canada  https://openai.com/index/opening-an-openai-office-in-canada
