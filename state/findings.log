@@ -9643,3 +9643,11 @@
 === 2026-12-22T19:36:48+00:00
 🛰 AI company blogs — 1 new
 • An update on OpenAI’s approach to safety cases  https://openai.com/index/openai-safety-cases-update
+
+=== 2026-12-22T19:50:55+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.180.0-alpha.29  https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.29
+
+=== 2026-12-22T19:51:23+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #76945 [Bugfix][Mistral5] Replace B300 MoE tactics that can hang in FlashInfer  https://github.com/vllm-project/vllm/pull/76945
