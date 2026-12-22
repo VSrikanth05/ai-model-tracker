@@ -9469,3 +9469,8 @@
 === 2026-12-22T15:36:25+00:00
 🛰 AI company blogs — 1 new
 • Mistral Discovery: Frontier AI in the hands of scientists  https://mistral.ai/news/mistral-discovery/
+
+=== 2026-12-22T15:51:29+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #76908 [Spec Decode] Add eager Qwen4 DSpine2 b8 drafting on MRV2  https://github.com/vllm-project/vllm/pull/76908
+🔥 [BerriAI/litellm] PR #60597 test(e2e): move the Claude Code matrix to Sonnet 5.6 and Opus 5.6  https://github.com/BerriAI/litellm/pull/60597
