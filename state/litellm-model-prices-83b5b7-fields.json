@@ -5297,7 +5297,7 @@
  "databricks/databricks-kimi-k3": [
   "2.99999e-06",
   "1.500002e-05",
-  "1000000"
+  "1048576"
  ],
  "databricks/kimi-latest": [
   null,
@@ -5307,7 +5307,7 @@
  "databricks/system.ai.kimi-k3": [
   "2.99999e-06",
   "1.500002e-05",
-  "1000000"
+  "1048576"
  ],
  "databricks/databricks-llama-4-maverick": [
   "5.0001e-07",
@@ -38518,5 +38518,25 @@
   "2e-06",
   "1e-05",
   "1000000"
+ ],
+ "azure/gpt-image-2.6-sunburst": [
+  "5e-06",
+  null,
+  null
+ ],
+ "azure/gpt-image-2.6-flare": [
+  "5e-06",
+  null,
+  null
+ ],
+ "fal_ai/bytedance/seedance-2.6/flash/text-to-video": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/bytedance/seedance-2.6/flash/image-to-video": [
+  null,
+  null,
+  null
  ]
 }

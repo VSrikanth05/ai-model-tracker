@@ -9596,3 +9596,31 @@
 🛰 Claude Code changelog — 1 new
 • ## 2.1.356
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-22T19:06:16+00:00
+🛰 OpenRouter models — 4 new
+🔥 anthropic/claude-opus-5.6:batch — Anthropic: Claude Opus 5.6 (batch)  [in $2/M, out $10/M, 1M ctx]
+🔥 anthropic/claude-sonnet-5.6:batch — Anthropic: Claude Sonnet 5.6 (batch)  [in $1/M, out $5/M, 1M ctx]
+🔥 scaledown/toolcall-fast — ScaleDown: Toolcall Fast  [in $0.04/M, out FREE, 100K ctx]
+• 💲 google/gemma-4-26b-a4b-it: in $0.075/M → in $0.06375/M; out $0.225/M → out $0.1913/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T19:06:19+00:00
+🛰 LiteLLM model prices — 4 new
+• azure/gpt-image-2.6-sunburst  [in $5/M, ?, ?]
+• azure/gpt-image-2.6-flare  [in $5/M, ?, ?]
+• fal_ai/bytedance/seedance-2.6/flash/text-to-video  [?, ?, ?]
+• fal_ai/bytedance/seedance-2.6/flash/image-to-video  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-22T19:06:46+00:00
+🛰 npm CLI packages — 1 new
+🔥 @anthropic-ai/claude-code latest → 2.1.356  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.356
+
+=== 2026-12-22T19:06:48+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.356  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-22T19:07:17+00:00
+🛰 GitHub model commits — 1 new
+• [openclaw/openclaw] fix(ollama): keep image support when downloading Gemma 4 on a new server (#230614)  https://github.com/openclaw/openclaw/commit/d84857383cadec0ddb479c6c0c353decf0dcb316
