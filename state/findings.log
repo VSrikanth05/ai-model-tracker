@@ -9561,3 +9561,11 @@
 • December 22, 2026
 • , at the server timeout, or with pause_turn
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-22T18:21:04+00:00
+🛰 Hugging Face new repos — 1 new
+• nvidia/FoundationFlow  https://huggingface.co/nvidia/FoundationFlow
+
+=== 2026-12-22T18:21:37+00:00
+🛰 GitHub model commits — 1 new
+• [openclaw/openclaw] PR #230614 fix(ollama): keep image support when downloading Gemma 4 on a new server  https://github.com/openclaw/openclaw/pull/230614
