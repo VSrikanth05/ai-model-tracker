@@ -9506,3 +9506,20 @@
 === 2026-12-22T17:21:25+00:00
 🛰 GitHub model commits — 1 new
 🔥 [openclaw/openclaw] feat: add GPT-6.2 Cyber to the OpenAI model catalog (#230555)  https://github.com/openclaw/openclaw/commit/3c3ee0968fa38f97e2846662c726ab7578cb75e9
+
+=== 2026-12-22T17:35:57+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: out $0.11/M → out $0.122/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T17:36:01+00:00
+🛰 Hugging Face new repos — 3 new
+• nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF  https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
+• nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4  https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4
+• nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16  https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16
+
+=== 2026-12-22T17:36:25+00:00
+🛰 GitHub model commits — 3 new
+🔥 [BerriAI/litellm] test(e2e): move the Claude Code matrix to Sonnet 5.6 and Opus 5.6 (#60597)  https://github.com/BerriAI/litellm/commit/175be5413f30ee61548b1ca228ed542391760d07
+🔥 [BerriAI/litellm] PR #60627 fix(cost-map): count tokens for Bedrock Claude Opus 5.6, Sonnet 5.6, Fable 5.1, and Fable 5.2  https://github.com/BerriAI/litellm/pull/60627
+• [BerriAI/litellm] PR #60621 fix(github_copilot): route grok-4.7 to the Responses API  https://github.com/BerriAI/litellm/pull/60621
