@@ -9072,3 +9072,23 @@
 🔥 [BerriAI/litellm] PR #60298 feat(cost-map): add github_copilot Claude Opus 5.6 and Claude Sonnet 5.6  https://github.com/BerriAI/litellm/pull/60298
 • [vllm-project/vllm] PR #76590 [Perf][Qwen3.5] Quantize MXFP8 inside FlashInfer's fused all-reduce norm  https://github.com/vllm-project/vllm/pull/76590
 • [BerriAI/litellm] PR #60294 fix(cost-map): move wandb DeepSeek-V3.1 retirement to 2026-12-21  https://github.com/BerriAI/litellm/pull/60294
+
+=== 2026-12-22T00:50:57+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro: in $0.693/M → in $0.8882/M
+• 💲 amazon/ergo-1.0:batch: in $0.5/M → in $0.45/M; out $1.5/M → out $1.35/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T00:50:59+00:00
+🛰 LiteLLM model prices — 6 new
+🔥 eevo/eevo-1  [in $0.042/M, out FREE, 73.7K ctx]
+🔥 eevo/eevo-1.1  [in $0.042/M, out FREE, 16.4K ctx]
+🔥 eevo/eevo-1.2  [in $0.042/M, out FREE, 73.7K ctx]
+🔥 eevo/eevo-1.3  [in $0.042/M, out FREE, 73.7K ctx]
+🔥 eevo/eevo-1.4  [in $0.042/M, out FREE, 73.7K ctx]
+• runwayml/muse_video_2  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-22T00:51:25+00:00
+🛰 GitHub model commits — 1 new
+• [BerriAI/litellm] fix(cost-map): move wandb DeepSeek-V3.1 retirement to 2026-12-21 (#60294)  https://github.com/BerriAI/litellm/commit/6c897ec1741114b0d75fb2f84abd024b675d88fc
