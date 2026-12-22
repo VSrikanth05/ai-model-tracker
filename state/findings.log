@@ -9303,3 +9303,19 @@
 🛰 GitHub model commits — 2 new
 🔥 [BerriAI/litellm] feat(cost-map): add databricks Unity Gateway Claude Opus 5.6, Claude Sonnet 5.6, and Gemini Helium (#60549)  https://github.com/BerriAI/litellm/commit/feaecd8eb9799d5d6366a8bc89673d043dae52ec
 • [ollama/ollama] PR #20789 docs: correct Gemma 4 E2B download sizes in the quickstart  https://github.com/ollama/ollama/pull/20789
+
+=== 2026-12-22T09:05:58+00:00
+🛰 LiteLLM model prices — 3 new
+🔥 databricks/system.ai.claude-opus-5-6  [in $4/M, out $20/M, 1M ctx]
+🔥 databricks/system.ai.claude-sonnet-5-6  [in $2/M, out $10/M, 1M ctx]
+🔥 databricks/system.ai.gemini-helium  [in $1.5/M, out $7.5/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-22T09:06:01+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.180.0-alpha.24  https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.24
+
+=== 2026-12-22T09:06:42+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #60525 [Feat] multimodal: Add GLM-5.3 image strategy to token-space processor  https://github.com/sgl-project/sglang/pull/60525
+• [ggml-org/llama.cpp] models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load) (#35489)  https://github.com/ggml-org/llama.cpp/commit/a46f1ce769784e8af245f5d3cd2b3c600991c33f
