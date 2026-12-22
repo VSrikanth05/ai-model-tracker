@@ -9253,3 +9253,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Feat] [NVIDIA] Deepseek-V4.1: Enable decode DP with Prefill CP on a colocate worker (#45729)  https://github.com/sgl-project/sglang/commit/9481bceea828b00a848a8ab9c3ef0e59f1af9463
 🔥 [sgl-project/sglang] PR #60459 [Doc] [AMD] GLM-5.3: Add the MI300X FP8 monokernel recipe for concurrency 1-2  https://github.com/sgl-project/sglang/pull/60459
+
+=== 2026-12-22T06:51:40+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #76732 Vision tower CUDA graph support for Phi-3.5-Vision  https://github.com/vllm-project/vllm/pull/76732
