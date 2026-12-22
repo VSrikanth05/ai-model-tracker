@@ -9248,3 +9248,8 @@
 🛰 Claude Code changelog — 1 new
 • ## 2.1.355
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-22T06:36:18+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Feat] [NVIDIA] Deepseek-V4.1: Enable decode DP with Prefill CP on a colocate worker (#45729)  https://github.com/sgl-project/sglang/commit/9481bceea828b00a848a8ab9c3ef0e59f1af9463
+🔥 [sgl-project/sglang] PR #60459 [Doc] [AMD] GLM-5.3: Add the MI300X FP8 monokernel recipe for concurrency 1-2  https://github.com/sgl-project/sglang/pull/60459
