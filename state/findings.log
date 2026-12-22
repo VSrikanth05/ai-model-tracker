@@ -9298,3 +9298,8 @@
 🔥 [BerriAI/litellm] PR #60549 feat(cost-map): add databricks Unity Gateway Claude Opus 5.6, Claude Sonnet 5.6, and Gemini Helium  https://github.com/BerriAI/litellm/pull/60549
 • [vllm-project/vllm] PR #76792 [Rust Frontend][Multimodal] Send Qwen2.5-VL the seconds per video grid  https://github.com/vllm-project/vllm/pull/76792
 • [vllm-project/vllm] PR #76791 [Perf][Mistral5] Fused sparse attention front for the specialized decode  https://github.com/vllm-project/vllm/pull/76791
+
+=== 2026-12-22T08:51:21+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] feat(cost-map): add databricks Unity Gateway Claude Opus 5.6, Claude Sonnet 5.6, and Gemini Helium (#60549)  https://github.com/BerriAI/litellm/commit/feaecd8eb9799d5d6366a8bc89673d043dae52ec
+• [ollama/ollama] PR #20789 docs: correct Gemma 4 E2B download sizes in the quickstart  https://github.com/ollama/ollama/pull/20789
