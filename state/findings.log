@@ -9291,3 +9291,10 @@
 • [sgl-project/sglang] PR #60503 [Cache] Mistral 5: HiCache L2/L3, Direct External Linker, and Disaggregated Serving (PD) for Sparse MQA  https://github.com/sgl-project/sglang/pull/60503
 • [sgl-project/sglang] PR #60502 [Perf] Mistral 5: Text Prefill Breakable CUDA Graph (BCG) and Sparse MQA Draft-Extend CUDA Graph  https://github.com/sgl-project/sglang/pull/60502
 • [sgl-project/sglang] PR #60501 [Model] Mistral 5 (Nano & Flash): Combined Nemotron Shortcut, Sparse MQA (FlashMLA/Triton), MXFP4/MXFP8 & Fused Kernels  https://github.com/sgl-project/sglang/pull/60501
+
+=== 2026-12-22T08:36:38+00:00
+🛰 GitHub model commits — 4 new
+🔥 [sgl-project/sglang] PR #60509 [Feat] GLM-5.3: Support DFLASH on a pipeline-parallel PD prefill  https://github.com/sgl-project/sglang/pull/60509
+🔥 [BerriAI/litellm] PR #60549 feat(cost-map): add databricks Unity Gateway Claude Opus 5.6, Claude Sonnet 5.6, and Gemini Helium  https://github.com/BerriAI/litellm/pull/60549
+• [vllm-project/vllm] PR #76792 [Rust Frontend][Multimodal] Send Qwen2.5-VL the seconds per video grid  https://github.com/vllm-project/vllm/pull/76792
+• [vllm-project/vllm] PR #76791 [Perf][Mistral5] Fused sparse attention front for the specialized decode  https://github.com/vllm-project/vllm/pull/76791
