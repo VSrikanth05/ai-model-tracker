@@ -9569,3 +9569,16 @@
 === 2026-12-22T18:21:37+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] PR #230614 fix(ollama): keep image support when downloading Gemma 4 on a new server  https://github.com/openclaw/openclaw/pull/230614
+
+=== 2026-12-22T18:36:01+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 anthropic_google_cloud/claude-opus-5-6  [in $4/M, out $20/M, 1M ctx]
+🔥 anthropic_google_cloud/claude-sonnet-5-6  [in $2/M, out $10/M, 1M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-22T18:36:26+00:00
+🛰 GitHub model commits — 4 new
+🔥 [anthropics/anthropic-sdk-python] docs(examples): use Claude Opus 5.6 and Sonnet 5.6 (#1292)  https://github.com/anthropics/anthropic-sdk-python/commit/740524f57c836cc42fa2ef29455b74cd93564e03
+🔥 [vllm-project/vllm] PR #76932 [Recipe] DeepSeek-V4.1-Flash: correct the main-compatibility note in …  https://github.com/vllm-project/vllm/pull/76932
+🔥 [BerriAI/litellm] fix(cost-map): stop Azure gpt-6.3-astra from reporting audio and video input (#60063)  https://github.com/BerriAI/litellm/commit/e8902e9eb3cb8913a5d93ec07f5a59c0b14f9501
+🔥 [BerriAI/litellm] feat(cost-map): add anthropic_google_cloud Claude Opus 5.6 and Claude Sonnet 5.6 rows (#60605)  https://github.com/BerriAI/litellm/commit/169ba842f1972ca78b248af80d7b94609118b270
