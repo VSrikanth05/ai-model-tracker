@@ -9728,3 +9728,7 @@
 === 2026-12-22T22:06:43+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #76957 [ROCm][Perf] Skip non-local experts on gfx942 with triton_kernels 3.8: DeepSeek-V4-Pro MoE 1.61-4.77x faster with expert parallelism at 128+ tokens  https://github.com/vllm-project/vllm/pull/76957
+
+=== 2026-12-22T22:21:30+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #60649 [Fix] [AMD] quant: Fix GLM-4.5/4.6/4.7-FP8 crash with AITER  https://github.com/sgl-project/sglang/pull/60649
