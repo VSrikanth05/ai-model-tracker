@@ -9680,3 +9680,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [BerriAI/litellm] PR #60687 fix(openai): forward tool_choice for gpt-5 and gpt-6 names unless the cost map disables it  https://github.com/BerriAI/litellm/pull/60687
 • [vllm-project/vllm] PR #76948 [Bugfix][Mistral5] Skip the fused all-reduce wide residual without a shared symmetric-memory fabric  https://github.com/vllm-project/vllm/pull/76948
+
+=== 2026-12-22T20:36:21+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #60629 [Doc] [AMD] cookbook: Fix GLM-4.x and DeepSeek-V4 FP8 commands that fail at startup  https://github.com/sgl-project/sglang/pull/60629
