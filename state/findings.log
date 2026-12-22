@@ -9092,3 +9092,26 @@
 === 2026-12-22T00:52:36+00:00
 🛰 GitHub model commits — 1 new
 • [BerriAI/litellm] fix(cost-map): move wandb DeepSeek-V3.1 retirement to 2026-12-21 (#60294)  https://github.com/BerriAI/litellm/commit/6c897ec1741114b0d75fb2f84abd024b675d88fc
+
+=== 2026-12-22T01:05:58+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T01:06:00+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 github_copilot/claude-opus-5.6  [in $4/M, out $20/M, 1M ctx]
+🔥 github_copilot/claude-sonnet-5.6  [in $2/M, out $10/M, 936K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-22T01:06:22+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #76601 [Spec Decode][Qwen4] Support DMTP speculative decoding for Qwen4-35B-A3B  https://github.com/vllm-project/vllm/pull/76601
+🔥 [BerriAI/litellm] feat(cost-map): add github_copilot Claude Opus 5.6 and Claude Sonnet 5.6 (#60298)  https://github.com/BerriAI/litellm/commit/dc53bff718fc0f7fbc345f0c1f736b7a6a8e452e
+
+=== 2026-12-22T01:06:26+00:00
+🛰 Claude models overview — 1 new
+🔥 App Attest Workload Identity Federation Manage with the Admin API WIF reference AWS Use WIF with Google Cloud Microsoft Entra ID GitHub Actions Kubernetes SPIFFE Okta Developer API keys Get an API key Claude Fable 5.2 What's new in Claude Fable 5.2 Prompting Claude Fable 5.2 Claude Fable 5.2 and Cla
+↗ https://docs.claude.com/en/docs/about-claude/models/overview

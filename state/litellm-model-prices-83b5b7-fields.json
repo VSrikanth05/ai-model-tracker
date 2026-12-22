@@ -38408,5 +38408,15 @@
   null,
   null,
   null
+ ],
+ "github_copilot/claude-opus-5.6": [
+  "4e-06",
+  "2e-05",
+  "1000000"
+ ],
+ "github_copilot/claude-sonnet-5.6": [
+  "2e-06",
+  "1e-05",
+  "936000"
  ]
 }
