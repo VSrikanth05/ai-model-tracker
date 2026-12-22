@@ -9710,3 +9710,8 @@
 === 2026-12-22T21:21:43+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #60639 [Perf] [AMD] glm5: gfx942 GLM-5.3-Flash MoE experts at decode batch sizes behind SGLANG_ROCM_SMALLM_MOE_GFX942=1 (1.14-2.83x)  https://github.com/sgl-project/sglang/pull/60639
+
+=== 2026-12-22T21:36:39+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #76956 [Perf][Determinism] Fused norm-add kernels for the Gemma-4 layer tail under batch invariance  https://github.com/vllm-project/vllm/pull/76956
+• [vllm-project/vllm] PR #76955 [Perf][Determinism] Fused QKV norm + RoPE kernel for Gemma-4 under batch invariance  https://github.com/vllm-project/vllm/pull/76955
