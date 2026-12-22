@@ -9356,3 +9356,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [openclaw/openclaw] improve: use Claude 5.6 for Anthropic setup and the Opus and Sonnet aliases (#230241)  https://github.com/openclaw/openclaw/commit/cc92a421d19b6302c315b985b08f83a27312de8c
 • [vllm-project/vllm] PR #76823 [Bugfix][Multimodal] Fix Mistral3 startup with the Mistral tokenizer  https://github.com/vllm-project/vllm/pull/76823
+
+=== 2026-12-22T10:36:33+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Rust Frontend][Multimodal] Send Qwen2.5-VL the seconds per video grid (#76792)  https://github.com/vllm-project/vllm/commit/db7c12f0675337de3af720093f2a18c5e1759f35
