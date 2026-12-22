@@ -38235,8 +38235,8 @@
   null
  ],
  "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast": [
-  "1.5e-07",
-  "5e-07",
+  "3.75e-07",
+  "1.25e-06",
   "1048576"
  ],
  "bivia/dec-1": [
@@ -38468,5 +38468,10 @@
   "4e-05",
   "0.0002",
   "922000"
+ ],
+ "fireworks_ai/accounts/fireworks/routers/minimax-m3p1-flash-spot": [
+  "7.5e-08",
+  "3e-07",
+  "1048576"
  ]
 }

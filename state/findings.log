@@ -9201,3 +9201,50 @@
 🔥 [vllm-project/vllm] PR #76634 [GLM5.3 Flash Bug] Fix weights reload  https://github.com/vllm-project/vllm/pull/76634
 🔥 [BerriAI/litellm] feat(cost-map): add Daybreak Red GPT-6.2 Cyber on Bedrock and make the GPT-6 Cyber rows text only (#60365)  https://github.com/BerriAI/litellm/commit/8a1d151777b7923396047d236dfafe1d0db48786
 • [vllm-project/vllm] PR #76631 [Perf][Mistral5] FlashInfer MoE tactics for Flash on B200  https://github.com/vllm-project/vllm/pull/76631
+
+=== 2026-12-22T06:14:45+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: out $0.196/M → out $0.15/M
+• 💲 amazon/ergo-1.0:batch: in $0.45/M → in $0.4/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.06375/M → in $0.075/M; out $0.1913/M → out $0.225/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T06:14:47+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 💲 fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast: in $0.15/M → in $0.375/M; out $0.5/M → out $1.25/M
+• fireworks_ai/accounts/fireworks/routers/minimax-m3p1-flash-spot  [in $0.075/M, out $0.3/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-22T06:15:08+00:00
+🛰 npm CLI packages — 3 new
+🔥 @anthropic-ai/claude-code latest → 2.1.355  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.355
+🔥 @anthropic-ai/claude-code next → 2.1.355  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.355
+🔥 @openai/codex alpha → 0.180.0-alpha.22  https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.22
+
+=== 2026-12-22T06:15:10+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.355  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-22T06:15:38+00:00
+🛰 GitHub model commits — 16 new
+🔥 [vllm-project/vllm] [Recipe] GLM-5.3: add Hygon Channel INT4 W4A8 on BW1100 (DTK 26.10) (#76688)  https://github.com/vllm-project/vllm/commit/1a2f2d9246a8aec80f6f0c999e32938caac5ce97
+🔥 [vllm-project/vllm] PR #76700 [Perf][Qwen4Exp] Enable SM90 FP8 wgmma tiles in QSA decode indexer  https://github.com/vllm-project/vllm/pull/76700
+🔥 [vllm-project/vllm] PR #76688 [Recipe] GLM-5.3: add Hygon Channel INT4 W4A8 on BW1100 (DTK 26.10)  https://github.com/vllm-project/vllm/pull/76688
+🔥 [vllm-project/vllm] PR #76682 [Model] Support dense Qwen4-27B MLP on AMD  https://github.com/vllm-project/vllm/pull/76682
+🔥 [sgl-project/sglang] PR #60438 [Feat] [Intel] GLM-5.3-Flash: [6/N] Support arbitrary num_experts and optimize CPU MoE top-k kernels  https://github.com/sgl-project/sglang/pull/60438
+🔥 [BerriAI/litellm] feat(cost-map): add 4K rates to fal_ai Veo 3.1 Fast reference-to-video and Seedance 2.5 (#60472)  https://github.com/BerriAI/litellm/commit/cc12471ee87f9d0eb0e304de3b830d0fbb8196d7
+🔥 [BerriAI/litellm] feat(cost-map): reprice fireworks_ai GLM 5.3 Flash Ultra-fast and add MiniMax M3.1 Flash Spot (#60473)  https://github.com/BerriAI/litellm/commit/8d96b913688e2e1333e4a5825b1e33df5da11d7f
+🔥 [BerriAI/litellm] feat(cost-map): set the Bedrock Kimi K3 and GLM 5.3 retirement date to 2027-01-30 (#60388)  https://github.com/BerriAI/litellm/commit/bee2dada4bbac5445c97326fde59ccd050053507
+• [vllm-project/vllm] [Model] Honor max_video_tokens in Qwen2-VL memory profiling (#76150)  https://github.com/vllm-project/vllm/commit/7412eac81237fc545604d505715307ba5ae39e74
+• [vllm-project/vllm] [Bugfix][Model] Load Qwen3.5 pooling checkpoints saved by Transformers (#75182)  https://github.com/vllm-project/vllm/commit/ef8e00a5e060e7f8168c312425ad936927d8dab6
+• [vllm-project/vllm] PR #76694 [Perf][Mistral5] Fused GDP mixer for the specialized decode  https://github.com/vllm-project/vllm/pull/76694
+• [vllm-project/vllm] PR #76693 [Model][NVIDIA] Mistral 5: opt-in specialized decode runtime  https://github.com/vllm-project/vllm/pull/76693
+• [ggml-org/llama.cpp] PR #35489 models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load)  https://github.com/ggml-org/llama.cpp/pull/35489
+• [ggml-org/llama.cpp] PR #35488 models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load)  https://github.com/ggml-org/llama.cpp/pull/35488
+• [ollama/ollama] PR #20784 integration: use the default temperature for Qwen 3.5 2B chat tests  https://github.com/ollama/ollama/pull/20784
+…and 1 more
+
+=== 2026-12-22T06:15:44+00:00
+🛰 Claude Code changelog — 1 new
+• ## 2.1.355
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
