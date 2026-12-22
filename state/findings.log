@@ -9651,3 +9651,17 @@
 === 2026-12-22T19:51:23+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #76945 [Bugfix][Mistral5] Replace B300 MoE tactics that can hang in FlashInfer  https://github.com/vllm-project/vllm/pull/76945
+
+=== 2026-12-22T20:06:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #60626 [Chore] docker: pin sgl-nvidia-mega to the GLM-5.3 C=1 sampling-tail fix  https://github.com/sgl-project/sglang/pull/60626
+
+=== 2026-12-22T20:06:27+00:00
+🛰 Claude API release notes — 6 new
+🔥 Claude Enterprise cost and usage reports can now have null
+🔥 . This applies to data from November 1, 2026 (UTC), in the Usage and Cost Analytics API and the Claude Enterprise Analytics API . Update your integration to accept these values. See Working with the API .
+• in model
+• , product
+• , and context_window
+• These reports now show some costs during the month instead of after it closes. They aren’t new charges. November and December 2026 totals can be higher than in reports that you saved earlier. Request both months again and replace your saved rows.
+↗ https://docs.claude.com/en/release-notes/api
