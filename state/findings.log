@@ -9498,3 +9498,7 @@
 🛰 OpenRouter models — 1 new
 🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: out $0.162/M → out $0.11/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T17:06:44+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] PR #230555 feat: add GPT-6.2 Cyber to the OpenAI model catalog  https://github.com/openclaw/openclaw/pull/230555
