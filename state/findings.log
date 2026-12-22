@@ -9742,3 +9742,7 @@
 🔥 [BerriAI/litellm] fix(openai): forward tool_choice for gpt-5 and gpt-6 names unless the cost map disables it (#60687)  https://github.com/BerriAI/litellm/commit/93b2e501424563d759fa8f8b6907e7e08a77432f
 • [vllm-project/vllm] PR #76971 [Perf][Mistral5] Update draft decode metadata inside the draft graph  https://github.com/vllm-project/vllm/pull/76971
 • [vllm-project/vllm] PR #76970 [Perf][Mistral5] Run the routed experts beside GDP and attention in the specialized decode  https://github.com/vllm-project/vllm/pull/76970
+
+=== 2026-12-22T23:21:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #60749 fix(vertex_ai): send transcription keywords with word timestamps on gemini-3.5-transcribe  https://github.com/BerriAI/litellm/pull/60749
