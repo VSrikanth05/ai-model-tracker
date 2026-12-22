@@ -9523,3 +9523,13 @@
 🔥 [BerriAI/litellm] test(e2e): move the Claude Code matrix to Sonnet 5.6 and Opus 5.6 (#60597)  https://github.com/BerriAI/litellm/commit/175be5413f30ee61548b1ca228ed542391760d07
 🔥 [BerriAI/litellm] PR #60627 fix(cost-map): count tokens for Bedrock Claude Opus 5.6, Sonnet 5.6, Fable 5.1, and Fable 5.2  https://github.com/BerriAI/litellm/pull/60627
 • [BerriAI/litellm] PR #60621 fix(github_copilot): route grok-4.7 to the Responses API  https://github.com/BerriAI/litellm/pull/60621
+
+=== 2026-12-22T17:50:59+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 z-ai/glm-5.1: in $0.966/M → in $1.25/M; out $3.036/M → out $4/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T17:51:28+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #76927 [Bugfix][Mistral5] Replace Nano's B200 MoE tactics that can hang in FlashInfer  https://github.com/vllm-project/vllm/pull/76927
+• [huggingface/transformers] Avoid NumPy 2.0 `__array__` copy-keyword deprecation in the GLM-4V and Ernie 4.5 VL MoE processors (#52300)  https://github.com/huggingface/transformers/commit/89689b21a16861bbd882ecca963f0111020ddd13
