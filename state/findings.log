@@ -9319,3 +9319,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #60525 [Feat] multimodal: Add GLM-5.3 image strategy to token-space processor  https://github.com/sgl-project/sglang/pull/60525
 • [ggml-org/llama.cpp] models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load) (#35489)  https://github.com/ggml-org/llama.cpp/commit/a46f1ce769784e8af245f5d3cd2b3c600991c33f
+
+=== 2026-12-22T09:21:31+00:00
+🛰 GitHub model commits — 2 new
+🔥 [openclaw/openclaw] PR #230241 improve: use Claude 5.6 for Anthropic setup and the Opus and Sonnet aliases  https://github.com/openclaw/openclaw/pull/230241
+• [sgl-project/sglang] PR #60532 [Feat] HiCache: Reuse DeepSeek V4 FULL prefixes when SWA state is missing  https://github.com/sgl-project/sglang/pull/60532
