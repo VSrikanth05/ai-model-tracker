@@ -9132,3 +9132,22 @@
 === 2026-12-22T01:36:25+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #76610 [ROCm][Perf][MoE] Add fused_moe config for Qwen3.5-122B-A10B TP1 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76610
+
+=== 2026-12-22T01:50:59+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 moonshotai/kimi-k2.7-code: in $0.8892/M → in $0.63/M; out $4.3/M → out $3.5/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T01:51:03+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.180.0-alpha.20  https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.20
+
+=== 2026-12-22T01:51:39+00:00
+🛰 GitHub model commits — 7 new
+🔥 [vllm-project/vllm] PR #76619 [Perf][Qwen4Exp] Enable adaptive verification and varlen decode CUDA graphs for QSA and PLE  https://github.com/vllm-project/vllm/pull/76619
+🔥 [vllm-project/vllm] PR #76618 [SpecDecode][Qwen4Exp] Infer aux_hidden_state from DFlash and SpecForge draft configs  https://github.com/vllm-project/vllm/pull/76618
+🔥 [vllm-project/vllm] PR #76616 [ROCm][Perf][MoE] Add fused_moe config for GLM-5.3-Flash TP8 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76616
+🔥 [vllm-project/vllm] PR #76615 [ROCm][Perf][MoE] Add fused_moe config for GLM-5.3-Flash TP4 (FP8) on MI300X  https://github.com/vllm-project/vllm/pull/76615
+• [vllm-project/vllm] [Bugfix][Spec Decode] Mistral 5 MTP: feed the shortcut MoE the pre-attention residual (#75718)  https://github.com/vllm-project/vllm/commit/f08b6e10242508fdbe7ece34c8176930287c9a95
+• [sgl-project/sglang] PR #60356 [Perf] vision: Reuse Qwen2.5-VL CPU offsets in SDPA  https://github.com/sgl-project/sglang/pull/60356
+• [sgl-project/sglang] PR #60355 [Perf] [AMD] quantization: Qwen3-30B-A3B o_proj BF16 GEMM at decode M on gfx942, opt-in, error not larger than default (1.30-1.92x)  https://github.com/sgl-project/sglang/pull/60355
