@@ -9700,3 +9700,13 @@
 === 2026-12-22T21:05:56+00:00
 🛰 npm CLI packages — 1 new
 🔥 @openai/codex alpha → 0.181.0-alpha.1  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.1
+
+=== 2026-12-22T21:21:13+00:00
+🛰 Vercel AI Gateway models — 2 new
+• upstage/solar-mini-4.5 — Solar Mini 4.5  [in $0.03/M, out $0.12/M, 524K ctx]
+• upstage/solar-pro-4 — Solar Pro 4  [in $0.15/M, out $0.6/M, 524K ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-22T21:21:43+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #60639 [Perf] [AMD] glm5: gfx942 GLM-5.3-Flash MoE experts at decode batch sizes behind SGLANG_ROCM_SMALLM_MOE_GFX942=1 (1.14-2.83x)  https://github.com/sgl-project/sglang/pull/60639

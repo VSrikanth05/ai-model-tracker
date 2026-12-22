@@ -1119,3 +1119,4 @@
 2026-12-23 02:22 IST  ok=22 errors=0 new=4  took=71s  new from: OpenRouter models (1), LiteLLM model prices (3)
 2026-12-23 02:25 IST  ok=22 errors=0 new=0  took=40s
 2026-12-23 02:36 IST  ok=22 errors=0 new=1  took=44s  new from: npm CLI packages (1)
+2026-12-23 02:52 IST  ok=22 errors=0 new=3  took=50s  new from: Vercel AI Gateway models (2), GitHub model commits (1)
