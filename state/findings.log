@@ -9448,3 +9448,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Fix] http_server: Warm DeepSeek-V4.1 images with CUDA encoder replay (#55004)  https://github.com/sgl-project/sglang/commit/e3ed0cc4c3711888f769ca47c1b1e08dfeda634b
 • [sgl-project/sglang] [Fix] [NVIDIA] qsa: Serve Qwen3.8 SM121 sparse decode at TP4/TP8 and past the KDA contract (#56782)  https://github.com/sgl-project/sglang/commit/26216445bdd08fbe67fd54133e7e00cc2e82cc3e
+
+=== 2026-12-22T15:10:34+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #60593 test(translation): add claude 5.6 coverage on anthropic and vertex  https://github.com/BerriAI/litellm/pull/60593
