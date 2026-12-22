@@ -9166,3 +9166,20 @@
 🔥 [sgl-project/sglang] PR #60358 [Perf] [AMD] quantization: GLM-5.3-Flash KDA input projection at TP 8 BF16 GEMM at decode M on gfx942, opt-in, error not larger than default (1.18-1.61x)  https://github.com/sgl-project/sglang/pull/60358
 🔥 [BerriAI/litellm] PR #60343 fix(cost-map): count tokens for Bedrock Claude Fable 5.1, Fable 5.2, Opus 5.6, and Sonnet 5.6  https://github.com/BerriAI/litellm/pull/60343
 • [sgl-project/sglang] PR #60359 [Perf] [AMD] quantization: Llama-3.1-8B o_proj BF16 GEMM at decode M on gfx942, opt-in, error not larger than default (1.27-1.61x)  https://github.com/sgl-project/sglang/pull/60359
+
+=== 2026-12-22T02:20:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-3-4b-it: in $0.05/M → in $0.04/M; out $0.1/M → out $0.05/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T02:20:58+00:00
+🛰 LiteLLM model prices — 3 new
+• fal_ai/speridlabs/iris360-dev  [?, ?, ?]
+• fal_ai/speridlabs/iris360-dev/fast  [?, ?, ?]
+• fal_ai/speridlabs/iris360-pro  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-22T02:21:29+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Clamp amax before scaling FP8 KV rows (#55624)  https://github.com/sgl-project/sglang/commit/d1a4518906b489eb757e5574fbae31a5864baf70
+🔥 [sgl-project/sglang] PR #60367 [Perf] [AMD] quantization: GLM-5.3-Flash KDA o_proj at TP 8 BF16 GEMM at decode M on gfx942, opt-in, error not larger than default (1.28-1.79x)  https://github.com/sgl-project/sglang/pull/60367
