@@ -9393,3 +9393,7 @@
 🔥 [vllm-project/vllm] PR #76859 [CI] Disable FlashInfer autotuning in the DeepSeek-V4.1 model share test  https://github.com/vllm-project/vllm/pull/76859
 🔥 [openclaw/openclaw] PR #230369 fix(github-copilot): stop reporting a model change for gpt-5.6-sol-fast  https://github.com/openclaw/openclaw/pull/230369
 • [vllm-project/vllm] PR #76861 [Perf][Mistral5] Fuse the TP all-reduce with the wide residual for BF16 streams  https://github.com/vllm-project/vllm/pull/76861
+
+=== 2026-12-22T13:06:20+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #76863 [Rust Frontend][Multimodal] Replace Qwen3-VL's outer video markers  https://github.com/vllm-project/vllm/pull/76863
