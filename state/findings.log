@@ -9368,3 +9368,8 @@
 === 2026-12-22T10:51:21+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Feat] [AMD] deterministic: Allow the dsa attention backend for GLM-5.3-Flash on gfx950 (#50078)  https://github.com/sgl-project/sglang/commit/bed7194cd1e4b8c4be9f5e6b9bb005459f645af1
+
+=== 2026-12-22T11:06:20+00:00
+🛰 GitHub model commits — 2 new
+🔥 [ggml-org/llama.cpp] opencl: sparse flash attention for the n_kv_max hint (qwen4exp) (#35463)  https://github.com/ggml-org/llama.cpp/commit/a174399404ab4b8f12e85a8bd2e0a3588ca8dc21
+🔥 [sgl-project/sglang] PR #60546 [Fix] [AMD] deepseek-v4.1: Fix server startup crash on ROCm after #45729  https://github.com/sgl-project/sglang/pull/60546
