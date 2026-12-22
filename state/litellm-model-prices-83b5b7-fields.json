@@ -38453,5 +38453,20 @@
   null,
   null,
   null
+ ],
+ "bedrock_mantle/openai.gpt-6.2-cyber": [
+  "4.4e-05",
+  "0.00022",
+  "922000"
+ ],
+ "us.openai.gpt-6.2-cyber": [
+  "4.4e-05",
+  "0.00022",
+  "922000"
+ ],
+ "global.openai.gpt-6.2-cyber": [
+  "4e-05",
+  "0.0002",
+  "922000"
  ]
 }

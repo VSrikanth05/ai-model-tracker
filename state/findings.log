@@ -9188,3 +9188,16 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #60379 [Feat] sglang-processor: Add exact visual token computation for GLM-5.3/4V and DeepSeek-V4.1  https://github.com/sgl-project/sglang/pull/60379
 🔥 [BerriAI/litellm] PR #60365 feat(cost-map): add Daybreak Red GPT-6.2 Cyber on Bedrock and make the GPT-6 Cyber rows text only  https://github.com/BerriAI/litellm/pull/60365
+
+=== 2026-12-22T02:50:54+00:00
+🛰 LiteLLM model prices — 3 new
+🔥 bedrock_mantle/openai.gpt-6.2-cyber  [in $44/M, out $220/M, 922K ctx]
+🔥 us.openai.gpt-6.2-cyber  [in $44/M, out $220/M, 922K ctx]
+🔥 global.openai.gpt-6.2-cyber  [in $40/M, out $200/M, 922K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-22T02:51:26+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #76634 [GLM5.3 Flash Bug] Fix weights reload  https://github.com/vllm-project/vllm/pull/76634
+🔥 [BerriAI/litellm] feat(cost-map): add Daybreak Red GPT-6.2 Cyber on Bedrock and make the GPT-6 Cyber rows text only (#60365)  https://github.com/BerriAI/litellm/commit/8a1d151777b7923396047d236dfafe1d0db48786
+• [vllm-project/vllm] PR #76631 [Perf][Mistral5] FlashInfer MoE tactics for Flash on B200  https://github.com/vllm-project/vllm/pull/76631
