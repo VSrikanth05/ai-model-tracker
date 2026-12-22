@@ -9066,3 +9066,9 @@
 === 2026-12-22T00:21:14+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #60336 [Fix] qwen_mtp: Pass M-RoPE positions in multimodal Qwen 3.5 and Qwen 4 MTP  https://github.com/sgl-project/sglang/pull/60336
+
+=== 2026-12-22T00:36:17+00:00
+🛰 GitHub model commits — 3 new
+🔥 [BerriAI/litellm] PR #60298 feat(cost-map): add github_copilot Claude Opus 5.6 and Claude Sonnet 5.6  https://github.com/BerriAI/litellm/pull/60298
+• [vllm-project/vllm] PR #76590 [Perf][Qwen3.5] Quantize MXFP8 inside FlashInfer's fused all-reduce norm  https://github.com/vllm-project/vllm/pull/76590
+• [BerriAI/litellm] PR #60294 fix(cost-map): move wandb DeepSeek-V3.1 retirement to 2026-12-21  https://github.com/BerriAI/litellm/pull/60294
