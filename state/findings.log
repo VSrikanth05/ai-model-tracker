@@ -9341,3 +9341,13 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #76811 [Perf][Qwen4Exp] Tile tokens and coalesce weights in ple_conv  https://github.com/vllm-project/vllm/pull/76811
 🔥 [BerriAI/litellm] feat(cost-map): add Vertex AI Claude Opus 5.6 and Claude Sonnet 5.6 rows (#60262)  https://github.com/BerriAI/litellm/commit/d40480cad01125e25140bd9d9edf369eee7eef1e
+
+=== 2026-12-22T10:05:57+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+• 💲 ~deepseek/deepseek-pro-latest: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T10:06:31+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] PR #230273 fix: honor Gemini model aliases in Google AI Ultra web search  https://github.com/openclaw/openclaw/pull/230273
