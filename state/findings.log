@@ -9582,3 +9582,17 @@
 🔥 [vllm-project/vllm] PR #76932 [Recipe] DeepSeek-V4.1-Flash: correct the main-compatibility note in …  https://github.com/vllm-project/vllm/pull/76932
 🔥 [BerriAI/litellm] fix(cost-map): stop Azure gpt-6.3-astra from reporting audio and video input (#60063)  https://github.com/BerriAI/litellm/commit/e8902e9eb3cb8913a5d93ec07f5a59c0b14f9501
 🔥 [BerriAI/litellm] feat(cost-map): add anthropic_google_cloud Claude Opus 5.6 and Claude Sonnet 5.6 rows (#60605)  https://github.com/BerriAI/litellm/commit/169ba842f1972ca78b248af80d7b94609118b270
+
+=== 2026-12-22T18:51:43+00:00
+🛰 npm CLI packages — 1 new
+🔥 @anthropic-ai/claude-code next → 2.1.356  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.356
+
+=== 2026-12-22T18:52:17+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #76933 [Recipe] Qwen4-35B-A3B: note the NVFP4 draft lm_head for DGX Spark  https://github.com/vllm-project/vllm/pull/76933
+🔥 [BerriAI/litellm] fix(cost-map): count tokens for Bedrock Claude Opus 5.6, Sonnet 5.6, Fable 5.1, and Fable 5.2 (#60627)  https://github.com/BerriAI/litellm/commit/49745e30377bbb2348e53d7d0f6e3ac894fd93b7
+
+=== 2026-12-22T18:52:23+00:00
+🛰 Claude Code changelog — 1 new
+• ## 2.1.356
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
