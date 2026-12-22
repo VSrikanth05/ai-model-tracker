@@ -9533,3 +9533,31 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] PR #76927 [Bugfix][Mistral5] Replace Nano's B200 MoE tactics that can hang in FlashInfer  https://github.com/vllm-project/vllm/pull/76927
 • [huggingface/transformers] Avoid NumPy 2.0 `__array__` copy-keyword deprecation in the GLM-4V and Ernie 4.5 VL MoE processors (#52300)  https://github.com/huggingface/transformers/commit/89689b21a16861bbd882ecca963f0111020ddd13
+
+=== 2026-12-22T18:05:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-3-27b-it: out $0.16/M → out $0.45/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T18:06:02+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.180.0-alpha.28  https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.28
+
+=== 2026-12-22T18:06:47+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Fix] [AMD] deepseek-v4.1: Fix server startup crash on ROCm after #45729 (#60546)  https://github.com/sgl-project/sglang/commit/f5795f071928a35a1142cdf35cdc9c0aa1c503d0
+🔥 [BerriAI/litellm] PR #60640 test(cost): add tier 1 cost tracking cases for claude-opus-5-6, claude-sonnet-5-6, gpt-6.3-astra, and azure_ai claude-fable-5-2  https://github.com/BerriAI/litellm/pull/60640
+
+=== 2026-12-22T18:06:51+00:00
+🛰 Claude models overview — 1 new
+🔥 App Attest Workload Identity Federation Manage with the Admin API WIF reference AWS Use WIF with Google Cloud Microsoft Entra ID GitHub Actions Kubernetes SPIFFE Okta Developer API keys Get an API key Claude Fable 5.2 What's new in Claude Fable 5.2 Prompting Claude Fable 5.2 Claude Fable 5.2 and Cla
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-22T18:06:55+00:00
+🛰 Claude API release notes — 5 new
+🔥 We’ve launched Resumable Messages in beta with the resumption-2026-10-08
+🔥 beta header. A response that stops at max_tokens
+🔥 can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages .
+• December 22, 2026
+• , at the server timeout, or with pause_turn
+↗ https://docs.claude.com/en/release-notes/api
