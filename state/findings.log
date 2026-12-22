@@ -9438,3 +9438,13 @@
 === 2026-12-22T14:51:23+00:00
 🛰 AI company blogs — 1 new
 • Opening an OpenAI Office in Canada  https://openai.com/index/opening-an-openai-office-in-canada
+
+=== 2026-12-22T15:06:19+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T15:06:57+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Fix] http_server: Warm DeepSeek-V4.1 images with CUDA encoder replay (#55004)  https://github.com/sgl-project/sglang/commit/e3ed0cc4c3711888f769ca47c1b1e08dfeda634b
+• [sgl-project/sglang] [Fix] [NVIDIA] qsa: Serve Qwen3.8 SM121 sparse decode at TP4/TP8 and past the KDA contract (#56782)  https://github.com/sgl-project/sglang/commit/26216445bdd08fbe67fd54133e7e00cc2e82cc3e
