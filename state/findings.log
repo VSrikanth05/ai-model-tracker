@@ -9041,3 +9041,24 @@
 • tool returns a 400 error there. On Amazon Bedrock, computer_20251124
 • keeps working.
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-22T00:06:00+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: out $0.6/M → out $0.46/M
+🔥 💲 z-ai/glm-5.3-flash: in $0.042/M → in $0.11/M; out $0.184/M → out $0.6/M
+• 💲 ~deepseek/deepseek-flash-latest: out $0.6/M → out $0.46/M
+• 💲 ~z-ai/glm-flash-latest: in $0.042/M → in $0.11/M; out $0.184/M → out $0.6/M
+• 💲 openai/gpt-oss-120b: in $0.037/M → in $0.09/M; out $0.17/M → out $0.36/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-22T00:06:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Perf] VLM: Take MiniMax-M3 and DeepSeek-V4.1 per-image work off the tokenizer event loop (#55746)  https://github.com/sgl-project/sglang/commit/a9475d17cb001f4367084d46a6383110a00921b0
+
+=== 2026-12-22T00:06:28+00:00
+🛰 Anthropic news — 4 new
+• December 22, 2026
+• 297
+• Piloting a speed limit on AI self-improvement
+• What we learned from holding a new frontier model back from capabilities research for 14 days.
+↗ https://www.anthropic.com/news
