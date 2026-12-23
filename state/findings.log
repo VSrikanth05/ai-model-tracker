@@ -10071,3 +10071,13 @@
 === 2026-12-23T09:06:50+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #77151 [Model] Add Hugging Face format Mistral Small 4 (Mistral4ForCausalLM) support  https://github.com/vllm-project/vllm/pull/77151
+
+=== 2026-12-23T09:20:57+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 💲 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex: out $0.3/M → out $0.6/M
+🔥 💲 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot: out $0.15/M → out $0.3/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-23T09:21:23+00:00
+🛰 GitHub model commits — 1 new
+• [BerriAI/litellm] fix(cost-map): reprice fireworks deepseek v4.1 flash 1214 flex rows to the billed rate (#60857)  https://github.com/BerriAI/litellm/commit/abdf25acb460413e58d3f553bc3e4a8ea0253580

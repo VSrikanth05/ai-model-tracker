@@ -38026,7 +38026,7 @@
  ],
  "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex": [
   "7.5e-08",
-  "3e-07",
+  "6e-07",
   "1048576"
  ],
  "cohere/parse-v5.1": [
@@ -38151,7 +38151,7 @@
  ],
  "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot": [
   "3.75e-08",
-  "1.5e-07",
+  "3e-07",
   "1048576"
  ],
  "vertex_ai/gemini-helium": [
