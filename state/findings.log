@@ -10097,3 +10097,10 @@
 • 💲 ~deepseek/deepseek-pro-latest: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
 • 💲 google/gemma-3-4b-it: in $0.05/M → in $0.04/M; out $0.1/M → out $0.05/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T10:36:13+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] PR #77177 [Recipe] Add a Qwen4-35B-A3B FP8 preset for 16K prompts on two B300s  https://github.com/vllm-project/vllm/pull/77177
+🔥 [sgl-project/sglang] PR #60889 [Perf] [AMD] deepseek-v4.1: Run the token-parallel prefill MoE on each rank's own rows (opt-in, gfx950)  https://github.com/sgl-project/sglang/pull/60889
+🔥 [sgl-project/sglang] PR #60885 [Fix] [AMD] dsa: Default GLM-5.3-Flash to TileLang on ROCm  https://github.com/sgl-project/sglang/pull/60885
+• [vllm-project/vllm] PR #77178 [Recipe] Mark Rust frontend unsupported for Mistral 5 Flash  https://github.com/vllm-project/vllm/pull/77178
