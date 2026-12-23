@@ -9992,3 +9992,12 @@
 === 2026-12-23T06:21:26+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #77100 [HiSparse][Attention] Share KV preparation across sparse MLA and Qwen4 QSA  https://github.com/vllm-project/vllm/pull/77100
+
+=== 2026-12-23T06:35:57+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.6  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.6
+
+=== 2026-12-23T06:36:18+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #60812 [Fix] [NPU] qwen4: Support FP8 embedding lookup and dispatch paired KV fake quantization and grouped RMSNorm  https://github.com/sgl-project/sglang/pull/60812
+• [vllm-project/vllm] [Perf] [Qwen 3.5] [XPU] Support sequence parallelism with Fused AG-GEMM/GEMM-RS for MoE (#73110)  https://github.com/vllm-project/vllm/commit/2a1d0f6d190bb2c3d9fd1436abf556d659407ca3
