@@ -9898,3 +9898,18 @@
 === 2026-12-23T03:36:31+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #60774 [Docs] Complete DeepSeek V4.1 A3 launch setup  https://github.com/sgl-project/sglang/pull/60774
+
+=== 2026-12-23T03:51:27+00:00
+🛰 npm CLI packages — 1 new
+🔥 @anthropic-ai/claude-code latest → 2.1.357  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.357
+
+=== 2026-12-23T03:51:50+00:00
+🛰 Claude models overview — 1 new
+🔥 App Attest Workload Identity Federation Manage with the Admin API WIF reference AWS Use WIF with Google Cloud Microsoft Entra ID GitHub Actions Kubernetes SPIFFE Okta Developer API keys Get an API key Claude Fable 5.2 What's new in Claude Fable 5.2 Prompting Claude Fable 5.2 Claude Fable 5.2 and Cla
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-23T03:51:52+00:00
+🛰 Claude API release notes — 2 new
+🔥 In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed
+• . It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Troubleshooting structured outputs and Nonstandard keywords .
+↗ https://docs.claude.com/en/release-notes/api
