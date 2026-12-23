@@ -9924,3 +9924,7 @@
 🛰 Claude models overview — 1 new
 🔥 App Attest Workload Identity Federation Manage with the Admin API WIF reference AWS Use WIF with Google Cloud Microsoft Entra ID GitHub Actions Kubernetes SPIFFE Okta Developer API keys Get an API key Claude Fable 5.2 What's new in Claude Fable 5.2 Prompting Claude Fable 5.2 Claude Fable 5.2 and Cla
 ↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-23T04:21:31+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Feat] [NPU] deepseek-v4.1: Support encoder and decoder SWA bounded replay for A5 (#53720)  https://github.com/sgl-project/sglang/commit/c74f8ed0f5ae1b63d6207a1ad274ff438373370a
