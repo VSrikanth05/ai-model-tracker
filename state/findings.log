@@ -10006,3 +10006,13 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #60817 [Perf] [AMD] moe: add gfx1151 INT4 W4A16 Triton config for Qwen4 E=256  https://github.com/sgl-project/sglang/pull/60817
 • [sgl-project/sglang] [Doc] [NPU] cookbook: Add Ascend A3 deployment scenarios for DeepSeek-v3.2 (#49167)  https://github.com/sgl-project/sglang/commit/ce6bdd8f81102b94b99f4023da4e6db184477971
+
+=== 2026-12-23T07:06:04+00:00
+🛰 Hugging Face new repos — 1 new
+• nvidia/ADEPT  https://huggingface.co/nvidia/ADEPT
+
+=== 2026-12-23T07:06:27+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #77116 [Perf][ROCm][Qwen4Exp] Share QSA top-k buffer across layers and zero only padded rows  https://github.com/vllm-project/vllm/pull/77116
+• [anomalyco/opencode] docs(console): deprecate DeepSeek V4 Pro (#75552)  https://github.com/anomalyco/opencode/commit/c82f824e7f849e429d5377328f6524f2c47781c3
+• [anomalyco/opencode] PR #75552 docs(console): deprecate DeepSeek V4 Pro  https://github.com/anomalyco/opencode/pull/75552
