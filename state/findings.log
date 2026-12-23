@@ -10056,3 +10056,9 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #77143 [Bugfix][DeepSeek-V4.1] Zero-initialize compressor latent buffer for unwritten rows  https://github.com/vllm-project/vllm/pull/77143
 • [sgl-project/sglang] [Feat] [NPU] moe: Support A5 W4A4 in native MegaMoE with 1M context (#48923)  https://github.com/sgl-project/sglang/commit/685d644f08029e430733bcb690c6a76f43ccc927
+
+=== 2026-12-23T08:51:21+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #77145 [Bugfix][PCP][DeepSeek-V4.1] Align sparse SWA decode/prefill split with indexer under PCP  https://github.com/vllm-project/vllm/pull/77145
+🔥 [sgl-project/sglang] PR #60854 [Feat] Add GPU support for Qwen4-DSpine2 speculative decoding  https://github.com/sgl-project/sglang/pull/60854
+• [BerriAI/litellm] PR #60857 fix(cost-map): reprice fireworks deepseek v4.1 flash 1214 flex rows to the billed rate  https://github.com/BerriAI/litellm/pull/60857
