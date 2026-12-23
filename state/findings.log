@@ -10169,3 +10169,19 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] PR #77216 [Bugfix][Rust Frontend] Accept a leading "type" key in Llama 3 JSON tool calls  https://github.com/vllm-project/vllm/pull/77216
 • [sgl-project/sglang] PR #60936 [Perf] [NVIDIA] attention: Optimize DeepSeek V4 sparse MLA on SM120  https://github.com/sgl-project/sglang/pull/60936
+
+=== 2026-12-23T13:20:54+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.019/M → in $0.15/M; out $0.13/M → out $0.6/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.019/M → in $0.15/M; out $0.13/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T13:20:58+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.9  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.9
+
+=== 2026-12-23T13:21:35+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] PR #60943 [Docs] Add GLM-5.4 recipes for NVIDIA, AMD, TPU7x, and T-HEAD Zhenwu PPU  https://github.com/sgl-project/sglang/pull/60943
+🔥 [sgl-project/sglang] PR #60939 [Perf] dsv4: Fuse the DeepSeek-V4.1 vision MLP activation and pack aligner patches directly  https://github.com/sgl-project/sglang/pull/60939
+🔥 [sgl-project/sglang] PR #60938 [Perf] multimodal: Keep DeepSeek-V4.1 image pixels in HWC until materialization  https://github.com/sgl-project/sglang/pull/60938
