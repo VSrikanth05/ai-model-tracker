@@ -10135,3 +10135,28 @@
 🛰 GitHub model commits — 2 new
 • [sgl-project/sglang] PR #60921 [Fix] qwen_audio: Support several audio clips in one Qwen2-Audio prompt  https://github.com/sgl-project/sglang/pull/60921
 • [sgl-project/sglang] PR #60920 [Fix] multimodal: Pass the frame rate of Qwen2.5-VL videos to the HF processor  https://github.com/sgl-project/sglang/pull/60920
+
+=== 2026-12-23T12:36:00+00:00
+🛰 LiteLLM model prices — 33 new
+🔥 coreweave/Qwen/Qwen4-35B-A3B  [in $0.06/M, out $0.36/M, 1.05M ctx]
+🔥 coreweave/deepseek-ai/DeepSeek-V4-Flash-0731  [in $0.06/M, out $0.18/M, 262K ctx]
+🔥 coreweave/deepseek-ai/DeepSeek-V4-Pro-0813  [in $1.27/M, out $3.96/M, 1.05M ctx]
+🔥 coreweave/deepseek-ai/DeepSeek-V4.1-Flash  [in $0.13/M, out $0.59/M, 1.05M ctx]
+🔥 coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1017  [in $0.3/M, out $0.6/M, 1.05M ctx]
+🔥 coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1214  [in $0.15/M, out $0.6/M, 1.05M ctx]
+🔥 coreweave/moonshotai/Kimi-K2.6  [in $0.65/M, out $3.41/M, 262K ctx]
+🔥 coreweave/moonshotai/Kimi-K2.7-Code  [in $0.6/M, out $3/M, 262K ctx]
+🔥 coreweave/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B  [in $0.5/M, out $2.15/M, 262K ctx]
+🔥 coreweave/zai-org/GLM-5.2  [in $0.62/M, out $2.42/M, 1.05M ctx]
+🔥 coreweave/zai-org/GLM-5.3  [in $0.75/M, out $3/M, 1.05M ctx]
+🔥 coreweave/zai-org/GLM-5.3-Flash  [in $0.12/M, out $0.38/M, 1.05M ctx]
+🔥 💲 wandb/deepseek-ai/DeepSeek-V4-Flash-0731: in $0.13/M → in $0.06/M; out $0.27/M → out $0.18/M
+🔥 💲 wandb/zai-org/GLM-5.2: 262K ctx → 1.05M ctx
+🔥 💲 wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017: out $1.2/M → out $0.6/M
+…and 18 more
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-23T12:36:39+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Test] [NPU] glm5.3-flash: drop TORCH_TRANSFER_TO_NPU (#60829)  https://github.com/sgl-project/sglang/commit/a5a652eefff36150465eccbeebd490d4aea1fdfe
+🔥 [sgl-project/sglang] PR #60922 Add Day-0 support for GLM-5.4  https://github.com/sgl-project/sglang/pull/60922

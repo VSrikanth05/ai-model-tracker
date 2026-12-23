@@ -16112,12 +16112,12 @@
  "wandb/openai/gpt-oss-120b": [
   "3e-08",
   "1.7e-07",
-  "131000"
+  "131072"
  ],
  "wandb/openai/gpt-oss-20b": [
   "3e-08",
   "1.3e-07",
-  "131000"
+  "131072"
  ],
  "wandb/moonshotai/Kimi-K2.5": [
   "6e-07",
@@ -16127,12 +16127,12 @@
  "wandb/meta-llama/Llama-3.1-8B-Instruct": [
   "2.2e-07",
   "2.2e-07",
-  "128000"
+  "131072"
  ],
  "wandb/deepseek-ai/DeepSeek-V3.1": [
   "5e-07",
   "1.5e-06",
-  "128000"
+  "161000"
  ],
  "wandb/meta-llama/Llama-3.3-70B-Instruct": [
   "7.1e-07",
@@ -20195,9 +20195,9 @@
   "1049000"
  ],
  "wandb/deepseek-ai/DeepSeek-V4-Flash-0731": [
-  "1.3e-07",
-  "2.7e-07",
-  "262000"
+  "6e-08",
+  "1.8e-07",
+  "262144"
  ],
  "wandb/deepseek-ai/DeepSeek-V4-Pro": [
   "1.15e-06",
@@ -20207,7 +20207,7 @@
  "wandb/google/gemma-4-31B-it": [
   "1e-07",
   "3.4e-07",
-  "262000"
+  "262144"
  ],
  "wandb/ibm-granite/granite-4.1-8b": [
   "5e-08",
@@ -20227,27 +20227,27 @@
  "wandb/MiniMaxAI/MiniMax-M3": [
   "2.3e-07",
   "9.6e-07",
-  "262000"
+  "262144"
  ],
  "wandb/moonshotai/Kimi-K2.7-Code": [
   "6e-07",
   "3e-06",
-  "262000"
+  "262144"
  ],
  "wandb/moonshotai/Kimi-K2.6": [
   "6.5e-07",
   "3.41e-06",
-  "262000"
+  "262144"
  ],
  "wandb/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B": [
-  "7e-08",
-  "2e-07",
-  "262000"
+  "5e-08",
+  "1.6e-07",
+  "262144"
  ],
  "wandb/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B": [
   "5e-07",
   "2.15e-06",
-  "262000"
+  "262144"
  ],
  "wandb/OpenPipe/Qwen3-14B-Instruct": [
   "5e-08",
@@ -20255,14 +20255,14 @@
   "32800"
  ],
  "wandb/Qwen/Qwen3.8-27B": [
-  "4e-07",
-  "3e-06",
-  "262000"
+  "2e-07",
+  "1.25e-06",
+  "262144"
  ],
  "wandb/Qwen/Qwen3.6-35B-A3B": [
   "1e-07",
   "8.9e-07",
-  "262000"
+  "262144"
  ],
  "wandb/Qwen/Qwen3.6-27B": [
   "6e-07",
@@ -20280,19 +20280,19 @@
   "262000"
  ],
  "wandb/deepseek-ai/DeepSeek-V4-Pro-0813": [
-  "1.31e-06",
+  "1.27e-06",
   "3.96e-06",
-  "1049000"
+  "1048576"
  ],
  "wandb/ibm-granite/granite-4.2-8b": [
   "6e-08",
   "1.5e-07",
-  "131000"
+  "131072"
  ],
  "wandb/zai-org/GLM-5.2": [
   "6.2e-07",
   "2.42e-06",
-  "262000"
+  "1048576"
  ],
  "deepinfra/openai/gpt-oss-120b-Turbo": [
   "1.5e-07",
@@ -22957,17 +22957,17 @@
  "wandb/deepseek-ai/DeepSeek-V4.1-Flash": [
   "1.3e-07",
   "5.9e-07",
-  "1049000"
+  "1048576"
  ],
  "wandb/google/gemma-4-26B-A4B-it": [
   "1e-07",
   "3e-07",
-  "262000"
+  "262144"
  ],
  "wandb/zai-org/GLM-5.3-Flash": [
   "1.2e-07",
   "3.8e-07",
-  "1049000"
+  "1048576"
  ],
  "moonshotai.kimi-k3": [
   "3.3e-06",
@@ -24197,7 +24197,7 @@
  "wandb/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B": [
   "1.5e-07",
   "4.7e-07",
-  "1049000"
+  "1048576"
  ],
  "together_ai/reflection/Beam-1.0-501B-A23B": [
   "4e-07",
@@ -24295,14 +24295,14 @@
   "1048576"
  ],
  "wandb/reflection/Beam-1.0-501B-A23B": [
-  "3e-07",
+  "2.6e-07",
   "1e-06",
-  "1049000"
+  "1048576"
  ],
  "wandb/zai-org/GLM-5.3": [
   "7.5e-07",
   "3e-06",
-  "1049000"
+  "1048576"
  ],
  "azure_ai/MAI-Code-1.1-Flash": [
   "2e-07",
@@ -26566,8 +26566,8 @@
  ],
  "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017": [
   "3e-07",
-  "1.2e-06",
-  "1049000"
+  "6e-07",
+  "1048576"
  ],
  "azure_ai/cohere-rerank-v5-pro": [
   "5e-08",
@@ -38227,7 +38227,7 @@
  "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214": [
   "1.5e-07",
   "6e-07",
-  "1049000"
+  "1048576"
  ],
  "runwayml/muse_image_2": [
   null,
@@ -38563,5 +38563,135 @@
   null,
   null,
   null
+ ],
+ "coreweave/MiniMaxAI/MiniMax-M3": [
+  "2.3e-07",
+  "9.6e-07",
+  "262144"
+ ],
+ "coreweave/Qwen/Qwen3.6-35B-A3B": [
+  "1e-07",
+  "8.9e-07",
+  "262144"
+ ],
+ "coreweave/Qwen/Qwen3.8-27B": [
+  "2e-07",
+  "1.25e-06",
+  "262144"
+ ],
+ "coreweave/Qwen/Qwen4-35B-A3B": [
+  "6e-08",
+  "3.6e-07",
+  "1048576"
+ ],
+ "coreweave/deepseek-ai/DeepSeek-V3.1": [
+  "5e-07",
+  "1.5e-06",
+  "161000"
+ ],
+ "coreweave/deepseek-ai/DeepSeek-V4-Flash-0731": [
+  "6e-08",
+  "1.8e-07",
+  "262144"
+ ],
+ "coreweave/deepseek-ai/DeepSeek-V4-Pro-0813": [
+  "1.27e-06",
+  "3.96e-06",
+  "1048576"
+ ],
+ "coreweave/deepseek-ai/DeepSeek-V4.1-Flash": [
+  "1.3e-07",
+  "5.9e-07",
+  "1048576"
+ ],
+ "coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1017": [
+  "3e-07",
+  "6e-07",
+  "1048576"
+ ],
+ "coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1214": [
+  "1.5e-07",
+  "6e-07",
+  "1048576"
+ ],
+ "coreweave/google/gemma-4-26B-A4B-it": [
+  "1e-07",
+  "3e-07",
+  "262144"
+ ],
+ "coreweave/google/gemma-4-31B-it": [
+  "1e-07",
+  "3.4e-07",
+  "262144"
+ ],
+ "coreweave/ibm-granite/granite-4.2-8b": [
+  "6e-08",
+  "1.5e-07",
+  "131072"
+ ],
+ "coreweave/meta-llama/Llama-3.1-8B-Instruct": [
+  "2.2e-07",
+  "2.2e-07",
+  "131072"
+ ],
+ "coreweave/meta-llama/Llama-3.3-70B-Instruct": [
+  "7.1e-07",
+  "7.1e-07",
+  "128000"
+ ],
+ "coreweave/moonshotai/Kimi-K2.6": [
+  "6.5e-07",
+  "3.41e-06",
+  "262144"
+ ],
+ "coreweave/moonshotai/Kimi-K2.7-Code": [
+  "6e-07",
+  "3e-06",
+  "262144"
+ ],
+ "coreweave/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B": [
+  "5e-07",
+  "2.15e-06",
+  "262144"
+ ],
+ "coreweave/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B": [
+  "5e-08",
+  "1.6e-07",
+  "262144"
+ ],
+ "coreweave/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B": [
+  "1.5e-07",
+  "4.7e-07",
+  "1048576"
+ ],
+ "coreweave/openai/gpt-oss-120b": [
+  "3e-08",
+  "1.7e-07",
+  "131072"
+ ],
+ "coreweave/openai/gpt-oss-20b": [
+  "3e-08",
+  "1.3e-07",
+  "131072"
+ ],
+ "coreweave/reflection/Beam-1.0-501B-A23B": [
+  "2.6e-07",
+  "1e-06",
+  "1048576"
+ ],
+ "coreweave/zai-org/GLM-5.2": [
+  "6.2e-07",
+  "2.42e-06",
+  "1048576"
+ ],
+ "coreweave/zai-org/GLM-5.3": [
+  "7.5e-07",
+  "3e-06",
+  "1048576"
+ ],
+ "coreweave/zai-org/GLM-5.3-Flash": [
+  "1.2e-07",
+  "3.8e-07",
+  "1048576"
  ]
 }
