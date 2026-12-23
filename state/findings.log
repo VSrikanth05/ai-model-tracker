@@ -9819,3 +9819,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [BerriAI/litellm] fix(cost-map): price databricks Unity Gateway Claude Opus 5.6, Claude Sonnet 5.6, and Gemini Helium at the published Databricks rates (#60776)  https://github.com/BerriAI/litellm/commit/920ab0e7fd924fc1bd1d88362be46276481cdc81
 • [vllm-project/vllm] PR #76985 [Bugfix] Compute Gemma3n per-layer embeddings for text-only CausalLM  https://github.com/vllm-project/vllm/pull/76985
+
+=== 2026-12-23T01:36:17+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Feat] [NPU] GLM-5.3-Flash: Add model support and route DSA attention path on Ascend (#57060)  https://github.com/sgl-project/sglang/commit/511e5c9f809ae66c0ee70c7860cf203526b2f9f8
+🔥 [sgl-project/sglang] PR #60692 [Feat] [NPU] deepseek-v4: Support BF16 rollouts on Ascend 950  https://github.com/sgl-project/sglang/pull/60692
