@@ -10040,3 +10040,10 @@
 === 2026-12-23T07:36:39+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #60833 [Doc] [AMD] cookbook: Add DeepSeek-V4.1-Flash MI355X DEP8 AgentX recipe  https://github.com/sgl-project/sglang/pull/60833
+
+=== 2026-12-23T08:06:58+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] PR #77136 [Recipe] Qwen4-35B-A3B: add official FP8 on Hygon BW1100 144 GB  https://github.com/vllm-project/vllm/pull/77136
+🔥 [vllm-project/vllm] PR #77134 [ROCm][Perf][Qwen4-35B-A3B] Capture prefill CUDA graphs up to 2560 tokens on gfx942  https://github.com/vllm-project/vllm/pull/77134
+🔥 [sgl-project/sglang] [CI] [NPU] test: Enable HiSparse for GLM-5.3 PCP accuracy case (#60751)  https://github.com/sgl-project/sglang/commit/d9b007aaf02cb6a7c9fa25077d869ab62bd9aeb1
+• [vllm-project/vllm] PR #77137 [Perf] Optimize DeepSeek V4.1 decode on Hopper with faster TopK selection and index reuse  https://github.com/vllm-project/vllm/pull/77137
