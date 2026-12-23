@@ -10233,3 +10233,7 @@
 • [vllm-project/vllm] PR #77251 [Bugfix][Model] Load Gemma 3 text classification checkpoints  https://github.com/vllm-project/vllm/pull/77251
 • [vllm-project/vllm] PR #77249 [Bugfix][Rust Frontend] Parse Llama 3.3 tool calls that start with "type": "function"  https://github.com/vllm-project/vllm/pull/77249
 • [openclaw/openclaw] PR #231337 feat(abliteration): offer Arlen-1 and Flash v2 and discover new models  https://github.com/openclaw/openclaw/pull/231337
+
+=== 2026-12-23T15:36:19+00:00
+🛰 GitHub model commits — 1 new
+• [huggingface/transformers] Add Qwen2 to the GGUF loading path (#51772)  https://github.com/huggingface/transformers/commit/b486c733bb3f5c921c3121ad123d7ea4ce727b98
