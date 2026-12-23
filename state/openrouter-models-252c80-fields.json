@@ -590,8 +590,8 @@
   "1048576"
  ],
  "~deepseek/deepseek-flash-latest": [
-  "0.000000019",
-  "0.00000013",
+  "0.0000003",
+  "0.0000012",
   "1048576"
  ],
  "~deepseek/deepseek-flash-latest:tee": [
@@ -2420,8 +2420,8 @@
   "1048576"
  ],
  "deepseek/deepseek-v4.1-flash-1214": [
-  "0.000000019",
-  "0.00000013",
+  "0.0000003",
+  "0.0000012",
   "1048576"
  ],
  "deepseek/deepseek-v4.1-flash-1214:batch": [

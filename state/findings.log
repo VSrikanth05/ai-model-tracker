@@ -9982,3 +9982,13 @@
 • 💲 ~deepseek/deepseek-pro-latest: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
 • 💲 google/gemma-4-26b-a4b-it: in $0.06375/M → in $0.075/M; out $0.1913/M → out $0.225/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T06:20:57+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.019/M → in $0.3/M; out $0.13/M → out $1.2/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.019/M → in $0.3/M; out $0.13/M → out $1.2/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T06:21:26+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #77100 [HiSparse][Attention] Share KV preparation across sparse MLA and Qwen4 QSA  https://github.com/vllm-project/vllm/pull/77100
