@@ -10125,3 +10125,13 @@
 === 2026-12-23T12:06:30+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #60919 [Fix] lang: Match Gemma 4, Granite 3 and Janus chat formats  https://github.com/sgl-project/sglang/pull/60919
+
+=== 2026-12-23T12:20:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-3-4b-it: in $0.04/M → in $0.05/M; out $0.05/M → out $0.1/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T12:21:16+00:00
+🛰 GitHub model commits — 2 new
+• [sgl-project/sglang] PR #60921 [Fix] qwen_audio: Support several audio clips in one Qwen2-Audio prompt  https://github.com/sgl-project/sglang/pull/60921
+• [sgl-project/sglang] PR #60920 [Fix] multimodal: Pass the frame rate of Qwen2.5-VL videos to the HF processor  https://github.com/sgl-project/sglang/pull/60920
