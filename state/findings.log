@@ -9933,3 +9933,13 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #77080 [Model][SpecDecode] Add hc_raw aux_hidden_state option for Qwen4 MTP extraction  https://github.com/vllm-project/vllm/pull/77080
 🔥 [sgl-project/sglang] PR #60784 [Fix] [Ascend] glm5_next: Align BF16 prefill and decode for deterministic inference  https://github.com/sgl-project/sglang/pull/60784
+
+=== 2026-12-23T04:50:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 thinkingmachines/inkling-2-mini: in $0.02475/M → in $0.06/M; out $0.099/M → out $0.24/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T04:51:26+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] PR #60824 fix(cost-map): raise fireworks qwen4-max context window to 1048576  https://github.com/BerriAI/litellm/pull/60824
+• [sgl-project/sglang] PR #60789 [Fix] minicpmo: Load MiniCPM-o 4.5 on its Qwen3 backbone with its own chat template  https://github.com/sgl-project/sglang/pull/60789
