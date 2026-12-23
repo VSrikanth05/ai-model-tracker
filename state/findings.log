@@ -10160,3 +10160,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Test] [NPU] glm5.3-flash: drop TORCH_TRANSFER_TO_NPU (#60829)  https://github.com/sgl-project/sglang/commit/a5a652eefff36150465eccbeebd490d4aea1fdfe
 🔥 [sgl-project/sglang] PR #60922 Add Day-0 support for GLM-5.4  https://github.com/sgl-project/sglang/pull/60922
+
+=== 2026-12-23T12:51:17+00:00
+🛰 GitHub model commits — 1 new
+🔥 [huggingface/transformers] PR #52355 Add GLM-5.4  https://github.com/huggingface/transformers/pull/52355
