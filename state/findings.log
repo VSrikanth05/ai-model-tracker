@@ -10242,3 +10242,7 @@
 🛰 OpenRouter models — 1 new
 🔥 💲 z-ai/glm-5.1: in $0.966/M → in $1.25/M; out $3.036/M → out $4/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T16:06:39+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #77267 [Recipe] Mistral 5 NemoChonk Flash on 4x RTX PRO 6000  https://github.com/vllm-project/vllm/pull/77267
