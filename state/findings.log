@@ -10051,3 +10051,8 @@
 === 2026-12-23T08:21:31+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Rust Frontend][Multimodal] Replace Qwen3-VL's outer video markers (#76863)  https://github.com/vllm-project/vllm/commit/74d0d71caa453e2b60356c05babe14874c43f533
+
+=== 2026-12-23T08:36:31+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #77143 [Bugfix][DeepSeek-V4.1] Zero-initialize compressor latent buffer for unwritten rows  https://github.com/vllm-project/vllm/pull/77143
+• [sgl-project/sglang] [Feat] [NPU] moe: Support A5 W4A4 in native MegaMoE with 1M context (#48923)  https://github.com/sgl-project/sglang/commit/685d644f08029e430733bcb690c6a76f43ccc927
