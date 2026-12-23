@@ -9913,3 +9913,14 @@
 🔥 In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed
 • . It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Troubleshooting structured outputs and Nonstandard keywords .
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-23T04:05:56+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+• 💲 ~deepseek/deepseek-pro-latest: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T04:06:28+00:00
+🛰 Claude models overview — 1 new
+🔥 App Attest Workload Identity Federation Manage with the Admin API WIF reference AWS Use WIF with Google Cloud Microsoft Entra ID GitHub Actions Kubernetes SPIFFE Okta Developer API keys Get an API key Claude Fable 5.2 What's new in Claude Fable 5.2 Prompting Claude Fable 5.2 Claude Fable 5.2 and Cla
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
