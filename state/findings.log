@@ -10108,3 +10108,7 @@
 === 2026-12-23T10:51:20+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #77180 [ROCm][Perf] Add aiter's precompiled gfx942 MXFP4 experts for DeepSeek-V4-Pro: MoE layer 1.25-5.09x as fast  https://github.com/vllm-project/vllm/pull/77180
+
+=== 2026-12-23T11:06:26+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #77184 [XPU] Enable ReplaySSM for Qwen3.5  https://github.com/vllm-project/vllm/pull/77184
