@@ -10164,3 +10164,8 @@
 === 2026-12-23T12:51:17+00:00
 🛰 GitHub model commits — 1 new
 🔥 [huggingface/transformers] PR #52355 Add GLM-5.4  https://github.com/huggingface/transformers/pull/52355
+
+=== 2026-12-23T13:06:16+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #77216 [Bugfix][Rust Frontend] Accept a leading "type" key in Llama 3 JSON tool calls  https://github.com/vllm-project/vllm/pull/77216
+• [sgl-project/sglang] PR #60936 [Perf] [NVIDIA] attention: Optimize DeepSeek V4 sparse MLA on SM120  https://github.com/sgl-project/sglang/pull/60936
