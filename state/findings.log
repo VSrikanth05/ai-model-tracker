@@ -10016,3 +10016,17 @@
 🔥 [vllm-project/vllm] PR #77116 [Perf][ROCm][Qwen4Exp] Share QSA top-k buffer across layers and zero only padded rows  https://github.com/vllm-project/vllm/pull/77116
 • [anomalyco/opencode] docs(console): deprecate DeepSeek V4 Pro (#75552)  https://github.com/anomalyco/opencode/commit/c82f824e7f849e429d5377328f6524f2c47781c3
 • [anomalyco/opencode] PR #75552 docs(console): deprecate DeepSeek V4 Pro  https://github.com/anomalyco/opencode/pull/75552
+
+=== 2026-12-23T07:23:35+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.3/M → in $0.019/M; out $1.2/M → out $0.13/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.3/M → in $0.019/M; out $1.2/M → out $0.13/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T07:24:00+00:00
+🛰 GitHub model commits — 5 new
+🔥 [sgl-project/sglang] PR #60831 [Feat] [NPU] Support DMTP speculative decoding for Qwen4 on Ascend  https://github.com/sgl-project/sglang/pull/60831
+🔥 [sgl-project/sglang] PR #60829 [Test] [NPU] glm5.3-flash: drop TORCH_TRANSFER_TO_NPU  https://github.com/sgl-project/sglang/pull/60829
+• [huggingface/transformers] PR #52344 Qwen2.5-Omni: preserve float32 dtype for video_second_per_grid on BatchFeature.to()  https://github.com/huggingface/transformers/pull/52344
+• [anomalyco/opencode] docs(console): restore DeepSeek V4 Pro (#75554)  https://github.com/anomalyco/opencode/commit/482409f0247779837b323c983b8b1e993b479884
+• [anomalyco/opencode] PR #75554 docs(console): restore DeepSeek V4 Pro  https://github.com/anomalyco/opencode/pull/75554
