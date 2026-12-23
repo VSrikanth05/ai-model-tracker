@@ -9831,3 +9831,11 @@
 🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.3/M → in $0.034/M; out $1.2/M → out $0.46/M
 • 💲 ~deepseek/deepseek-flash-latest: in $0.3/M → in $0.034/M; out $1.2/M → out $0.46/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T02:05:56+00:00
+🛰 npm CLI packages — 1 new
+• @openai/codex latest → 0.180.0  https://www.npmjs.com/package/@openai/codex/v/0.180.0
+
+=== 2026-12-23T02:06:17+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #60711 [Perf] [NPU] multimodal: Stage DeepSeek-V4.1 image patches in shared memory  https://github.com/sgl-project/sglang/pull/60711
