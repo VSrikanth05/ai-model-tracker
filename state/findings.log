@@ -9824,3 +9824,10 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Feat] [NPU] GLM-5.3-Flash: Add model support and route DSA attention path on Ascend (#57060)  https://github.com/sgl-project/sglang/commit/511e5c9f809ae66c0ee70c7860cf203526b2f9f8
 🔥 [sgl-project/sglang] PR #60692 [Feat] [NPU] deepseek-v4: Support BF16 rollouts on Ascend 950  https://github.com/sgl-project/sglang/pull/60692
+
+=== 2026-12-23T01:50:57+00:00
+🛰 OpenRouter models — 3 new
+🔥 google/gemini-nano-banana-3:batch — Google: Nano Banana 3 (batch)  [in $0.75/M, out $3.75/M, 131K ctx]
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.3/M → in $0.034/M; out $1.2/M → out $0.46/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.3/M → in $0.034/M; out $1.2/M → out $0.46/M
+↗ https://openrouter.ai/models?order=newest
