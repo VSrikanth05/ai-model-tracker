@@ -10220,3 +10220,16 @@
 === 2026-12-23T14:51:17+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #77243 [Bugfix][Spec Decode][Attention] Honor Gemma4 draft attention_backend  https://github.com/vllm-project/vllm/pull/77243
+
+=== 2026-12-23T15:05:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T15:06:22+00:00
+🛰 GitHub model commits — 5 new
+🔥 [vllm-project/vllm] PR #77252 [ROCm] GLM-5.4  https://github.com/vllm-project/vllm/pull/77252
+🔥 [BerriAI/litellm] PR #61005 test(translation): add azure ai claude 5.6 and vertex claude fable 5.2 coverage  https://github.com/BerriAI/litellm/pull/61005
+• [vllm-project/vllm] PR #77251 [Bugfix][Model] Load Gemma 3 text classification checkpoints  https://github.com/vllm-project/vllm/pull/77251
+• [vllm-project/vllm] PR #77249 [Bugfix][Rust Frontend] Parse Llama 3.3 tool calls that start with "type": "function"  https://github.com/vllm-project/vllm/pull/77249
+• [openclaw/openclaw] PR #231337 feat(abliteration): offer Arlen-1 and Flash v2 and discover new models  https://github.com/openclaw/openclaw/pull/231337
