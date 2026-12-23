@@ -9951,3 +9951,16 @@
 === 2026-12-23T05:06:31+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] fix(cost-map): raise fireworks qwen4-max context window to 1048576 (#60824)  https://github.com/BerriAI/litellm/commit/f29c4948d0df902586fb905570e0706be06c2659
+
+=== 2026-12-23T05:20:56+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 ~moonshotai/kimi-pro-latest: in $0.2298/M → in $1.41/M; out $8.991/M → out $7.087/M
+🔥 💲 moonshotai/kimi-k3.1-pro: in $0.2298/M → in $1.41/M; out $8.991/M → out $7.087/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T05:20:58+00:00
+🛰 LiteLLM model prices — 3 new
+🔥 💲 fireworks_ai/accounts/fireworks/models/qwen4-max: 262K ctx → 1.05M ctx
+🔥 💲 fireworks_ai/accounts/fireworks/routers/qwen4-max-spot: 262K ctx → 1.05M ctx
+• fal_ai/comfy-org/tatami/image-to-material  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
