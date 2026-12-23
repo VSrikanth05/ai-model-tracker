@@ -10047,3 +10047,7 @@
 🔥 [vllm-project/vllm] PR #77134 [ROCm][Perf][Qwen4-35B-A3B] Capture prefill CUDA graphs up to 2560 tokens on gfx942  https://github.com/vllm-project/vllm/pull/77134
 🔥 [sgl-project/sglang] [CI] [NPU] test: Enable HiSparse for GLM-5.3 PCP accuracy case (#60751)  https://github.com/sgl-project/sglang/commit/d9b007aaf02cb6a7c9fa25077d869ab62bd9aeb1
 • [vllm-project/vllm] PR #77137 [Perf] Optimize DeepSeek V4.1 decode on Hopper with faster TopK selection and index reuse  https://github.com/vllm-project/vllm/pull/77137
+
+=== 2026-12-23T08:21:31+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Rust Frontend][Multimodal] Replace Qwen3-VL's outer video markers (#76863)  https://github.com/vllm-project/vllm/commit/74d0d71caa453e2b60356c05babe14874c43f533
