@@ -10001,3 +10001,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #60812 [Fix] [NPU] qwen4: Support FP8 embedding lookup and dispatch paired KV fake quantization and grouped RMSNorm  https://github.com/sgl-project/sglang/pull/60812
 • [vllm-project/vllm] [Perf] [Qwen 3.5] [XPU] Support sequence parallelism with Fused AG-GEMM/GEMM-RS for MoE (#73110)  https://github.com/vllm-project/vllm/commit/2a1d0f6d190bb2c3d9fd1436abf556d659407ca3
+
+=== 2026-12-23T06:51:17+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #60817 [Perf] [AMD] moe: add gfx1151 INT4 W4A16 Triton config for Qwen4 E=256  https://github.com/sgl-project/sglang/pull/60817
+• [sgl-project/sglang] [Doc] [NPU] cookbook: Add Ascend A3 deployment scenarios for DeepSeek-v3.2 (#49167)  https://github.com/sgl-project/sglang/commit/ce6bdd8f81102b94b99f4023da4e6db184477971
