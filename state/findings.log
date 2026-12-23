@@ -9928,3 +9928,8 @@
 === 2026-12-23T04:21:31+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Feat] [NPU] deepseek-v4.1: Support encoder and decoder SWA bounded replay for A5 (#53720)  https://github.com/sgl-project/sglang/commit/c74f8ed0f5ae1b63d6207a1ad274ff438373370a
+
+=== 2026-12-23T04:36:27+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #77080 [Model][SpecDecode] Add hc_raw aux_hidden_state option for Qwen4 MTP extraction  https://github.com/vllm-project/vllm/pull/77080
+🔥 [sgl-project/sglang] PR #60784 [Fix] [Ascend] glm5_next: Align BF16 prefill and decode for deterministic inference  https://github.com/sgl-project/sglang/pull/60784
