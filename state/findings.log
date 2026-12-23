@@ -9969,3 +9969,9 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #60796 [Refactor] [NPU] deepseek-v4.1: Share bounded replay window allocation and sizing  https://github.com/sgl-project/sglang/pull/60796
 🔥 [BerriAI/litellm] fix(cost-map): stop sending between_tools to Bedrock GovCloud and India Sonnet 5.6 (#60394)  https://github.com/BerriAI/litellm/commit/16a106c89cf75991fbcb2462b02f2bca68c54dd0
+
+=== 2026-12-23T05:51:12+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.034/M → in $0.019/M; out $0.46/M → out $0.13/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.034/M → in $0.019/M; out $0.46/M → out $0.13/M
+↗ https://openrouter.ai/models?order=newest
