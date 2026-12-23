@@ -9756,3 +9756,21 @@
 🛰 Anthropic news — 1 new
 • December 23, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-23T00:20:56+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 openai/gpt-5.6-sol: out $30/M → out $33/M
+🔥 💲 z-ai/glm-5.2: out $2.42/M → out $1.769/M
+• 💲 qwen/qwen3.5-35b-a3b: in $0.065/M → in $0.15/M; out $0.75/M → out $1/M
+• 💲 google/gemma-3-27b-it: out $0.45/M → out $0.16/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T00:20:59+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.3  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.3
+
+=== 2026-12-23T00:21:30+00:00
+🛰 GitHub model commits — 3 new
+• [vllm-project/vllm] [Bugfix][Mistral5] Replace B300 MoE tactics that can hang in FlashInfer (#76945)  https://github.com/vllm-project/vllm/commit/06d5e66d4671a8bfe95ee7728cfe5bfd85f90a12
+• [vllm-project/vllm] [Perf][Mistral5] FlashInfer MoE tactics for Flash on B200 (#76631)  https://github.com/vllm-project/vllm/commit/29b2c5d3c330da04f1cc315b6fac4770cbee2089
+• [ollama/ollama] integration: use the default temperature for Qwen 3.5 2B chat tests (#20784)  https://github.com/ollama/ollama/commit/4594b8afa0b82a8ba7eccb87d53c16a7a65ef0af
