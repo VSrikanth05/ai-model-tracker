@@ -9814,3 +9814,8 @@
 🛰 Claude API release notes — 1 new
 • . It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Structured outputs on later models .
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-23T01:21:19+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] fix(cost-map): price databricks Unity Gateway Claude Opus 5.6, Claude Sonnet 5.6, and Gemini Helium at the published Databricks rates (#60776)  https://github.com/BerriAI/litellm/commit/920ab0e7fd924fc1bd1d88362be46276481cdc81
+• [vllm-project/vllm] PR #76985 [Bugfix] Compute Gemma3n per-layer embeddings for text-only CausalLM  https://github.com/vllm-project/vllm/pull/76985
