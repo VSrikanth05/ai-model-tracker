@@ -10062,3 +10062,12 @@
 🔥 [vllm-project/vllm] PR #77145 [Bugfix][PCP][DeepSeek-V4.1] Align sparse SWA decode/prefill split with indexer under PCP  https://github.com/vllm-project/vllm/pull/77145
 🔥 [sgl-project/sglang] PR #60854 [Feat] Add GPU support for Qwen4-DSpine2 speculative decoding  https://github.com/sgl-project/sglang/pull/60854
 • [BerriAI/litellm] PR #60857 fix(cost-map): reprice fireworks deepseek v4.1 flash 1214 flex rows to the billed rate  https://github.com/BerriAI/litellm/pull/60857
+
+=== 2026-12-23T09:06:06+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-3-4b-it: in $0.04/M → in $0.05/M; out $0.05/M → out $0.1/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T09:06:50+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #77151 [Model] Add Hugging Face format Mistral Small 4 (Mistral4ForCausalLM) support  https://github.com/vllm-project/vllm/pull/77151
