@@ -10191,3 +10191,8 @@
 🔥 [vllm-project/vllm] PR #77221 [Recipes] Add GLM-5.4 (MXFP8) for Blackwell and AMD Instinct MI350X / MI355X  https://github.com/vllm-project/vllm/pull/77221
 🔥 [vllm-project/vllm] PR #77220 [Model Support] GLM-5.4  https://github.com/vllm-project/vllm/pull/77220
 🔥 [sgl-project/sglang] [Doc] cookbook: Add GLM-5.4 recipes for NVIDIA, AMD, TPU7x, and T-HEAD Zhenwu PPU (#60943)  https://github.com/sgl-project/sglang/commit/a75b22ce225defa675fdb1bbc44a8ab665cff96b
+
+=== 2026-12-23T13:51:44+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] [Recipes] Add GLM-5.4 (MXFP8) for Blackwell and AMD Instinct MI350X / MI355X (#77221)  https://github.com/vllm-project/vllm/commit/65e3fb3084bb90f48282fb451ad2c28285c79b9d
+🔥 [vllm-project/vllm] PR #77223 [Perf][Kernel] Fuse Qwen4 TP2 all-reduce with HC combine and RMSNorm on Blackwell  https://github.com/vllm-project/vllm/pull/77223
