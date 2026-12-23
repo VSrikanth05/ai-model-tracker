@@ -10030,3 +10030,9 @@
 • [huggingface/transformers] PR #52344 Qwen2.5-Omni: preserve float32 dtype for video_second_per_grid on BatchFeature.to()  https://github.com/huggingface/transformers/pull/52344
 • [anomalyco/opencode] docs(console): restore DeepSeek V4 Pro (#75554)  https://github.com/anomalyco/opencode/commit/482409f0247779837b323c983b8b1e993b479884
 • [anomalyco/opencode] PR #75554 docs(console): restore DeepSeek V4 Pro  https://github.com/anomalyco/opencode/pull/75554
+
+=== 2026-12-23T07:25:37+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 ~moonshotai/kimi-pro-latest: in $1.41/M → in $0.3/M; out $7.087/M → out $8/M
+🔥 💲 moonshotai/kimi-k3.1-pro: in $1.41/M → in $0.3/M; out $7.087/M → out $8/M
+↗ https://openrouter.ai/models?order=newest
