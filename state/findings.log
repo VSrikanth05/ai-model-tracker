@@ -10121,3 +10121,7 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] [Bugfix][Spec Decode] Fail when a Qwen3.5 MTP checkpoint has no mtp.* weights (#68286)  https://github.com/vllm-project/vllm/commit/62c3bfea93fbdd20f88506ea1be9ddcc7f6f4c3c
 • [huggingface/transformers] PR #52351 Enable Liger RMSNorm for Gemma 3 and Qwen3.5 inference  https://github.com/huggingface/transformers/pull/52351
+
+=== 2026-12-23T12:06:30+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #60919 [Fix] lang: Match Gemma 4, Granite 3 and Janus chat formats  https://github.com/sgl-project/sglang/pull/60919
