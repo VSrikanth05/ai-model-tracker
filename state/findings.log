@@ -9863,3 +9863,11 @@
 === 2026-12-23T02:51:17+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #60751 [CI] [NPU] release-model-data: run GLM-5.3 PCP case with HiSparse  https://github.com/sgl-project/sglang/pull/60751
+
+=== 2026-12-23T03:06:30+00:00
+🛰 npm CLI packages — 1 new
+🔥 @anthropic-ai/claude-code next → 2.1.357  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.357
+
+=== 2026-12-23T03:06:51+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #60752 [Fix] gemma4: Load quantized E2B, E4B and 12B checkpoints  https://github.com/sgl-project/sglang/pull/60752
