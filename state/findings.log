@@ -9795,3 +9795,12 @@
 🛰 GitHub model commits — 2 new
 • [sgl-project/sglang] PR #60659 [Fix] mem_cache: Fix post-capture MLA backed views and enable auto KV sizing in DeepSeek-V3 FP4 MTP test  https://github.com/sgl-project/sglang/pull/60659
 • [BerriAI/litellm] feat(cost-map): add mistral DeepSeek V4.1 Flash 1214 (#60771)  https://github.com/BerriAI/litellm/commit/a8415dff6bed45016c51d5e8e5ed77b0d22debbf
+
+=== 2026-12-23T01:05:56+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.3/M; out $0.6/M → out $1.2/M
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.3/M; out $0.6/M → out $1.2/M
+↗ https://openrouter.ai/models?order=newest
