@@ -9871,3 +9871,18 @@
 === 2026-12-23T03:06:51+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #60752 [Fix] gemma4: Load quantized E2B, E4B and 12B checkpoints  https://github.com/sgl-project/sglang/pull/60752
+
+=== 2026-12-23T03:20:56+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 z-ai/glm-5.3-flash: in $0.11/M → in $0.075/M; out $0.6/M → out $0.25/M
+• 💲 ~z-ai/glm-flash-latest: in $0.11/M → in $0.075/M; out $0.6/M → out $0.25/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T03:21:26+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #77066 [Bugfix][Rust Frontend] Preserve unsigned integers in Gemma 4 tool calls  https://github.com/vllm-project/vllm/pull/77066
+
+=== 2026-12-23T03:21:33+00:00
+🛰 Claude Code changelog — 1 new
+• ## 2.1.357
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
