@@ -2715,7 +2715,7 @@
   null
  ],
  "inworld/inworld-tts-2": [
-  "0.000025",
+  "0.00002",
   null,
   null
  ],
@@ -2948,5 +2948,25 @@
   "0.00000015",
   "0.0000006",
   "524288"
+ ],
+ "assemblyai/stt-3.7-realtime": [
+  null,
+  null,
+  null
+ ],
+ "assemblyai/stt-3.7-realtime-agent": [
+  null,
+  null,
+  null
+ ],
+ "assemblyai/universal-3.6-pro-realtime": [
+  null,
+  null,
+  null
+ ],
+ "vercel/auto": [
+  null,
+  null,
+  "872000"
  ]
 }

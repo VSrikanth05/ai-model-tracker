@@ -10246,3 +10246,69 @@
 === 2026-12-23T16:06:39+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #77267 [Recipe] Mistral 5 NemoChonk Flash on 4x RTX PRO 6000  https://github.com/vllm-project/vllm/pull/77267
+
+=== 2026-12-23T20:48:03+00:00
+🛰 OpenRouter models — 7 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:tee: in $0.55/M → in $0.21/M; out $1.4/M → out $1.1/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1017:tee: in $0.3/M → in $0.21/M
+🔥 💲 deepseek/deepseek-v4-pro: in $0.8468/M → in $0.7251/M
+• 💲 juice/juice-1: in $3.2/M → in $4/M; out $17.6/M → out $22/M
+• 💲 ~deepseek/deepseek-flash-latest:tee: in $0.55/M → in $0.21/M; out $1.4/M → out $1.1/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.075/M → in $0.06375/M; out $0.225/M → out $0.1913/M
+• 💲 cognitivecomputations/dolphin-mistral-24b-venice-edition: in $0.1/M → in $0.2/M; out $0.45/M → out $0.9/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T20:48:05+00:00
+🛰 LiteLLM model prices — 37 new
+🔥 ollama/deepseek-v4-pro  [in $1.32/M, out $3.96/M, 1.05M ctx]
+🔥 ollama/deepseek-v4-pro:cloud  [in $1.32/M, out $3.96/M, 1.05M ctx]
+🔥 ollama/deepseek-v4.1-flash  [in $0.3/M, out $1.2/M, 1.05M ctx]
+🔥 ollama/deepseek-v4.1-flash:cloud  [in $0.3/M, out $1.2/M, 1.05M ctx]
+🔥 ollama/glm-5.3-flash  [in $0.15/M, out $0.5/M, 1.05M ctx]
+🔥 ollama/glm-5.3-flash:cloud  [in $0.15/M, out $0.5/M, 1.05M ctx]
+🔥 ollama/glm-5.4  [in $1.4/M, out $4.4/M, 1.05M ctx]
+🔥 ollama/glm-5.4:cloud  [in $1.4/M, out $4.4/M, 1.05M ctx]
+🔥 ollama/kimi-k3.1-pro  [in $2/M, out $10/M, 1.05M ctx]
+🔥 ollama/kimi-k3.1-pro:cloud  [in $2/M, out $10/M, 1.05M ctx]
+🔥 ollama_chat/deepseek-v4-pro  [in $1.32/M, out $3.96/M, 1.05M ctx]
+🔥 ollama_chat/deepseek-v4-pro:cloud  [in $1.32/M, out $3.96/M, 1.05M ctx]
+🔥 ollama_chat/deepseek-v4.1-flash  [in $0.3/M, out $1.2/M, 1.05M ctx]
+🔥 ollama_chat/deepseek-v4.1-flash:cloud  [in $0.3/M, out $1.2/M, 1.05M ctx]
+🔥 ollama_chat/glm-5.3-flash  [in $0.15/M, out $0.5/M, 1.05M ctx]
+…and 22 more
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-23T20:48:07+00:00
+🛰 Vercel AI Gateway models — 5 new
+• assemblyai/stt-3.7-realtime — STT-3.7 Realtime  [?, ?, ?]
+• assemblyai/stt-3.7-realtime-agent — STT-3.7 Realtime Agent  [?, ?, ?]
+• assemblyai/universal-3.6-pro-realtime — Universal-3.6 Pro Realtime  [?, ?, ?]
+• vercel/auto — Auto  [?, ?, 872K ctx]
+• 💲 inworld/inworld-tts-2: in $25/M → in $20/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-23T20:48:10+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.11  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.11
+
+=== 2026-12-23T20:48:42+00:00
+🛰 GitHub model commits — 15 new
+🔥 [vllm-project/vllm] PR #77310 [Bugfix][Qwen4Exp] Guard flat-loaded tensors for contiguity in PLE Triton ops  https://github.com/vllm-project/vllm/pull/77310
+🔥 [vllm-project/vllm] PR #77290 [Recipes] GLM-5.4: add the Systalyze DFlash2 drafter  https://github.com/vllm-project/vllm/pull/77290
+🔥 [vllm-project/vllm] PR #77289 [Spec Decode] TP8/TP16 KV sharding for GLM-5.4 DFlash2 and Qwen3 DSpark  https://github.com/vllm-project/vllm/pull/77289
+🔥 [ggml-org/llama.cpp] PR #35707 models : add GLM-5.4 text support  https://github.com/ggml-org/llama.cpp/pull/35707
+🔥 [sgl-project/sglang] PR #60975 [Feat] glm_loop: Support logical-page KV cache sharding (--enable-kv-cache-sharding) for GLM-5.4  https://github.com/sgl-project/sglang/pull/60975
+• [vllm-project/vllm] [Perf][Mistral5] SM103 Triton tuning, fused routed-expert AR+RMSNorm, and GDP MTP verify glue (#76066)  https://github.com/vllm-project/vllm/commit/5e2296e447b9d076b231f87bc788b67ca693d271
+• [vllm-project/vllm] PR #77314 [ROCm][Model] Run Mistral 5 Nano on two R9700 cards (gfx1201)  https://github.com/vllm-project/vllm/pull/77314
+• [vllm-project/vllm] PR #77313 [Compile][MRV2] Enable torch.compile for DeepseekV32Model / GlmMoeDsa  https://github.com/vllm-project/vllm/pull/77313
+• [vllm-project/vllm] PR #77309 [Feature][Parser] Add opt-in strict mode for Qwen3Parser  https://github.com/vllm-project/vllm/pull/77309
+• [vllm-project/vllm] PR #77305 [Perf] Fuse activation and input quantization in dense Qwen3 and DeepSeek MLPs  https://github.com/vllm-project/vllm/pull/77305
+• [vllm-project/vllm] PR #77292 [Perf][Mistral5][DCP] SparseMQA DCP ShardQ, fused multi-step draft CUDA graphs, and sparse_utils alignment fix  https://github.com/vllm-project/vllm/pull/77292
+• [huggingface/transformers] PR #52364 Gemma 4: sort unique_layer_types for deterministic export order  https://github.com/huggingface/transformers/pull/52364
+• [sgl-project/sglang] [Fix] qwen: Pass M-RoPE positions in multimodal Qwen 3.5 and Qwen 4 MTP (#60336)  https://github.com/sgl-project/sglang/commit/6e842578fa109b96b98b37294b024b0d47fb38a0
+• [sgl-project/sglang] PR #60997 [Perf] [NVIDIA] attention: Fuse QK-Norm, RoPE, and KV-cache store into a single PDL CUDA kernel for Qwen3 and Qwen3-MoE  https://github.com/sgl-project/sglang/pull/60997
+• [sgl-project/sglang] PR #60970 [Perf] [NPU] attention: Use fused Index-Q and compressed RoPE for DeepSeek V4.1  https://github.com/sgl-project/sglang/pull/60970
+
+=== 2026-12-23T20:48:46+00:00
+🛰 AI company blogs — 1 new
+• Animating worlds  https://openai.com/index/animating-worlds

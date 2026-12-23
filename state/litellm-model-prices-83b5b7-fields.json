@@ -4055,18 +4055,18 @@
   "1048576"
  ],
  "coralbricks/deepseek-v4.1-flash-fast": [
-  "1e-08",
-  "1.2e-06",
+  "3.25e-07",
+  "1.3e-06",
   "1048576"
  ],
  "coralbricks/deepseek-v4.1-flash-fast-fp4": [
-  "1e-08",
-  "1.2e-06",
+  "3.25e-07",
+  "1.3e-06",
   "1048576"
  ],
  "coralbricks/deepseek-v4.1-flash": [
-  "1e-08",
-  "1.2e-06",
+  "1.9e-07",
+  "6e-07",
   "1048576"
  ],
  "computer-use-preview": [
@@ -38693,5 +38693,175 @@
   "1.2e-07",
   "3.8e-07",
   "1048576"
+ ],
+ "ollama/deepseek-v4-pro": [
+  "1.32e-06",
+  "3.96e-06",
+  "1048576"
+ ],
+ "ollama/deepseek-v4-pro:cloud": [
+  "1.32e-06",
+  "3.96e-06",
+  "1048576"
+ ],
+ "ollama/deepseek-v4.1-flash": [
+  "3e-07",
+  "1.2e-06",
+  "1048576"
+ ],
+ "ollama/deepseek-v4.1-flash:cloud": [
+  "3e-07",
+  "1.2e-06",
+  "1048576"
+ ],
+ "ollama/glm-5.3-flash": [
+  "1.5e-07",
+  "5e-07",
+  "1048576"
+ ],
+ "ollama/glm-5.3-flash:cloud": [
+  "1.5e-07",
+  "5e-07",
+  "1048576"
+ ],
+ "ollama/glm-5.4": [
+  "1.4e-06",
+  "4.4e-06",
+  "1048576"
+ ],
+ "ollama/glm-5.4:cloud": [
+  "1.4e-06",
+  "4.4e-06",
+  "1048576"
+ ],
+ "ollama/kimi-k3.1-pro": [
+  "2e-06",
+  "1e-05",
+  "1048576"
+ ],
+ "ollama/kimi-k3.1-pro:cloud": [
+  "2e-06",
+  "1e-05",
+  "1048576"
+ ],
+ "ollama_chat/deepseek-v4-pro": [
+  "1.32e-06",
+  "3.96e-06",
+  "1048576"
+ ],
+ "ollama_chat/deepseek-v4-pro:cloud": [
+  "1.32e-06",
+  "3.96e-06",
+  "1048576"
+ ],
+ "ollama_chat/deepseek-v4.1-flash": [
+  "3e-07",
+  "1.2e-06",
+  "1048576"
+ ],
+ "ollama_chat/deepseek-v4.1-flash:cloud": [
+  "3e-07",
+  "1.2e-06",
+  "1048576"
+ ],
+ "ollama_chat/glm-5.3-flash": [
+  "1.5e-07",
+  "5e-07",
+  "1048576"
+ ],
+ "ollama_chat/glm-5.3-flash:cloud": [
+  "1.5e-07",
+  "5e-07",
+  "1048576"
+ ],
+ "ollama_chat/glm-5.4": [
+  "1.4e-06",
+  "4.4e-06",
+  "1048576"
+ ],
+ "ollama_chat/glm-5.4:cloud": [
+  "1.4e-06",
+  "4.4e-06",
+  "1048576"
+ ],
+ "ollama_chat/kimi-k3.1-pro": [
+  "2e-06",
+  "1e-05",
+  "1048576"
+ ],
+ "ollama_chat/kimi-k3.1-pro:cloud": [
+  "2e-06",
+  "1e-05",
+  "1048576"
+ ],
+ "oathbreaker/oathbreaker-glm-5.3": [
+  "3e-06",
+  "4e-06",
+  "1048576"
+ ],
+ "oathbreaker/oathbreaker-glm-5.3-flash": [
+  "4e-07",
+  "1.2e-06",
+  "1048576"
+ ],
+ "oathbreaker/oathbreaker-deepseek-v4.1-flash": [
+  "4e-07",
+  "1.2e-06",
+  "524288"
+ ],
+ "oathbreaker/oathbreaker-deepseek-v4.1-flash-1214": [
+  "4e-07",
+  "1.2e-06",
+  "524288"
+ ],
+ "oathbreaker/oathbreaker-deepseek-v4.1-flash-fast": [
+  "5e-07",
+  "1.5e-06",
+  "524288"
+ ],
+ "oathbreaker/oathbreaker-kimi-k3.1-pro": [
+  "4.5e-06",
+  "7e-06",
+  "524288"
+ ],
+ "oathbreaker/oathbreaker-qwen4-35b-a3b": [
+  "1.6e-07",
+  "4.8e-07",
+  "524288"
+ ],
+ "fal_ai/meshy/v7.5/text-to-3d": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/meshy/v7.5/image-to-3d": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/meshy/v7.5/multi-image-to-3d": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/meshy/t3-preview/text-to-3d": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/meshy/t3-preview/image-to-3d": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/bytedance/seed3d/v3": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/bytedance/seed3d/v3/texture": [
+  null,
+  null,
+  null
  ]
 }
