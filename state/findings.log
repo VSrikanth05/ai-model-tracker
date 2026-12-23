@@ -10212,3 +10212,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #77234 [Spec Decode] Allow Qwen4 DSpine2 on Mooncake DP2 decode consumers  https://github.com/vllm-project/vllm/pull/77234
 • [vllm-project/vllm] PR #77231 [Stacked on #72526][Perf][SM80] Add Qwen3.5-4B tuned batch-invariant BF16 matmul configs  https://github.com/vllm-project/vllm/pull/77231
+
+=== 2026-12-23T14:36:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #77235 [Spec Decode] Enable Qwen4 DSpine2 pipeline parallelism with last-stage target state  https://github.com/vllm-project/vllm/pull/77235
