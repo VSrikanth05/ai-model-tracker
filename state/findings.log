@@ -10090,3 +10090,10 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #77164 [HiSparse][Qwen4Exp] Add cross-layer QSA lookahead prefetch and 4 KiB Direct-I/O NVMe tier  https://github.com/vllm-project/vllm/pull/77164
 • [sgl-project/sglang] PR #60867 [Feat] qwen3.5: Support opt-in FP32 MoE router precision  https://github.com/sgl-project/sglang/pull/60867
+
+=== 2026-12-23T10:05:59+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+• 💲 ~deepseek/deepseek-pro-latest: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+• 💲 google/gemma-3-4b-it: in $0.05/M → in $0.04/M; out $0.1/M → out $0.05/M
+↗ https://openrouter.ai/models?order=newest
