@@ -9854,3 +9854,8 @@
 🛰 Claude models overview — 1 new
 🔥 App Attest Workload Identity Federation Manage with the Admin API WIF reference AWS Use WIF with Google Cloud Microsoft Entra ID GitHub Actions Kubernetes SPIFFE Okta Developer API keys Get an API key Claude Fable 5.2 What's new in Claude Fable 5.2 Prompting Claude Fable 5.2 Claude Fable 5.2 and Cla
 ↗ https://docs.claude.com/en/docs/about-claude/models/overview
+
+=== 2026-12-23T02:36:17+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #77004 [Model][Qwen4Exp] Support NVFP4 for pooled QSA index keys on SM12x  https://github.com/vllm-project/vllm/pull/77004
+🔥 [sgl-project/sglang] [Feat] [Intel] GLM-5.3-Flash: [6/N] Support arbitrary num_experts and optimize CPU MoE top-k kernels (#60438)  https://github.com/sgl-project/sglang/commit/416e858a7be055fe75be746c928981e2deec2df5
