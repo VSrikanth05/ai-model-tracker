@@ -9780,3 +9780,18 @@
 🔥 [BerriAI/litellm] PR #60776 fix(cost-map): price databricks Unity Gateway Claude Opus 5.6, Claude Sonnet 5.6, and Gemini Helium at the published Databricks rates  https://github.com/BerriAI/litellm/pull/60776
 • [ollama/ollama] PR #20822 model/renderers: render pattern in gemma4 tool declarations  https://github.com/ollama/ollama/pull/20822
 • [BerriAI/litellm] PR #60771 feat(cost-map): add mistral DeepSeek V4.1 Flash 1214  https://github.com/BerriAI/litellm/pull/60771
+
+=== 2026-12-23T00:50:58+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4-pro: in $0.6388/M → in $0.8882/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T00:51:00+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 mistral/deepseek-v4-1-flash-1214  [in $0.3/M, out $1.2/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-23T00:51:30+00:00
+🛰 GitHub model commits — 2 new
+• [sgl-project/sglang] PR #60659 [Fix] mem_cache: Fix post-capture MLA backed views and enable auto KV sizing in DeepSeek-V3 FP4 MTP test  https://github.com/sgl-project/sglang/pull/60659
+• [BerriAI/litellm] feat(cost-map): add mistral DeepSeek V4.1 Flash 1214 (#60771)  https://github.com/BerriAI/litellm/commit/a8415dff6bed45016c51d5e8e5ed77b0d22debbf
