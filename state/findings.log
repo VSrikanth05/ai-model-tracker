@@ -9804,3 +9804,13 @@
 • 💲 ~deepseek/deepseek-pro-latest: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
 • 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.3/M; out $0.6/M → out $1.2/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-23T01:18:02+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Feat] [Intel] GLM-5.3-Flash: [3/N] Add silu_and_mul_clamp (#54950)  https://github.com/sgl-project/sglang/commit/e44ddda9297f2a9389aac27dfe3c84ecf1fc2133
+• [sgl-project/sglang] [Fix] mem_cache: Fix post-capture MLA backed views and enable auto KV sizing in DeepSeek-V3 FP4 MTP test (#60659)  https://github.com/sgl-project/sglang/commit/0e0237a7f940aedc01f01eae7166cd8c041a0798
+
+=== 2026-12-23T01:18:07+00:00
+🛰 Claude API release notes — 1 new
+• . It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Structured outputs on later models .
+↗ https://docs.claude.com/en/release-notes/api
