@@ -10185,3 +10185,9 @@
 🔥 [sgl-project/sglang] PR #60943 [Docs] Add GLM-5.4 recipes for NVIDIA, AMD, TPU7x, and T-HEAD Zhenwu PPU  https://github.com/sgl-project/sglang/pull/60943
 🔥 [sgl-project/sglang] PR #60939 [Perf] dsv4: Fuse the DeepSeek-V4.1 vision MLP activation and pack aligner patches directly  https://github.com/sgl-project/sglang/pull/60939
 🔥 [sgl-project/sglang] PR #60938 [Perf] multimodal: Keep DeepSeek-V4.1 image pixels in HWC until materialization  https://github.com/sgl-project/sglang/pull/60938
+
+=== 2026-12-23T13:36:21+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #77221 [Recipes] Add GLM-5.4 (MXFP8) for Blackwell and AMD Instinct MI350X / MI355X  https://github.com/vllm-project/vllm/pull/77221
+🔥 [vllm-project/vllm] PR #77220 [Model Support] GLM-5.4  https://github.com/vllm-project/vllm/pull/77220
+🔥 [sgl-project/sglang] [Doc] cookbook: Add GLM-5.4 recipes for NVIDIA, AMD, TPU7x, and T-HEAD Zhenwu PPU (#60943)  https://github.com/sgl-project/sglang/commit/a75b22ce225defa675fdb1bbc44a8ab665cff96b
