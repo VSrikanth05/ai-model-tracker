@@ -38963,5 +38963,10 @@
   null,
   null,
   null
+ ],
+ "in.anthropic.claude-haiku-4-5-20251001-v1:0": [
+  "1.1e-06",
+  "5.5e-06",
+  "200000"
  ]
 }

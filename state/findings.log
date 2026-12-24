@@ -10744,3 +10744,12 @@
 === 2026-12-24T21:21:29+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] test(cost): add azure gpt-6.2-sol flex cost tracking case and refresh azure gpt-6.1-terra usage blocks (#61498)  https://github.com/BerriAI/litellm/commit/13ec524e853f9fff701f1d152cf57236d3f1a01b
+
+=== 2026-12-24T21:50:57+00:00
+🛰 LiteLLM model prices — 1 new
+🔥 in.anthropic.claude-haiku-4-5-20251001-v1:0  [in $1.1/M, out $5.5/M, 200K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-24T21:51:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #61550 fix(cost-map): route Bedrock India Claude Sonnet 5.6 to InvokeModel so reasoning effort and context management work again  https://github.com/BerriAI/litellm/pull/61550
