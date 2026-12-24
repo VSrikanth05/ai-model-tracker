@@ -10722,3 +10722,15 @@
 🛰 GitHub model commits — 2 new
 • [BerriAI/litellm] fix(cost-map): add the retirement dates Databricks published for DeepSeek V4.1 Flash (1017) and its Fast endpoint (#61538)  https://github.com/BerriAI/litellm/commit/5418caae4100f11732ad2b2ee0a53a87a44fbb92
 • [BerriAI/litellm] PR #61538 fix(cost-map): add the retirement dates Databricks published for DeepSeek V4.1 Flash (1017) and its Fast endpoint  https://github.com/BerriAI/litellm/pull/61538
+
+=== 2026-12-24T20:50:57+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.02/M → in $0.015/M; out $0.1/M → out $0.11/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.02/M → in $0.015/M; out $0.1/M → out $0.11/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-24T20:51:00+00:00
+🛰 LiteLLM model prices — 2 new
+• fal_ai/minimax/h3-max/text-to-video/loop  [?, ?, ?]
+• fal_ai/minimax/h3-max/image-to-video/loop  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
