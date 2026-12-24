@@ -10481,3 +10481,8 @@
 🔥 [BerriAI/litellm] PR #61374 fix(cost-map): route Bedrock India Claude Sonnet 5.6 to InvokeModel so reasoning effort and context management work again  https://github.com/BerriAI/litellm/pull/61374
 • [sgl-project/sglang] PR #61197 Enable Gemma-4 TP+DP CPU graph serving (SWA + DP + Fake Ops + IPC fix)  https://github.com/sgl-project/sglang/pull/61197
 • [sgl-project/sglang] PR #61190 [Perf] [NPU] attention: Use paged MQA for DeepSeek V4.1 decode and verify on Ascend 950  https://github.com/sgl-project/sglang/pull/61190
+
+=== 2026-12-24T08:35:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 amazon/ergo-1.0:batch: out $1.33/M → out $1.466/M
+↗ https://openrouter.ai/models?order=newest
