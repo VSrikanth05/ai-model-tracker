@@ -10430,3 +10430,20 @@
 === 2026-12-24T06:06:26+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #77409 [Bugfix][ROCm][DeepSeek-V4.1] Opt-in non-BOS expert guard for 1214 short-prompt logit collapse  https://github.com/vllm-project/vllm/pull/77409
+
+=== 2026-12-24T06:20:56+00:00
+🛰 LiteLLM model prices — 9 new
+🔥 cysuo/deepseek-v4-flash-0731  [in $0.4474/M, out $1.342/M, 1M ctx]
+🔥 cysuo/deepseek-v4-pro-0813  [in $1.342/M, out $4.027/M, 1M ctx]
+🔥 cysuo/deepseek-v4.1-flash  [in $0.2983/M, out $1.193/M, 1M ctx]
+🔥 cysuo/deepseek-v4.1-flash-1017  [in $0.2983/M, out $1.193/M, 1M ctx]
+🔥 cysuo/ernie-5.5-flash-preview  [in $0.1491/M, out $0.5966/M, 1M ctx]
+🔥 cysuo/glm-5.1  [in $0.8948/M, out $3.579/M, 200K ctx]
+🔥 cysuo/glm-5.2  [in $1.193/M, out $4.176/M, 1M ctx]
+🔥 cysuo/glm-5.3  [in $1.193/M, out $4.176/M, 1M ctx]
+🔥 cysuo/glm-5.3-flash  [in $0.1193/M, out $0.4176/M, 1M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-24T06:21:20+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #61160 [Test] qwen4: Assert server warmup succeeds in test_joint_schema.py  https://github.com/sgl-project/sglang/pull/61160
