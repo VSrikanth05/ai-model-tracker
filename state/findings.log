@@ -10492,3 +10492,10 @@
 🔥 [vllm-project/vllm] [Recipe] Qwen4-35B-A3B: add official FP8 on Hygon BW1100 144 GB (#77136)  https://github.com/vllm-project/vllm/commit/1264f003553934d9e99079ffca1dcfa9e055c01f
 🔥 [sgl-project/sglang] [Perf] [AMD] hyperconnection: Run the Qwen4-Exp HC mix and prefill combine on gfx950 Gluon kernels (#56558)  https://github.com/sgl-project/sglang/commit/7ba06c239078320cfe23ba913ec3b422d5a00a33
 🔥 [sgl-project/sglang] PR #61202 [Feat] sgl-router: Add GLM-5.4 routing, VLM rendering, and multi-node KV-event support  https://github.com/sgl-project/sglang/pull/61202
+
+=== 2026-12-24T09:06:25+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] PR #77451 [Bugfix][Frontend] Emit assistant header for leading system messages in DeepSeek-V4.1  https://github.com/vllm-project/vllm/pull/77451
+🔥 [sgl-project/sglang] PR #61213 [Feat] dsv41: Support DeepSeek-V4.1 flash encoder disaggregation  https://github.com/sgl-project/sglang/pull/61213
+🔥 [sgl-project/sglang] PR #61209 [Perf] [NPU] DeepSeek-V4.1: Fuse adjacent mHC boundaries on Ascend 950  https://github.com/sgl-project/sglang/pull/61209
+• [sgl-project/sglang] PR #61208 [Perf] [Intel] Optimize GEMM for Qwen3-VL-Embedding model on Xeon CPU  https://github.com/sgl-project/sglang/pull/61208
