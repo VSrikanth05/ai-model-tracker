@@ -10761,3 +10761,23 @@
 === 2026-12-24T22:36:40+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #77668 [Bugfix][Spec Decode] Keep the Gemma4 DSpark drafter's own embeddings and lm_head  https://github.com/vllm-project/vllm/pull/77668
+
+=== 2026-12-24T23:06:06+00:00
+🛰 LiteLLM model prices — 133 new
+🔥 opencode_go/beam-contributor  [in FREE, out FREE, 1.05M ctx]
+🔥 opencode_go/deepseek-v4.1-flash-fast  [in $0.6/M, out $2.4/M, 1M ctx]
+🔥 opencode_go/gemini-decision-1  [in $0.1/M, out FREE, 262K ctx]
+🔥 opencode_go/gemini-decision-2  [in $0.1/M, out FREE, 262K ctx]
+🔥 opencode_go/gemini-embedding-2  [in $0.2/M, out FREE, 8.19K ctx]
+🔥 opencode_go/glm-5.3-fast  [in $2.8/M, out $8.8/M, 1M ctx]
+🔥 opencode_go/gpt-6-luna-decision  [in $0.1/M, out FREE, 922K ctx]
+🔥 opencode_go/iceman-contributor-free  [in FREE, out FREE, 918K ctx]
+🔥 opencode_go/jev-1.14  [in $0.042/M, out FREE, 64K ctx]
+🔥 opencode_go/jev-1.16  [in $0.021/M, out FREE, 64K ctx]
+🔥 opencode_go/kimi-k3.1-pro-fast  [in $4/M, out $20/M, 1.05M ctx]
+🔥 opencode_go/qwen3-embedding-8b  [in $0.01/M, out FREE, 32.8K ctx]
+🔥 opencode_go/text-embedding-3-small  [in $0.02/M, out FREE, 8.19K ctx]
+🔥 opencode/bge-m3  [in $0.01/M, out FREE, 8.19K ctx]
+🔥 opencode/big-pickle  [in FREE, out FREE, 160K ctx]
+…and 118 more
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
