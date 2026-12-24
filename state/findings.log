@@ -10532,3 +10532,8 @@
 • [sgl-project/sglang] PR #61240 [Fix] function_call: Preserve DeepSeek V3.1 calls with quoted end markers  https://github.com/sgl-project/sglang/pull/61240
 • [sgl-project/sglang] PR #61239 [CI] [AMD] AgentX nightly: Add Qwen3.8-Flash-Next, retire Qwen3.5  https://github.com/sgl-project/sglang/pull/61239
 • [sgl-project/sglang] PR #61238 [Fix] function_call: Keep DeepSeek V3.1 calls that quote the call end marker  https://github.com/sgl-project/sglang/pull/61238
+
+=== 2026-12-24T10:36:19+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #77502 Mi355x kimi c1 tp8 <--> gpt-6.3-astra-ultra vs gpt-ada  https://github.com/vllm-project/vllm/pull/77502
+🔥 [vllm-project/vllm] PR #77499 [Recipe] GLM-5.4: default to the FP8 checkpoint on Hopper  https://github.com/vllm-project/vllm/pull/77499
