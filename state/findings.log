@@ -10552,3 +10552,7 @@
 === 2026-12-24T11:21:35+00:00
 🛰 GitHub model commits — 1 new
 🔥 [openclaw/openclaw] docs(anthropic): explain held streaming output for Claude 5 models (#178590)  https://github.com/openclaw/openclaw/commit/c83d11a7c289fa652c142ba587cbd20c9faf15c3
+
+=== 2026-12-24T11:36:38+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #77517 [Perf][HiSparse][Qwen4Exp] Fuse QSA decode relabeling with cache residency resolution  https://github.com/vllm-project/vllm/pull/77517
