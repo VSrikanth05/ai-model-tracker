@@ -10537,3 +10537,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #77502 Mi355x kimi c1 tp8 <--> gpt-6.3-astra-ultra vs gpt-ada  https://github.com/vllm-project/vllm/pull/77502
 🔥 [vllm-project/vllm] PR #77499 [Recipe] GLM-5.4: default to the FP8 checkpoint on Hopper  https://github.com/vllm-project/vllm/pull/77499
+
+=== 2026-12-24T10:51:55+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #77509 [Bugfix][Tool Parser] Implement streaming for phi4_mini_json  https://github.com/vllm-project/vllm/pull/77509
