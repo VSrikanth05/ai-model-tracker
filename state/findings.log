@@ -10541,3 +10541,10 @@
 === 2026-12-24T10:51:55+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #77509 [Bugfix][Tool Parser] Implement streaming for phi4_mini_json  https://github.com/vllm-project/vllm/pull/77509
+
+=== 2026-12-24T11:06:36+00:00
+🛰 GitHub model commits — 4 new
+🔥 [huggingface/transformers] PR #52388 [CB] Support the per-layer embeddings of Qwen4-Exp  https://github.com/huggingface/transformers/pull/52388
+🔥 [huggingface/transformers] PR #52387 [CB] Support attention layers whose indexer pools its keys into groups (Qwen4-Exp)  https://github.com/huggingface/transformers/pull/52387
+• [sgl-project/sglang] [Perf] [NVIDIA] kv-cache: fuse the fp8 K/V cast into the pool store and write fp8 q from the RoPE kernel (Gemma-4) (#52981)  https://github.com/sgl-project/sglang/commit/a09c4cc8d7d108e6b64a50e83e56efa13bd014ba
+• [sgl-project/sglang] PR #61248 [Fix] parser: keep Gemma4 end marker inside string arguments  https://github.com/sgl-project/sglang/pull/61248
