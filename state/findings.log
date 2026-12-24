@@ -10411,3 +10411,7 @@
 • ## 2.1.358
 • - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing
 ↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
+
+=== 2026-12-24T05:21:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [anomalyco/opencode] feat: match Google AI Ultra plan on antigravity, agy, and gemini search (#75797)  https://github.com/anomalyco/opencode/commit/e60e25eddc5211befda972dda6383bf2f15bcddc
