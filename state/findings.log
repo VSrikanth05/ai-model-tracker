@@ -10641,3 +10641,13 @@
 🔥 [BerriAI/litellm] fix(fireworks_ai): route and bill router-only short names like glm-5p3-us as Fireworks routers (#61484)  https://github.com/BerriAI/litellm/commit/4e46f1934d3ac6c1329dee7f080edc09a6065447
 • [vllm-project/vllm] PR #77585 [ROCm][Perf] Decode Qwen3.5 full attention with AITER unified_attention on MI300X  https://github.com/vllm-project/vllm/pull/77585
 • [vercel/ai] PR #26778 fix(provider/gateway): fill providers for new models in the generated gateway model catalog  https://github.com/vercel/ai/pull/26778
+
+=== 2026-12-24T16:50:57+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.17  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.17
+
+=== 2026-12-24T16:51:22+00:00
+🛰 GitHub model commits — 3 new
+• [vllm-project/vllm] [CI][CP] Stabilize DeepSeek-V2-Lite context parallel correctness tests (#77428)  https://github.com/vllm-project/vllm/commit/cd32c411e0366decdf6bfd28e821072977a9b4e2
+• [vllm-project/vllm] PR #77591 [ROCm][Model] Keep some Mistral 5 Nano experts in CPU memory for 1M context on R9700  https://github.com/vllm-project/vllm/pull/77591
+• [sgl-project/sglang] [Feat] mistral_large_5: Support Mistral 5 (Nano & Flash) on Nemotron Shortcut with Sparse MQA, MX experts & fused kernels (#60501)  https://github.com/sgl-project/sglang/commit/aad36da29349d82f19e4b8be790a466561cec624
