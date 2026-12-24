@@ -10623,3 +10623,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] [Bugfix][Frontend] Emit assistant header for leading system messages in DeepSeek-V4.1 (#77451)  https://github.com/vllm-project/vllm/commit/8e641252c7fd7dda9d1c72bc44f95cb1e8adf5bf
 🔥 [BerriAI/litellm] fix(gemini): map image detail original to ultra high resolution on Gemini 3+ (#57302)  https://github.com/BerriAI/litellm/commit/edf09d7bf3c59a86ea418ede12f1a4b478bfd1f4
+
+=== 2026-12-24T16:06:26+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #61484 fix(fireworks_ai): route and bill router-only short names like glm-5p3-us as Fireworks routers  https://github.com/BerriAI/litellm/pull/61484
