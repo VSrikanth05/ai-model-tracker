@@ -10526,3 +10526,9 @@
 === 2026-12-24T10:06:17+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #61236 [Doc] cookbook: Add the GLM-5.4 MXFP4 recipe for MI350X  https://github.com/sgl-project/sglang/pull/61236
+
+=== 2026-12-24T10:21:22+00:00
+🛰 GitHub model commits — 3 new
+• [sgl-project/sglang] PR #61240 [Fix] function_call: Preserve DeepSeek V3.1 calls with quoted end markers  https://github.com/sgl-project/sglang/pull/61240
+• [sgl-project/sglang] PR #61239 [CI] [AMD] AgentX nightly: Add Qwen3.8-Flash-Next, retire Qwen3.5  https://github.com/sgl-project/sglang/pull/61239
+• [sgl-project/sglang] PR #61238 [Fix] function_call: Keep DeepSeek V3.1 calls that quote the call end marker  https://github.com/sgl-project/sglang/pull/61238
