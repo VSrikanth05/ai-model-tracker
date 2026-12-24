@@ -10632,3 +10632,12 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] [DCP] Add DCP qrep to GLM-5.2 flat model definition  (#53465)  https://github.com/vllm-project/vllm/commit/aac0cd91c738a2f5b48842bb651a3f4651c03f5c
 🔥 [BerriAI/litellm] PR #61491 feat(vertex_ai): serve OpenAI GPT-6 partner models through the Vertex Responses API  https://github.com/BerriAI/litellm/pull/61491
+
+=== 2026-12-24T16:37:29+00:00
+🛰 GitHub model commits — 6 new
+🔥 [vllm-project/vllm] [Recipe] GLM-5.4: add H200, FP8 default on Hopper, NVFP4 on Blackwell (#77499)  https://github.com/vllm-project/vllm/commit/97a48ea28b247f7dbdf972d93a2c7b8325d4acdd
+🔥 [vllm-project/vllm] PR #77582 [ROCm][Perf] Run DeepSeek-V4's sparse decode attention on aiter's precompiled gfx942 kernels: 1.32-5.07x as fast with compressed rows  https://github.com/vllm-project/vllm/pull/77582
+🔥 [vllm-project/vllm] PR #77580 [ROCm][Perf][MoE] GLM-5.4 DP8 x EP8: opt-in fused EP MXFP8 MoE (amd_kernels moe.mxfp8_expert_parallel)  https://github.com/vllm-project/vllm/pull/77580
+🔥 [BerriAI/litellm] fix(fireworks_ai): route and bill router-only short names like glm-5p3-us as Fireworks routers (#61484)  https://github.com/BerriAI/litellm/commit/4e46f1934d3ac6c1329dee7f080edc09a6065447
+• [vllm-project/vllm] PR #77585 [ROCm][Perf] Decode Qwen3.5 full attention with AITER unified_attention on MI300X  https://github.com/vllm-project/vllm/pull/77585
+• [vercel/ai] PR #26778 fix(provider/gateway): fill providers for new models in the generated gateway model catalog  https://github.com/vercel/ai/pull/26778
