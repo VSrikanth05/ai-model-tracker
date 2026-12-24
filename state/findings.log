@@ -10675,3 +10675,9 @@
 === 2026-12-24T18:06:38+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #77607 [Perf][Mistral5] Side-stream overlap for shortcut routed MoE with CUDA green contexts and graph node priorities  https://github.com/vllm-project/vllm/pull/77607
+
+=== 2026-12-24T18:20:57+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.02/M → in $0.012/M; out $0.1/M → out $0.12/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.02/M → in $0.012/M; out $0.1/M → out $0.12/M
+↗ https://openrouter.ai/models?order=newest
