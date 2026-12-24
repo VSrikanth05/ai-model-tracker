@@ -10465,3 +10465,7 @@
 🔥 [sgl-project/sglang] [Doc] [PPU] cookbook: Mark 16x Zhenwu 810E GLM-5.4 recipes Verified and align EAGLE 3/1/4 (#61125)  https://github.com/sgl-project/sglang/commit/067a67fe9d8128a82a921250f1ee6df97a5c5311
 • [vllm-project/vllm] [Perf][MoE] Add RTX 4090 BF16 fused MoE configs for Qwen3-30B-A3B, Gemma 4 and Qwen3.5 (TP4) (#77343)  https://github.com/vllm-project/vllm/commit/0b62ea77d521a3ae5a2bba1fd1716ab6b30ea2cc
 • [vllm-project/vllm] PR #77428 [CI][CP] Stabilize DeepSeek-V2-Lite context parallel correctness tests  https://github.com/vllm-project/vllm/pull/77428
+
+=== 2026-12-24T07:52:00+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61189 [Doc] cookbook: Update Qwen3.6 speculative serving config  https://github.com/sgl-project/sglang/pull/61189
