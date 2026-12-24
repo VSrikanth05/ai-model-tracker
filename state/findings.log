@@ -10560,3 +10560,7 @@
 === 2026-12-24T11:51:14+00:00
 🛰 GitHub model commits — 1 new
 🔥 [ggml-org/llama.cpp] models : add GLM-5.4 text support (#35707)  https://github.com/ggml-org/llama.cpp/commit/29bf7a1b237341063bd14b40b3b372eeec218c2c
+
+=== 2026-12-24T12:21:18+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Doc] cookbook: Update Qwen3.6 speculative serving config (#61189)  https://github.com/sgl-project/sglang/commit/012dabb7959f77c951cbea6fbb3fa7eab01c22ba
