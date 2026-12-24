@@ -10781,3 +10781,7 @@
 🔥 opencode/big-pickle  [in FREE, out FREE, 160K ctx]
 …and 118 more
 ↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-24T23:51:33+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] fix(cost-map): route Bedrock India Claude Sonnet 5.6 to InvokeModel so reasoning effort and context management work again (#61550)  https://github.com/BerriAI/litellm/commit/1b0d5912a5b43772469b1f7c753ce615f5139d35
