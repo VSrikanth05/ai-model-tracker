@@ -10568,3 +10568,7 @@
 === 2026-12-24T12:36:40+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61265 [Perf] [NVIDIA] speculative: Use an NVFP4 draft head for Mistral 5 Nano on SM120  https://github.com/sgl-project/sglang/pull/61265
+
+=== 2026-12-24T13:06:45+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #61446 fix(bedrock): forward the thinking-token-count beta on Bedrock Invoke for Claude 4.5 and newer  https://github.com/BerriAI/litellm/pull/61446
