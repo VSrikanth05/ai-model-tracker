@@ -10594,3 +10594,8 @@
 === 2026-12-24T14:36:27+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #61460 fix(cost-map): cost Azure gpt-5.6-luna priority requests at the priority meters  https://github.com/BerriAI/litellm/pull/61460
+
+=== 2026-12-24T14:51:22+00:00
+🛰 GitHub model commits — 2 new
+• [sgl-project/sglang] [Fix] qwen3_5: Use z.shape[0] instead of len(z) in GatedDeltaNet (#57340)  https://github.com/sgl-project/sglang/commit/17ca6d293a8449f65fe98b0d8b287c970b0abafd
+• [BerriAI/litellm] PR #61465 fix(pricing): update inferenceapis prices for DeepSeek V4.1 Flash, V4 Pro, GLM 5.3 and gpt-oss-120b  https://github.com/BerriAI/litellm/pull/61465
