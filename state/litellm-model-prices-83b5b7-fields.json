@@ -38863,5 +38863,25 @@
   null,
   null,
   null
+ ],
+ "abliteration/abliterated-model-large-flash-v2": [
+  "1e-06",
+  "2e-06",
+  "1048576"
+ ],
+ "abliteration/arlen-1": [
+  "3e-06",
+  "1e-05",
+  "1048576"
+ ],
+ "vertex_ai/gemini-helium-cyber-permissive": [
+  "1.5e-06",
+  "7.5e-06",
+  "1048576"
+ ],
+ "fal_ai/kling/v4.5-preview/reference-to-video": [
+  null,
+  null,
+  null
  ]
 }
