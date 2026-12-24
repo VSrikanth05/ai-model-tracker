@@ -10660,3 +10660,14 @@
 === 2026-12-24T17:21:19+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #77599 [Bugfix][LoRA] Apply adapters on the packed qkv projection of Phi-3, Phi-4 and StarCoder  https://github.com/vllm-project/vllm/pull/77599
+
+=== 2026-12-24T17:50:57+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: out $0.091/M → out $0.15/M
+🔥 💲 moonshotai/kimi-k3:tee: in $1.85/M → in $2.3/M; out $9.5/M → out $12/M
+🔥 💲 ~moonshotai/kimi-latest:tee: in $1.85/M → in $2.3/M; out $9.5/M → out $12/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-24T17:51:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #77604 [Bugfix][DeepSeek-V4.1] Fix stale SWA replay metadata after KV cache reinitialization  https://github.com/vllm-project/vllm/pull/77604
