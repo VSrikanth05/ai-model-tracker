@@ -10353,3 +10353,61 @@
 🛰 Anthropic news — 1 new
 • December 24, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-24T05:16:37+00:00
+🛰 OpenRouter models — 6 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.012/M → in $0.02/M; out $0.12/M → out $0.1/M
+🔥 💲 nvidia/nemotron-3-ultra-550b-a55b: in $0.25/M → in $0.3/M; out $2/M → out $1.2/M
+• tencent/hy4.1-flash — Tencent: Hy4.1 flash  [in $0.035/M, out $0.1405/M, 1.05M ctx]
+• 💲 tencent/hy4-flash: in $0.07/M → in $0.035/M; out $0.281/M → out $0.1405/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.012/M → in $0.02/M; out $0.12/M → out $0.1/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-24T05:16:40+00:00
+🛰 Vercel AI Gateway models — 2 new
+• tencent/hy4.1-flash — Tencent Hy4.1 Flash  [in $0.07/M, out $0.281/M, 1.02M ctx]
+• 💲 tencent/hy4-flash: 1.02M ctx → 262K ctx
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-24T05:17:04+00:00
+🛰 npm CLI packages — 3 new
+🔥 @anthropic-ai/claude-code latest → 2.1.358  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.358
+🔥 @anthropic-ai/claude-code next → 2.1.358  https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.358
+🔥 @openai/codex alpha → 0.181.0-alpha.15  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.15
+
+=== 2026-12-24T05:17:06+00:00
+🛰 VS Code extensions — 1 new
+🔥 anthropic.claude-code 2.1.358  https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+
+=== 2026-12-24T05:17:10+00:00
+🛰 Hugging Face new repos — 3 new
+🔥 zai-org/GLM-5.4-FP8  https://huggingface.co/zai-org/GLM-5.4-FP8
+• tencent/Hy4.1-flash-INT4  https://huggingface.co/tencent/Hy4.1-flash-INT4
+• tencent/Hy4.1-flash  https://huggingface.co/tencent/Hy4.1-flash
+
+=== 2026-12-24T05:17:27+00:00
+🛰 GitHub model commits — 13 new
+🔥 [vllm-project/vllm] [Bugfix][PCP][DeepSeek-V4.1] Align sparse SWA decode/prefill split with indexer under PCP (#77145)  https://github.com/vllm-project/vllm/commit/2eaaf6268660e3555314c8e529b6ad25e4506c71
+🔥 [vllm-project/vllm] PR #77384 [Recipe] GLM-5.4: add MXFP4-FP8 and INT8 on Zhenwu M890 and 810E  https://github.com/vllm-project/vllm/pull/77384
+🔥 [vllm-project/vllm] PR #77364 [Perf][Kernel][Qwen4Exp] Key-major Triton NVFP4 QSA kernel for single-split launches on SM120  https://github.com/vllm-project/vllm/pull/77364
+🔥 [sgl-project/sglang] [Feat] multimodal: Add GLM-5.3 image strategy to token-space processor (#60525)  https://github.com/sgl-project/sglang/commit/a205905662a98addeb2bac8f3220b433167fae27
+🔥 [sgl-project/sglang] [Perf] multimodal/cache: Serve resent DeepSeek-V4.1 screenshots from the preprocess cache (#58559)  https://github.com/sgl-project/sglang/commit/6de14775fa9cf87b628c6b7f5714a0c5d197dc3b
+🔥 [sgl-project/sglang] [Feat] [Intel] GLM-5.3-Flash: [4/N] Add mHC CPU kernels (#60044)  https://github.com/sgl-project/sglang/commit/97300d7eb03c686742fb4ad3d61a77271ded72db
+🔥 [sgl-project/sglang] [Doc] [AMD] cookbook: Add DeepSeek-V4.1-Flash MI355X DEP8 AgentX recipe (#60833)  https://github.com/sgl-project/sglang/commit/7b3c53a25ee355c7253a04095acd4f3108e1f238
+🔥 [sgl-project/sglang] PR #61130 [Perf] qwen4_exp: Head-shard pinned host PLE table and replace TP AllReduce with AllGather  https://github.com/sgl-project/sglang/pull/61130
+🔥 [sgl-project/sglang] PR #61125 [Doc] [PPU] cookbook: Mark 16x Zhenwu 810E GLM-5.4 recipes Verified and align EAGLE 3/1/4  https://github.com/sgl-project/sglang/pull/61125
+🔥 [sgl-project/sglang] PR #61123 [Perf] hicache: Reuse physical page indices across layers in DeepSeekV4PagedHostPool  https://github.com/sgl-project/sglang/pull/61123
+🔥 [anomalyco/opencode] PR #75797 feat: match Google AI Ultra plan on antigravity, agy, and gemini search  https://github.com/anomalyco/opencode/pull/75797
+• [BerriAI/litellm] fix(coreweave): list live models for an oidc key reference and correct the DeepSeek-V3.1 retirement date (#61314)  https://github.com/BerriAI/litellm/commit/7d3b6bee939995cda8b8f201ff06f21784efc501
+• [BerriAI/litellm] PR #61314 fix(coreweave): list live models for an oidc key reference and correct the DeepSeek-V3.1 retirement date  https://github.com/BerriAI/litellm/pull/61314
+
+=== 2026-12-24T05:17:31+00:00
+🛰 AI company blogs — 1 new
+🔥 A Sonnet for Another Machine  https://openai.com/index/surprising-agent-behavior-in-eim1
+
+=== 2026-12-24T05:17:35+00:00
+🛰 Claude Code changelog — 2 new
+• ## 2.1.358
+• - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing
+↗ https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md
