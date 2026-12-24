@@ -10656,3 +10656,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #77593 Add tuned fused MoE config for Qwen4-35B-A3B INT4 on R9700  https://github.com/vllm-project/vllm/pull/77593
 🔥 [BerriAI/litellm] PR #61498 test(cost): add azure gpt-6.2-sol flex cost tracking case and refresh azure gpt-6.1-terra usage blocks  https://github.com/BerriAI/litellm/pull/61498
+
+=== 2026-12-24T17:21:19+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #77599 [Bugfix][LoRA] Apply adapters on the packed qkv projection of Phi-3, Phi-4 and StarCoder  https://github.com/vllm-project/vllm/pull/77599
