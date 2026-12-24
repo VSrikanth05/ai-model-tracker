@@ -10585,3 +10585,8 @@
 === 2026-12-24T13:21:29+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] fix(bedrock): forward the thinking-token-count beta on Bedrock Invoke for Claude 4.5 and newer (#61446)  https://github.com/BerriAI/litellm/commit/2b96ebb43e3ab0ab828987d53a78c567ee1f759f
+
+=== 2026-12-24T14:21:53+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #77547 [Bugfix][Multimodal] Use presentation timestamps for VFR video sampling in Qwen3-VL  https://github.com/vllm-project/vllm/pull/77547
+• [BerriAI/litellm] PR #61456 fix(count_tokens): count retired xAI grok-3 and grok-4 names like the grok-4.3 xAI serves  https://github.com/BerriAI/litellm/pull/61456
