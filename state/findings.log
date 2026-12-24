@@ -10499,3 +10499,8 @@
 🔥 [sgl-project/sglang] PR #61213 [Feat] dsv41: Support DeepSeek-V4.1 flash encoder disaggregation  https://github.com/sgl-project/sglang/pull/61213
 🔥 [sgl-project/sglang] PR #61209 [Perf] [NPU] DeepSeek-V4.1: Fuse adjacent mHC boundaries on Ascend 950  https://github.com/sgl-project/sglang/pull/61209
 • [sgl-project/sglang] PR #61208 [Perf] [Intel] Optimize GEMM for Qwen3-VL-Embedding model on Xeon CPU  https://github.com/sgl-project/sglang/pull/61208
+
+=== 2026-12-24T09:22:06+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #77460 [Perf][XPU] Fuse DeepSeek-V4 sparse decode workspace index construction  https://github.com/vllm-project/vllm/pull/77460
+🔥 [sgl-project/sglang] [Doc] [AMD] glm-5.3-flash: Document the MI355X AgentX recipe (#55864)  https://github.com/sgl-project/sglang/commit/0bfc872fbc35443e511325a655651a0e139c757a
