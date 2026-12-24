@@ -10451,3 +10451,9 @@
 === 2026-12-24T06:36:34+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Test] qwen4: Assert server warmup succeeds in test_joint_schema.py (#61160)  https://github.com/sgl-project/sglang/commit/a7a9b6444d9b49a7f84fd4fda37763f7860d29f9
+
+=== 2026-12-24T06:51:22+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #77418 [Recipe] GLM-5.4: add GB200 (two trays, TP8)  https://github.com/vllm-project/vllm/pull/77418
+🔥 [sgl-project/sglang] PR #61173 [Fix] [AMD] monokernels: Pin sgl-amd-mono at 454c36b3 for DeepSeek-V4.1 on current SGLang  https://github.com/sgl-project/sglang/pull/61173
+🔥 [BerriAI/litellm] PR #61356 fix(bedrock): forward the thinking-token-count beta on Bedrock Invoke for Claude 4.5 and newer  https://github.com/BerriAI/litellm/pull/61356
