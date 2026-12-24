@@ -10627,3 +10627,8 @@
 === 2026-12-24T16:06:26+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #61484 fix(fireworks_ai): route and bill router-only short names like glm-5p3-us as Fireworks routers  https://github.com/BerriAI/litellm/pull/61484
+
+=== 2026-12-24T16:21:19+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] [DCP] Add DCP qrep to GLM-5.2 flat model definition  (#53465)  https://github.com/vllm-project/vllm/commit/aac0cd91c738a2f5b48842bb651a3f4651c03f5c
+🔥 [BerriAI/litellm] PR #61491 feat(vertex_ai): serve OpenAI GPT-6 partner models through the Vertex Responses API  https://github.com/BerriAI/litellm/pull/61491
