@@ -10419,3 +10419,14 @@
 === 2026-12-24T05:36:33+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Feat] qwen4: Support Cloudflare Clef-2 decision model and cookbook (#58663)  https://github.com/sgl-project/sglang/commit/22b5a17f892a44f3e4de25a4002e706ffca37c27
+
+=== 2026-12-24T06:05:57+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.06375/M → in $0.075/M; out $0.1913/M → out $0.225/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-24T06:06:26+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #77409 [Bugfix][ROCm][DeepSeek-V4.1] Opt-in non-BOS expert guard for 1214 short-prompt logit collapse  https://github.com/vllm-project/vllm/pull/77409
