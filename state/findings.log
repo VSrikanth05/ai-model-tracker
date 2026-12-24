@@ -10734,3 +10734,9 @@
 • fal_ai/minimax/h3-max/text-to-video/loop  [?, ?, ?]
 • fal_ai/minimax/h3-max/image-to-video/loop  [?, ?, ?]
 ↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-24T21:05:54+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.015/M → in $0.02/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.015/M → in $0.02/M
+↗ https://openrouter.ai/models?order=newest
