@@ -10572,3 +10572,16 @@
 === 2026-12-24T13:06:45+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #61446 fix(bedrock): forward the thinking-token-count beta on Bedrock Invoke for Claude 4.5 and newer  https://github.com/BerriAI/litellm/pull/61446
+
+=== 2026-12-24T13:20:56+00:00
+🛰 LiteLLM model prices — 5 new
+• exa_ai/search-lite  [?, ?, ?]
+• exa_ai/search-instant  [?, ?, ?]
+• exa_ai/search-deep  [?, ?, ?]
+• exa_ai/search-deep-lite  [?, ?, ?]
+• exa_ai/search-deep-reasoning  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-24T13:21:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] fix(bedrock): forward the thinking-token-count beta on Bedrock Invoke for Claude 4.5 and newer (#61446)  https://github.com/BerriAI/litellm/commit/2b96ebb43e3ab0ab828987d53a78c567ee1f759f
