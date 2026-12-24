@@ -10651,3 +10651,8 @@
 • [vllm-project/vllm] [CI][CP] Stabilize DeepSeek-V2-Lite context parallel correctness tests (#77428)  https://github.com/vllm-project/vllm/commit/cd32c411e0366decdf6bfd28e821072977a9b4e2
 • [vllm-project/vllm] PR #77591 [ROCm][Model] Keep some Mistral 5 Nano experts in CPU memory for 1M context on R9700  https://github.com/vllm-project/vllm/pull/77591
 • [sgl-project/sglang] [Feat] mistral_large_5: Support Mistral 5 (Nano & Flash) on Nemotron Shortcut with Sparse MQA, MX experts & fused kernels (#60501)  https://github.com/sgl-project/sglang/commit/aad36da29349d82f19e4b8be790a466561cec624
+
+=== 2026-12-24T17:06:49+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #77593 Add tuned fused MoE config for Qwen4-35B-A3B INT4 on R9700  https://github.com/vllm-project/vllm/pull/77593
+🔥 [BerriAI/litellm] PR #61498 test(cost): add azure gpt-6.2-sol flex cost tracking case and refresh azure gpt-6.1-terra usage blocks  https://github.com/BerriAI/litellm/pull/61498
