@@ -10740,3 +10740,7 @@
 🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.015/M → in $0.02/M
 • 💲 ~deepseek/deepseek-flash-latest: in $0.015/M → in $0.02/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-24T21:21:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] test(cost): add azure gpt-6.2-sol flex cost tracking case and refresh azure gpt-6.1-terra usage blocks (#61498)  https://github.com/BerriAI/litellm/commit/13ec524e853f9fff701f1d152cf57236d3f1a01b
