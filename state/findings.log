@@ -10717,3 +10717,7 @@
 === 2026-12-24T20:21:24+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] test(cost): add tier 1 cost tracking cases for claude-opus-5-6, claude-sonnet-5-6, gpt-6.3-astra, and azure_ai claude-fable-5-2 (#60640)  https://github.com/BerriAI/litellm/commit/b53d3706fbbe5cabc9b2be6e21aa64d3df1569d7
+
+=== 2026-12-24T20:36:17+00:00
+🛰 GitHub model commits — 1 new
+• [BerriAI/litellm] PR #61538 fix(cost-map): add the retirement dates Databricks published for DeepSeek V4.1 Flash (1017) and its Fast endpoint  https://github.com/BerriAI/litellm/pull/61538
