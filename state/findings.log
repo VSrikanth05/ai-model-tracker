@@ -10504,3 +10504,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #77460 [Perf][XPU] Fuse DeepSeek-V4 sparse decode workspace index construction  https://github.com/vllm-project/vllm/pull/77460
 🔥 [sgl-project/sglang] [Doc] [AMD] glm-5.3-flash: Document the MI355X AgentX recipe (#55864)  https://github.com/sgl-project/sglang/commit/0bfc872fbc35443e511325a655651a0e139c757a
+
+=== 2026-12-24T09:36:20+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61224 [Feature] runtime: Enable Qwen3.5/Qwen3.8 full-attention loops  https://github.com/sgl-project/sglang/pull/61224
