@@ -10702,3 +10702,9 @@
 🛰 Claude API release notes — 1 new
 • Log in
 ↗ https://docs.claude.com/en/release-notes/api
+
+=== 2026-12-24T19:36:26+00:00
+🛰 GitHub model commits — 3 new
+• [vllm-project/vllm] [CI][Mistral5] Add a nightly GSM8K eval for Mistral 5 Nano on one B200 (#77340)  https://github.com/vllm-project/vllm/commit/77e128b7d8ee2bd2c5bc85e30364819a2e2da29b
+• [ggml-org/llama.cpp] PR #35820 qwen35: allow optional last-layer FFN and nullable LM head  https://github.com/ggml-org/llama.cpp/pull/35820
+• [vercel/ai] fix(provider/gateway): fill providers for new models in the generated gateway model catalog (#26778)  https://github.com/vercel/ai/commit/f95e48f42de475328582adc92ea30e20307ced81
