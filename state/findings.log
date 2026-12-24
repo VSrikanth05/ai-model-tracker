@@ -10681,3 +10681,7 @@
 🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.02/M → in $0.012/M; out $0.1/M → out $0.12/M
 • 💲 ~deepseek/deepseek-flash-latest: in $0.02/M → in $0.012/M; out $0.1/M → out $0.12/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-24T18:35:56+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.18  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.18
