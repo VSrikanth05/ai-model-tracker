@@ -10457,3 +10457,11 @@
 🔥 [vllm-project/vllm] PR #77418 [Recipe] GLM-5.4: add GB200 (two trays, TP8)  https://github.com/vllm-project/vllm/pull/77418
 🔥 [sgl-project/sglang] PR #61173 [Fix] [AMD] monokernels: Pin sgl-amd-mono at 454c36b3 for DeepSeek-V4.1 on current SGLang  https://github.com/sgl-project/sglang/pull/61173
 🔥 [BerriAI/litellm] PR #61356 fix(bedrock): forward the thinking-token-count beta on Bedrock Invoke for Claude 4.5 and newer  https://github.com/BerriAI/litellm/pull/61356
+
+=== 2026-12-24T07:06:57+00:00
+🛰 GitHub model commits — 5 new
+🔥 [vllm-project/vllm] [Recipe] GLM-5.4: add MXFP4-FP8 and INT8 on Zhenwu M890 and 810E (#77384)  https://github.com/vllm-project/vllm/commit/9d797df783ed51ea112f909a3dac59f309170434
+🔥 [sgl-project/sglang] [Fix] [AMD] monokernels: Pin sgl-amd-mono at 454c36b3 for DeepSeek-V4.1 on current SGLang (#61173)  https://github.com/sgl-project/sglang/commit/a1ac3315b61791b9b472976ce21ad1e46a11d1c4
+🔥 [sgl-project/sglang] [Doc] [PPU] cookbook: Mark 16x Zhenwu 810E GLM-5.4 recipes Verified and align EAGLE 3/1/4 (#61125)  https://github.com/sgl-project/sglang/commit/067a67fe9d8128a82a921250f1ee6df97a5c5311
+• [vllm-project/vllm] [Perf][MoE] Add RTX 4090 BF16 fused MoE configs for Qwen3-30B-A3B, Gemma 4 and Qwen3.5 (TP4) (#77343)  https://github.com/vllm-project/vllm/commit/0b62ea77d521a3ae5a2bba1fd1716ab6b30ea2cc
+• [vllm-project/vllm] PR #77428 [CI][CP] Stabilize DeepSeek-V2-Lite context parallel correctness tests  https://github.com/vllm-project/vllm/pull/77428
