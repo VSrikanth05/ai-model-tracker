@@ -10671,3 +10671,7 @@
 === 2026-12-24T17:51:29+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #77604 [Bugfix][DeepSeek-V4.1] Fix stale SWA replay metadata after KV cache reinitialization  https://github.com/vllm-project/vllm/pull/77604
+
+=== 2026-12-24T18:06:38+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #77607 [Perf][Mistral5] Side-stream overlap for shortcut routed MoE with CUDA green contexts and graph node priorities  https://github.com/vllm-project/vllm/pull/77607
