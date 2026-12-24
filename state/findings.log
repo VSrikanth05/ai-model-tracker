@@ -10609,3 +10609,12 @@
 🔥 [sgl-project/sglang] PR #61286 [Perf] [NPU] glm5_next: Bound eager prefill inflight layers with NPU event runway throttle  https://github.com/sgl-project/sglang/pull/61286
 🔥 [sgl-project/sglang] PR #61285 [Perf] [NPU] cp: Use CP ReduceScatter for VocabParallelEmbedding on GLM-5.3-Flash  https://github.com/sgl-project/sglang/pull/61285
 🔥 [sgl-project/sglang] PR #61284 [Perf] [NPU] cp: Add KDA o_proj AllToAll transport for GLM-5.3-Flash interleave CP  https://github.com/sgl-project/sglang/pull/61284
+
+=== 2026-12-24T15:20:58+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-24T15:21:23+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] fix(cost-map): cost Azure gpt-5.6-luna priority requests at the priority meters (#61460)  https://github.com/BerriAI/litellm/commit/e41435e4cf422916020900f0dfde0a840b3cf8b3
