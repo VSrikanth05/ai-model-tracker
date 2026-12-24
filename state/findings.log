@@ -10508,3 +10508,11 @@
 === 2026-12-24T09:36:20+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61224 [Feature] runtime: Enable Qwen3.5/Qwen3.8 full-attention loops  https://github.com/sgl-project/sglang/pull/61224
+
+=== 2026-12-24T09:51:29+00:00
+🛰 GitHub model commits — 5 new
+🔥 [sgl-project/sglang] PR #61232 [Perf] [AMD] qsa: Tune small Qwen4 split-K decode batches on gfx1100  https://github.com/sgl-project/sglang/pull/61232
+🔥 [sgl-project/sglang] PR #61229 [Fix] glm5_next: disable M-RoPE and reject media under language_model_only  https://github.com/sgl-project/sglang/pull/61229
+🔥 [BerriAI/litellm] PR #61401 fix(fireworks_ai): route router-only short names like glm-5p3-us to accounts/fireworks/routers  https://github.com/BerriAI/litellm/pull/61401
+🔥 [BerriAI/litellm] PR #61400 feat(oathbreaker): add GLM-5.4 to the cost map  https://github.com/BerriAI/litellm/pull/61400
+• [vllm-project/vllm] PR #77474 [Perf][Mistral5] Use SM100 ll_bf16_gemm for MoE down_proj and enable PDL in sigmoid_bias_topk  https://github.com/vllm-project/vllm/pull/77474
