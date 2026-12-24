@@ -10516,3 +10516,13 @@
 🔥 [BerriAI/litellm] PR #61401 fix(fireworks_ai): route router-only short names like glm-5p3-us to accounts/fireworks/routers  https://github.com/BerriAI/litellm/pull/61401
 🔥 [BerriAI/litellm] PR #61400 feat(oathbreaker): add GLM-5.4 to the cost map  https://github.com/BerriAI/litellm/pull/61400
 • [vllm-project/vllm] PR #77474 [Perf][Mistral5] Use SM100 ll_bf16_gemm for MoE down_proj and enable PDL in sigmoid_bias_topk  https://github.com/vllm-project/vllm/pull/77474
+
+=== 2026-12-24T10:05:55+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+• 💲 ~deepseek/deepseek-pro-latest: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-24T10:06:17+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #61236 [Doc] cookbook: Add the GLM-5.4 MXFP4 recipe for MI350X  https://github.com/sgl-project/sglang/pull/61236
