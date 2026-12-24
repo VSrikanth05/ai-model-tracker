@@ -10447,3 +10447,7 @@
 === 2026-12-24T06:21:20+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #61160 [Test] qwen4: Assert server warmup succeeds in test_joint_schema.py  https://github.com/sgl-project/sglang/pull/61160
+
+=== 2026-12-24T06:36:34+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Test] qwen4: Assert server warmup succeeds in test_joint_schema.py (#61160)  https://github.com/sgl-project/sglang/commit/a7a9b6444d9b49a7f84fd4fda37763f7860d29f9
