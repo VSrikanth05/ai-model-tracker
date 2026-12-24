@@ -10564,3 +10564,7 @@
 === 2026-12-24T12:21:18+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Doc] cookbook: Update Qwen3.6 speculative serving config (#61189)  https://github.com/sgl-project/sglang/commit/012dabb7959f77c951cbea6fbb3fa7eab01c22ba
+
+=== 2026-12-24T12:36:40+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61265 [Perf] [NVIDIA] speculative: Use an NVFP4 draft head for Mistral 5 Nano on SM120  https://github.com/sgl-project/sglang/pull/61265
