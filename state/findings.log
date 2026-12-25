@@ -11117,3 +11117,12 @@
 🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.045/M → in $0.04/M; out $0.25/M → out $0.3/M
 • 💲 ~deepseek/deepseek-flash-latest: in $0.013/M → in $0.02/M; out $0.21/M → out $0.1/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-25T19:09:42+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.075/M → in $0.05625/M; out $0.225/M → out $0.1688/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-25T19:10:02+00:00
+🛰 GitHub model commits — 1 new
+• [ggml-org/llama.cpp] PR #35897 convert : convert causal Gemma3TextModel checkpoints as gemma3  https://github.com/ggml-org/llama.cpp/pull/35897
