@@ -11110,3 +11110,10 @@
 === 2026-12-25T17:51:28+00:00
 🛰 GitHub model commits — 1 new
 • [BerriAI/litellm] fix(proxy): count the DeepSeek V4.1 hidden prompt only while the host thinks (#57254)  https://github.com/BerriAI/litellm/commit/8f8aaa67a736d48c728765c5cca2fc741927d5ad
+
+=== 2026-12-25T18:05:54+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.013/M → in $0.02/M; out $0.21/M → out $0.1/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.045/M → in $0.04/M; out $0.25/M → out $0.3/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.013/M → in $0.02/M; out $0.21/M → out $0.1/M
+↗ https://openrouter.ai/models?order=newest
