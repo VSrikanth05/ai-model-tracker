@@ -10851,3 +10851,7 @@
 === 2026-12-25T01:36:41+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Feat] [NPU] deepseek-v4.1: Support interleaved prefill context parallelism (#54400)  https://github.com/sgl-project/sglang/commit/28bf1376b2c91ac00286b2c2a168d49bb22c3bcc
+
+=== 2026-12-25T01:51:17+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #61578 feat(cost-map): add Huawei MaaS DeepSeek-V4.1-Flash-1214 row  https://github.com/BerriAI/litellm/pull/61578
