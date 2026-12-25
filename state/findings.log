@@ -10933,3 +10933,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #61420 [NPU] Support DeepSeek-V4.1 pipeline parallelism and CPU PP communication  https://github.com/sgl-project/sglang/pull/61420
 🔥 [sgl-project/sglang] PR #61415 [Perf] [AMD] GLM-5.x: One-launch MoE front and striped shared-expert fusion under EP on gfx950  https://github.com/sgl-project/sglang/pull/61415
+
+=== 2026-12-25T06:51:23+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61435 [Perf] [NVIDIA] moe: Tune BF16 Triton MoE for Qwen3-30B-A3B on RTX PRO 5000 72GB  https://github.com/sgl-project/sglang/pull/61435
