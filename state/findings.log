@@ -10945,3 +10945,9 @@
 • [vllm-project/vllm] PR #77768 [Perf][MoE] Add tuned NVIDIA H20 FP8 fused_moe configs for Gemma 4 26B-A4B (TP1/2/4/8)  https://github.com/vllm-project/vllm/pull/77768
 • [vllm-project/vllm] PR #77766 [Perf][MoE] Add tuned FP8 [32,32] fused_moe config for NVIDIA H20 (Qwen3.8-Flash-Next TP4)  https://github.com/vllm-project/vllm/pull/77766
 • [sgl-project/sglang] PR #61426 [Perf] [NVIDIA] gemm: Add tuned NVIDIA L40S block-FP8 GEMM configs for Qwen3  https://github.com/sgl-project/sglang/pull/61426
+
+=== 2026-12-25T07:20:55+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.013/M → in $0.02/M; out $0.21/M → out $0.1/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.013/M → in $0.02/M; out $0.21/M → out $0.1/M
+↗ https://openrouter.ai/models?order=newest
