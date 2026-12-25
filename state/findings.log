@@ -10968,3 +10968,14 @@
 === 2026-12-25T08:21:24+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61472 [Fix] hicache: Support --hicache-size for DeepSeek V4  https://github.com/sgl-project/sglang/pull/61472
+
+=== 2026-12-25T09:05:55+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.02/M → in $0.013/M; out $0.1/M → out $0.21/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.02/M → in $0.013/M; out $0.1/M → out $0.21/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-25T09:06:37+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #77802 [Bugfix][Spec Decode] Match quant config names for the GLM-5.3-Flash and GLM-OCR MTP layer  https://github.com/vllm-project/vllm/pull/77802
+🔥 [sgl-project/sglang] [Perf] [AMD] quantization/fp8: Fuse the fp8 quant into the block-scale GEMM for GLM-5.3 and MiniMax-M3.1-Flash decode on gfx942 (#59786)  https://github.com/sgl-project/sglang/commit/3fd6221539eb8c11d6e19f2b6ad4c2c95e3f70aa
