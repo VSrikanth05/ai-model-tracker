@@ -11152,3 +11152,8 @@
 === 2026-12-25T22:06:49+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61647 [Perf] diffusion/ltx2: Fast Gemma3 text encoding via bit-exact CUDA norm+RoPE, left-pad compaction, and batched CFG  https://github.com/sgl-project/sglang/pull/61647
+
+=== 2026-12-25T23:23:11+00:00
+🛰 OpenRouter models — 1 new
+• 💲 qwen/qwen3.5-397b-a17b: in $0.45/M → in $0.5/M; out $3/M → out $3.6/M
+↗ https://openrouter.ai/models?order=newest
