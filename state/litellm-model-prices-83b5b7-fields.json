@@ -10320,18 +10320,18 @@
   "1048576"
  ],
  "inferenceapis/deepseek-ai/DeepSeek-V4-Pro": [
-  "1.72e-06",
-  "5.15e-06",
+  "1.7e-06",
+  "3.4e-06",
   "1048576"
  ],
  "inferenceapis/deepseek-ai/DeepSeek-V4-Pro-0813": [
-  "1.72e-06",
-  "5.15e-06",
+  "1.7e-06",
+  "3.4e-06",
   "1048576"
  ],
  "inferenceapis/deepseek-ai/DeepSeek-V4.1-Flash": [
-  "4e-07",
-  "1.6e-06",
+  "1.3e-07",
+  "3.9e-07",
   "1048576"
  ],
  "inferenceapis/deepseek-chat": [
@@ -10340,8 +10340,8 @@
   "1048576"
  ],
  "inferenceapis/deepseek-flash": [
-  "4e-07",
-  "1.6e-06",
+  "1.3e-07",
+  "3.9e-07",
   "1048576"
  ],
  "inferenceapis/deepseek-reasoner": [
@@ -10360,18 +10360,18 @@
   "1048576"
  ],
  "inferenceapis/deepseek-v4-pro": [
-  "1.72e-06",
-  "5.15e-06",
+  "1.7e-06",
+  "3.4e-06",
   "1048576"
  ],
  "inferenceapis/deepseek-v4.1-flash": [
-  "4e-07",
-  "1.6e-06",
+  "1.3e-07",
+  "3.9e-07",
   "1048576"
  ],
  "inferenceapis/glm-5.3": [
-  "1.82e-06",
-  "5.72e-06",
+  "1.64e-06",
+  "5.15e-06",
   "1048575"
  ],
  "inferenceapis/glm-5.3-flash": [
@@ -10380,8 +10380,8 @@
   "1048575"
  ],
  "inferenceapis/gpt-oss-120b": [
-  "2e-07",
-  "8e-07",
+  "5e-08",
+  "2.2e-07",
   "131072"
  ],
  "inferenceapis/gpt-oss-20b": [
@@ -10460,8 +10460,8 @@
   "262144"
  ],
  "inferenceapis/openai/gpt-oss-120b": [
-  "2e-07",
-  "8e-07",
+  "5e-08",
+  "2.2e-07",
   "131072"
  ],
  "inferenceapis/openai/gpt-oss-20b": [
@@ -10495,8 +10495,8 @@
   "1000000"
  ],
  "inferenceapis/zai-org/GLM-5.3": [
-  "1.82e-06",
-  "5.72e-06",
+  "1.64e-06",
+  "5.15e-06",
   "1048575"
  ],
  "inferenceapis/zai-org/GLM-5.3-Flash": [
@@ -11012,12 +11012,12 @@
  "mistral/codestral-2508": [
   "3e-07",
   "9e-07",
-  "128000"
+  "256000"
  ],
  "mistral/codestral-latest": [
   "3e-07",
   "9e-07",
-  "128000"
+  "256000"
  ],
  "mistral/codestral-mamba-latest": [
   "2.5e-07",
@@ -11052,12 +11052,12 @@
  "mistral/ministral-3b-2512": [
   "1e-07",
   "1e-07",
-  "262144"
+  "131072"
  ],
  "mistral/ministral-3b-latest": [
   "1e-07",
   "1e-07",
-  "262144"
+  "131072"
  ],
  "mistral/mistral-embed-2312": [
   "1e-07",
@@ -20812,12 +20812,12 @@
  "mistral/mistral-code-latest": [
   "3e-07",
   "9e-07",
-  "128000"
+  "256000"
  ],
  "mistral/mistral-code-fim-latest": [
   "3e-07",
   "9e-07",
-  "128000"
+  "256000"
  ],
  "mistral/mistral-code-agent-latest": [
   "4e-07",
@@ -25560,13 +25560,13 @@
   "317319"
  ],
  "empiriolabs/perplexity-advanced-deep-research": [
+  "3e-06",
   "1.2e-05",
-  "6e-05",
   null
  ],
  "empiriolabs/perplexity-deep-research": [
-  "4.8e-06",
-  "1.9e-05",
+  "3e-06",
+  "1.2e-05",
   "919327"
  ],
  "empiriolabs/perplexity-pro-search": [
@@ -39632,6 +39632,46 @@
  "opencode_go/kimi-k3.2-flash": [
   "3e-07",
   "1.2e-06",
+  "1048576"
+ ],
+ "oathbreaker/oathbreaker-glm-5.4": [
+  "3e-06",
+  "4e-06",
+  "1048576"
+ ],
+ "empiriolabs/ernie-5-5-flash-preview": [
+  "2.1e-07",
+  "8.475e-07",
+  "1048576"
+ ],
+ "empiriolabs/ernie-light-dt-1-0": [
+  "8.475e-07",
+  "2.955e-06",
+  "1048576"
+ ],
+ "empiriolabs/fugu-max-v2-0": [
+  "1e-06",
+  "4.5e-06",
+  "1000000"
+ ],
+ "empiriolabs/muse-glimmer-1-5-30b": [
+  "1.5e-07",
+  "6e-07",
+  "1048576"
+ ],
+ "empiriolabs/unlimited-ocr-2": [
+  "1.5e-07",
+  "6e-07",
+  null
+ ],
+ "empiriolabs/unlimited-svg": [
+  "3e-07",
+  "1.2e-06",
+  "32768"
+ ],
+ "fireworks_ai/accounts/fireworks/models/glm-5p4": [
+  "1.4e-06",
+  "4.4e-06",
   "1048576"
  ]
 }
