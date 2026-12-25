@@ -10955,3 +10955,8 @@
 === 2026-12-25T07:36:34+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #61461 [Perf] dspark: Load only DeepSeek-V4 draft KV weights on PD prefill  https://github.com/sgl-project/sglang/pull/61461
+
+=== 2026-12-25T07:51:15+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #77780 [Model][Qwen4Exp] Keep NVFP4 PLE weight_scale in host RAM under disk_offload  https://github.com/vllm-project/vllm/pull/77780
+🔥 [BerriAI/litellm] fix(databricks): bill Claude 1-hour cache writes at the 1-hour rate on chat completions (#61572)  https://github.com/BerriAI/litellm/commit/b16e2ea12ce5b8954ca887cff66f7fab83ffff25
