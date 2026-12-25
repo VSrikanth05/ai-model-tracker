@@ -11004,3 +11004,7 @@
 === 2026-12-25T11:51:27+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #61628 fix(responses): Claude 5.6 tool follow-ups return 200 again when the request lists a remote MCP tool  https://github.com/BerriAI/litellm/pull/61628
+
+=== 2026-12-25T12:06:23+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Bugfix][ROCm][GLM-5.3-Flash] Keep the FNUZ NaN byte out of the indexer query on gfx942 (#76117)  https://github.com/vllm-project/vllm/commit/4a12e106525fecb72fe8b2bf366873b105bf5caf
