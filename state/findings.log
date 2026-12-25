@@ -11135,3 +11135,12 @@
 🛰 OpenRouter models — 1 new
 • 💲 google/gemma-4-31b-it: in $0.069/M → in $0.089/M; out $0.115/M → out $0.148/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-25T21:06:04+00:00
+🛰 LiteLLM model prices — 1 new
+• fireworks_ai/accounts/fireworks/models/hy4p1-flash  [in $0.07/M, out $0.281/M, 524K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-25T21:06:47+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #77921 [ROCm][Perf][Qwen4Exp] Specialized decode (--monokernel) for Qwen3.8-Flash-Next at TP1 on MI350P  https://github.com/vllm-project/vllm/pull/77921

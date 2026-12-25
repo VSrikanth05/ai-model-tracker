@@ -4008,6 +4008,7 @@
  "fireworks_ai/accounts/fireworks/models/gpt-oss-safeguard-20b",
  "fireworks_ai/accounts/fireworks/models/hermes-2-pro-mistral-7b",
  "fireworks_ai/accounts/fireworks/models/hy4-flash",
+ "fireworks_ai/accounts/fireworks/models/hy4p1-flash",
  "fireworks_ai/accounts/fireworks/models/inkling",
  "fireworks_ai/accounts/fireworks/models/inkling-2-mini",
  "fireworks_ai/accounts/fireworks/models/inkling-2-small",

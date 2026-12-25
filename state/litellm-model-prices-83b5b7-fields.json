@@ -39688,5 +39688,10 @@
   "3e-07",
   "1.2e-06",
   "1000000"
+ ],
+ "fireworks_ai/accounts/fireworks/models/hy4p1-flash": [
+  "7e-08",
+  "2.81e-07",
+  "524288"
  ]
 }
