@@ -11008,3 +11008,7 @@
 === 2026-12-25T12:06:23+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] [Bugfix][ROCm][GLM-5.3-Flash] Keep the FNUZ NaN byte out of the indexer query on gfx942 (#76117)  https://github.com/vllm-project/vllm/commit/4a12e106525fecb72fe8b2bf366873b105bf5caf
+
+=== 2026-12-25T12:21:28+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Bugfix][Multimodal] Preserve Qwen3-VL M-RoPE positions across pruned video chunks (#75854)  https://github.com/vllm-project/vllm/commit/fbad252b9dd2b4e89736a968cfad98bb4a49a7bd
