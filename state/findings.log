@@ -11034,3 +11034,8 @@
 === 2026-12-25T13:36:32+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Fix] loader: Load mixed expert layouts in Qwen3-VL and Omni (#58854)  https://github.com/sgl-project/sglang/commit/de1b14f361557916285f0a147c5b05032f0b6b0a
+
+=== 2026-12-25T13:51:15+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #61545 [Perf] DeepSeek-V4.1: Prewarm fused mHC post-combine-norm kernels at load  https://github.com/sgl-project/sglang/pull/61545
+• [sgl-project/sglang] PR #61548 [Perf] diffusion/gemma-encoder: Fuse the Gemma2/3/4 text-encoder RMSNorm into one bit-exact kernel  https://github.com/sgl-project/sglang/pull/61548
