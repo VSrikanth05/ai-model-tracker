@@ -10794,3 +10794,14 @@
 🛰 Anthropic news — 1 new
 • December 25, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-25T00:35:55+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.02/M → in $0.01/M; out $0.1/M → out $0.12/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.02/M → in $0.01/M; out $0.1/M → out $0.12/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-25T00:36:32+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] PR #61570 fix(responses): Claude 4.x tool follow-ups no longer return 400 when thinking blocks cannot be placed around text  https://github.com/BerriAI/litellm/pull/61570
+🔥 [BerriAI/litellm] PR #61569 feat(cost-map): add Fireworks GLM-5.4 serverless row  https://github.com/BerriAI/litellm/pull/61569
