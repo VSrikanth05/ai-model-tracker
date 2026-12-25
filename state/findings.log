@@ -11043,3 +11043,13 @@
 === 2026-12-25T14:06:19+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #61550 [Fix] [AMD] w8a8_fp8: Load and run per-channel FP8 DeepSeek-V4 checkpoints on ROCm  https://github.com/sgl-project/sglang/pull/61550
+
+=== 2026-12-25T14:50:57+00:00
+🛰 OpenRouter models — 1 new
+🔥 moonshotai/kimi-k3.2-flash — MoonshotAI: Kimi K3.2 Flash  [in $0.3/M, out $1.2/M, 1.05M ctx]
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-25T14:51:21+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #61561 [Fix] [AMD] GLM-5.4: Keep the MoE correction bias fp32  https://github.com/sgl-project/sglang/pull/61561
+• [ggml-org/llama.cpp] gemma4: keep per-layer input embeddings contiguous for multi-device splits (#31793)  https://github.com/ggml-org/llama.cpp/commit/54fa06524ec8853ea2cc82958872346e0e01a293
