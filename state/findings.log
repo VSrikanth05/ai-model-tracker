@@ -11030,3 +11030,7 @@
 === 2026-12-25T13:21:34+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #61536 [Perf] [AMD] glm54: fuse MXFP8 QK-Norm and SiLU producers via AITER  https://github.com/sgl-project/sglang/pull/61536
+
+=== 2026-12-25T13:36:32+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Fix] loader: Load mixed expert layouts in Qwen3-VL and Omni (#58854)  https://github.com/sgl-project/sglang/commit/de1b14f361557916285f0a147c5b05032f0b6b0a
