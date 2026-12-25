@@ -10951,3 +10951,7 @@
 🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.013/M → in $0.02/M; out $0.21/M → out $0.1/M
 • 💲 ~deepseek/deepseek-flash-latest: in $0.013/M → in $0.02/M; out $0.21/M → out $0.1/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-25T07:36:34+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #61461 [Perf] dspark: Load only DeepSeek-V4 draft KV weights on PD prefill  https://github.com/sgl-project/sglang/pull/61461
