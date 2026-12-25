@@ -11074,3 +11074,15 @@
 === 2026-12-25T16:36:17+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #61586 [Feat][NPU] Ascend 950 Qwen4-35B-A3B: ACLGraph-friendly DDR->HBM Expert Cache, 2-Hop Lookahead, Prior Seeding & WAIT Admission  https://github.com/sgl-project/sglang/pull/61586
+
+=== 2026-12-25T17:05:54+00:00
+🛰 LiteLLM model prices — 4 new
+🔥 huawei_maas/deepseek-v4.1-flash-1214  [in $0.3/M, out $1.2/M, 1M ctx]
+• 💲 bedrock_mantle/openai.gpt-daybreak-blue-5.6-sol: in $4.4/M → in $5.5/M; out $22/M → out $33/M
+• 💲 us.openai.gpt-daybreak-blue-5.6-sol: in $4.4/M → in $5.5/M; out $22/M → out $33/M
+• 💲 global.openai.gpt-daybreak-blue-5.6-sol: in $4/M → in $5/M; out $20/M → out $30/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-25T17:06:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #61702 test(cost): add azure gpt-6.3-astra flex price fields to the suite cost map  https://github.com/BerriAI/litellm/pull/61702

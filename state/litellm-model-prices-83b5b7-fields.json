@@ -18640,8 +18640,8 @@
   "922000"
  ],
  "bedrock_mantle/openai.gpt-daybreak-blue-5.6-sol": [
-  "4.4e-06",
-  "2.2e-05",
+  "5.5e-06",
+  "3.3e-05",
   "922000"
  ],
  "bedrock_mantle/openai.gpt-5.6-luna": [
@@ -18660,13 +18660,13 @@
   "922000"
  ],
  "us.openai.gpt-daybreak-blue-5.6-sol": [
-  "4.4e-06",
-  "2.2e-05",
+  "5.5e-06",
+  "3.3e-05",
   "922000"
  ],
  "global.openai.gpt-daybreak-blue-5.6-sol": [
-  "4e-06",
-  "2e-05",
+  "5e-06",
+  "3e-05",
   "922000"
  ],
  "bedrock_mantle/openai.gpt-daybreak-blue-6-sol": [
@@ -39683,5 +39683,10 @@
   null,
   null,
   null
+ ],
+ "huawei_maas/deepseek-v4.1-flash-1214": [
+  "3e-07",
+  "1.2e-06",
+  "1000000"
  ]
 }

@@ -1,7 +1,7 @@
 {
  "sent_on": "2026-12-25",
- "runs": 55,
- "new": 63,
+ "runs": 56,
+ "new": 68,
  "errors": {
   "Claude Code changelog": 1
  },
