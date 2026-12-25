@@ -11126,3 +11126,7 @@
 === 2026-12-25T19:10:02+00:00
 🛰 GitHub model commits — 1 new
 • [ggml-org/llama.cpp] PR #35897 convert : convert causal Gemma3TextModel checkpoints as gemma3  https://github.com/ggml-org/llama.cpp/pull/35897
+
+=== 2026-12-25T19:36:37+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] fix(responses): keep LiteLLM-run MCP tools on Claude 4.x from returning 400 when Claude writes text between thinking blocks (#61570)  https://github.com/BerriAI/litellm/commit/fac1892cb64f46b3bc16551d11d03093336fedb2
