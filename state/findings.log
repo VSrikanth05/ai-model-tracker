@@ -11026,3 +11026,7 @@
 === 2026-12-25T13:06:25+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] fix(responses): tool follow-ups on Claude 5.6 return 200 again when the request lists a remote MCP tool (#61628)  https://github.com/BerriAI/litellm/commit/73ad6e52224ada983d9e2fbee9f7a892d58e11a9
+
+=== 2026-12-25T13:21:34+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #61536 [Perf] [AMD] glm54: fuse MXFP8 QK-Norm and SiLU producers via AITER  https://github.com/sgl-project/sglang/pull/61536
