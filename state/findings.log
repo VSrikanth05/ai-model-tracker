@@ -11106,3 +11106,7 @@
 🛰 GitHub model commits — 2 new
 • [sgl-project/sglang] PR #61602 [Perf] diffusion/gemma4-encoder: Fuse the rotate-half RoPE into one bit-exact kernel per tensor  https://github.com/sgl-project/sglang/pull/61602
 • [BerriAI/litellm] PR #61712 fix(cost-map): add OCI grok-4.3, grok-4.6, and grok-4.7, date the grok models OCI retired, and drop grok rows no host serves  https://github.com/BerriAI/litellm/pull/61712
+
+=== 2026-12-25T17:51:28+00:00
+🛰 GitHub model commits — 1 new
+• [BerriAI/litellm] fix(proxy): count the DeepSeek V4.1 hidden prompt only while the host thinks (#57254)  https://github.com/BerriAI/litellm/commit/8f8aaa67a736d48c728765c5cca2fc741927d5ad
