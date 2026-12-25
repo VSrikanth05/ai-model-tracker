@@ -10964,3 +10964,7 @@
 === 2026-12-25T08:06:35+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61470 [Fix] function_call: Preserve quoted end markers in non-streaming DeepSeek V3 calls  https://github.com/sgl-project/sglang/pull/61470
+
+=== 2026-12-25T08:21:24+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61472 [Fix] hicache: Support --hicache-size for DeepSeek V4  https://github.com/sgl-project/sglang/pull/61472
