@@ -11062,3 +11062,11 @@
 === 2026-12-25T15:06:24+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #77861 [Feature][Qwen4Exp] Enable TP for SM90 block-FP8 DeepGEMM MegaMoE  https://github.com/vllm-project/vllm/pull/77861
+
+=== 2026-12-25T15:20:55+00:00
+🛰 Hugging Face new repos — 1 new
+🔥 tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8  https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8
+
+=== 2026-12-25T15:21:15+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #77863 [Model] Add Mistral 5 to structured decisions  https://github.com/vllm-project/vllm/pull/77863
