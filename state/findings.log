@@ -10872,3 +10872,8 @@
 === 2026-12-25T03:06:29+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61373 [Fix] function_call: Avoid corrupting JSON strings and normal text in Llama32Detector streaming  https://github.com/sgl-project/sglang/pull/61373
+
+=== 2026-12-25T03:36:32+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #61384 [Doc] [NPU] GLM: Add GLM-5.4 deployment tutorial for Ascend 950PR  https://github.com/sgl-project/sglang/pull/61384
+• [sgl-project/sglang] PR #61382 [Feat] qwen3-asr: Support DFlash speculative decoding  https://github.com/sgl-project/sglang/pull/61382
