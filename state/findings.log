@@ -10882,3 +10882,14 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #61387 [Doc] [NPU] GLM: Add GLM-5.4 cookbook recipes for Ascend 950PR  https://github.com/sgl-project/sglang/pull/61387
 • [sgl-project/sglang] PR #61388 [Perf] [AMD] deepseek_v2: gfx942 DeepSeek-V3/R1 MoE layer at 1-16 and 28-63 tokens per GPU behind SGLANG_FMOE_DSR1_L64=1 (lower error vs FP64)  https://github.com/sgl-project/sglang/pull/61388
+
+=== 2026-12-25T04:05:55+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+• 💲 ~deepseek/deepseek-pro-latest: in $1.32/M → in $0.66/M; out $3.96/M → out $1.98/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-25T04:06:35+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #61393 [Perf] [NPU] deepseek-v4.1: Overlap SWA KV store on side stream and plumb index_q_b  https://github.com/sgl-project/sglang/pull/61393
+• [vllm-project/vllm] PR #77719 [Bugfix][Frontend] Render DeepSeek V3.2 system turns before the assistant transition  https://github.com/vllm-project/vllm/pull/77719
