@@ -1,9 +1,9 @@
 {
  "sent_on": "2026-12-25",
- "runs": 82,
+ "runs": 83,
  "new": 86,
  "errors": {
-  "Claude Code changelog": 3
+  "Claude Code changelog": 4
  },
  "since": "25 Dec 09:06"
 }
