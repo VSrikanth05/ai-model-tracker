@@ -10996,3 +10996,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #61510 [Perf] [NPU] attention: Integrate fused FlashMLA decode for DeepSeek-V4.1 on Ascend 950  https://github.com/sgl-project/sglang/pull/61510
 🔥 [sgl-project/sglang] PR #61509 [Perf] [NPU] Integrate FlashMLA sparse and fused prefill for DeepSeek-V4.1 on Ascend 950  https://github.com/sgl-project/sglang/pull/61509
+
+=== 2026-12-25T11:36:39+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61519 [Perf] diffusion/qwen2_5vl-encoder: Fuse the text encoder RMSNorm with the bit-exact cast-before-weight kernel  https://github.com/sgl-project/sglang/pull/61519
