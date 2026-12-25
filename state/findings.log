@@ -10983,3 +10983,7 @@
 === 2026-12-25T09:21:30+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Refactor] models/gemma: Share local audio attention across Gemma 3n and 4 (#58847)  https://github.com/sgl-project/sglang/commit/cde47dad9cfd3ac84326244057ff19616c1e2c2a
+
+=== 2026-12-25T09:51:15+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #77814 [Recipes] GLM-5.3-Flash: add Hygon BW1100 8x channel FP8 W8A8  https://github.com/vllm-project/vllm/pull/77814
