@@ -10785,3 +10785,12 @@
 === 2026-12-24T23:51:33+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] fix(cost-map): route Bedrock India Claude Sonnet 5.6 to InvokeModel so reasoning effort and context management work again (#61550)  https://github.com/BerriAI/litellm/commit/1b0d5912a5b43772469b1f7c753ce615f5139d35
+
+=== 2026-12-25T00:05:57+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.20  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.20
+
+=== 2026-12-25T00:06:20+00:00
+🛰 Anthropic news — 1 new
+• December 25, 2026
+↗ https://www.anthropic.com/news
