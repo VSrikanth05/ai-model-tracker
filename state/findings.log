@@ -10868,3 +10868,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] [Perf][GLM-5.3-Flash] Avoid materializing K-pool prefill windows on NVIDIA (#76881)  https://github.com/vllm-project/vllm/commit/91ca40e5aa9b89aca719cd673c9890364ab1a677
 🔥 [sgl-project/sglang] [Feat] [NPU] deepseek-v4: Support BF16 rollouts on Ascend 950 (#60692)  https://github.com/sgl-project/sglang/commit/40a21ab952c02396bbe43679ed8444246fcf0225
+
+=== 2026-12-25T03:06:29+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61373 [Fix] function_call: Avoid corrupting JSON strings and normal text in Llama32Detector streaming  https://github.com/sgl-project/sglang/pull/61373
