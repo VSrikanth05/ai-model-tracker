@@ -10937,3 +10937,11 @@
 === 2026-12-25T06:51:23+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61435 [Perf] [NVIDIA] moe: Tune BF16 Triton MoE for Qwen3-30B-A3B on RTX PRO 5000 72GB  https://github.com/sgl-project/sglang/pull/61435
+
+=== 2026-12-25T07:06:19+00:00
+🛰 GitHub model commits — 5 new
+🔥 [sgl-project/sglang] PR #61440 [Fix] deepseek-v4.1: Accept strict tools together with a response_format  https://github.com/sgl-project/sglang/pull/61440
+🔥 [sgl-project/sglang] PR #61439 [Feat] epd: Support DeepSeek-V4.1 encoder disaggregation  https://github.com/sgl-project/sglang/pull/61439
+• [vllm-project/vllm] PR #77768 [Perf][MoE] Add tuned NVIDIA H20 FP8 fused_moe configs for Gemma 4 26B-A4B (TP1/2/4/8)  https://github.com/vllm-project/vllm/pull/77768
+• [vllm-project/vllm] PR #77766 [Perf][MoE] Add tuned FP8 [32,32] fused_moe config for NVIDIA H20 (Qwen3.8-Flash-Next TP4)  https://github.com/vllm-project/vllm/pull/77766
+• [sgl-project/sglang] PR #61426 [Perf] [NVIDIA] gemm: Add tuned NVIDIA L40S block-FP8 GEMM configs for Qwen3  https://github.com/sgl-project/sglang/pull/61426
