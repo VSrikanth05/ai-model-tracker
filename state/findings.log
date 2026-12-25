@@ -10893,3 +10893,12 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #61393 [Perf] [NPU] deepseek-v4.1: Overlap SWA KV store on side stream and plumb index_q_b  https://github.com/sgl-project/sglang/pull/61393
 • [vllm-project/vllm] PR #77719 [Bugfix][Frontend] Render DeepSeek V3.2 system turns before the assistant transition  https://github.com/vllm-project/vllm/pull/77719
+
+=== 2026-12-25T04:20:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.2/M → in $0.069/M; out $0.4/M → out $0.115/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-25T04:21:26+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61395 [Perf] [NVIDIA] moe: Speed up Qwen3-30B-A3B and Qwen3.6-35B-A3B FP8 decode on GH200 by 5-8%  https://github.com/sgl-project/sglang/pull/61395
