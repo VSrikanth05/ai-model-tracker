@@ -11039,3 +11039,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #61545 [Perf] DeepSeek-V4.1: Prewarm fused mHC post-combine-norm kernels at load  https://github.com/sgl-project/sglang/pull/61545
 • [sgl-project/sglang] PR #61548 [Perf] diffusion/gemma-encoder: Fuse the Gemma2/3/4 text-encoder RMSNorm into one bit-exact kernel  https://github.com/sgl-project/sglang/pull/61548
+
+=== 2026-12-25T14:06:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #61550 [Fix] [AMD] w8a8_fp8: Load and run per-channel FP8 DeepSeek-V4 checkpoints on ROCm  https://github.com/sgl-project/sglang/pull/61550
