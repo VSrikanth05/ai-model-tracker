@@ -10918,3 +10918,13 @@
 === 2026-12-25T05:06:34+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #61397 [Fix] deepseek-v4.1: Keep optional tool parameters reachable in any order  https://github.com/sgl-project/sglang/pull/61397
+
+=== 2026-12-25T06:05:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.06375/M → in $0.075/M; out $0.1913/M → out $0.225/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-25T06:06:25+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Perf] [AMD] GLM-5.3-Flash: Lighter NextN draft step on gfx950 (#52765)  https://github.com/sgl-project/sglang/commit/a58016f786d55ee384a2fbae101a96f0399ff021
+🔥 [sgl-project/sglang] [Perf] [AMD] GLM-5.3-Flash: Split the k-pool DSA indexer across attention TP ranks (#52764)  https://github.com/sgl-project/sglang/commit/117fe7db3d75977cd14a42acc2bb11157d082b8a
