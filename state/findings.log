@@ -11070,3 +11070,7 @@
 === 2026-12-25T15:21:15+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #77863 [Model] Add Mistral 5 to structured decisions  https://github.com/vllm-project/vllm/pull/77863
+
+=== 2026-12-25T16:36:17+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #61586 [Feat][NPU] Ascend 950 Qwen4-35B-A3B: ACLGraph-friendly DDR->HBM Expert Cache, 2-Hop Lookahead, Prior Seeding & WAIT Admission  https://github.com/sgl-project/sglang/pull/61586
