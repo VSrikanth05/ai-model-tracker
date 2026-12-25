@@ -11022,3 +11022,7 @@
 === 2026-12-25T12:51:13+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #77851 [Perf][Multimodal] Skip unreachable Qwen2-Audio encoder CUDA graphs  https://github.com/vllm-project/vllm/pull/77851
+
+=== 2026-12-25T13:06:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] fix(responses): tool follow-ups on Claude 5.6 return 200 again when the request lists a remote MCP tool (#61628)  https://github.com/BerriAI/litellm/commit/73ad6e52224ada983d9e2fbee9f7a892d58e11a9
