@@ -10830,3 +10830,20 @@
 🛰 GitHub model commits — 2 new
 🔥 [BerriAI/litellm] feat(cost-map): add Fireworks GLM-5.4 serverless row (#61569)  https://github.com/BerriAI/litellm/commit/1c7ce1d04507aa6d60f06a329e21102c176d749c
 🔥 [BerriAI/litellm] PR #61572 fix(databricks): bill Claude 1-hour cache writes at the 1-hour rate on chat completions  https://github.com/BerriAI/litellm/pull/61572
+
+=== 2026-12-25T01:05:57+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4-pro-0813: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 ~deepseek/deepseek-pro-latest: in $0.66/M → in $1.32/M; out $1.98/M → out $3.96/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-25T01:05:59+00:00
+🛰 LiteLLM model prices — 2 new
+• azure/gpt-live-1.2  [?, ?, ?]
+• azure/eu/gpt-live-1.2  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-25T01:06:36+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61352 [Fix] models: prevent pre-fused weight name corruption in Qwen3 and Qwen2-VL  https://github.com/sgl-project/sglang/pull/61352

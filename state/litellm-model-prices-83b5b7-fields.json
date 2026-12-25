@@ -39673,5 +39673,15 @@
   "1.4e-06",
   "4.4e-06",
   "1048576"
+ ],
+ "azure/gpt-live-1.2": [
+  null,
+  null,
+  null
+ ],
+ "azure/eu/gpt-live-1.2": [
+  null,
+  null,
+  null
  ]
 }
