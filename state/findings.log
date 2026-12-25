@@ -10847,3 +10847,7 @@
 === 2026-12-25T01:06:36+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61352 [Fix] models: prevent pre-fused weight name corruption in Qwen3 and Qwen2-VL  https://github.com/sgl-project/sglang/pull/61352
+
+=== 2026-12-25T01:36:41+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Feat] [NPU] deepseek-v4.1: Support interleaved prefill context parallelism (#54400)  https://github.com/sgl-project/sglang/commit/28bf1376b2c91ac00286b2c2a168d49bb22c3bcc
