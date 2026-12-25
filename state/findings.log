@@ -11148,3 +11148,7 @@
 === 2026-12-25T21:23:53+00:00
 🛰 GitHub model commits — 1 new
 🔥 [ggml-org/llama.cpp] opencl: optimization of Qwen4 prefill and narrow-batch matmuls on Adreno GPUs (#35464)  https://github.com/ggml-org/llama.cpp/commit/26d4e0308aaf6f47f3e44d93fd4086f0692ee86a
+
+=== 2026-12-25T22:06:49+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61647 [Perf] diffusion/ltx2: Fast Gemma3 text encoding via bit-exact CUDA norm+RoPE, left-pad compaction, and batched CFG  https://github.com/sgl-project/sglang/pull/61647
