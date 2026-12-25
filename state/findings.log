@@ -11000,3 +11000,7 @@
 === 2026-12-25T11:36:39+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61519 [Perf] diffusion/qwen2_5vl-encoder: Fuse the text encoder RMSNorm with the bit-exact cast-before-weight kernel  https://github.com/sgl-project/sglang/pull/61519
+
+=== 2026-12-25T11:51:27+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #61628 fix(responses): Claude 5.6 tool follow-ups return 200 again when the request lists a remote MCP tool  https://github.com/BerriAI/litellm/pull/61628
