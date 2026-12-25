@@ -11012,3 +11012,9 @@
 === 2026-12-25T12:21:28+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Bugfix][Multimodal] Preserve Qwen3-VL M-RoPE positions across pruned video chunks (#75854)  https://github.com/vllm-project/vllm/commit/fbad252b9dd2b4e89736a968cfad98bb4a49a7bd
+
+=== 2026-12-25T12:36:13+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #77846 [Bugfix][DeepSeek-V4.1] Stabilize replicated Humming index projections on SM90  https://github.com/vllm-project/vllm/pull/77846
+• [sgl-project/sglang] PR #61524 [Perf] diffusion/gemma3-encoder: Fuse the text encoder RoPE into the bit-exact rotate-half kernel and hoist the cos/sin table  https://github.com/sgl-project/sglang/pull/61524
+• [BerriAI/litellm] PR #61641 fix(azure_ai): send reasoning_effort and verbosity for known Foundry names with a gpt-5 base_model  https://github.com/BerriAI/litellm/pull/61641
