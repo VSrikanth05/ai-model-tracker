@@ -11130,3 +11130,8 @@
 === 2026-12-25T19:36:37+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] fix(responses): keep LiteLLM-run MCP tools on Claude 4.x from returning 400 when Claude writes text between thinking blocks (#61570)  https://github.com/BerriAI/litellm/commit/fac1892cb64f46b3bc16551d11d03093336fedb2
+
+=== 2026-12-25T20:51:05+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.069/M → in $0.089/M; out $0.115/M → out $0.148/M
+↗ https://openrouter.ai/models?order=newest
