@@ -11096,3 +11096,13 @@
 🛰 Vercel AI Gateway models — 1 new
 🔥 moonshotai/kimi-k3.2-flash — Kimi K3.2 Flash  [in $0.3/M, out $1.2/M, 1.05M ctx]
 ↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-25T17:35:55+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.13/M → in $0.05/M; out $0.59/M → out $0.24/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-25T17:36:16+00:00
+🛰 GitHub model commits — 2 new
+• [sgl-project/sglang] PR #61602 [Perf] diffusion/gemma4-encoder: Fuse the rotate-half RoPE into one bit-exact kernel per tensor  https://github.com/sgl-project/sglang/pull/61602
+• [BerriAI/litellm] PR #61712 fix(cost-map): add OCI grok-4.3, grok-4.6, and grok-4.7, date the grok models OCI retired, and drop grok rows no host serves  https://github.com/BerriAI/litellm/pull/61712
