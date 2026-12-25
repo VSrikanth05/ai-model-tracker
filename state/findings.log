@@ -10991,3 +10991,8 @@
 === 2026-12-25T11:06:18+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #77831 [Perf][HiSparse] Call finish_kv_update in DeepseekV32Attention to overlap prefill mirroring  https://github.com/vllm-project/vllm/pull/77831
+
+=== 2026-12-25T11:21:26+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #61510 [Perf] [NPU] attention: Integrate fused FlashMLA decode for DeepSeek-V4.1 on Ascend 950  https://github.com/sgl-project/sglang/pull/61510
+🔥 [sgl-project/sglang] PR #61509 [Perf] [NPU] Integrate FlashMLA sparse and fused prefill for DeepSeek-V4.1 on Ascend 950  https://github.com/sgl-project/sglang/pull/61509
