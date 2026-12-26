@@ -11308,3 +11308,7 @@
 🔥 [BerriAI/litellm] PR #61793 feat(cost-map): add lyceum/z-ai/glm-5.4  https://github.com/BerriAI/litellm/pull/61793
 • [vllm-project/vllm] PR #78067 [Perf][Model] Gemma 4: Bucket variable-length audio batches by duration  https://github.com/vllm-project/vllm/pull/78067
 • [vllm-project/vllm] PR #78066 [Bugfix][Parser] Handle colons in Gemma4 delimited keys and partial array delimiters  https://github.com/vllm-project/vllm/pull/78066
+
+=== 2026-12-26T10:06:16+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #78071 Glm54 rocm pcp  https://github.com/vllm-project/vllm/pull/78071
