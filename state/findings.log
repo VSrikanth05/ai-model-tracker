@@ -11225,3 +11225,12 @@
 === 2026-12-26T04:21:30+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61731 [Perf] multimodal: Keep high-concurrency Qwen3-VL features on Blackwell GPUs  https://github.com/sgl-project/sglang/pull/61731
+
+=== 2026-12-26T04:36:13+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.04/M → in $0.045/M; out $0.3/M → out $0.25/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-26T04:36:42+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61739 [Perf] Reduce Qwen3-VL vision scratch memory for large images  https://github.com/sgl-project/sglang/pull/61739
