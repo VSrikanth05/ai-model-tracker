@@ -11340,3 +11340,12 @@
 === 2026-12-26T14:21:22+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Fix] [NPU] qwen4: Use fused FP4 fake quantization for compressed KV (#60812)  https://github.com/sgl-project/sglang/commit/ef6a219974b686f464cc6bc7dbbada1064bdb487
+
+=== 2026-12-26T14:35:57+00:00
+🛰 OpenRouter models — 1 new
+• 💲 amazon/ergo-1.0:batch: out $1.466/M → out $1.286/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-26T14:36:35+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #78086 [Rust Frontend][Multimodal] Tokenize Phi-3.5-V text around images like HF  https://github.com/vllm-project/vllm/pull/78086
