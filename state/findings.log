@@ -11265,3 +11265,7 @@
 === 2026-12-26T07:06:19+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #78022 [Perf][DeepSeek V4.1] Shard single-window indexer prefill on SM90 TP8  https://github.com/vllm-project/vllm/pull/78022
+
+=== 2026-12-26T07:36:30+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [Recipes] GLM-5.3-Flash: add Hygon BW1100 8x channel FP8 W8A8 (#77814)  https://github.com/vllm-project/vllm/commit/9eb61b757553a0823ccc1ddb46b26a1ab7812898
