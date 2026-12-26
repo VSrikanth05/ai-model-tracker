@@ -11473,3 +11473,14 @@
 === 2026-12-26T23:36:18+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61970 [Fix] function_call: Keep non-finite GLM-4.7 tool arguments as text  https://github.com/sgl-project/sglang/pull/61970
+
+=== 2026-12-26T23:50:55+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.04/M → in $0.045/M; out $0.3/M → out $0.25/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1017:tee: in $0.3/M → in $0.21/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-26T23:51:40+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] PR #61870 fix(responses): keep Claude Opus 5.6 tool conversations on a Bedrock inference profile ARN from stopping with a 400  https://github.com/BerriAI/litellm/pull/61870
+• [sgl-project/sglang] PR #61975 [Fix] glm47: Honor parameter strictness for tools without a strict flag  https://github.com/sgl-project/sglang/pull/61975
