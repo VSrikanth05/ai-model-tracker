@@ -11316,3 +11316,7 @@
 === 2026-12-26T10:36:23+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #61837 [Perf][NPU] Adapt FlashMLA for DeepSeek-V4.1 on Ascend 950  https://github.com/sgl-project/sglang/pull/61837
+
+=== 2026-12-26T11:06:23+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61846 [Fix] spec: reject STANDALONE with Qwen3.5/InternS2 drafts at startup  https://github.com/sgl-project/sglang/pull/61846
