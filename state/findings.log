@@ -11459,3 +11459,8 @@
 === 2026-12-26T23:06:29+00:00
 🛰 GitHub model commits — 1 new
 🔥 [anomalyco/opencode] feat(site): remove the Google AI Ultra banner from the homepage (#76478)  https://github.com/anomalyco/opencode/commit/4d7244e6c1836c933968f602838a8d38457bc293
+
+=== 2026-12-26T23:20:57+00:00
+🛰 OpenRouter models — 1 new
+• openai/gpt-oss-120b:tee — OpenAI: gpt-oss-120b (TEE)  [in $0.09/M, out $0.36/M, 131K ctx]
+↗ https://openrouter.ai/models?order=newest
