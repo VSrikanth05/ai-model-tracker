@@ -11312,3 +11312,7 @@
 === 2026-12-26T10:06:16+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #78071 Glm54 rocm pcp  https://github.com/vllm-project/vllm/pull/78071
+
+=== 2026-12-26T10:36:23+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #61837 [Perf][NPU] Adapt FlashMLA for DeepSeek-V4.1 on Ascend 950  https://github.com/sgl-project/sglang/pull/61837
