@@ -11282,3 +11282,14 @@
 === 2026-12-26T08:21:24+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Fix] model-loader: Probe DeepSeek-V4 routed-expert dtype via RunAI remote header (#54991)  https://github.com/sgl-project/sglang/commit/bd8608e0a83d95f3a116149b7e9cc778e49acb93
+
+=== 2026-12-26T08:35:59+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.13/M → in $0.05/M; out $0.59/M → out $0.24/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-26T08:36:22+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] [Fix] qwen4: Support LoRA adapters on Qwen4ExpForConditionalGeneration (#59505)  https://github.com/sgl-project/sglang/commit/89cc193fdd537e2b2ddbe41880a72fdb01091b59
+🔥 [sgl-project/sglang] [Feat] deepep_v2: validate Qwen4-Exp (Qwen3.8-Flash-Next) for --moe-a2a-backend deepep_v2 (#40426)  https://github.com/sgl-project/sglang/commit/da6c1e8124f7453a7b58aa8d13e0e463d461a36a
+🔥 [openclaw/openclaw] PR #233315 docs: show how to select GPT-6.3 Astra and check Codex compatibility  https://github.com/openclaw/openclaw/pull/233315
