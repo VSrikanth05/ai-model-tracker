@@ -11293,3 +11293,7 @@
 🔥 [sgl-project/sglang] [Fix] qwen4: Support LoRA adapters on Qwen4ExpForConditionalGeneration (#59505)  https://github.com/sgl-project/sglang/commit/89cc193fdd537e2b2ddbe41880a72fdb01091b59
 🔥 [sgl-project/sglang] [Feat] deepep_v2: validate Qwen4-Exp (Qwen3.8-Flash-Next) for --moe-a2a-backend deepep_v2 (#40426)  https://github.com/sgl-project/sglang/commit/da6c1e8124f7453a7b58aa8d13e0e463d461a36a
 🔥 [openclaw/openclaw] PR #233315 docs: show how to select GPT-6.3 Astra and check Codex compatibility  https://github.com/openclaw/openclaw/pull/233315
+
+=== 2026-12-26T09:21:12+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #61828 [Perf] [NVIDIA] hc_mix: Run Qwen4 verify batches of 33 to 256 rows in three launches on SM90  https://github.com/sgl-project/sglang/pull/61828
