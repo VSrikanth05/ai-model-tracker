@@ -11446,3 +11446,12 @@
 🛰 OpenRouter models — 1 new
 • 💲 amazon/ergo-1.0:batch: out $1.286/M → out $1.427/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-26T22:50:59+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.069/M → in $0.049/M; out $0.116/M → out $0.082/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-26T22:51:21+00:00
+🛰 GitHub model commits — 1 new
+🔥 [anomalyco/opencode] PR #76478 feat(site): remove the Google AI Ultra banner from the homepage  https://github.com/anomalyco/opencode/pull/76478
