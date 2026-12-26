@@ -11336,3 +11336,7 @@
 === 2026-12-26T14:06:15+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [CI] [AMD] agentx: Add Qwen3.8-Flash-Next to the nightly, retire Qwen3.5 (#61239)  https://github.com/sgl-project/sglang/commit/02dc91bd6976e178a299283159dce9eea724d549
+
+=== 2026-12-26T14:21:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Fix] [NPU] qwen4: Use fused FP4 fake quantization for compressed KV (#60812)  https://github.com/sgl-project/sglang/commit/ef6a219974b686f464cc6bc7dbbada1064bdb487
