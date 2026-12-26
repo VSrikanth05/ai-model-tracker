@@ -11257,3 +11257,7 @@
 === 2026-12-26T05:51:26+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61771 [Perf] diffusion/gemma3: Hoist attention masks and use exact GQA  https://github.com/sgl-project/sglang/pull/61771
+
+=== 2026-12-26T06:51:28+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Fix] deepseek-v4: Size the RoPE tables like the req_to_token row (#55349)  https://github.com/sgl-project/sglang/commit/e96350a26ef1e63c4c5a809c79c8b62d12f3533c
