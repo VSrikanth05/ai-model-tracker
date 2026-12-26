@@ -350,6 +350,7 @@
  "morph/morph-v3-large",
  "nace-ai/drex-max-v1.2",
  "nace-ai/drex-max-v2",
+ "nace-ai/drex-max-v2.5",
  "nvidia/nemotron-3-super-120b-a12b",
  "nvidia/nemotron-3-ultra-550b-a55b",
  "nvidia/nemotron-3.5-lightning",

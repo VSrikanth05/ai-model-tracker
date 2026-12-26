@@ -11409,3 +11409,13 @@
 🔥 [vllm-project/vllm] PR #78113 [T2] DeepSeek-V4-Pro AMD mono: hold the FFN seam and the routing to DecodeNumerics  https://github.com/vllm-project/vllm/pull/78113
 🔥 [huggingface/transformers] PR #52420 [fix] graph breaks due to is_causal ordering in sdpa qwen4  https://github.com/huggingface/transformers/pull/52420
 🔥 [sgl-project/sglang] PR #61908 [Fix] deepseek-v4: Keep hoisted Engram KV alive through the gate  https://github.com/sgl-project/sglang/pull/61908
+
+=== 2026-12-26T19:05:56+00:00
+🛰 Vercel AI Gateway models — 2 new
+🔥 nace-ai/drex-max-v2.5 — Drex Max v2.5  [in $0.035/M, out FREE, 262K ctx]
+• 💲 tencent/hy4.1-flash: in $0.07/M → in $0.056/M; out $0.281/M → out $0.2248/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-26T19:06:25+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #61927 [VLM] Add unified deferred GPU image preprocessing protocol for Qwen-VL, GLM-V, Kimi-K3, and DeepSeek-V4.1  https://github.com/sgl-project/sglang/pull/61927
