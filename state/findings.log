@@ -11234,3 +11234,13 @@
 === 2026-12-26T04:36:42+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61739 [Perf] Reduce Qwen3-VL vision scratch memory for large images  https://github.com/sgl-project/sglang/pull/61739
+
+=== 2026-12-26T04:50:58+00:00
+🛰 OpenRouter models — 2 new
+• tencent/hy4.1-flash:tee — Tencent: Hy4.1 flash (TEE)  [in $0.15/M, out $0.6/M, 1.05M ctx]
+• 💲 google/gemma-4-31b-it: in $0.089/M → in $0.069/M; out $0.148/M → out $0.116/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-26T04:51:29+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61748 [Fix] Honor Qwen3-Omni quantization exclusions during encoder construction  https://github.com/sgl-project/sglang/pull/61748
