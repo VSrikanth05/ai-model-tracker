@@ -11244,3 +11244,7 @@
 === 2026-12-26T04:51:29+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61748 [Fix] Honor Qwen3-Omni quantization exclusions during encoder construction  https://github.com/sgl-project/sglang/pull/61748
+
+=== 2026-12-26T05:36:46+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #61766 fix(bedrock): answer India GPT-5.6 Luna and Terra deployments named by ARN again  https://github.com/BerriAI/litellm/pull/61766
