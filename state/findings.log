@@ -11248,3 +11248,12 @@
 === 2026-12-26T05:36:46+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #61766 fix(bedrock): answer India GPT-5.6 Luna and Terra deployments named by ARN again  https://github.com/BerriAI/litellm/pull/61766
+
+=== 2026-12-26T05:50:55+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.05/M → in $0.13/M; out $0.24/M → out $0.59/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-26T05:51:26+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61771 [Perf] diffusion/gemma3: Hoist attention masks and use exact GQA  https://github.com/sgl-project/sglang/pull/61771
