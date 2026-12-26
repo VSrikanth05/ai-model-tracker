@@ -11269,3 +11269,8 @@
 === 2026-12-26T07:36:30+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] [Recipes] GLM-5.3-Flash: add Hygon BW1100 8x channel FP8 W8A8 (#77814)  https://github.com/vllm-project/vllm/commit/9eb61b757553a0823ccc1ddb46b26a1ab7812898
+
+=== 2026-12-26T07:51:23+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #78027 [Recipe] Verify Qwen3.5-4B on GB10 and GeForce RTX 5090  https://github.com/vllm-project/vllm/pull/78027
+• [vllm-project/vllm] PR #78024 [MM][Perf] Capture exact encoder token budgets for Qwen2/3-VL and GLM-4.1V  https://github.com/vllm-project/vllm/pull/78024
