@@ -11332,3 +11332,7 @@
 === 2026-12-26T13:51:58+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61863 [Doc] [NPU] meetup: Record Qwen3.8-27B deployment and tuning on A2  https://github.com/sgl-project/sglang/pull/61863
+
+=== 2026-12-26T14:06:15+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [CI] [AMD] agentx: Add Qwen3.8-Flash-Next to the nightly, retire Qwen3.5 (#61239)  https://github.com/sgl-project/sglang/commit/02dc91bd6976e178a299283159dce9eea724d549
