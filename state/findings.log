@@ -11210,3 +11210,14 @@
 === 2026-12-26T02:51:26+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Perf] [NVIDIA] moe: Add H100 Triton MoE config for DeepSeek-V2-Lite (E=64, N=1408) (#60028)  https://github.com/sgl-project/sglang/commit/5c48fbc6932321934c546aa0f292c31ce10346d0
+
+=== 2026-12-26T03:21:04+00:00
+🛰 LiteLLM model prices — 7 new
+🔥 💲 soniox/stt-rt-preview: ? → in $4/M
+🔥 💲 soniox/stt-rt-preview-v2: ? → in $4/M
+🔥 💲 soniox/stt-rt-v3-preview: ? → in $4/M
+• 💲 soniox/stt-rt-v5: ? → in $4/M
+• 💲 soniox/stt-rt-v6: ? → in $4/M
+• 💲 soniox/stt-rt-v3: ? → in $4/M
+• 💲 soniox/stt-rt-v4: ? → in $4/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
