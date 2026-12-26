@@ -11278,3 +11278,7 @@
 === 2026-12-26T08:06:28+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Fix] qwen4-exp: Pass token counts to Qwen4Exp LayerNorm SP checks (#50926)  https://github.com/sgl-project/sglang/commit/9881caf6e9e354a2ca7165f0a97604a90e0ac99e
+
+=== 2026-12-26T08:21:24+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Fix] model-loader: Probe DeepSeek-V4 routed-expert dtype via RunAI remote header (#54991)  https://github.com/sgl-project/sglang/commit/bd8608e0a83d95f3a116149b7e9cc778e49acb93
