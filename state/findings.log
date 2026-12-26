@@ -11221,3 +11221,7 @@
 • 💲 soniox/stt-rt-v3: ? → in $4/M
 • 💲 soniox/stt-rt-v4: ? → in $4/M
 ↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-26T04:21:30+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61731 [Perf] multimodal: Keep high-concurrency Qwen3-VL features on Blackwell GPUs  https://github.com/sgl-project/sglang/pull/61731
