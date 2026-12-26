@@ -11389,3 +11389,23 @@
 === 2026-12-26T17:51:25+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61906 [Fix] diffusion/gemma2: Honor the sliding-window mask and layer parity, and hoist masks  https://github.com/sgl-project/sglang/pull/61906
+
+=== 2026-12-26T18:21:13+00:00
+🛰 OpenRouter models — 2 new
+• qwen/qwen3-vl-30b-a3b-instruct:tee — Qwen: Qwen3 VL 30B A3B Instruct (TEE)  [in $0.17/M, out $0.65/M, 262K ctx]
+• mistralai/mistral-nemo:tee — Mistral: Mistral Nemo (TEE)  [in $0.03/M, out $0.03/M, 131K ctx]
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-26T18:21:16+00:00
+🛰 LiteLLM model prices — 4 new
+🔥 lyceum/z-ai/glm-5.4  [in $1.4/M, out $4.4/M, 1.05M ctx]
+🔥 💲 oathbreaker/oathbreaker-deepseek-v4.1-flash: 524K ctx → 1.05M ctx
+🔥 💲 oathbreaker/oathbreaker-deepseek-v4.1-flash-1214: 524K ctx → 1.05M ctx
+🔥 💲 oathbreaker/oathbreaker-deepseek-v4.1-flash-fast: 524K ctx → 1.05M ctx
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-26T18:21:46+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #78113 [T2] DeepSeek-V4-Pro AMD mono: hold the FFN seam and the routing to DecodeNumerics  https://github.com/vllm-project/vllm/pull/78113
+🔥 [huggingface/transformers] PR #52420 [fix] graph breaks due to is_causal ordering in sdpa qwen4  https://github.com/huggingface/transformers/pull/52420
+🔥 [sgl-project/sglang] PR #61908 [Fix] deepseek-v4: Keep hoisted Engram KV alive through the gate  https://github.com/sgl-project/sglang/pull/61908

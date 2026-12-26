@@ -38807,17 +38807,17 @@
  "oathbreaker/oathbreaker-deepseek-v4.1-flash": [
   "4e-07",
   "1.2e-06",
-  "524288"
+  "1048576"
  ],
  "oathbreaker/oathbreaker-deepseek-v4.1-flash-1214": [
   "4e-07",
   "1.2e-06",
-  "524288"
+  "1048576"
  ],
  "oathbreaker/oathbreaker-deepseek-v4.1-flash-fast": [
   "5e-07",
   "1.5e-06",
-  "524288"
+  "1048576"
  ],
  "oathbreaker/oathbreaker-kimi-k3.1-pro": [
   "4.5e-06",
@@ -39693,5 +39693,10 @@
   "7e-08",
   "2.81e-07",
   "524288"
+ ],
+ "lyceum/z-ai/glm-5.4": [
+  "1.4e-06",
+  "4.4e-06",
+  "1048576"
  ]
 }
