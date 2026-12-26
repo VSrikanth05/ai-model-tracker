@@ -11185,3 +11185,9 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #61696 [Feat] glm-5.4: Allow one-GPU pipeline stages to cut the loop region  https://github.com/sgl-project/sglang/pull/61696
 • [vllm-project/vllm] PR #77951 [Bugfix][Model] Preserve the Qwen3.5 text decoder config for MTP  https://github.com/vllm-project/vllm/pull/77951
+
+=== 2026-12-26T01:50:56+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.02/M → in $0.013/M; out $0.1/M → out $0.21/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.02/M → in $0.013/M; out $0.1/M → out $0.21/M
+↗ https://openrouter.ai/models?order=newest
