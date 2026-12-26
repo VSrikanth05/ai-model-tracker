@@ -11366,3 +11366,8 @@
 • qwen/qwen3-coder-next:tee — Qwen: Qwen3 Coder Next (TEE)  [in $0.11/M, out $0.8/M, 262K ctx]
 • qwen/qwen3-30b-a3b-instruct-2507:tee — Qwen: Qwen3 30B A3B Instruct 2507 (TEE)  [in $0.1/M, out $0.32/M, 262K ctx]
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-26T16:38:58+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Test] processor: Cover DeepSeek-V4-Flash-0731 forced and strict tool calls in its OpenAI parity fixture (#58072)  https://github.com/sgl-project/sglang/commit/46040a311cb2975fd32dbc29e646e957911b3cbb
+• [vllm-project/vllm] PR #78101 [Perf][Kernel] Use SM90 BF16 skinny GEMMs for small Qwen2.5-7B FFN projections  https://github.com/vllm-project/vllm/pull/78101
