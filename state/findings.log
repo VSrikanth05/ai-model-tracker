@@ -11358,3 +11358,11 @@
 === 2026-12-26T15:06:33+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61886 [Fix] speculative: Load a Qwen3-MoE STANDALONE draft as a plain model  https://github.com/sgl-project/sglang/pull/61886
+
+=== 2026-12-26T15:51:06+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 ~moonshotai/kimi-pro-latest:tee: in $4/M → in $2/M; out $20/M → out $10/M
+🔥 💲 moonshotai/kimi-k3.1-pro:tee: in $4/M → in $2/M; out $20/M → out $10/M
+• qwen/qwen3-coder-next:tee — Qwen: Qwen3 Coder Next (TEE)  [in $0.11/M, out $0.8/M, 262K ctx]
+• qwen/qwen3-30b-a3b-instruct-2507:tee — Qwen: Qwen3 30B A3B Instruct 2507 (TEE)  [in $0.1/M, out $0.32/M, 262K ctx]
+↗ https://openrouter.ai/models?order=newest
