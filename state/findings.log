@@ -11274,3 +11274,7 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] PR #78027 [Recipe] Verify Qwen3.5-4B on GB10 and GeForce RTX 5090  https://github.com/vllm-project/vllm/pull/78027
 • [vllm-project/vllm] PR #78024 [MM][Perf] Capture exact encoder token budgets for Qwen2/3-VL and GLM-4.1V  https://github.com/vllm-project/vllm/pull/78024
+
+=== 2026-12-26T08:06:28+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Fix] qwen4-exp: Pass token counts to Qwen4Exp LayerNorm SP checks (#50926)  https://github.com/sgl-project/sglang/commit/9881caf6e9e354a2ca7165f0a97604a90e0ac99e
