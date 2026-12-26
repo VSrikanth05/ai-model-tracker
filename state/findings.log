@@ -11197,3 +11197,7 @@
 🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.013/M → in $0.02/M; out $0.21/M → out $0.1/M
 • 💲 ~deepseek/deepseek-flash-latest: in $0.013/M → in $0.02/M; out $0.21/M → out $0.1/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-26T02:21:34+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Perf] [NPU] attention: Keep DeepSeek V4.1 replay sequence lengths on device (#60182)  https://github.com/sgl-project/sglang/commit/db735a34e7cb337d2feddf2d69ef8944f633cd26
