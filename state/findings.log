@@ -11385,3 +11385,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #78106 [ROCm][Perf][MoE] GLM-5.4 DP8 x EP8: run the shared expert and the router in the fused EP MXFP8 MoE path  https://github.com/vllm-project/vllm/pull/78106
 • [vllm-project/vllm] PR #78105 [Perf][DSA] Align DeepSeek V4.1 prefill windows to SM90 MQA waves  https://github.com/vllm-project/vllm/pull/78105
+
+=== 2026-12-26T17:51:25+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61906 [Fix] diffusion/gemma2: Honor the sliding-window mask and layer parity, and hoist masks  https://github.com/sgl-project/sglang/pull/61906

@@ -1,7 +1,7 @@
 {
  "sent_on": "2026-12-26",
- "runs": 56,
- "new": 47,
+ "runs": 57,
+ "new": 48,
  "errors": {
   "LiteLLM model prices": 1,
   "Claude Code changelog": 1
