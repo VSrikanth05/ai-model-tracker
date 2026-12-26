@@ -1,7 +1,9 @@
 {
  "sent_on": "2026-12-26",
- "runs": 47,
+ "runs": 48,
  "new": 37,
- "errors": {},
+ "errors": {
+  "LiteLLM model prices": 1
+ },
  "since": "26 Dec 09:06"
 }
