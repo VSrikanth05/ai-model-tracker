@@ -11261,3 +11261,7 @@
 === 2026-12-26T06:51:28+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Fix] deepseek-v4: Size the RoPE tables like the req_to_token row (#55349)  https://github.com/sgl-project/sglang/commit/e96350a26ef1e63c4c5a809c79c8b62d12f3533c
+
+=== 2026-12-26T07:06:19+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #78022 [Perf][DeepSeek V4.1] Shard single-window indexer prefill on SM90 TP8  https://github.com/vllm-project/vllm/pull/78022
