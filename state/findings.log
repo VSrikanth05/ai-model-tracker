@@ -11320,3 +11320,7 @@
 === 2026-12-26T11:06:23+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #61846 [Fix] spec: reject STANDALONE with Qwen3.5/InternS2 drafts at startup  https://github.com/sgl-project/sglang/pull/61846
+
+=== 2026-12-26T11:21:28+00:00
+🛰 GitHub model commits — 1 new
+• [BerriAI/litellm] PR #61804 fix(oathbreaker): set the DeepSeek V4.1 Flash context window to 1,048,576 in the cost map  https://github.com/BerriAI/litellm/pull/61804
