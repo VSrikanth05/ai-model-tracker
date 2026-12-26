@@ -11371,3 +11371,12 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Test] processor: Cover DeepSeek-V4-Flash-0731 forced and strict tool calls in its OpenAI parity fixture (#58072)  https://github.com/sgl-project/sglang/commit/46040a311cb2975fd32dbc29e646e957911b3cbb
 • [vllm-project/vllm] PR #78101 [Perf][Kernel] Use SM90 BF16 skinny GEMMs for small Qwen2.5-7B FFN projections  https://github.com/vllm-project/vllm/pull/78101
+
+=== 2026-12-26T16:51:46+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: in $0.031/M → in $0.026/M; out $0.184/M → out $0.151/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-26T16:52:07+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #78103 [Bugfix][Tool Parser] Preserve literal end markers in DeepSeek V3.1 JSON arguments  https://github.com/vllm-project/vllm/pull/78103
