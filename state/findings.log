@@ -11349,3 +11349,12 @@
 === 2026-12-26T14:36:35+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #78086 [Rust Frontend][Multimodal] Tokenize Phi-3.5-V text around images like HF  https://github.com/vllm-project/vllm/pull/78086
+
+=== 2026-12-26T15:05:56+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-26T15:06:33+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #61886 [Fix] speculative: Load a Qwen3-MoE STANDALONE draft as a plain model  https://github.com/sgl-project/sglang/pull/61886
