@@ -11427,3 +11427,7 @@
 === 2026-12-26T21:06:17+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #61859 fix(responses): moving a Claude 4.x tool conversation with a used remote MCP step to Claude 5.6 returns 200 again  https://github.com/BerriAI/litellm/pull/61859
+
+=== 2026-12-26T21:21:15+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] fix(responses): resend one thinking block of an older Claude model's remote MCP turn to Claude 5.6 (#61859)  https://github.com/BerriAI/litellm/commit/4b2f2e9a5ff363def7d93ab7cb2543ba54b0ec81
