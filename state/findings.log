@@ -11607,3 +11607,16 @@
 === 2026-12-27T15:06:19+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #61952 test(translation): recapture gemini-4-argon bases after usageMetadata serviceTier change  https://github.com/BerriAI/litellm/pull/61952
+
+=== 2026-12-27T15:20:58+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: in $0.019/M → in $0.017/M
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-27T15:21:27+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] PR #78283 [Spec Decode] Honor explicit async scheduling for Qwen4 DSpine2  https://github.com/vllm-project/vllm/pull/78283
+🔥 [vllm-project/vllm] PR #78282 [Spec Decode] Add opt-in Qwen4 DSpine2 b8 draft graph replay  https://github.com/vllm-project/vllm/pull/78282
+🔥 [BerriAI/litellm] PR #61955 test(translation): recapture azure_ai claude 5.5 bases after usage speed addition  https://github.com/BerriAI/litellm/pull/61955
+• [BerriAI/litellm] PR #61954 fix(github_copilot): route grok-4.7 through /v1/responses  https://github.com/BerriAI/litellm/pull/61954
