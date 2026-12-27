@@ -11603,3 +11603,7 @@
 === 2026-12-27T14:51:46+00:00
 🛰 AI company blogs — 1 new
 • Dedicated cryptanalysis safeguards for Gemini  https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+
+=== 2026-12-27T15:06:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #61952 test(translation): recapture gemini-4-argon bases after usageMetadata serviceTier change  https://github.com/BerriAI/litellm/pull/61952
