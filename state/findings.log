@@ -11556,3 +11556,17 @@
 • [sgl-project/sglang] [Fix] flashattention: Resolve window KV pool for frozen-KV MTP draft (illegal memory access on Gemma-4) (#48594)  https://github.com/sgl-project/sglang/commit/223f124b028f816962749fadfe6823630be14118
 • [sgl-project/sglang] [Fix] function_call: Preserve trailing text after Llama 3.2 tool calls (#55091)  https://github.com/sgl-project/sglang/commit/7bd6e41f5159172b98731d652110aee32ccfb879
 • [sgl-project/sglang] [Perf] [AMD] gdn: Speed up Qwen3.8-Flash-Next GDN prefill kernels on MI355X (#38806)  https://github.com/sgl-project/sglang/commit/3c85c707d12bf072af337a42e319af438ec2b9ce
+
+=== 2026-12-27T12:05:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.2/M → in $0.069/M; out $0.4/M → out $0.116/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-27T12:05:58+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.29  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.29
+
+=== 2026-12-27T12:06:29+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #62126 [Fix] deepseek-v4: Import late-layer tail helpers from their defining module  https://github.com/sgl-project/sglang/pull/62126
+• [vllm-project/vllm] PR #78242 [ROCm][Perf] Fused GDN decode on MI300X for Qwen3.5-397B  https://github.com/vllm-project/vllm/pull/78242
