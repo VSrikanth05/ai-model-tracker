@@ -6240,7 +6240,7 @@
   "512"
  ],
  "embed-multilingual-light-v3.0": [
-  "0.0001",
+  "1e-07",
   "0.0",
   "512"
  ],
@@ -39698,5 +39698,70 @@
   "1.4e-06",
   "4.4e-06",
   "1048576"
+ ],
+ "perplexity/perplexity/hydra-1-flash": [
+  "1.5e-07",
+  "5e-07",
+  "1048576"
+ ],
+ "perplexity/anthropic/claude-opus-5-6": [
+  "4e-06",
+  "2e-05",
+  null
+ ],
+ "perplexity/openai/gpt-6.3-astra": [
+  "8e-06",
+  "4e-05",
+  null
+ ],
+ "perplexity/google/gemini-helium": [
+  "1.5e-06",
+  "7.5e-06",
+  null
+ ],
+ "perplexity/guardian-1-decider": [
+  "2e-08",
+  "0.0",
+  "262144"
+ ],
+ "perplexity/guardian-decider-latest": [
+  null,
+  null,
+  null
+ ],
+ "opencode/gemini-decision-1": [
+  "1e-07",
+  "0.0",
+  "262144"
+ ],
+ "opencode/gemini-decision-2": [
+  "1e-07",
+  "0.0",
+  "262144"
+ ],
+ "opencode/gpt-6-luna-decision": [
+  "1e-07",
+  "0.0",
+  "922000"
+ ],
+ "opencode/jev-1.13": [
+  "4.2e-08",
+  "0.0",
+  "64000"
+ ],
+ "opencode/jev-1.13-free": [
+  "0.0",
+  "0.0",
+  "64000"
+ ],
+ "opencode/jev-1.14": [
+  "4.2e-08",
+  "0.0",
+  "64000"
+ ],
+ "opencode/jev-1.16": [
+  "2.1e-08",
+  "0.0",
+  "64000"
  ]
 }

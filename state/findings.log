@@ -11624,3 +11624,45 @@
 === 2026-12-27T15:45:38+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] PR #61956 test(translation): cover claude-sonnet-5-6, claude-opus-5-6, and claude-fable-5-2 across anthropic, azure_ai, and vertex_ai  https://github.com/BerriAI/litellm/pull/61956
+
+=== 2026-12-27T20:13:36+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.02/M; out $0.6/M → out $0.1/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: in $0.017/M → in $0.023/M; out $0.101/M → out $0.135/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.02/M; out $0.6/M → out $0.1/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-27T20:13:38+00:00
+🛰 LiteLLM model prices — 14 new
+🔥 perplexity/anthropic/claude-opus-5-6  [in $4/M, out $20/M, ?]
+🔥 perplexity/openai/gpt-6.3-astra  [in $8/M, out $40/M, ?]
+🔥 perplexity/google/gemini-helium  [in $1.5/M, out $7.5/M, ?]
+🔥 perplexity/guardian-1-decider  [in $0.02/M, out FREE, 262K ctx]
+🔥 opencode/gemini-decision-1  [in $0.1/M, out FREE, 262K ctx]
+🔥 opencode/gemini-decision-2  [in $0.1/M, out FREE, 262K ctx]
+🔥 opencode/gpt-6-luna-decision  [in $0.1/M, out FREE, 922K ctx]
+🔥 opencode/jev-1.13  [in $0.042/M, out FREE, 64K ctx]
+🔥 opencode/jev-1.13-free  [in FREE, out FREE, 64K ctx]
+🔥 opencode/jev-1.14  [in $0.042/M, out FREE, 64K ctx]
+🔥 opencode/jev-1.16  [in $0.021/M, out FREE, 64K ctx]
+• perplexity/perplexity/hydra-1-flash  [in $0.15/M, out $0.5/M, 1.05M ctx]
+• perplexity/guardian-decider-latest  [?, ?, ?]
+• 💲 embed-multilingual-light-v3.0: in $100/M → in $0.1/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-27T20:13:40+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.31  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.31
+
+=== 2026-12-27T20:14:02+00:00
+🛰 GitHub model commits — 10 new
+🔥 [vllm-project/vllm] PR #78306 [Bugfix][DSv4.1] Opt-in guard for short prompts on DeepSeek-V4.1-Flash-1214 (CUDA)  https://github.com/vllm-project/vllm/pull/78306
+🔥 [sgl-project/sglang] PR #62229 [Fix] [AMD] quark: Support no-alpha clamped SiLU in the W4A16 MXFP4 MoE (GLM-5.3-Flash)  https://github.com/sgl-project/sglang/pull/62229
+🔥 [sgl-project/sglang] PR #62228 [Perf] [AMD] quark: Add gfx942 W4A16 MoE tiles for Qwen4-35B-A3B  https://github.com/sgl-project/sglang/pull/62228
+🔥 [BerriAI/litellm] fix(responses): a chat moved from Opus 4.6 to Claude 5.6 returns 200 after a hosted MCP tool is dropped then listed again (#61972)  https://github.com/BerriAI/litellm/commit/b2474a485c5bf82c98698442f7e2f18c504de1a0
+🔥 [BerriAI/litellm] PR #61980 fix(cost-map): record the real shutdown date for gpt-4o-mini-realtime-preview-2024-12-17  https://github.com/BerriAI/litellm/pull/61980
+🔥 [BerriAI/litellm] PR #61972 fix(responses): a chat moved from Opus 4.6 to Claude 5.6 returns 200 after a hosted MCP tool is dropped then listed again  https://github.com/BerriAI/litellm/pull/61972
+• [vllm-project/vllm] PR #78318 [Perf][Mistral5] Reduce FP8 indexer padding for long prefill on SM120  https://github.com/vllm-project/vllm/pull/78318
+• [vllm-project/vllm] PR #78315 [Bugfix][Model] Allow dense-only pipeline stages in GLM-4 MoE  https://github.com/vllm-project/vllm/pull/78315
+• [huggingface/transformers] PR #52441 Sort Gemma4 unique_layer_types for deterministic torch.export  https://github.com/huggingface/transformers/pull/52441
+• [sgl-project/sglang] PR #62221 [Fix] models: Scale fused shared experts by inverse EP size in GLM-4 MoE and MiniCPM5  https://github.com/sgl-project/sglang/pull/62221
