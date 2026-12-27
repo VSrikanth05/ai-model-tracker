@@ -11620,3 +11620,7 @@
 🔥 [vllm-project/vllm] PR #78282 [Spec Decode] Add opt-in Qwen4 DSpine2 b8 draft graph replay  https://github.com/vllm-project/vllm/pull/78282
 🔥 [BerriAI/litellm] PR #61955 test(translation): recapture azure_ai claude 5.5 bases after usage speed addition  https://github.com/BerriAI/litellm/pull/61955
 • [BerriAI/litellm] PR #61954 fix(github_copilot): route grok-4.7 through /v1/responses  https://github.com/BerriAI/litellm/pull/61954
+
+=== 2026-12-27T15:45:38+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #61956 test(translation): cover claude-sonnet-5-6, claude-opus-5-6, and claude-fable-5-2 across anthropic, azure_ai, and vertex_ai  https://github.com/BerriAI/litellm/pull/61956
