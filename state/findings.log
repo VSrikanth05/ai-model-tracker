@@ -11504,3 +11504,21 @@
 • deepseek/deepseek-v3.2:tee — DeepSeek: DeepSeek V3.2 (TEE)  [in $0.26/M, out $0.42/M, 164K ctx]
 • 💲 google/gemma-4-31b-it: in $0.049/M → in $0.069/M; out $0.082/M → out $0.116/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-27T01:53:53+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.045/M → in $0.04/M; out $0.25/M → out $0.3/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1017:tee: in $0.21/M → in $0.3/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-27T01:53:57+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.24  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.24
+
+=== 2026-12-27T01:54:21+00:00
+🛰 GitHub model commits — 4 new
+🔥 [sgl-project/sglang] [Perf] deepseek-v4.1: Enable --mm-enable-dp-encoder for data-parallel image encoding (#60534)  https://github.com/sgl-project/sglang/commit/5436378d63753911fea870213d49dbe41e078cf4
+🔥 [BerriAI/litellm] fix(responses): keep Claude Opus 5.6 tool conversations on a Bedrock inference profile ARN from stopping with a 400 (#61870)  https://github.com/BerriAI/litellm/commit/ed7184f306baee4a33aa4fbd5e856679180d3106
+• [sgl-project/sglang] PR #61983 [Fix] [NVIDIA] moe: Support soft-clamped Mistral 5 MXFP4 experts with Marlin on SM12x  https://github.com/sgl-project/sglang/pull/61983
+• [BerriAI/litellm] fix(proxy): keep the DeepSeek V4.1 thinking prompt out of counts when the host reads thinking as off (#61873)  https://github.com/BerriAI/litellm/commit/f284742ac8e7c6e90ed8aef4c351ec3a5db38dd3
