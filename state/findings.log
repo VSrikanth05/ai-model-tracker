@@ -11591,3 +11591,7 @@
 • [sgl-project/sglang] [Perf] kernels: Fuse tanh-GeGLU and NVFP4 input quantization for Gemma 3/4 dense MLP (#61066)  https://github.com/sgl-project/sglang/commit/b961483ad1119c28e42286d526ab5b724104b208
 • [sgl-project/sglang] [Perf] qwen3-vl: Reduce vision scratch memory for large images (#61739)  https://github.com/sgl-project/sglang/commit/04dcad83d5a24cf8c04949113a1478e7615f0e43
 • [sgl-project/sglang] PR #62181 [Perf] function_call: Parse streamed Gemma4 tool arguments in linear time  https://github.com/sgl-project/sglang/pull/62181
+
+=== 2026-12-27T14:35:56+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.30  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.30
