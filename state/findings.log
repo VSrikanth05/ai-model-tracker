@@ -11484,3 +11484,17 @@
 🛰 GitHub model commits — 2 new
 🔥 [BerriAI/litellm] PR #61870 fix(responses): keep Claude Opus 5.6 tool conversations on a Bedrock inference profile ARN from stopping with a 400  https://github.com/BerriAI/litellm/pull/61870
 • [sgl-project/sglang] PR #61975 [Fix] glm47: Honor parameter strictness for tools without a strict flag  https://github.com/sgl-project/sglang/pull/61975
+
+=== 2026-12-27T00:05:56+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-3-27b-it: out $0.16/M → out $0.45/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-27T00:06:26+00:00
+🛰 GitHub model commits — 1 new
+• [BerriAI/litellm] PR #61873 fix(proxy): keep the DeepSeek V4.1 thinking prompt out of counts when the host reads thinking as off  https://github.com/BerriAI/litellm/pull/61873
+
+=== 2026-12-27T00:06:29+00:00
+🛰 Anthropic news — 1 new
+• December 27, 2026
+↗ https://www.anthropic.com/news
