@@ -11574,3 +11574,8 @@
 === 2026-12-27T13:21:24+00:00
 🛰 GitHub model commits — 1 new
 • [ollama/ollama] PR #20964 model/parsers: preserve Gemma 4 tool markup when no tools are declared  https://github.com/ollama/ollama/pull/20964
+
+=== 2026-12-27T13:37:01+00:00
+🛰 GitHub model commits — 2 new
+🔥 [ggml-org/llama.cpp] PR #36048 convert : merge shared-input weights in pre-quantized Qwen3.5/Qwen4 checkpoints  https://github.com/ggml-org/llama.cpp/pull/36048
+• [sgl-project/sglang] PR #62163 [Perf] [AMD] quark: Tune gfx942 W4A16 MoE tiles for Qwen3.8-Flash-Next  https://github.com/sgl-project/sglang/pull/62163
