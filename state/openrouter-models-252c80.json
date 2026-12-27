@@ -71,6 +71,7 @@
  "deepseek/deepseek-v3.1-terminus",
  "deepseek/deepseek-v3.2",
  "deepseek/deepseek-v3.2-exp",
+ "deepseek/deepseek-v3.2:tee",
  "deepseek/deepseek-v4-flash",
  "deepseek/deepseek-v4-flash-0731",
  "deepseek/deepseek-v4-flash-0731:batch",

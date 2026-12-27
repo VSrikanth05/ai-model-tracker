@@ -11498,3 +11498,9 @@
 🛰 Anthropic news — 1 new
 • December 27, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-27T00:21:07+00:00
+🛰 OpenRouter models — 2 new
+• deepseek/deepseek-v3.2:tee — DeepSeek: DeepSeek V3.2 (TEE)  [in $0.26/M, out $0.42/M, 164K ctx]
+• 💲 google/gemma-4-31b-it: in $0.049/M → in $0.069/M; out $0.082/M → out $0.116/M
+↗ https://openrouter.ai/models?order=newest
