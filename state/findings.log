@@ -11691,3 +11691,29 @@
 🛰 Anthropic news — 1 new
 • December 28, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-28T05:25:59+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 qwen/qwen4-35b-a3b: in $0.02/M → in $0.06/M; out $0.15/M → out $0.36/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 nvidia/nemotron-3.5-lightning: in $0.025/M → in $0.05/M; out $0.1/M → out $0.16/M
+• 💲 google/gemma-4-31b-it: in $0.049/M → in $0.086/M; out $0.082/M → out $0.144/M
+• 💲 cognitivecomputations/dolphin-mistral-24b-venice-edition: in $0.1/M → in $0.2/M; out $0.45/M → out $0.9/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-28T05:26:42+00:00
+🛰 GitHub model commits — 14 new
+🔥 [vllm-project/vllm] [XPU] Enable DeepSeek-V4 modeling with DeepKLOX and SP ShardQ (#75210)  https://github.com/vllm-project/vllm/commit/ffed54ee4c51505610515c4bc6573db8e99bb8ad
+🔥 [vllm-project/vllm] PR #78365 [XPU][Perf][Qwen4Exp] Enable Adaptive Verification and Optimize Variable-Length QSA Decode  https://github.com/vllm-project/vllm/pull/78365
+🔥 [vllm-project/vllm] PR #78352 [Perf][Qwen4Exp][CUDA] Overlap QSA input all-gather and GEMM  https://github.com/vllm-project/vllm/pull/78352
+🔥 [huggingface/transformers] PR #52451 [DeepSeek-V4] Forward deterministic tie-breaking to the compression ranker  https://github.com/huggingface/transformers/pull/52451
+🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Match the grammar gate to the recipe thinking default (#58819)  https://github.com/sgl-project/sglang/commit/659aeee4e6d986d33e600f7ffc76bc428b74b2f9
+🔥 [sgl-project/sglang] [Doc] [NPU] GLM: Add GLM-5.4 cookbook recipes for Ascend 950PR and 950DT (#61387)  https://github.com/sgl-project/sglang/commit/9a3e407e2148804e11591bd18730619b3adb434b
+🔥 [sgl-project/sglang] [Doc] [NPU] GLM: Add GLM-5.4 deployment tutorial for Ascend 950PR and 950DT (#61384)  https://github.com/sgl-project/sglang/commit/c829ca951233647ca9e1126f9fef8c4d1bc094c8
+🔥 [sgl-project/sglang] PR #62334 [Perf] qwen4: Optimize QSA, HC, GDN, MoE, draft lm_head, and scheduler  https://github.com/sgl-project/sglang/pull/62334
+🔥 [sgl-project/sglang] PR #62332 [Fix] deepseek-v4: Gate response_format grammar on the same thinking decision as the prompt  https://github.com/sgl-project/sglang/pull/62332
+🔥 [BerriAI/litellm] PR #62008 fix(cost_map): update friendliai GLM-5.4 pricing to match the live model API  https://github.com/BerriAI/litellm/pull/62008
+• [vllm-project/vllm] [Perf][MoE] Add tuned FP8 [32,32] fused_moe config for NVIDIA H20 (Qwen3.8-Flash-Next TP4) (#77766)  https://github.com/vllm-project/vllm/commit/6e6b558227bf03232aefb40ba9cda11018e35507
+• [vllm-project/vllm] [MM][Perf] Capture exact encoder token budgets for Qwen-VL and GLM-4.1V (#78024)  https://github.com/vllm-project/vllm/commit/f07d2493da770a787c8caae8b927cd43bc2d03b6
+• [vllm-project/vllm] PR #78380 [Perf][Kernel] Add six SM90 BF16 skinny GEMM plans for Qwen3-1.7B decode  https://github.com/vllm-project/vllm/pull/78380
+• [ggml-org/llama.cpp] PR #36096 chat : add Gemma 4 heuristic chat template support  https://github.com/ggml-org/llama.cpp/pull/36096
