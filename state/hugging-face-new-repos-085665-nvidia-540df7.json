@@ -28,6 +28,7 @@
  "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
  "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
  "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+ "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF",
  "nvidia/Nemotron-3.5-Rerank-1B-BF16",
  "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
  "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",

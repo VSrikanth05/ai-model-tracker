@@ -11838,3 +11838,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #78546 [Tokenizer] Add built-in Qwen4 tokenizer without trust_remote_code  https://github.com/vllm-project/vllm/pull/78546
 🔥 [BerriAI/litellm] PR #62100 fix(cost-map): accept none on Azure Data Zone gpt-6.1-terra and xhigh on Data Zone gpt-5.4-pro  https://github.com/BerriAI/litellm/pull/62100
+
+=== 2026-12-28T19:36:00+00:00
+🛰 Hugging Face new repos — 1 new
+• nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF  https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF
