@@ -11726,3 +11726,13 @@
 === 2026-12-28T05:36:43+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] [ROCm][Perf] Default AITER fused shared experts on for GLM-5.x MXFP4 (#61941)  https://github.com/vllm-project/vllm/commit/1c0dd2e0a688ed0ddada8719187cf4d55809a50d
+
+=== 2026-12-28T06:05:54+00:00
+🛰 OpenRouter models — 2 new
+• 💲 inclusionai/ling-3.1-flash: in $0.075/M → in $0.4/M; out $0.225/M → out $1.2/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.05625/M → in $0.075/M; out $0.1688/M → out $0.225/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-28T06:06:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #78397 [Bugfix][XPU] Update DeepSeek-V4 SP ShardQ for ShardQMetadata API from #71466  https://github.com/vllm-project/vllm/pull/78397
