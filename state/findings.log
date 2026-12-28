@@ -11786,3 +11786,7 @@
 === 2026-12-28T16:46:26+00:00
 🛰 AI company blogs — 1 new
 • 6 ways to stick to your 2027 resolutions with Search  https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/
+
+=== 2026-12-28T16:51:30+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #78531 [Perf][Model Runner V2] Shard GLM-5.3 prefill across data-parallel ranks  https://github.com/vllm-project/vllm/pull/78531
