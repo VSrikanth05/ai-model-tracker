@@ -11745,3 +11745,44 @@
 === 2026-12-28T06:36:36+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Doc] [NPU] GLM: Mark the GLM-5.4 Ascend tutorial as NEW (#62280)  https://github.com/sgl-project/sglang/commit/b1b484db27de2bfe5739a5e7ed642b3e77af6465
+
+=== 2026-12-28T16:45:39+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 qwen/qwen4-35b-a3b: in $0.06/M → in $0.02/M; out $0.36/M → out $0.15/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.098/M → in $0.04/M
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+• 💲 google/gemma-4-31b-it: in $0.069/M → in $0.08/M; out $0.116/M → out $0.133/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-28T16:45:42+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 fireworks_ai/accounts/fireworks/routers/glm-5p4-spot  [in $0.7/M, out $2.2/M, 1.05M ctx]
+🔥 💲 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot: in $0.06/M → in $0.075/M; out $0.24/M → out $0.3/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-28T16:45:46+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.33  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.33
+
+=== 2026-12-28T16:46:21+00:00
+🛰 GitHub model commits — 27 new
+🔥 [vllm-project/vllm] [Bugfix][XPU] Update DeepSeek-V4 SP ShardQ for ShardQMetadata API from #71466 (#78397)  https://github.com/vllm-project/vllm/commit/9790cd4040239ac1975c56f55f48bd12d34455a7
+🔥 [vllm-project/vllm] [ROCm][Perf] MXFP4 indexer K cache for GLM-5 / DeepSeek-V3.2 DSA (#61985)  https://github.com/vllm-project/vllm/commit/7214308389640e8ce77b7a8bbcc85c132337aaff
+🔥 [vllm-project/vllm] PR #78517 [RFC][Perf][Qwen4Exp] Add SM90 persistent CuTe-DSL monokernel (--monokernel) for TP=1/2/4/8  https://github.com/vllm-project/vllm/pull/78517
+🔥 [vllm-project/vllm] PR #78513 [MM][Perf] Capture exact encoder token budgets for dots.ocr, ERNIE-4.5-VL, MiniMax-M3, DeepSeek-V4.1 and Inkling2  https://github.com/vllm-project/vllm/pull/78513
+🔥 [ggml-org/llama.cpp] convert : merge shared-input weights in pre-quantized Qwen3.5/Qwen4 checkpoints (#36048)  https://github.com/ggml-org/llama.cpp/commit/01d62f13256f522b29bf8e6c3ad4638a2f79395b
+🔥 [sgl-project/sglang] [Doc] cookbook: Refresh SemiAnalysis AgentX launches (InferenceX main 3aaeaa10, 8 overlays, GLM-5.4) (#62515)  https://github.com/sgl-project/sglang/commit/32ebd0747971d8a807d61e31b80baec11c1c4337
+🔥 [sgl-project/sglang] [Test] [NPU] glm5.3-flash: align the GPQA baseline and sampling with the vLLM Ascend A3 reference (#62486)  https://github.com/sgl-project/sglang/commit/e605cff872aeba4241884b5c10ac0b914c0dc298
+🔥 [sgl-project/sglang] PR #62553 [Doc] cookbook: Document B300 agg flags, router, and DSpark block verification for DeepSeek-V4.1  https://github.com/sgl-project/sglang/pull/62553
+🔥 [sgl-project/sglang] PR #62540 [Perf] EPLB: Preserve DeepSeek-V4.1 decoder tail CUDA graph replay during recording  https://github.com/sgl-project/sglang/pull/62540
+🔥 [BerriAI/litellm] fix(cost-map): raise together_ai DeepSeek-V4.1-Flash-1214-spot to Together's new API price (#62033)  https://github.com/BerriAI/litellm/commit/4a4cab0f7208aea1fc55b2d0c9475962a42af02a
+• [vllm-project/vllm] [Bugfix][Model] Build Gemma 4 and EmbeddingGemma 2 audio towers in the engine dtype (#77280)  https://github.com/vllm-project/vllm/commit/6c7c55fe820ca6b883a6827ad8d679b5dd667f38
+• [vllm-project/vllm] [Recipe] Mark Rust frontend unsupported for Mistral 5 Flash (#77178)  https://github.com/vllm-project/vllm/commit/418ae1bf0373e4c4046789d7d44216c99763cb85
+• [vllm-project/vllm] PR #78528 [Bugfix][Model] Load Qwen3.5 MoE pooling checkpoints saved by Transformers  https://github.com/vllm-project/vllm/pull/78528
+• [vllm-project/vllm] PR #78527 [Perf][Blackwell] Support FP32 output in CuTe-DSL skinny GEMM and add SM121 Mistral 5 Nano plans  https://github.com/vllm-project/vllm/pull/78527
+• [vllm-project/vllm] PR #78510 [Perf][MoE] Tune batch-invariant Qwen3-30B FP8 on Hopper  https://github.com/vllm-project/vllm/pull/78510
+…and 12 more
+
+=== 2026-12-28T16:46:26+00:00
+🛰 AI company blogs — 1 new
+• 6 ways to stick to your 2027 resolutions with Search  https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/
