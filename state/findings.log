@@ -11717,3 +11717,12 @@
 • [vllm-project/vllm] [MM][Perf] Capture exact encoder token budgets for Qwen-VL and GLM-4.1V (#78024)  https://github.com/vllm-project/vllm/commit/f07d2493da770a787c8caae8b927cd43bc2d03b6
 • [vllm-project/vllm] PR #78380 [Perf][Kernel] Add six SM90 BF16 skinny GEMM plans for Qwen3-1.7B decode  https://github.com/vllm-project/vllm/pull/78380
 • [ggml-org/llama.cpp] PR #36096 chat : add Gemma 4 heuristic chat template support  https://github.com/ggml-org/llama.cpp/pull/36096
+
+=== 2026-12-28T05:36:13+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.086/M → in $0.049/M; out $0.144/M → out $0.082/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-28T05:36:43+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] [ROCm][Perf] Default AITER fused shared experts on for GLM-5.x MXFP4 (#61941)  https://github.com/vllm-project/vllm/commit/1c0dd2e0a688ed0ddada8719187cf4d55809a50d
