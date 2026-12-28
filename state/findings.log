@@ -11803,3 +11803,11 @@
 === 2026-12-28T17:21:21+00:00
 🛰 GitHub model commits — 1 new
 • [BerriAI/litellm] fix(cost-map): update gpt-4o-mini-realtime and vertex grok 4.1 shutdown dates (#62051)  https://github.com/BerriAI/litellm/commit/14420b96bffe2ef415eb2dae5e4734ca8b087ce2
+
+=== 2026-12-28T17:35:56+00:00
+🛰 Hugging Face new repos — 1 new
+• nvidia/C-RADIOv5-B  https://huggingface.co/nvidia/C-RADIOv5-B
+
+=== 2026-12-28T17:36:28+00:00
+🛰 GitHub model commits — 1 new
+• [huggingface/transformers] [GGUF] Add attn_logit_softcapping to Gemma2/Gemma3 config mapping (#42881)  https://github.com/huggingface/transformers/commit/1f8c9c4e4c8a9a4130f4887b1b48119945279e70
