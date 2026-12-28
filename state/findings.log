@@ -11666,3 +11666,28 @@
 • [vllm-project/vllm] PR #78315 [Bugfix][Model] Allow dense-only pipeline stages in GLM-4 MoE  https://github.com/vllm-project/vllm/pull/78315
 • [huggingface/transformers] PR #52441 Sort Gemma4 unique_layer_types for deterministic torch.export  https://github.com/huggingface/transformers/pull/52441
 • [sgl-project/sglang] PR #62221 [Fix] models: Scale fused shared experts by inverse EP size in GLM-4 MoE and MiniCPM5  https://github.com/sgl-project/sglang/pull/62221
+
+=== 2026-12-28T00:03:51+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.04/M → in $0.098/M
+• 💲 qwen/qwen3.8-27b: in $0.04/M → in $0.06/M; out $2.3/M → out $1.96/M
+• 💲 google/gemma-4-31b-it: in $0.069/M → in $0.049/M; out $0.116/M → out $0.082/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-28T00:03:54+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.32  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.32
+
+=== 2026-12-28T00:04:22+00:00
+🛰 GitHub model commits — 6 new
+🔥 [vllm-project/vllm] PR #78328 [Bugfix][GLM-5.3-Flash] Fall back Hopper cluster decode stages on H20  https://github.com/vllm-project/vllm/pull/78328
+🔥 [sgl-project/sglang] [Fix] glm5_next: fix compressed-tensors ignore mapping and shared-experts fusion gate (#53086)  https://github.com/sgl-project/sglang/commit/91077d19bd4c1bfe7afce2a3df6984d34ac2eb5b
+🔥 [sgl-project/sglang] PR #62251 [Fix] function_call: Keep quoted closing lines inside Qwen4 tool arguments  https://github.com/sgl-project/sglang/pull/62251
+🔥 [sgl-project/sglang] PR #62247 [Perf] [AMD] quark: Tune gfx942 W4A16 MoE tiles for GLM-5.3-Flash  https://github.com/sgl-project/sglang/pull/62247
+• [sgl-project/sglang] PR #62243 [Perf] tokenizer: Parallelize long NFC prompts at verified o200k word boundaries  https://github.com/sgl-project/sglang/pull/62243
+• [sgl-project/sglang] PR #62235 [Perf] [AMD] quark: Run small W4A16 MoE batches of Qwen3.8-Flash-Next in two Triton kernels on gfx942  https://github.com/sgl-project/sglang/pull/62235
+
+=== 2026-12-28T00:04:25+00:00
+🛰 Anthropic news — 1 new
+• December 28, 2026
+↗ https://www.anthropic.com/news
