@@ -11811,3 +11811,16 @@
 === 2026-12-28T17:36:28+00:00
 🛰 GitHub model commits — 1 new
 • [huggingface/transformers] [GGUF] Add attn_logit_softcapping to Gemma2/Gemma3 config mapping (#42881)  https://github.com/huggingface/transformers/commit/1f8c9c4e4c8a9a4130f4887b1b48119945279e70
+
+=== 2026-12-28T18:20:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.08/M → in $0.2/M; out $0.133/M → out $0.4/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-28T18:20:56+00:00
+🛰 npm CLI packages — 1 new
+🔥 @openai/codex alpha → 0.181.0-alpha.34  https://www.npmjs.com/package/@openai/codex/v/0.181.0-alpha.34
+
+=== 2026-12-28T18:21:32+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #62592 [Refactor] magi2: Wire Qwen3.5 TP into --encoder-parallel  https://github.com/sgl-project/sglang/pull/62592
