@@ -11866,3 +11866,34 @@
 🛰 OpenRouter models — 1 new
 • 💲 cognitivecomputations/dolphin-mistral-24b-venice-edition: in $0.2/M → in $0.1/M; out $0.9/M → out $0.45/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-29T01:03:14+00:00
+🛰 OpenRouter models — 2 new
+• 💲 google/gemma-4-31b-it: in $0.2/M → in $0.08/M; out $0.4/M → out $0.133/M
+• 💲 qwen/qwen3-235b-a22b-2507: in $0.14/M → in $0.09/M; out $0.8/M → out $0.55/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-29T01:03:16+00:00
+🛰 LiteLLM model prices — 1 new
+• wandb/thinkingmachines/Inkling-2-Small  [in $0.3/M, out $1/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-29T01:03:19+00:00
+🛰 Vercel AI Gateway models — 2 new
+🔥 elevenlabs/scribe-v3 — Scribe v3  [in FREE, ?, ?]
+• elevenlabs/scribe-v3-live — Scribe v3 Live  [?, ?, ?]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-29T01:03:51+00:00
+🛰 GitHub model commits — 6 new
+🔥 [vllm-project/vllm] PR #78583 [BugFix][Qwen4] Declare supports_mm_device_do_normalize so vision images are normalized  https://github.com/vllm-project/vllm/pull/78583
+🔥 [vllm-project/vllm] PR #78582 [XPU] Enable Qwen3.8-Flash-Next (qwen4_exp) modeling with DeepKLOX ops  https://github.com/vllm-project/vllm/pull/78582
+🔥 [vllm-project/vllm] PR #78578 [Bugfix][GLM-5.3-Flash] Fall back to stock decode without NVLink mult…  https://github.com/vllm-project/vllm/pull/78578
+🔥 [vllm-project/vllm] PR #78566 [Recipe] DeepSeek-V4.1-Flash: add 8x RTX PRO 6000 (SM120) rows  https://github.com/vllm-project/vllm/pull/78566
+🔥 [sgl-project/sglang] [Feat] sgl-router: Add GLM-5.4 routing, VLM rendering, and multi-node KV-event support (#61202)  https://github.com/sgl-project/sglang/commit/b519a9c00d5a0017e851a59343c15e5ab2ea5cb7
+• [vllm-project/vllm] PR #78580 [XPU] Enable GLM 5.3 Flash Next modeling with DeepKLOX and SP ShardQ  https://github.com/vllm-project/vllm/pull/78580
+
+=== 2026-12-29T01:03:54+00:00
+🛰 Anthropic news — 1 new
+• December 29, 2026
+↗ https://www.anthropic.com/news

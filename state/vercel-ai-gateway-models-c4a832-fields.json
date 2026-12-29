@@ -2983,5 +2983,15 @@
   "0.000000035",
   "0",
   "262144"
+ ],
+ "elevenlabs/scribe-v3": [
+  "0",
+  null,
+  null
+ ],
+ "elevenlabs/scribe-v3-live": [
+  null,
+  null,
+  null
  ]
 }

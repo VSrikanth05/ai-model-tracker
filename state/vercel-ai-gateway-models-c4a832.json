@@ -170,6 +170,8 @@
  "elevenlabs/music-v2.5",
  "elevenlabs/scribe-v2",
  "elevenlabs/scribe-v2-realtime",
+ "elevenlabs/scribe-v3",
+ "elevenlabs/scribe-v3-live",
  "elevenlabs/sound-effects-v2",
  "elorian/glimpse",
  "fireworks/ember-1",

@@ -7793,6 +7793,7 @@
  "wandb/openai/gpt-oss-120b",
  "wandb/openai/gpt-oss-20b",
  "wandb/reflection/Beam-1.0-501B-A23B",
+ "wandb/thinkingmachines/Inkling-2-Small",
  "wandb/zai-org/GLM-5.2",
  "wandb/zai-org/GLM-5.3",
  "wandb/zai-org/GLM-5.3-Flash",
