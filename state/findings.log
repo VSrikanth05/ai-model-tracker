@@ -11962,3 +11962,36 @@
 • [ollama/ollama] PR #21050 mlxrunner: store DeepSeek V4.1 attention history once  https://github.com/ollama/ollama/pull/21050
 • [sgl-project/sglang] [Perf] [NVIDIA] flash-attn: FA4 SM90 FP8 WGMMA for the head_dim-512 FP8 KV cache (Gemma-4) (#50570)  https://github.com/sgl-project/sglang/commit/30a8993f9143be71da7e41b5a9812ec8cb3f34d5
 …and 3 more
+
+=== 2026-12-29T22:29:39+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 qwen/qwen4-35b-a3b: in $0.02/M → in $0.06/M; out $0.15/M → out $0.36/M
+🔥 💲 z-ai/glm-5.2: in $0.62/M → in $0.065/M; out $2.42/M → out $5.2/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.075/M → in $0.06375/M; out $0.225/M → out $0.1913/M
+• 💲 google/gemma-4-31b-it: in $0.083/M → in $0.103/M; out $0.139/M → out $0.173/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-29T22:29:41+00:00
+🛰 LiteLLM model prices — 1 new
+• oathbreaker/oathbreaker-hy4.1-flash  [in $0.16/M, out $0.48/M, 357K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-29T22:30:02+00:00
+🛰 GitHub model commits — 12 new
+🔥 [sgl-project/sglang] PR #63005 [Doc] [AMD] cookbook: Use the FP8 KV cache in GLM-5.4's low-latency recipe on MI350X and MI355X  https://github.com/sgl-project/sglang/pull/63005
+🔥 [sgl-project/sglang] PR #63002 [Doc] [AMD] cookbook: Run GLM-5.4's dense MXFP8 weights as block FP8 in the MI350X / MI355X low-latency recipe  https://github.com/sgl-project/sglang/pull/63002
+🔥 [sgl-project/sglang] PR #62998 [CI] GB300: Leave KV cache room for GLM-5.2 sharded HiCache tests  https://github.com/sgl-project/sglang/pull/62998
+🔥 [BerriAI/litellm] test(e2e): move the Claude Code matrix to Sonnet 5.6 and Opus 5.6 on Bedrock (#62335)  https://github.com/BerriAI/litellm/commit/e0c8d2f84fa3bd12fd49c7fb7d2e07fda0f0a33f
+🔥 [BerriAI/litellm] PR #62407 feat(cost-map): add azure_ai/gpt-6.3-astra  https://github.com/BerriAI/litellm/pull/62407
+🔥 [BerriAI/litellm] PR #62374 fix(cost-map): point 18 azure gpt-4o and gpt-4.1-mini rows at gpt-6-luna as their replacement  https://github.com/BerriAI/litellm/pull/62374
+• [vllm-project/vllm] [Perf][Mistral5][DCP] SparseMQA DCP ShardQ, fused multi-step draft CUDA graphs, and sparse_utils alignment fix (#77292)  https://github.com/vllm-project/vllm/commit/ff5779bc5714b5fddee841320838712ca873dfdd
+• [vllm-project/vllm] PR #78848 [Bugfix][LoRA] Apply kv_b_proj adapters to the DeepSeek V3.2 query  https://github.com/vllm-project/vllm/pull/78848
+• [vllm-project/vllm] PR #78830 [Model][Mistral5] Own the packed DSA indexer backend  https://github.com/vllm-project/vllm/pull/78830
+• [ggml-org/llama.cpp] PR #36241 qwen3 : use F32 accumulation for the output matmul  https://github.com/ggml-org/llama.cpp/pull/36241
+• [sgl-project/sglang] PR #63004 [Fix] function_call: Support wrapperless <function=...> tool calls in Qwen3CoderDetector  https://github.com/sgl-project/sglang/pull/63004
+• [BerriAI/litellm] PR #62378 fix(ui): stop using the retiring gpt-4o-mini-transcribe in the realtime playground  https://github.com/BerriAI/litellm/pull/62378
+
+=== 2026-12-29T22:30:06+00:00
+🛰 AI company blogs — 2 new
+• 60 of our biggest announcements in 2026  https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
+• The latest AI news we announced in December 2026  https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/
