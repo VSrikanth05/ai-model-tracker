@@ -11897,3 +11897,43 @@
 🛰 Anthropic news — 1 new
 • December 29, 2026
 ↗ https://www.anthropic.com/news
+
+=== 2026-12-29T08:16:26+00:00
+🛰 OpenRouter models — 7 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.02/M → in $0.015/M; out $0.1/M → out $0.06/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: in $0.023/M → in $0.038/M
+• 💲 thinkingmachines/inkling-2-small: in $0.15/M → in $0.19/M; out $0.5/M → out $1.5/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.02/M → in $0.015/M; out $0.1/M → out $0.06/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.06375/M → in $0.075/M; out $0.1913/M → out $0.225/M
+• 💲 google/gemma-4-31b-it: in $0.08/M → in $0.045/M; out $0.133/M → out $0.075/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-29T08:16:29+00:00
+🛰 LiteLLM model prices — 6 new
+🔥 databricks/system.ai.claude-fable-5-1-pre-efs-zdr  [in $10/M, out $50/M, 1M ctx]
+🔥 databricks/system.ai.claude-fable-5-2-pre-efs-zdr  [in $8/M, out $40/M, 1M ctx]
+• gradium/stt-translate  [?, ?, ?]
+• fal_ai/krea/v2/large/image-to-image  [?, ?, ?]
+• fal_ai/krea/v2/medium/image-to-image  [?, ?, ?]
+• fal_ai/krea/v2/medium/turbo/image-to-image  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-29T08:16:58+00:00
+🛰 GitHub model commits — 28 new
+🔥 [vllm-project/vllm] PR #78699 [Bugfix][Qwen4Exp][LoRA] Guard Triton HC down+SiLU path against LoRA-wrapped linear  https://github.com/vllm-project/vllm/pull/78699
+🔥 [vllm-project/vllm] PR #78697 [Bugfix][DeepSeek-V4.1] Retain full compressor ring tail under KV transfer with PCP  https://github.com/vllm-project/vllm/pull/78697
+🔥 [vllm-project/vllm] PR #78683 [Bugfix][XPU] Qwen4Exp: implement compute_logits_local for batch-sharded sampling  https://github.com/vllm-project/vllm/pull/78683
+🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Honor unknown tool forwarding in the standalone parser (#58821)  https://github.com/sgl-project/sglang/commit/489ab0e8dcabbb45d8c2dce05b955d8a851f951a
+🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Suppress DSML when declared tools are disabled (#58826)  https://github.com/sgl-project/sglang/commit/56d1c424d0b8f044459f0febc3bd9e4102b1b93f
+🔥 [sgl-project/sglang] [Fix] qwen4: Resolve tool parameters from root schema references (#59281)  https://github.com/sgl-project/sglang/commit/1cdfef56cbbac4c46e0618c7c9845cc593a665aa
+🔥 [sgl-project/sglang] [Perf] qwen4: Precompile prefill kernels before serving (#62699)  https://github.com/sgl-project/sglang/commit/e0e9c60683fce2f05ad4154b60da2f8a552c710e
+🔥 [sgl-project/sglang] [Test] radix_cache: Set checkpoint level 3 in GLM-5.3 BCG test (#62713)  https://github.com/sgl-project/sglang/commit/1879cd65031c54073cd91599d5ea804fca346eab
+🔥 [sgl-project/sglang] [Feat] [Intel] GLM-5.3-Flash: [7/N] Add CPU sparse MLA and paged FP8 DSA KV dequant kernels (#62400)  https://github.com/sgl-project/sglang/commit/a6206ccbdb314a7aba53d537ff6afa7e13f7de2c
+🔥 [sgl-project/sglang] [Fix] sglang-processor: Validate DeepSeek-V4/V4.1 message tools before tool_choice filtering (#59030)  https://github.com/sgl-project/sglang/commit/a4eab1816afddf3266a11671311d75ef6b800bf3
+🔥 [sgl-project/sglang] [Feat] [NPU] megamoe: Fuse shared experts and optimize GLM-5.3-Flash prefill with FlashKDA (#60361)  https://github.com/sgl-project/sglang/commit/34753d07e23b279b77ad6dd3df464843086ede3b
+🔥 [sgl-project/sglang] [Doc] [AMD] cookbook: GLM-5.3 MXFP4 MI355X TP4 HiCache arm on the monokernel (#62571)  https://github.com/sgl-project/sglang/commit/166b59ca9ba84a26da35726f8136bbc8fc084e29
+🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Preserve split Unicode characters before string stops (#58690)  https://github.com/sgl-project/sglang/commit/e7a955b3a2cfb38823570a9aebe2a78996d53244
+🔥 [sgl-project/sglang] PR #62750 [Feat] glm_loop: Support DCP and sharded PD KV transfer for GLM-5.4  https://github.com/sgl-project/sglang/pull/62750
+🔥 [google-gemini/gemini-cli] PR #31140 fix(core): preserve explicit gemini-3-pro-preview model requests  https://github.com/google-gemini/gemini-cli/pull/31140
+…and 13 more

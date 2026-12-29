@@ -39773,5 +39773,35 @@
   "3e-07",
   "1e-06",
   "1048576"
+ ],
+ "gradium/stt-translate": [
+  null,
+  null,
+  null
+ ],
+ "databricks/system.ai.claude-fable-5-1-pre-efs-zdr": [
+  "9.99999e-06",
+  "5.000002e-05",
+  "1000000"
+ ],
+ "databricks/system.ai.claude-fable-5-2-pre-efs-zdr": [
+  "8.00002e-06",
+  "4.000003e-05",
+  "1000000"
+ ],
+ "fal_ai/krea/v2/large/image-to-image": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/krea/v2/medium/image-to-image": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/krea/v2/medium/turbo/image-to-image": [
+  null,
+  null,
+  null
  ]
 }
