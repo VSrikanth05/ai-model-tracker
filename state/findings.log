@@ -12116,3 +12116,12 @@
 🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Honor unknown tool forwarding in Chat Completions (#58709)  https://github.com/sgl-project/sglang/commit/2d4561a699e3845fb3538e82daa56d6d08eed282
 • [sgl-project/sglang] PR #63198 [Feat] WeightCache: Load Qwen3 snapshots from a remote instance (3/4)  https://github.com/sgl-project/sglang/pull/63198
 • [sgl-project/sglang] PR #63194 [Feat] WeightCache: Add NIXL transport for remote Qwen3 snapshots (4/4)  https://github.com/sgl-project/sglang/pull/63194
+
+=== 2026-12-30T09:35:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.064/M → in $0.043/M; out $0.108/M → out $0.072/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-30T09:36:16+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #79013 [Bugfix][Multimodal] Validate flat dim!=0 containers and Qwen3-ASR audio features (#78987)  https://github.com/vllm-project/vllm/pull/79013
