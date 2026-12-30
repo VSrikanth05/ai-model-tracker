@@ -12166,3 +12166,9 @@
 🔥 [openclaw/openclaw] fix: correct cost estimates for long GPT-5.6 Sol requests (#236158)  https://github.com/openclaw/openclaw/commit/8fbcbecd4594e2974b35f5f7e6248e51dbaaa9c8
 • [vllm-project/vllm] PR #79054 [Perf][MoE] Add tuned FP8 [32,32] fused_moe config for NVIDIA L40S (Qwen3.8-Flash-Next TP4)  https://github.com/vllm-project/vllm/pull/79054
 • [sgl-project/sglang] PR #63247 [Fix] glm4_moe: Map fused projections to their shards for quantization excludes  https://github.com/sgl-project/sglang/pull/63247
+
+=== 2026-12-30T12:06:17+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] [Fix] qwen4: Apply grammars when the prompt already closed thinking (#60192)  https://github.com/sgl-project/sglang/commit/b50ae4b008abc62521953343b02100400817c091
+• [vllm-project/vllm] PR #79056 [Bugfix][Tool Parser] Preserve literal call-begin markers in DeepSeek V3 streamed arguments  https://github.com/vllm-project/vllm/pull/79056
+• [vllm-project/vllm] PR #79055 [Perf][MoE] Add NVIDIA L40S BF16 fused_moe configs for Qwen3-30B-A3B and Gemma 4 26B-A4B  https://github.com/vllm-project/vllm/pull/79055
