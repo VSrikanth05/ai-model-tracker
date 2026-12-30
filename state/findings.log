@@ -12236,3 +12236,10 @@
 === 2026-12-30T15:36:32+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #79115 [Bugfix] Fix GLM-5.4 decode topk kernel JIT build  https://github.com/vllm-project/vllm/pull/79115
+
+=== 2026-12-30T16:06:18+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] PR #79122 [Spec Decode] Optimize Qwen4 DSpine2 draft attention and tail execution  https://github.com/vllm-project/vllm/pull/79122
+🔥 [vllm-project/vllm] PR #79121 [Spec Decode] Read NVFP4 QSA KV in Qwen4 DSpine2  https://github.com/vllm-project/vllm/pull/79121
+🔥 [vllm-project/vllm] PR #79120 [Qwen4][NVIDIA] Use FlashInfer cake_qsa_nvfp4 for NVFP4 KV cache on SM12x (GB10/SM121)  https://github.com/vllm-project/vllm/pull/79120
+🔥 [sgl-project/sglang] PR #63298 [Perf] [AMD] quark: Run GLM-5.4's W4A16 experts at TP4 in the gfx942 small-batch kernel and AITER's grouped GEMMs  https://github.com/sgl-project/sglang/pull/63298
