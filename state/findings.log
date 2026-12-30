@@ -12172,3 +12172,9 @@
 🔥 [sgl-project/sglang] [Fix] qwen4: Apply grammars when the prompt already closed thinking (#60192)  https://github.com/sgl-project/sglang/commit/b50ae4b008abc62521953343b02100400817c091
 • [vllm-project/vllm] PR #79056 [Bugfix][Tool Parser] Preserve literal call-begin markers in DeepSeek V3 streamed arguments  https://github.com/vllm-project/vllm/pull/79056
 • [vllm-project/vllm] PR #79055 [Perf][MoE] Add NVIDIA L40S BF16 fused_moe configs for Qwen3-30B-A3B and Gemma 4 26B-A4B  https://github.com/vllm-project/vllm/pull/79055
+
+=== 2026-12-30T12:21:23+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #79061 [Recipe][ROCm] GLM-5.3-Flash: verify MI325X  https://github.com/vllm-project/vllm/pull/79061
+• [sgl-project/sglang] [Fix] multimodal: Accept tensor video frames in Gemma 4 and InternVL (#59523)  https://github.com/sgl-project/sglang/commit/0813cb28980bf6a3023e0d3a322bf34317bdbeea
+• [sgl-project/sglang] [Fix] function_call: emit repeated GLM and GLM47 arguments only once (#62875)  https://github.com/sgl-project/sglang/commit/538df494b6d64788a669f3321a9d7bf958223a64
