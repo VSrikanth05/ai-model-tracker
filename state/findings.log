@@ -12183,3 +12183,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #63253 [Feat] qwen4_exp: Support packed NVFP4 PLE ngram_embedding with fused Triton lookup  https://github.com/sgl-project/sglang/pull/63253
 • [sgl-project/sglang] [Fix] llama4: Bound the RoPE table by the served context length (#63191)  https://github.com/sgl-project/sglang/commit/4adb52550231b648c8a55efd834087464f001cd1
+
+=== 2026-12-30T12:50:55+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 qwen/qwen4-35b-a3b: in $0.06/M → in $0.02/M; out $0.36/M → out $0.15/M
+↗ https://openrouter.ai/models?order=newest
