@@ -39808,5 +39808,25 @@
   "1.6e-07",
   "4.8e-07",
   "356882"
+ ],
+ "replicate/ideogram-ai/ideogram-v4-turbo": [
+  null,
+  null,
+  null
+ ],
+ "replicate/recraft-ai/recraft-v4-styles": [
+  null,
+  null,
+  null
+ ],
+ "replicate/recraft-ai/recraft-v4-styles-svg": [
+  null,
+  null,
+  null
+ ],
+ "fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast": [
+  "3.125e-06",
+  "1.0625e-05",
+  "1048576"
  ]
 }

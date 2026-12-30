@@ -11995,3 +11995,46 @@
 🛰 AI company blogs — 2 new
 • 60 of our biggest announcements in 2026  https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
 • The latest AI news we announced in December 2026  https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/
+
+=== 2026-12-30T02:59:01+00:00
+🛰 OpenRouter models — 4 new
+🔥 💲 z-ai/glm-5.3: in $0.45/M → in $0.0774/M; out $2/M → out $1.554/M
+• 💲 tencent/hy4-flash: in $0.035/M → in $0.05/M; out $0.1405/M → out $0.2/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 google/gemma-4-31b-it: in $0.103/M → in $0.059/M; out $0.173/M → out $0.098/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-30T02:59:03+00:00
+🛰 LiteLLM model prices — 4 new
+🔥 fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast  [in $3.125/M, out $10.62/M, 1.05M ctx]
+• replicate/ideogram-ai/ideogram-v4-turbo  [?, ?, ?]
+• replicate/recraft-ai/recraft-v4-styles  [?, ?, ?]
+• replicate/recraft-ai/recraft-v4-styles-svg  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-30T02:59:07+00:00
+🛰 Hugging Face new repos — 1 new
+• tencent/Joi-C1-Avatar  https://huggingface.co/tencent/Joi-C1-Avatar
+
+=== 2026-12-30T02:59:28+00:00
+🛰 GitHub model commits — 15 new
+🔥 [vllm-project/vllm] PR #78875 [Perf][GLM-5.3] Run fused_moe_kernel after shared expert finishes  https://github.com/vllm-project/vllm/pull/78875
+🔥 [sgl-project/sglang] [Feat] [NPU] GLM-5.3-Flash: Support W4A4C8 quantization with HiF8 DSA on Ascend 950 (#62666)  https://github.com/sgl-project/sglang/commit/c69fcd1b97a00a864eec3c91886431285bfa312b
+🔥 [sgl-project/sglang] PR #63053 [Perf] qsa: Remove two host syncs from Qwen4 prefill  https://github.com/sgl-project/sglang/pull/63053
+🔥 [BerriAI/litellm] test(translation): cover every chat completions param on OpenAI gpt-5.6 and gpt-6.1 (#62370)  https://github.com/BerriAI/litellm/commit/c79a559a90322403a0e2407e03a4e085cdd64617
+🔥 [BerriAI/litellm] PR #62466 fix(bedrock): keep GPT-6.2 prompt caching when the system prompt's end changes or two agents take turns  https://github.com/BerriAI/litellm/pull/62466
+🔥 [BerriAI/litellm] PR #62440 test(translation): cover every Responses API param on Anthropic claude-opus-5-5  https://github.com/BerriAI/litellm/pull/62440
+• [vllm-project/vllm] PR #78873 [Bugfix][Frontend] Accept shorthand image parts in DeepSeek V4.1 chat  https://github.com/vllm-project/vllm/pull/78873
+• [vllm-project/vllm] PR #78871 [Docs] Add Qwen2.5-VL-7B-Instruct to batch invariance tested models  https://github.com/vllm-project/vllm/pull/78871
+• [huggingface/transformers] PR #52501 Fix packed sequence image mask on Gemma3/Gemma4 sliding layers  https://github.com/huggingface/transformers/pull/52501
+• [ggml-org/llama.cpp] PR #36258 common : gemma4 grammar has no thought before a response format when thinking is off  https://github.com/ggml-org/llama.cpp/pull/36258
+• [sgl-project/sglang] [Refactor] magi2: Wire Qwen3.5 TP into --encoder-parallel (#62592)  https://github.com/sgl-project/sglang/commit/0fc6263cfb04f28accae0a8ee15b06f94f73bf23
+• [sgl-project/sglang] [Test] scoring: Add Qwen3.5 LM-head scoring CI coverage (#51438)  https://github.com/sgl-project/sglang/commit/9ced316e9fcae035615e415e70a574549f7d855b
+• [sgl-project/sglang] PR #63069 [Fix] function_call: Reject unfinished GLM47 values at tool close  https://github.com/sgl-project/sglang/pull/63069
+• [sgl-project/sglang] PR #63066 [Feat] function_call: Stream Qwen3-Coder string tool arguments incrementally in Python and Rust  https://github.com/sgl-project/sglang/pull/63066
+• [sgl-project/sglang] PR #63062 [Feat] processor: Alias step3p5/step5/nanbeige to Qwen3CoderDetector and guard continued qwen3_coder tools  https://github.com/sgl-project/sglang/pull/63062
+
+=== 2026-12-30T02:59:32+00:00
+🛰 Anthropic news — 1 new
+• December 30, 2026
+↗ https://www.anthropic.com/news
