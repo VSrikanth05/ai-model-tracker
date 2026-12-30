@@ -12257,3 +12257,7 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] [Bugfix][Model] Preserve the Qwen3.5 text decoder config for MTP (#77951)  https://github.com/vllm-project/vllm/commit/01ae574fabce105cc1d6d568eece5f2c0d4c0b92
 • [vllm-project/vllm] PR #79131 [Bugfix][Tool Parser] phi4_mini_json: keep tool calls with array arguments  https://github.com/vllm-project/vllm/pull/79131
+
+=== 2026-12-30T16:51:18+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] test(e2e): keep the mid-conversation system prompt above Haiku 4.5's cacheable minimum for every run marker (#62415)  https://github.com/BerriAI/litellm/commit/5a3554b0cc2c0186cf0f8bf2c173ecc26ceabc87
