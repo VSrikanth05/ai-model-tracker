@@ -12059,3 +12059,35 @@
 🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: in $0.038/M → in $0.05/M; out $0.135/M → out $0.15/M
 • 💲 ~deepseek/deepseek-flash-latest: in $0.015/M → in $0.15/M; out $0.06/M → out $0.6/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-30T08:48:02+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.3/M; out $0.6/M → out $1.2/M
+🔥 💲 deepseek/deepseek-v4-pro: out $1.507/M → out $1.7/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.3/M; out $0.6/M → out $1.2/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.06375/M → in $0.075/M; out $0.1913/M → out $0.225/M
+• 💲 google/gemma-4-31b-it: in $0.079/M → in $0.039/M; out $0.132/M → out $0.065/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-30T08:48:04+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 fireworks_ai/accounts/fireworks/models/drex  [in $0.035/M, out FREE, 262K ctx]
+• gnani/evon-v3.5  [in $0.1506/M, out $0.5915/M, 63.5K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-30T08:48:37+00:00
+🛰 GitHub model commits — 14 new
+🔥 [vllm-project/vllm] [XPU] Enable DeepSeek-V4.1 Flash modeling with DeepKLOX and SP ShardQ (#75211)  https://github.com/vllm-project/vllm/commit/de9f98b6d8c09d87daee4501975aff4a2a277976
+🔥 [vllm-project/vllm] PR #78991 [ROCm][DeepSeek-V4.1] Keep --monokernel working with requantized MoE experts  https://github.com/vllm-project/vllm/pull/78991
+🔥 [vllm-project/vllm] PR #78971 [Perf][Qwen4Exp] Fold the PLE state into a GDN group and hold QSA rings per request slot  https://github.com/vllm-project/vllm/pull/78971
+🔥 [sgl-project/sglang] [Test] ci: Raise `--mem-fraction-static` in GLM-5.2 sharded HiCache test (#63124)  https://github.com/sgl-project/sglang/commit/50959bb21dd84668beefca1a3f48fba579039e40
+🔥 [sgl-project/sglang] PR #63170 [Fix] scheduler: Add zero-overhead thinking loop & dynamic budget guard and DeepSeek-V4 budget processor  https://github.com/sgl-project/sglang/pull/63170
+🔥 [sgl-project/sglang] PR #63157 [Release] GLM-5.3 branch: image build only (draft, do not merge)  https://github.com/sgl-project/sglang/pull/63157
+🔥 [openclaw/openclaw] PR #236207 fix: use medium thinking for Claude Opus 5.5 on Bedrock Mantle  https://github.com/openclaw/openclaw/pull/236207
+• [vllm-project/vllm] [Perf][Qwen3.5][CUDA] Fuse TP collectives with GEMMs for dense BF16 (#70716)  https://github.com/vllm-project/vllm/commit/8a147644defbeef6b305de7fc14a07c61bac3b58
+• [vllm-project/vllm] PR #78964 [Bugfix][Perf] Break out of forward scans in Gemma4 tool chat template (quadratic render time)  https://github.com/vllm-project/vllm/pull/78964
+• [ollama/ollama] parsers: repair Gemma 4 strings that start like JSON literals (#21103)  https://github.com/ollama/ollama/commit/16d307bab08134bb7c56d7b13aee7c225b4172b7
+• [ollama/ollama] PR #21103 model/parsers: repair Gemma 4 strings that start like JSON literals  https://github.com/ollama/ollama/pull/21103
+• [sgl-project/sglang] PR #63164 [Perf] qwen2: Score only the last token per request in the reward model  https://github.com/sgl-project/sglang/pull/63164
+• [sgl-project/sglang] PR #63155 [Fix] [AMD] quark: Honor .linear-wrapped excludes on fused layers (Gemma-4 31B MXFP4)  https://github.com/sgl-project/sglang/pull/63155
+• [BerriAI/litellm] PR #62510 fix(count_tokens): count the per-turn tokens Perplexity grok-4.3 and Azure grok-4-1-fast-non-reasoning bill  https://github.com/BerriAI/litellm/pull/62510
