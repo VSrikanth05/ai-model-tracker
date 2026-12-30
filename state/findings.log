@@ -12261,3 +12261,14 @@
 === 2026-12-30T16:51:18+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] test(e2e): keep the mid-conversation system prompt above Haiku 4.5's cacheable minimum for every run marker (#62415)  https://github.com/BerriAI/litellm/commit/5a3554b0cc2c0186cf0f8bf2c173ecc26ceabc87
+
+=== 2026-12-30T18:04:40+00:00
+🛰 Hugging Face new repos — 1 new
+• microsoft/MoGe-4D  https://huggingface.co/microsoft/MoGe-4D
+
+=== 2026-12-30T18:04:59+00:00
+🛰 GitHub model commits — 4 new
+🔥 [vllm-project/vllm] [Bugfix] Fix GLM-5.4 decode topk kernel JIT build (#79115)  https://github.com/vllm-project/vllm/commit/b0d86a92d46f9fa0f19404b4902388eec825a7c4
+🔥 [vllm-project/vllm] PR #79136 [Perf][Qwen4Exp] Add opt-in paired BF16 QSA prefill for SM80  https://github.com/vllm-project/vllm/pull/79136
+🔥 [sgl-project/sglang] PR #63311 [Doc] [AMD] cookbook: Add a Long Context recipe for GLM-5.4 on MI350X and MI355X  https://github.com/sgl-project/sglang/pull/63311
+• [huggingface/transformers] [serve] Keep indentation and trailing newlines in Qwen 3.5 tool-call arguments (#51762)  https://github.com/huggingface/transformers/commit/515b5fd3ae2b72d91a3699948debfc6638142e7c
