@@ -12232,3 +12232,7 @@
 === 2026-12-30T15:21:40+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #63291 [Fix] function_call: Drop undefined tools in DeepSeek V3 and V3.1 streaming  https://github.com/sgl-project/sglang/pull/63291
+
+=== 2026-12-30T15:36:32+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #79115 [Bugfix] Fix GLM-5.4 decode topk kernel JIT build  https://github.com/vllm-project/vllm/pull/79115
