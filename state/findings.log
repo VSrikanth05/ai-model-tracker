@@ -12149,3 +12149,20 @@
 🛰 OpenRouter models — 1 new
 🔥 💲 moonshotai/kimi-k2.7-code: in $0.63/M → in $0.8892/M; out $3.5/M → out $4.3/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-30T11:51:02+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 moonshotai/kimi-k2.7-code: in $0.8892/M → in $0.63/M; out $4.3/M → out $3.5/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.075/M → in $0.0455/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-30T11:51:28+00:00
+🛰 GitHub model commits — 8 new
+🔥 [vllm-project/vllm] PR #79045 [Perf][GLM-5.3-Flash] Enable planar KDA prefill conv by default on SM80+ CUDA GPUs  https://github.com/vllm-project/vllm/pull/79045
+🔥 [vllm-project/vllm] PR #79035 [Perf][DeepSeek-V4.1][SM90] Enable NVLink multicast mHC fusion and LamportAllGather on TP8  https://github.com/vllm-project/vllm/pull/79035
+🔥 [sgl-project/sglang] [Perf] [AMD] GLM-5.3-Flash: Score the k-pool prefill indexer with FlyDSL fp8_mqa_logits and cut decode launches on gfx942 (#59785)  https://github.com/sgl-project/sglang/commit/93967c1763deabf7cdf7979dcc296292431b7fff
+🔥 [sgl-project/sglang] PR #63245 [Feat] sampling: Add DeepSeekV4ThinkingBudgetLogitProcessor for DeepSeek-V4/V4.1  https://github.com/sgl-project/sglang/pull/63245
+🔥 [sgl-project/sglang] PR #63239 [Perf] [AMD] quark: Add gfx942 W4A16 MoE tiles for GLM-5.4 MXFP4 at TP4 and TP8  https://github.com/sgl-project/sglang/pull/63239
+🔥 [openclaw/openclaw] fix: correct cost estimates for long GPT-5.6 Sol requests (#236158)  https://github.com/openclaw/openclaw/commit/8fbcbecd4594e2974b35f5f7e6248e51dbaaa9c8
+• [vllm-project/vllm] PR #79054 [Perf][MoE] Add tuned FP8 [32,32] fused_moe config for NVIDIA L40S (Qwen3.8-Flash-Next TP4)  https://github.com/vllm-project/vllm/pull/79054
+• [sgl-project/sglang] PR #63247 [Fix] glm4_moe: Map fused projections to their shards for quantization excludes  https://github.com/sgl-project/sglang/pull/63247
