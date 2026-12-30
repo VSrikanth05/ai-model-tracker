@@ -12206,3 +12206,12 @@
 🔥 [sgl-project/sglang] PR #63266 [Fix] tests: Complete Qwen4 tokenizer EOS fixture  https://github.com/sgl-project/sglang/pull/63266
 • [vllm-project/vllm] PR #79088 [Bugfix][Rust Frontend] Preserve u64 integers in Gemma 4 tool parser  https://github.com/vllm-project/vllm/pull/79088
 • [vllm-project/vllm] PR #79085 [Bugfix][Rust Frontend] Parse Gemma 4 tool calls that start with `_call:`  https://github.com/vllm-project/vllm/pull/79085
+
+=== 2026-12-30T14:05:53+00:00
+🛰 OpenCode Zen models — 1 new
+🔥 crux-alpha-free — Crux-Alpha Free  [1.05M ctx]
+↗ https://opencode.ai/docs/zen
+
+=== 2026-12-30T14:06:31+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Perf][Gemma4][CUDA] Fuse TP collectives with GEMMs for dense BF16 (#70062)  https://github.com/vllm-project/vllm/commit/1debe67d729129f6a77185b66d1d796042434bfd
