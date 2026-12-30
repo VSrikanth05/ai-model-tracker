@@ -12091,3 +12091,8 @@
 • [sgl-project/sglang] PR #63164 [Perf] qwen2: Score only the last token per request in the reward model  https://github.com/sgl-project/sglang/pull/63164
 • [sgl-project/sglang] PR #63155 [Fix] [AMD] quark: Honor .linear-wrapped excludes on fused layers (Gemma-4 31B MXFP4)  https://github.com/sgl-project/sglang/pull/63155
 • [BerriAI/litellm] PR #62510 fix(count_tokens): count the per-turn tokens Perplexity grok-4.3 and Azure grok-4-1-fast-non-reasoning bill  https://github.com/BerriAI/litellm/pull/62510
+
+=== 2026-12-30T08:50:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.039/M → in $0.05/M; out $0.065/M → out $0.084/M
+↗ https://openrouter.ai/models?order=newest
