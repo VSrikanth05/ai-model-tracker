@@ -12199,3 +12199,10 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] [Bugfix][DeepSeek-V4.1] Fix accuracy degradation on prefix-cache hits with pipeline parallelism (#77604)  https://github.com/vllm-project/vllm/commit/77d4caa00b6b6c3e9b0a319e3ca435318a4fb68e
 🔥 [vllm-project/vllm] PR #79080  [CI][ROCm] Add nightly smoke, kernel, Qwen4 Exp and Octave steps for Strix Halo  https://github.com/vllm-project/vllm/pull/79080
+
+=== 2026-12-30T13:51:28+00:00
+🛰 GitHub model commits — 4 new
+🔥 [sgl-project/sglang] [Fix] tests: Complete Qwen4 tokenizer EOS fixture  https://github.com/sgl-project/sglang/commit/a28a24ca82983dd69ca66e98bccab400053eb26e
+🔥 [sgl-project/sglang] PR #63266 [Fix] tests: Complete Qwen4 tokenizer EOS fixture  https://github.com/sgl-project/sglang/pull/63266
+• [vllm-project/vllm] PR #79088 [Bugfix][Rust Frontend] Preserve u64 integers in Gemma 4 tool parser  https://github.com/vllm-project/vllm/pull/79088
+• [vllm-project/vllm] PR #79085 [Bugfix][Rust Frontend] Parse Gemma 4 tool calls that start with `_call:`  https://github.com/vllm-project/vllm/pull/79085
