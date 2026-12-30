@@ -39838,5 +39838,20 @@
   "3.5e-08",
   "0.0",
   "262144"
+ ],
+ "fireworks_ai/accounts/fireworks/models/ultramarine-1p5-flash": [
+  "3e-07",
+  "1e-06",
+  "1048576"
+ ],
+ "fireworks_ai/accounts/fireworks/models/kimi-k3p2-flash": [
+  "3e-07",
+  "1.2e-06",
+  "1048576"
+ ],
+ "fireworks_ai/accounts/fireworks/models/nemotron-3p5-super-vl": [
+  "2e-07",
+  "5e-07",
+  "1048576"
  ]
 }

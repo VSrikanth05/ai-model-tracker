@@ -12272,3 +12272,33 @@
 🔥 [vllm-project/vllm] PR #79136 [Perf][Qwen4Exp] Add opt-in paired BF16 QSA prefill for SM80  https://github.com/vllm-project/vllm/pull/79136
 🔥 [sgl-project/sglang] PR #63311 [Doc] [AMD] cookbook: Add a Long Context recipe for GLM-5.4 on MI350X and MI355X  https://github.com/sgl-project/sglang/pull/63311
 • [huggingface/transformers] [serve] Keep indentation and trailing newlines in Qwen 3.5 tool-call arguments (#51762)  https://github.com/huggingface/transformers/commit/515b5fd3ae2b72d91a3699948debfc6638142e7c
+
+=== 2026-12-30T23:33:57+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.05/M → in $0.13/M; out $0.24/M → out $0.59/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-30T23:34:00+00:00
+🛰 LiteLLM model prices — 3 new
+🔥 fireworks_ai/accounts/fireworks/models/ultramarine-1p5-flash  [in $0.3/M, out $1/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/models/kimi-k3p2-flash  [in $0.3/M, out $1.2/M, 1.05M ctx]
+• fireworks_ai/accounts/fireworks/models/nemotron-3p5-super-vl  [in $0.2/M, out $0.5/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-30T23:34:30+00:00
+🛰 GitHub model commits — 15 new
+🔥 [vllm-project/vllm] PR #79183 [ROCm][Perf][Qwen4Exp] Specialized decode (--monokernel) for Qwen4-35B-A3B at 9 to 128 requests without MTP  https://github.com/vllm-project/vllm/pull/79183
+🔥 [vllm-project/vllm] PR #79178 Run the GLM-5.4 vision encoder in slices of temporal groups  https://github.com/vllm-project/vllm/pull/79178
+🔥 [sgl-project/sglang] [Doc] [AMD] cookbook: Add a Long Context recipe for GLM-5.4 on MI350X and MI355X (#63311)  https://github.com/sgl-project/sglang/commit/4bd8a57b32185e5dc08372d71381be4eefe800eb
+🔥 [sgl-project/sglang] [Doc] [AMD] cookbook: Run GLM-5.4's dense MXFP8 weights as block FP8 in the MI350X / MI355X low-latency recipe (#63002)  https://github.com/sgl-project/sglang/commit/e3bba95b973c0e8e0daac5ce0ba0f8b8d6828799
+🔥 [sgl-project/sglang] PR #63341 [Refactor] [NVIDIA] kernels: Clean up DeepSeek-V4 CUDA JIT kernels  https://github.com/sgl-project/sglang/pull/63341
+🔥 [sgl-project/sglang] PR #63325 Add DeepSeek-V4.1 EPD, precomputed embeddings, and replay-window support  https://github.com/sgl-project/sglang/pull/63325
+🔥 [anomalyco/opencode] docs(console): deprecate GLM 5.3 Fast and Kimi K3.1 Pro Fast (#77588)  https://github.com/anomalyco/opencode/commit/f559c728943eb102f28d9961953e02cb4324c6df
+🔥 [anomalyco/opencode] PR #77588 docs(console): deprecate GLM 5.3 Fast and Kimi K3.1 Pro Fast  https://github.com/anomalyco/opencode/pull/77588
+• [vllm-project/vllm] PR #79187 [Recipe] Qwen3.8-Flash-Next: AMD Quark MXFP4 on one MI350P GPU  https://github.com/vllm-project/vllm/pull/79187
+• [vllm-project/vllm] PR #79185 [Perf][Model] Overlap Qwen3.5 dense MLP compute with TP all-reduces  https://github.com/vllm-project/vllm/pull/79185
+• [huggingface/transformers] PR #52517 Count only shifted GPT-2 targets when normalizing Trainer loss  https://github.com/huggingface/transformers/pull/52517
+• [ollama/ollama] PR #21127 model/parsers: advance DeepSeek V4.1 parser past invalid tool call blocks  https://github.com/ollama/ollama/pull/21127
+• [sgl-project/sglang] PR #63347 [Perf] [AMD] quark: Add gfx942 W4A16 MoE tiles for Qwen3-Coder-480B-A35B at TP4  https://github.com/sgl-project/sglang/pull/63347
+• [sgl-project/sglang] PR #63333 [Perf] [NVIDIA] disaggregation: Queue DeepSeek V4.1 shared KV at source layers  https://github.com/sgl-project/sglang/pull/63333
+• [BerriAI/litellm] fix(count_tokens): count the per-turn tokens Perplexity grok-4.3 and Azure grok-4-1-fast-non-reasoning bill (#62645)  https://github.com/BerriAI/litellm/commit/c23eaccd1aca7e6e49ab34e1e53032186d98d947
