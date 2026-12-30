@@ -12223,3 +12223,12 @@
 === 2026-12-30T14:51:31+00:00
 🛰 GitHub model commits — 1 new
 • [BerriAI/litellm] fix(count_tokens): count retired xAI grok-3 and grok-4 names like the grok-4.3 xAI serves (#61456)  https://github.com/BerriAI/litellm/commit/021296d01b7b934d27c3ee6454f366172bc68ada
+
+=== 2026-12-30T15:20:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-30T15:21:40+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #63291 [Fix] function_call: Drop undefined tools in DeepSeek V3 and V3.1 streaming  https://github.com/sgl-project/sglang/pull/63291
