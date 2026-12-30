@@ -12215,3 +12215,7 @@
 === 2026-12-30T14:06:31+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] [Perf][Gemma4][CUDA] Fuse TP collectives with GEMMs for dense BF16 (#70062)  https://github.com/vllm-project/vllm/commit/1debe67d729129f6a77185b66d1d796042434bfd
+
+=== 2026-12-30T14:36:24+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] PR #236407 fix(together): default GLM-5.2 model lists a quarter of its real context window  https://github.com/openclaw/openclaw/pull/236407
