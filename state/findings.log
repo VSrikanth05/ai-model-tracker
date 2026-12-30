@@ -12109,3 +12109,10 @@
 • [vllm-project/vllm] PR #79001 [Kernel][Mistral5] Enable fused CuTe DSL all-reduce + wide-residual on Hopper (SM90)  https://github.com/vllm-project/vllm/pull/79001
 • [sgl-project/sglang] [Fix] sglang-processor: Preserve literal think tags in GLM and Qwen3 tool arguments (#62456)  https://github.com/sgl-project/sglang/commit/1931c00fe1fef0122d270747956e5ea78ff6cdae
 • [sgl-project/sglang] PR #63191 [Fix] llama4: Bound the RoPE table by the served context length  https://github.com/sgl-project/sglang/pull/63191
+
+=== 2026-12-30T09:21:24+00:00
+🛰 GitHub model commits — 4 new
+🔥 [sgl-project/sglang] [Fix] [AMD] quark: Support no-alpha clamped SiLU in the W4A16 MXFP4 MoE (GLM-5.3-Flash) (#62229)  https://github.com/sgl-project/sglang/commit/876f3778ded650684fbd8c0996495492f04a5e91
+🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Honor unknown tool forwarding in Chat Completions (#58709)  https://github.com/sgl-project/sglang/commit/2d4561a699e3845fb3538e82daa56d6d08eed282
+• [sgl-project/sglang] PR #63198 [Feat] WeightCache: Load Qwen3 snapshots from a remote instance (3/4)  https://github.com/sgl-project/sglang/pull/63198
+• [sgl-project/sglang] PR #63194 [Feat] WeightCache: Add NIXL transport for remote Qwen3 snapshots (4/4)  https://github.com/sgl-project/sglang/pull/63194
