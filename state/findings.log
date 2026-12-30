@@ -12178,3 +12178,8 @@
 🔥 [vllm-project/vllm] PR #79061 [Recipe][ROCm] GLM-5.3-Flash: verify MI325X  https://github.com/vllm-project/vllm/pull/79061
 • [sgl-project/sglang] [Fix] multimodal: Accept tensor video frames in Gemma 4 and InternVL (#59523)  https://github.com/sgl-project/sglang/commit/0813cb28980bf6a3023e0d3a322bf34317bdbeea
 • [sgl-project/sglang] [Fix] function_call: emit repeated GLM and GLM47 arguments only once (#62875)  https://github.com/sgl-project/sglang/commit/538df494b6d64788a669f3321a9d7bf958223a64
+
+=== 2026-12-30T12:36:37+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #63253 [Feat] qwen4_exp: Support packed NVFP4 PLE ngram_embedding with fused Triton lookup  https://github.com/sgl-project/sglang/pull/63253
+• [sgl-project/sglang] [Fix] llama4: Bound the RoPE table by the served context length (#63191)  https://github.com/sgl-project/sglang/commit/4adb52550231b648c8a55efd834087464f001cd1
