@@ -12252,3 +12252,8 @@
 === 2026-12-30T16:21:26+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #79126 [ROCm][Perf][Qwen4Exp] Look up the KV cache once per block in large FP8 QSA steps  https://github.com/vllm-project/vllm/pull/79126
+
+=== 2026-12-30T16:36:34+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] [Bugfix][Model] Preserve the Qwen3.5 text decoder config for MTP (#77951)  https://github.com/vllm-project/vllm/commit/01ae574fabce105cc1d6d568eece5f2c0d4c0b92
+• [vllm-project/vllm] PR #79131 [Bugfix][Tool Parser] phi4_mini_json: keep tool calls with array arguments  https://github.com/vllm-project/vllm/pull/79131
