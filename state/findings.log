@@ -12219,3 +12219,7 @@
 === 2026-12-30T14:36:24+00:00
 🛰 GitHub model commits — 1 new
 🔥 [openclaw/openclaw] PR #236407 fix(together): default GLM-5.2 model lists a quarter of its real context window  https://github.com/openclaw/openclaw/pull/236407
+
+=== 2026-12-30T14:51:31+00:00
+🛰 GitHub model commits — 1 new
+• [BerriAI/litellm] fix(count_tokens): count retired xAI grok-3 and grok-4 names like the grok-4.3 xAI serves (#61456)  https://github.com/BerriAI/litellm/commit/021296d01b7b934d27c3ee6454f366172bc68ada
