@@ -12052,3 +12052,10 @@
 • [vllm-project/vllm] [Bugfix][Multimodal] Keep the processed audio feature lengths in Qwen3-Omni (#68937)  https://github.com/vllm-project/vllm/commit/ff033fee4d9ac376ad7c1e8ea33361a907220d0d
 • [ollama/ollama] PR #21098 model/parsers: avoid rescanning streamed Gemma 4 tool arguments  https://github.com/ollama/ollama/pull/21098
 • [sgl-project/sglang] PR #63080 [Perf] moe: Replace full bitonic sort with iterative top-k selection in gemma4_fused_routing  https://github.com/sgl-project/sglang/pull/63080
+
+=== 2026-12-30T04:35:53+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.015/M → in $0.15/M; out $0.06/M → out $0.6/M
+🔥 💲 deepseek/deepseek-v4.1-flash-1214:batch: in $0.038/M → in $0.05/M; out $0.135/M → out $0.15/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.015/M → in $0.15/M; out $0.06/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
