@@ -12194,3 +12194,8 @@
 🔥 💲 qwen/qwen4-35b-a3b: in $0.02/M → in $0.06/M; out $0.15/M → out $0.36/M
 • 💲 qwen/qwen3-30b-a3b-instruct-2507: in $0.09/M → in $0.1/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-30T13:36:16+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] [Bugfix][DeepSeek-V4.1] Fix accuracy degradation on prefix-cache hits with pipeline parallelism (#77604)  https://github.com/vllm-project/vllm/commit/77d4caa00b6b6c3e9b0a319e3ca435318a4fb68e
+🔥 [vllm-project/vllm] PR #79080  [CI][ROCm] Add nightly smoke, kernel, Qwen4 Exp and Octave steps for Strix Halo  https://github.com/vllm-project/vllm/pull/79080
