@@ -12096,3 +12096,16 @@
 🛰 OpenRouter models — 1 new
 • 💲 google/gemma-4-31b-it: in $0.039/M → in $0.05/M; out $0.065/M → out $0.084/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-30T09:05:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.05/M → in $0.064/M; out $0.084/M → out $0.108/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-30T09:06:26+00:00
+🛰 GitHub model commits — 5 new
+🔥 [sgl-project/sglang] PR #63192 [Perf] [AMD] kernels/gemm: Expand gfx950 small-M FP8 block-scale GEMM to GLM-5.3, MiniMax-M3.1, and Qwen3.8-Next  https://github.com/sgl-project/sglang/pull/63192
+• [vllm-project/vllm] PR #79004 [Bugfix][Mistral5][PD] Override get_kv_cache_spec for GDP conv state TP slicing  https://github.com/vllm-project/vllm/pull/79004
+• [vllm-project/vllm] PR #79001 [Kernel][Mistral5] Enable fused CuTe DSL all-reduce + wide-residual on Hopper (SM90)  https://github.com/vllm-project/vllm/pull/79001
+• [sgl-project/sglang] [Fix] sglang-processor: Preserve literal think tags in GLM and Qwen3 tool arguments (#62456)  https://github.com/sgl-project/sglang/commit/1931c00fe1fef0122d270747956e5ea78ff6cdae
+• [sgl-project/sglang] PR #63191 [Fix] llama4: Bound the RoPE table by the served context length  https://github.com/sgl-project/sglang/pull/63191
