@@ -12473,3 +12473,9 @@
 === 2026-12-31T09:06:25+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Fix] models: Scale fused shared experts by inverse EP size in GLM-4 MoE and MiniCPM5 (#62221)  https://github.com/sgl-project/sglang/commit/88aa39237da0b50ce34ae3e7ec3191b7ed5c48d9
+
+=== 2026-12-31T09:36:19+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] PR #79338 [Perf][KV Connector] Publish DeepSeek-V4.1 shared KV at source layers in Mooncake  https://github.com/vllm-project/vllm/pull/79338
+🔥 [vllm-project/vllm] PR #79337 [Perf][FP8] Add NVIDIA L40S W8A8 block-FP8 Triton GEMM configs for DeepSeek-V3/V4, GLM-5.3-Flash, and Qwen/Llama shapes  https://github.com/vllm-project/vllm/pull/79337
+🔥 [vllm-project/vllm] PR #79335 [Perf][Qwen4Exp] Pack prefetched PLE rows on the CPU worker  https://github.com/vllm-project/vllm/pull/79335
