@@ -12522,3 +12522,7 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] [Perf][MoE] Tune batch-invariant Qwen3-30B FP8 on Hopper (#78510)  https://github.com/vllm-project/vllm/commit/50d868fc9ddf54a4141afc628eb9c8c5cb45e492
 • [vllm-project/vllm] PR #79356 [Bugfix][Model] Fix Qwen3-Next interleaved gate stride with equal key and value head counts  https://github.com/vllm-project/vllm/pull/79356
+
+=== 2026-12-31T11:06:42+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #79358 [Bugfix][Multimodal] Skip Qwen3-VL encoder graph capture with Torch SDPA  https://github.com/vllm-project/vllm/pull/79358
