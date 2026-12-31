@@ -12430,3 +12430,8 @@
 • [sgl-project/sglang] PR #63522 [Fix] qwen3_moe: Validate and load stacked Transformers expert weights  https://github.com/sgl-project/sglang/pull/63522
 • [sgl-project/sglang] PR #63519 [Fix] gemma3: Reject incomplete text weights on full checkpoint loads  https://github.com/sgl-project/sglang/pull/63519
 • [sgl-project/sglang] PR #63515 [Perf] [NPU] deepseek_v4: Use A5 GEMMs for DeepSeek V4.1 Flash projections  https://github.com/sgl-project/sglang/pull/63515
+
+=== 2026-12-31T07:51:39+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Accept thinking content parts in assistant history (#60190)  https://github.com/sgl-project/sglang/commit/fe1d884c64e9b16545717210c98e7de08c17a39f
+• [sgl-project/sglang] PR #63539 [Feat] live_update: Run and restore Kernel Agent trials against a warm Qwen3 engine  https://github.com/sgl-project/sglang/pull/63539
