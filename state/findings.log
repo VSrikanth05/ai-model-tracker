@@ -12610,3 +12610,9 @@
 • 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
 • 💲 google/gemma-3-4b-it: in $0.04/M → in $0.05/M; out $0.05/M → out $0.1/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T15:35:57+00:00
+🛰 OpenRouter models — 2 new
+🔥 z-ai/glm-5.4:tee — Z.ai: GLM 5.4 (TEE)  [in $1.4/M, out $4.4/M, 262K ctx]
+• 💲 ~z-ai/glm-latest:tee: in $1.8/M → in $1.4/M; out $5.75/M → out $4.4/M; 1.05M ctx → 262K ctx
+↗ https://openrouter.ai/models?order=newest
