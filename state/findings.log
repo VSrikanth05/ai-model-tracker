@@ -12448,3 +12448,13 @@
 === 2026-12-31T08:21:17+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #79313 [Feature][Pooling] Share KV storage across layers for single-step Qwen3 embeddings  https://github.com/vllm-project/vllm/pull/79313
+
+=== 2026-12-31T08:35:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.076/M → in $0.059/M; out $0.127/M → out $0.098/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T08:36:22+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Perf] [AMD] GLM-5.x: One-launch MoE front and striped shared-expert fusion under EP on gfx950 (#61415)  https://github.com/sgl-project/sglang/commit/abfbe0ca76357505d9da8e6630bb3a7a4bf5d267
+🔥 [sgl-project/sglang] [Perf] [AMD] GLM5: Use Triton sparse attention for GLM-5.3 on gfx950 (#41615)  https://github.com/sgl-project/sglang/commit/e072fbbf375df48db00aa2a2e4dd429e60fde46c
