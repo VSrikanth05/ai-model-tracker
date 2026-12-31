@@ -12423,3 +12423,10 @@
 🔥 [sgl-project/sglang] [Perf] [AMD] quark: Add gfx942 W4A16 MoE tiles for GLM-5.4 MXFP4 at TP4 and TP8 (#63239)  https://github.com/sgl-project/sglang/commit/fb81322ceae42c27ff269ed9744f57b39a68c541
 🔥 [BerriAI/litellm] fix(responses): a stored chat moved from Claude 4.6 to 5.6 returns 200 when the spend log cut one of its reasoning items (#62781)  https://github.com/BerriAI/litellm/commit/bbb49dc7b4ad3732392fdb56b50b3609d41ea95a
 • [sgl-project/sglang] PR #63514 [Perf] [NPU] engram: Prefetch DeepSeek V4.1 host rows and WKV on A5  https://github.com/sgl-project/sglang/pull/63514
+
+=== 2026-12-31T06:51:34+00:00
+🛰 GitHub model commits — 4 new
+🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Use committed lengths to select compact verify graphs (#58101)  https://github.com/sgl-project/sglang/commit/5a773a873c66151eb17e45c070fdc9bf788d4756
+• [sgl-project/sglang] PR #63522 [Fix] qwen3_moe: Validate and load stacked Transformers expert weights  https://github.com/sgl-project/sglang/pull/63522
+• [sgl-project/sglang] PR #63519 [Fix] gemma3: Reject incomplete text weights on full checkpoint loads  https://github.com/sgl-project/sglang/pull/63519
+• [sgl-project/sglang] PR #63515 [Perf] [NPU] deepseek_v4: Use A5 GEMMs for DeepSeek V4.1 Flash projections  https://github.com/sgl-project/sglang/pull/63515
