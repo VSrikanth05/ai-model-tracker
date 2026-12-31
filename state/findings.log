@@ -12672,3 +12672,7 @@
 === 2026-12-31T18:21:33+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #63691 [Perf] [NVIDIA] moe: Add H200 Triton 3.9.0 FP8 MoE configs for Qwen4-35B-A3B TP2 (E=256, N=256)  https://github.com/sgl-project/sglang/pull/63691
+
+=== 2026-12-31T18:36:34+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #63693 [Perf] [NVIDIA] moe: Add B200 and B300 Triton 3.9.0 MoE configs for Gemma-4-26B-A4B (E=128)  https://github.com/sgl-project/sglang/pull/63693
