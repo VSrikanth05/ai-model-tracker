@@ -39853,5 +39853,25 @@
   "2e-07",
   "5e-07",
   "1048576"
+ ],
+ "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-us": [
+  "3.75e-07",
+  "1.5e-06",
+  "1048576"
+ ],
+ "fal_ai/alibaba/qwen-image-3.5/text-to-image": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/alibaba/qwen-image-3.5/edit": [
+  null,
+  null,
+  null
+ ],
+ "fal_ai/speridlabs/mundus-pro": [
+  null,
+  null,
+  null
  ]
 }

@@ -12302,3 +12302,43 @@
 • [sgl-project/sglang] PR #63347 [Perf] [AMD] quark: Add gfx942 W4A16 MoE tiles for Qwen3-Coder-480B-A35B at TP4  https://github.com/sgl-project/sglang/pull/63347
 • [sgl-project/sglang] PR #63333 [Perf] [NVIDIA] disaggregation: Queue DeepSeek V4.1 shared KV at source layers  https://github.com/sgl-project/sglang/pull/63333
 • [BerriAI/litellm] fix(count_tokens): count the per-turn tokens Perplexity grok-4.3 and Azure grok-4-1-fast-non-reasoning bill (#62645)  https://github.com/BerriAI/litellm/commit/c23eaccd1aca7e6e49ab34e1e53032186d98d947
+
+=== 2026-12-31T03:50:22+00:00
+🛰 OpenRouter models — 9 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.3/M; out $0.6/M → out $1.2/M
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.13/M → in $0.05/M; out $0.59/M → out $0.24/M
+🔥 💲 deepseek/deepseek-v4-pro: in $0.8991/M → in $1.3/M; out $1.798/M → out $2.6/M
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.3/M; out $0.6/M → out $1.2/M
+• 💲 qwen/qwen3.8-27b:batch: in $0.16/M → in $0.12/M; out $2/M → out $1.5/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.0455/M → in $0.03288/M; out $0.221/M → out $0.1206/M
+• 💲 google/gemma-4-31b-it: in $0.087/M → in $0.107/M; out $0.146/M → out $0.18/M
+• 💲 google/gemma-3-4b-it: in $0.05/M → in $0.04/M; out $0.1/M → out $0.05/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T03:50:25+00:00
+🛰 LiteLLM model prices — 4 new
+🔥 fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-us  [in $0.375/M, out $1.5/M, 1.05M ctx]
+• fal_ai/alibaba/qwen-image-3.5/text-to-image  [?, ?, ?]
+• fal_ai/alibaba/qwen-image-3.5/edit  [?, ?, ?]
+• fal_ai/speridlabs/mundus-pro  [?, ?, ?]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-31T03:50:32+00:00
+🛰 npm CLI packages — 1 new
+• @google/gemini-cli nightly → 0.76.0-nightly.20261230.g4b0312ccb  https://www.npmjs.com/package/@google/gemini-cli/v/0.76.0-nightly.20261230.g4b0312ccb
+
+=== 2026-12-31T03:51:02+00:00
+🛰 GitHub model commits — 7 new
+🔥 [vllm-project/vllm] [Frontend][DeepSeek-V4.1] Use the prefix token cache in the DeepSeek-V4.1 renderer (#71502)  https://github.com/vllm-project/vllm/commit/afd85c20444aa718cbe81e6161d54b2bce15e656
+🔥 [sgl-project/sglang] [Test] [NPU] glm5.3: Widen PD accuracy case startup timeouts (#63388)  https://github.com/sgl-project/sglang/commit/f8364994b32b43634beb8d8f77085285e44a3d01
+🔥 [BerriAI/litellm] PR #62755 fix(responses): a chat moved from Claude 4.6 to 5.6 returns 200 when the hosted MCP tool is added or removed after a web search or compaction  https://github.com/BerriAI/litellm/pull/62755
+• [sgl-project/sglang] [Perf] [NVIDIA] qwen3: Relax prefill QK-norm/RoPE gates and clamp negative positions (#62317)  https://github.com/sgl-project/sglang/commit/b23d0b5c3aa24cbb543344e516116b5810f2e8af
+• [sgl-project/sglang] [Fix] rotary: Fix off-by-one long-table threshold in Phi3LongRoPEScaledRotaryEmbedding (#59674)  https://github.com/sgl-project/sglang/commit/48fe42ec2dcc0bc119a30bf27ef07158071f9e68
+• [sgl-project/sglang] PR #63427 [Fix] rotary_embedding: Apply the scaling factor in Gemma 4 proportional RoPE  https://github.com/sgl-project/sglang/pull/63427
+• [openclaw/openclaw] fix(mistral): estimate usage costs for GLM 5.3 aliases (#228767)  https://github.com/openclaw/openclaw/commit/f2b973f96b0b46a8e222ed44efba370d5502286c
+
+=== 2026-12-31T03:51:05+00:00
+🛰 Anthropic news — 1 new
+• December 31, 2026
+↗ https://www.anthropic.com/news
