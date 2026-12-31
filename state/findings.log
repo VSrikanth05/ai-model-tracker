@@ -12395,3 +12395,8 @@
 🛰 Vercel AI Gateway models — 1 new
 🔥 💲 scaledown/toolcall: in FREE → in $0.05/M
 ↗ https://vercel.com/ai-gateway/models
+
+=== 2026-12-31T05:51:36+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #63493 [Docs] cookbook: Add an experimental MI455X TP1 Qwen3.8 validation profile  https://github.com/sgl-project/sglang/pull/63493
+• [sgl-project/sglang] PR #63492 [AMD] docker: Stage the gfx1250 AITER baseline for Qwen3.8 integration  https://github.com/sgl-project/sglang/pull/63492
