@@ -12790,3 +12790,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [openclaw/openclaw] refactor(anthropic): give Opus 5 and 5.6 separate profile bindings (#237962)  https://github.com/openclaw/openclaw/commit/f277a1fb10aec6bc16314720304d7773919ef1a4
 • [sgl-project/sglang] PR #63704 [Perf] [NVIDIA] gemma4: Fuse the PLE decoder tail norms  https://github.com/sgl-project/sglang/pull/63704
+
+=== 2026-12-31T22:50:51+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.13/M → in $0.05/M; out $0.59/M → out $0.24/M
+↗ https://openrouter.ai/models?order=newest
