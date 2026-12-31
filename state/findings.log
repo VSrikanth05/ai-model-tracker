@@ -12620,3 +12620,7 @@
 === 2026-12-31T15:51:26+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #79409 [Recipe] Add Qwen3-Coder-30B-A3B-Instruct  https://github.com/vllm-project/vllm/pull/79409
+
+=== 2026-12-31T16:06:25+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #63669 [Fix] function_call: Decode local schema URI fragments in GLM-4.7 tool parsing  https://github.com/sgl-project/sglang/pull/63669
