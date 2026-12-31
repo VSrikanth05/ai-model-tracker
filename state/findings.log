@@ -12713,3 +12713,12 @@
 === 2026-12-31T20:06:28+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #79437 [WIP][MRV2][PCP] Support layers that compute whole requests, for GLM-5.3-Flash  https://github.com/vllm-project/vllm/pull/79437
+
+=== 2026-12-31T20:36:39+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #79445 [CPU] Enable FP8 main KV cache and native AMX-FP8 for Qwen4Exp QSA  https://github.com/vllm-project/vllm/pull/79445
+
+=== 2026-12-31T20:36:58+00:00
+🛰 Grok web app code — 1 new
+🔥 grok-5-beta
+↗ https://grok.com/
