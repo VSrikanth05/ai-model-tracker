@@ -12479,3 +12479,12 @@
 🔥 [vllm-project/vllm] PR #79338 [Perf][KV Connector] Publish DeepSeek-V4.1 shared KV at source layers in Mooncake  https://github.com/vllm-project/vllm/pull/79338
 🔥 [vllm-project/vllm] PR #79337 [Perf][FP8] Add NVIDIA L40S W8A8 block-FP8 Triton GEMM configs for DeepSeek-V3/V4, GLM-5.3-Flash, and Qwen/Llama shapes  https://github.com/vllm-project/vllm/pull/79337
 🔥 [vllm-project/vllm] PR #79335 [Perf][Qwen4Exp] Pack prefetched PLE rows on the CPU worker  https://github.com/vllm-project/vllm/pull/79335
+
+=== 2026-12-31T09:50:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.0455/M → in $0.03288/M; out $0.221/M → out $0.1206/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T09:51:18+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Fix] rotary_embedding: Apply the scaling factor in Gemma 4 proportional RoPE (#63427)  https://github.com/sgl-project/sglang/commit/d124e693eef73701a8c9f980c28061f27154392c
