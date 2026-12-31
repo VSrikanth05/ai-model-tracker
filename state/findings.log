@@ -12458,3 +12458,14 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Perf] [AMD] GLM-5.x: One-launch MoE front and striped shared-expert fusion under EP on gfx950 (#61415)  https://github.com/sgl-project/sglang/commit/abfbe0ca76357505d9da8e6630bb3a7a4bf5d267
 🔥 [sgl-project/sglang] [Perf] [AMD] GLM5: Use Triton sparse attention for GLM-5.3 on gfx950 (#41615)  https://github.com/sgl-project/sglang/commit/e072fbbf375df48db00aa2a2e4dd429e60fde46c
+
+=== 2026-12-31T08:50:56+00:00
+🛰 LiteLLM model prices — 3 new
+🔥 fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-flex  [in $1/M, out $5/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-flex  [in $0.15/M, out $0.6/M, 1.05M ctx]
+🔥 fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-spot  [in $0.15/M, out $0.6/M, 1.05M ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-31T08:51:19+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #79320 [Perf][MoE] Add NVIDIA L40S fused_moe configs for Qwen3.8-Flash-Next, Qwen4-35B-A3B, DeepSeek-V3/V4, and GLM-5.3-Flash  https://github.com/vllm-project/vllm/pull/79320

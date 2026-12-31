@@ -39883,5 +39883,20 @@
   "3e-07",
   "1.2e-06",
   "1048576"
+ ],
+ "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-flex": [
+  "1e-06",
+  "5e-06",
+  "1048576"
+ ],
+ "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-flex": [
+  "1.5e-07",
+  "6e-07",
+  "1048576"
+ ],
+ "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-spot": [
+  "1.5e-07",
+  "6e-07",
+  "1048576"
  ]
 }
