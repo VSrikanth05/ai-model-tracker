@@ -12373,3 +12373,9 @@
 === 2026-12-31T04:36:32+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #79248 [Bugfix][Multimodal] Keep fractions of a second in GLM-4.6V video timestamps  https://github.com/vllm-project/vllm/pull/79248
+
+=== 2026-12-31T04:51:18+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] PR #63453 [Fix] HiCache: Report DeepSeek-V4 host pool size per token across all layers  https://github.com/sgl-project/sglang/pull/63453
+🔥 [sgl-project/sglang] PR #63451 [Fix] hisparse: Check the logical pools for DeepSeek-V4 decode capacity  https://github.com/sgl-project/sglang/pull/63451
+🔥 [sgl-project/sglang] PR #63450 [Fix] sglang-processor: Drop undeclared and disabled DeepSeek-V4 / V4.1 tool calls  https://github.com/sgl-project/sglang/pull/63450
