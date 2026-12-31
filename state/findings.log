@@ -12722,3 +12722,16 @@
 🛰 Grok web app code — 1 new
 🔥 grok-5-beta
 ↗ https://grok.com/
+
+=== 2026-12-31T20:51:12+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] fix(azure): send cache_control as prompt_cache_breakpoint on chat completions to gpt-5.6+ deployments (#62890)  https://github.com/BerriAI/litellm/commit/ec39980c428ec7d2f9be9ba6b3595c65fd2b350d
+
+=== 2026-12-31T20:51:16+00:00
+🛰 xAI news — 5 new
+• Product Dec 31, 2026
+• Introducing Grok 5
+• Read post : Introducing Grok 5
+• Grok 5 Dec 2026
+• Company Sep 1, 2026 Biosecurity at the frontier
+↗ https://x.ai/news
