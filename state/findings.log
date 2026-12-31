@@ -12624,3 +12624,13 @@
 === 2026-12-31T16:06:25+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #63669 [Fix] function_call: Decode local schema URI fragments in GLM-4.7 tool parsing  https://github.com/sgl-project/sglang/pull/63669
+
+=== 2026-12-31T16:20:55+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.05/M → in $0.13/M; out $0.24/M → out $0.59/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T16:21:19+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #79413 Mbala/new model  https://github.com/vllm-project/vllm/pull/79413
+• [sgl-project/sglang] [Perf] mm: Compose Qwen3.5 and later Qwen-VL image requests from media artifacts without the cache (#58216)  https://github.com/sgl-project/sglang/commit/8a5cc3c8d9e00dbf653618e098e959392230947d
