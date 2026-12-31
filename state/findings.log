@@ -12616,3 +12616,7 @@
 🔥 z-ai/glm-5.4:tee — Z.ai: GLM 5.4 (TEE)  [in $1.4/M, out $4.4/M, 262K ctx]
 • 💲 ~z-ai/glm-latest:tee: in $1.8/M → in $1.4/M; out $5.75/M → out $4.4/M; 1.05M ctx → 262K ctx
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T15:51:26+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #79409 [Recipe] Add Qwen3-Coder-30B-A3B-Instruct  https://github.com/vllm-project/vllm/pull/79409
