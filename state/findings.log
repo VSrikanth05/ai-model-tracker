@@ -12785,3 +12785,8 @@
 🔥 [openclaw/openclaw] PR #237962 refactor(anthropic): give Opus 5 and 5.6 separate profile bindings  https://github.com/openclaw/openclaw/pull/237962
 🔥 [openclaw/openclaw] PR #237959 fix(test): stop the GPT-5.6 Sol route test from failing unrelated pull requests  https://github.com/openclaw/openclaw/pull/237959
 🔥 [BerriAI/litellm] PR #62914 feat(cost-map): add xAI Grok 5 Beta row  https://github.com/BerriAI/litellm/pull/62914
+
+=== 2026-12-31T22:36:09+00:00
+🛰 GitHub model commits — 2 new
+🔥 [openclaw/openclaw] refactor(anthropic): give Opus 5 and 5.6 separate profile bindings (#237962)  https://github.com/openclaw/openclaw/commit/f277a1fb10aec6bc16314720304d7773919ef1a4
+• [sgl-project/sglang] PR #63704 [Perf] [NVIDIA] gemma4: Fuse the PLE decoder tail norms  https://github.com/sgl-project/sglang/pull/63704
