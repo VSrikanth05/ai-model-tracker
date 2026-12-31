@@ -12400,3 +12400,9 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #63493 [Docs] cookbook: Add an experimental MI455X TP1 Qwen3.8 validation profile  https://github.com/sgl-project/sglang/pull/63493
 • [sgl-project/sglang] PR #63492 [AMD] docker: Stage the gfx1250 AITER baseline for Qwen3.8 integration  https://github.com/sgl-project/sglang/pull/63492
+
+=== 2026-12-31T06:06:19+00:00
+🛰 GitHub model commits — 3 new
+• [vllm-project/vllm] PR #79268 [ROCm][Model] Fuse four-slot GDP decode for Mistral 5 Nano on CDNA 4  https://github.com/vllm-project/vllm/pull/79268
+• [vllm-project/vllm] PR #79267 [ROCm][Perf] Tune MXFP4 expert tiles for Mistral 5 Nano on gfx950  https://github.com/vllm-project/vllm/pull/79267
+• [vllm-project/vllm] PR #79266 [ROCm][Perf] Reuse FP8 group scales in Mistral 5 sparse attention  https://github.com/vllm-project/vllm/pull/79266
