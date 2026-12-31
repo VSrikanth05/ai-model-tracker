@@ -12488,3 +12488,14 @@
 === 2026-12-31T09:51:18+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Fix] rotary_embedding: Apply the scaling factor in Gemma 4 proportional RoPE (#63427)  https://github.com/sgl-project/sglang/commit/d124e693eef73701a8c9f980c28061f27154392c
+
+=== 2026-12-31T10:05:54+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.3/M → in $0.15/M; out $1.2/M → out $0.6/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.3/M → in $0.15/M; out $1.2/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T10:06:23+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] [Bugfix][Mistral5][PD] Override get_kv_cache_spec for GDP conv state TP slicing (#79004)  https://github.com/vllm-project/vllm/commit/59bea53bf715bd61667f7d7de1cbc3fafb353021
+• [sgl-project/sglang] [Perf] qwen3_5: Cache GemmaRMSNorm CuTe-DSL dispatch and add plain-eager EXTEND path (#62320)  https://github.com/sgl-project/sglang/commit/0db5be25994c3465635267b3782471647d658262
