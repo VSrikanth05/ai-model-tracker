@@ -12565,3 +12565,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #79378 [Feature][Multimodal] Support GLM-5.4 image/video serving in the Python frontend  https://github.com/vllm-project/vllm/pull/79378
 • [sgl-project/sglang] PR #63633 [Fix] [AMD] moe: Use one router kernel for Qwen3.5-class MoE in deterministic mode  https://github.com/sgl-project/sglang/pull/63633
+
+=== 2026-12-31T13:06:21+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #79380 [ROCm][Qwen4Exp] Support FP8 attention projections in TP1 MTP3 specialized decode  https://github.com/vllm-project/vllm/pull/79380
