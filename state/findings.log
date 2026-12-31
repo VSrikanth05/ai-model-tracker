@@ -12541,3 +12541,8 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #79371 [Feature][Spec Decode] Add opt-in native block attention mask for DeepSeek-V4 DSpark extrapolation  https://github.com/vllm-project/vllm/pull/79371
 🔥 [sgl-project/sglang] [Perf] VLM: add default-on DP vision encoder, deferred IPC/VMM leases and zero-sync spans for deepseek-v4.1 (#62815)  https://github.com/sgl-project/sglang/commit/cfce56dab22b9c7e8039343497825b53568926b8
+
+=== 2026-12-31T12:21:38+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #63624 [Perf] [AMD] quark: Add gfx942 W4A16 MoE tiles for GLM-5.4 MXFP4 at TP2  https://github.com/sgl-project/sglang/pull/63624
+🔥 [sgl-project/sglang] PR #63623 [Fix] [AMD] quark: Fix wrong GLM-5.4 MXFP4 expert outputs on large prefills at TP8 on gfx942  https://github.com/sgl-project/sglang/pull/63623
