@@ -12690,3 +12690,7 @@
 === 2026-12-31T19:06:24+00:00
 🛰 AI company blogs — 1 new
 • Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data  https://huggingface.co/blog/agentic-resource-discovery
+
+=== 2026-12-31T19:21:18+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Doc] [AMD] cookbook/DeepSeek-V4: Document the span-launch monokernel on the MI355X DSpark recipe (#58948)  https://github.com/sgl-project/sglang/commit/045862bc8da761be3ba2269fa627f1614010cb0c
