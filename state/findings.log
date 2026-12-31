@@ -12676,3 +12676,7 @@
 === 2026-12-31T18:36:34+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #63693 [Perf] [NVIDIA] moe: Add B200 and B300 Triton 3.9.0 MoE configs for Gemma-4-26B-A4B (E=128)  https://github.com/sgl-project/sglang/pull/63693
+
+=== 2026-12-31T18:51:16+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Perf] kernels: Enable TopKSplit path on non-cluster CUDA GPUs in DeepSeek-V4 topk_v2 (#61060)  https://github.com/sgl-project/sglang/commit/59d352c8f45f7dbe1ce26663219679e6038f7486
