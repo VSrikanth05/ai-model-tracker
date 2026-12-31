@@ -12644,3 +12644,12 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #63685 [Perf] [Ascend] attention: Capture DeepSeek-V4.1 static verify metadata in NPUGraph on A2/A3  https://github.com/sgl-project/sglang/pull/63685
 • [vllm-project/vllm] PR #79423 [Perf][MoE] Tune batch-invariant Qwen3-30B FP8 on SM120  https://github.com/vllm-project/vllm/pull/79423
+
+=== 2026-12-31T17:36:33+00:00
+🛰 GitHub model commits — 1 new
+• [huggingface/transformers] PR #52531 Speed up Llama and Gemma 4 tokenizer loading by deferring unused imports  https://github.com/huggingface/transformers/pull/52531
+
+=== 2026-12-31T17:36:37+00:00
+🛰 Claude models overview — 1 new
+• Log in
+↗ https://docs.claude.com/en/docs/about-claude/models/overview
