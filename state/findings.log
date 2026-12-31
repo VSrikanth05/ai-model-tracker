@@ -12508,3 +12508,12 @@
 === 2026-12-31T10:21:30+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Feat] qwen4_exp: Support packed NVFP4 PLE ngram_embedding with fused Triton lookup (#63253)  https://github.com/sgl-project/sglang/commit/0c2947d894f3b9689a306c8816aedf48f920ca5f
+
+=== 2026-12-31T10:35:55+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.03288/M → in $0.0455/M; out $0.1206/M → out $0.221/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T10:36:25+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] [Bugfix][Mistral5] Pad indexer heads when DeepGEMM scoring is active (#78788)  https://github.com/vllm-project/vllm/commit/9d63e1a5c4216c4f4eddfacec29d8f6e174a3b89
