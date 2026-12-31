@@ -12347,3 +12347,14 @@
 🛰 OpenRouter models — 1 new
 🔥 💲 deepseek/deepseek-v4.1-flash: in $0.05/M → in $0.13/M; out $0.24/M → out $0.59/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T04:20:53+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.3/M → in $0.15/M; out $1.2/M → out $0.6/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.3/M → in $0.15/M; out $1.2/M → out $0.6/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T04:21:21+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #79247 [Perf][ROCm][Qwen4Exp] No Triton JIT during serving for QSA sparse attention  https://github.com/vllm-project/vllm/pull/79247
+🔥 [sgl-project/sglang] PR #63442 [Fix] [AMD] deepseek_v4: Serve DeepSeek-V4.1-Flash on gfx1250  https://github.com/sgl-project/sglang/pull/63442
