@@ -12569,3 +12569,7 @@
 === 2026-12-31T13:06:21+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #79380 [ROCm][Qwen4Exp] Support FP8 attention projections in TP1 MTP3 specialized decode  https://github.com/vllm-project/vllm/pull/79380
+
+=== 2026-12-31T13:21:26+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #79384 [ROCm][Perf] Mistral5 gfx950 initial perf improvements after enablement  https://github.com/vllm-project/vllm/pull/79384
