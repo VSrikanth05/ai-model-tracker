@@ -12573,3 +12573,12 @@
 === 2026-12-31T13:21:26+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #79384 [ROCm][Perf] Mistral5 gfx950 initial perf improvements after enablement  https://github.com/vllm-project/vllm/pull/79384
+
+=== 2026-12-31T13:36:00+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.05/M → in $0.13/M; out $0.24/M → out $0.59/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T13:36:21+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #79388 [Bugfix][Multimodal] Honor explicit num_frames=-1 in the Qwen3-VL video loader  https://github.com/vllm-project/vllm/pull/79388
