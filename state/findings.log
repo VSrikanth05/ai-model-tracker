@@ -12582,3 +12582,16 @@
 === 2026-12-31T13:36:21+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #79388 [Bugfix][Multimodal] Honor explicit num_frames=-1 in the Qwen3-VL video loader  https://github.com/vllm-project/vllm/pull/79388
+
+=== 2026-12-31T13:51:13+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.13/M → in $0.05/M; out $0.59/M → out $0.24/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T13:51:42+00:00
+🛰 GitHub model commits — 5 new
+🔥 [BerriAI/litellm] PR #62857 fix(pricing): correct Vertex Claude Opus 5.5 batch rates  https://github.com/BerriAI/litellm/pull/62857
+• [sgl-project/sglang] PR #63640 [Perf] Mistral 5: Upgrade Shortcut MoE overlap with bounded CUDA graph node priorities and green contexts  https://github.com/sgl-project/sglang/pull/63640
+• [sgl-project/sglang] PR #63639 [Perf] Mistral 5: Add pre-tuned B200 (SM100) W4A8 CuTe-DSL MoE fallback tactics  https://github.com/sgl-project/sglang/pull/63639
+• [sgl-project/sglang] PR #63638 [Perf] Mistral 5: Fuse routed latent all-reduce with fc2_norm via push all_reduce_norm_prefix  https://github.com/sgl-project/sglang/pull/63638
+• [sgl-project/sglang] PR #63637 [Perf] Mistral 5: Fuse clamped_relu2 with MXFP8 swizzled quantization for MXFP8 MLPs  https://github.com/sgl-project/sglang/pull/63637
