@@ -12435,3 +12435,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Fix] deepseek-v4.1: Accept thinking content parts in assistant history (#60190)  https://github.com/sgl-project/sglang/commit/fe1d884c64e9b16545717210c98e7de08c17a39f
 • [sgl-project/sglang] PR #63539 [Feat] live_update: Run and restore Kernel Agent trials against a warm Qwen3 engine  https://github.com/sgl-project/sglang/pull/63539
+
+=== 2026-12-31T08:06:35+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #79310 [Perf][MoE] Select batch-invariant Qwen3.6-35B FP8 tile by M on Hopper  https://github.com/vllm-project/vllm/pull/79310
