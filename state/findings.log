@@ -12526,3 +12526,8 @@
 === 2026-12-31T11:06:42+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #79358 [Bugfix][Multimodal] Skip Qwen3-VL encoder graph capture with Torch SDPA  https://github.com/vllm-project/vllm/pull/79358
+
+=== 2026-12-31T11:20:51+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1017: in $0.04/M → in $0.028/M; out $0.3/M → out $0.113/M
+↗ https://openrouter.ai/models?order=newest
