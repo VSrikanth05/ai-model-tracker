@@ -12766,3 +12766,22 @@
 🔥 databricks/system.ai.claude-sonnet-4-5  [in $3/M, out $15/M, 200K ctx]
 …and 50 more
 ↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-31T22:20:50+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.05/M → in $0.13/M; out $0.24/M → out $0.59/M
+• 💲 google/gemma-4-31b-it: in $0.079/M → in $0.059/M; out $0.132/M → out $0.098/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T22:20:54+00:00
+🛰 LiteLLM model prices — 2 new
+🔥 global.moonshotai.kimi-k3.2-flash  [in $0.36/M, out $1.44/M, 869K ctx]
+🔥 us.moonshotai.kimi-k3.2-flash  [in $0.396/M, out $1.584/M, 869K ctx]
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2026-12-31T22:21:19+00:00
+🛰 GitHub model commits — 4 new
+🔥 [openclaw/openclaw] fix(test): expect the GPT-5.6 Sol profile in the Azure alias route test (#237959)  https://github.com/openclaw/openclaw/commit/92cd440da5e4ea46318f4ba20937d485c632a747
+🔥 [openclaw/openclaw] PR #237962 refactor(anthropic): give Opus 5 and 5.6 separate profile bindings  https://github.com/openclaw/openclaw/pull/237962
+🔥 [openclaw/openclaw] PR #237959 fix(test): stop the GPT-5.6 Sol route test from failing unrelated pull requests  https://github.com/openclaw/openclaw/pull/237959
+🔥 [BerriAI/litellm] PR #62914 feat(cost-map): add xAI Grok 5 Beta row  https://github.com/BerriAI/litellm/pull/62914
