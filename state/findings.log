@@ -12746,3 +12746,23 @@
 🔥 Output List price $6.00, beta price $3.00 / 1M tokens $6.00 $3.00 / 1M tokens
 🔥 Your choice depends on your use case. We have dedicated models and APIs for audio, image, and video capabilities. For text, reasoning, and code, use Grok 4.7 — or Grok 5 Beta if your team has beta access.
 ↗ https://docs.x.ai/docs/models
+
+=== 2026-12-31T22:05:51+00:00
+🛰 LiteLLM model prices — 65 new
+🔥 perplexity_orchestrator/perplexity/deepseek-v4.1-flash  [in $0.3/M, out $1.2/M, 262K ctx]
+🔥 perplexity_orchestrator/perplexity/deepseek-v4.1-flash-1214  [in $0.3/M, out $1.2/M, 1.05M ctx]
+🔥 databricks/system.ai.bge-large-en  [in $0.1/M, out FREE, 0.512K ctx]
+🔥 databricks/system.ai.claude-fable-5  [in $10/M, out $50/M, 1M ctx]
+🔥 databricks/system.ai.claude-fable-5-1  [in $10/M, out $50/M, 1M ctx]
+🔥 databricks/system.ai.claude-haiku-4-5  [in $1/M, out $5/M, 200K ctx]
+🔥 databricks/system.ai.claude-haiku-5-5  [in $0.1/M, out $0.5/M, 1M ctx]
+🔥 databricks/system.ai.claude-opus-4-1  [in $15/M, out $75/M, 200K ctx]
+🔥 databricks/system.ai.claude-opus-4-5  [in $5/M, out $25/M, 200K ctx]
+🔥 databricks/system.ai.claude-opus-4-6  [in $5/M, out $25/M, 1M ctx]
+🔥 databricks/system.ai.claude-opus-4-7  [in $5/M, out $25/M, 1M ctx]
+🔥 databricks/system.ai.claude-opus-4-8  [in $5/M, out $25/M, 1M ctx]
+🔥 databricks/system.ai.claude-opus-5  [in $5/M, out $25/M, 1M ctx]
+🔥 databricks/system.ai.claude-opus-5-5  [in $4/M, out $20/M, 1M ctx]
+🔥 databricks/system.ai.claude-sonnet-4-5  [in $3/M, out $15/M, 200K ctx]
+…and 50 more
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json

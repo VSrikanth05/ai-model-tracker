@@ -5016,12 +5016,12 @@
  ],
  "databricks/databricks-claude-opus-4": [
   "1.500002e-05",
-  "7.50001e-05",
+  "7.500003e-05",
   "200000"
  ],
  "databricks/databricks-claude-opus-4-1": [
   "1.500002e-05",
-  "7.50001e-05",
+  "7.500003e-05",
   "200000"
  ],
  "databricks/databricks-claude-opus-4-5": [
@@ -5256,7 +5256,7 @@
  ],
  "databricks/databricks-gpt-5-5-pro": [
   "2.999997e-05",
-  "0.0001800001",
+  "0.00018000003",
   "922000"
  ],
  "databricks/databricks-gpt-5-mini": [
@@ -23720,8 +23720,8 @@
   "1000000"
  ],
  "perplexity_orchestrator/perplexity/glm-5.3-flash": [
-  "0.0",
-  "0.0",
+  "1.5e-07",
+  "5e-07",
   "1000000"
  ],
  "perplexity_orchestrator/perplexity/deepseek-v4-pro-0813": [
@@ -25141,7 +25141,7 @@
  ],
  "databricks/databricks-gpt-5-4-pro": [
   "2.999997e-05",
-  "0.0001800001",
+  "0.00018000003",
   "922000"
  ],
  "databricks/databricks-gpt-6-1-sol": [
@@ -36590,7 +36590,7 @@
   "1048576"
  ],
  "databricks/databricks-kimi-k3-1-pro-fast": [
-  "3.99994e-06",
+  "4.00001e-06",
   "1.999998e-05",
   "1048576"
  ],
@@ -39898,5 +39898,325 @@
   "1.5e-07",
   "6e-07",
   "1048576"
+ ],
+ "perplexity_orchestrator/perplexity/deepseek-v4.1-flash": [
+  "3e-07",
+  "1.2e-06",
+  "262144"
+ ],
+ "perplexity_orchestrator/perplexity/deepseek-v4.1-flash-1214": [
+  "3e-07",
+  "1.2e-06",
+  "1048576"
+ ],
+ "perplexity_orchestrator/perplexity/hydra-1-flash": [
+  "1.5e-07",
+  "5e-07",
+  "1048576"
+ ],
+ "databricks/system.ai.bge-large-en": [
+  "1.0003e-07",
+  "0.0",
+  "512"
+ ],
+ "databricks/system.ai.claude-fable-5": [
+  "9.99999e-06",
+  "5.000002e-05",
+  "1000000"
+ ],
+ "databricks/system.ai.claude-fable-5-1": [
+  "9.99999e-06",
+  "5.000002e-05",
+  "1000000"
+ ],
+ "databricks/system.ai.claude-haiku-4-5": [
+  "1.00002e-06",
+  "5.00003e-06",
+  "200000"
+ ],
+ "databricks/system.ai.claude-haiku-5-5": [
+  "1.0003e-07",
+  "5.0001e-07",
+  "1000000"
+ ],
+ "databricks/system.ai.claude-opus-4-1": [
+  "1.500002e-05",
+  "7.500003e-05",
+  "200000"
+ ],
+ "databricks/system.ai.claude-opus-4-5": [
+  "5.00003e-06",
+  "2.500001e-05",
+  "200000"
+ ],
+ "databricks/system.ai.claude-opus-4-6": [
+  "5.00003e-06",
+  "2.500001e-05",
+  "1000000"
+ ],
+ "databricks/system.ai.claude-opus-4-7": [
+  "5.00003e-06",
+  "2.500001e-05",
+  "1000000"
+ ],
+ "databricks/system.ai.claude-opus-4-8": [
+  "5.00003e-06",
+  "2.500001e-05",
+  "1000000"
+ ],
+ "databricks/system.ai.claude-opus-5": [
+  "5.00003e-06",
+  "2.500001e-05",
+  "1000000"
+ ],
+ "databricks/system.ai.claude-opus-5-5": [
+  "4.00001e-06",
+  "1.999998e-05",
+  "1000000"
+ ],
+ "databricks/system.ai.claude-sonnet-4-5": [
+  "2.99999e-06",
+  "1.500002e-05",
+  "200000"
+ ],
+ "databricks/system.ai.claude-sonnet-4-6": [
+  "2.99999e-06",
+  "1.500002e-05",
+  "1000000"
+ ],
+ "databricks/system.ai.claude-sonnet-5": [
+  "1.99997e-06",
+  "9.99999e-06",
+  "1000000"
+ ],
+ "databricks/system.ai.claude-sonnet-5-5": [
+  "1.99997e-06",
+  "9.99999e-06",
+  "1000000"
+ ],
+ "databricks/system.ai.deepseek-v4-1-flash-1017": [
+  "3.0002e-07",
+  "1.20001e-06",
+  "1000000"
+ ],
+ "databricks/system.ai.deepseek-v4-1-flash-1017-fast": [
+  "5.9997e-07",
+  "2.40002e-06",
+  "1048576"
+ ],
+ "databricks/system.ai.deepseek-v4-1-flash-1214": [
+  "2.4997e-07",
+  "1.00002e-06",
+  "1000000"
+ ],
+ "databricks/system.ai.deepseek-v4-1-flash-1214-fast": [
+  "5.0001e-07",
+  "1.99997e-06",
+  "1048576"
+ ],
+ "databricks/system.ai.gemini-3-1-flash-lite": [
+  "3.1248e-07",
+  "1.87502e-06",
+  "1048576"
+ ],
+ "databricks/system.ai.gemini-3-1-pro": [
+  "2.49998e-06",
+  "1.500002e-05",
+  "1048576"
+ ],
+ "databricks/system.ai.gemini-3-5-flash": [
+  "1.87502e-06",
+  "1.124998e-05",
+  "1048576"
+ ],
+ "databricks/system.ai.gemini-3-5-flash-lite": [
+  "3.7499e-07",
+  "3.12501e-06",
+  "1048576"
+ ],
+ "databricks/system.ai.gemini-3-7-flash": [
+  "7.4998e-07",
+  "3.74997e-06",
+  "1048576"
+ ],
+ "databricks/system.ai.gemini-3-8-flash": [
+  "7.4998e-07",
+  "3.74997e-06",
+  "1048576"
+ ],
+ "databricks/system.ai.gemini-3-flash": [
+  "6.2503e-07",
+  "3.74997e-06",
+  "1048576"
+ ],
+ "databricks/system.ai.gemma-3-12b": [
+  "1.5001e-07",
+  "5.0001e-07",
+  "128000"
+ ],
+ "databricks/system.ai.glm-5-2": [
+  "1.4e-06",
+  "4.39999e-06",
+  "1000000"
+ ],
+ "databricks/system.ai.glm-5-3": [
+  "1.4e-06",
+  "4.39999e-06",
+  "1048576"
+ ],
+ "databricks/system.ai.glm-5-3-flash": [
+  "1.5001e-07",
+  "5.0001e-07",
+  "1048576"
+ ],
+ "databricks/system.ai.glm-5-4": [
+  "1.4e-06",
+  "4.39999e-06",
+  "1048576"
+ ],
+ "databricks/system.ai.gpt-5-1": [
+  "1.24999e-06",
+  "9.99999e-06",
+  "272000"
+ ],
+ "databricks/system.ai.gpt-5-2": [
+  "1.75e-06",
+  "1.4e-05",
+  "272000"
+ ],
+ "databricks/system.ai.gpt-5-4": [
+  "2.49998e-06",
+  "1.500002e-05",
+  "922000"
+ ],
+ "databricks/system.ai.gpt-5-4-mini": [
+  "7.4998e-07",
+  "4.50002e-06",
+  "272000"
+ ],
+ "databricks/system.ai.gpt-5-4-nano": [
+  "1.9999e-07",
+  "1.24999e-06",
+  "272000"
+ ],
+ "databricks/system.ai.gpt-5-6-luna": [
+  "1.9999e-07",
+  "1.20001e-06",
+  "922000"
+ ],
+ "databricks/system.ai.gpt-5-6-sol": [
+  "5.00003e-06",
+  "2.999997e-05",
+  "922000"
+ ],
+ "databricks/system.ai.gpt-5-6-terra": [
+  "1.99997e-06",
+  "1.200003e-05",
+  "922000"
+ ],
+ "databricks/system.ai.gpt-6-1-terra": [
+  "1.00002e-06",
+  "5.00003e-06",
+  "922000"
+ ],
+ "databricks/system.ai.gpt-6-astra": [
+  "9.99999e-06",
+  "5.000002e-05",
+  "922000"
+ ],
+ "databricks/system.ai.gpt-oss-120b": [
+  "1.5001e-07",
+  "5.9997e-07",
+  "131072"
+ ],
+ "databricks/system.ai.gpt-oss-20b": [
+  "7e-08",
+  "3.0002e-07",
+  "131072"
+ ],
+ "databricks/system.ai.grok-4-6": [
+  "1.99998e-06",
+  "6.00001e-06",
+  "500000"
+ ],
+ "databricks/system.ai.grok-4-7": [
+  "1.99998e-06",
+  "6.00001e-06",
+  "500000"
+ ],
+ "databricks/system.ai.gte-large-en": [
+  "1.2999e-07",
+  "0.0",
+  "8192"
+ ],
+ "databricks/system.ai.kimi-k3-1-pro": [
+  "1.99997e-06",
+  "9.99999e-06",
+  "1048576"
+ ],
+ "databricks/system.ai.kimi-k3-1-pro-fast": [
+  "4.00001e-06",
+  "1.999998e-05",
+  "1048576"
+ ],
+ "databricks/system.ai.llama-4-maverick": [
+  "5.0001e-07",
+  "1.50003e-06",
+  "128000"
+ ],
+ "databricks/system.ai.meta-llama-3-1-8b-instruct": [
+  "1.5001e-07",
+  "4.5003e-07",
+  "128000"
+ ],
+ "databricks/system.ai.meta-llama-3-3-70b-instruct": [
+  "5.0001e-07",
+  "1.50003e-06",
+  "128000"
+ ],
+ "databricks/system.ai.openjev-qwen35-4b": [
+  "4.2e-08",
+  "0.0",
+  null
+ ],
+ "databricks/system.ai.qwen3-embedding-0-6b": [
+  "2.002e-08",
+  "0.0",
+  "32768"
+ ],
+ "databricks/system.ai.qwen3-next-80b-a3b-instruct": [
+  "1.5001e-07",
+  "1.20001e-06",
+  null
+ ],
+ "databricks/system.ai.qwen35-122b-a10b": [
+  "2.2001e-07",
+  "2.20003e-06",
+  "262144"
+ ],
+ "databricks/system.ai.typesafeai-jev-1-14-0": [
+  "4.2e-08",
+  "0.0",
+  null
+ ],
+ "databricks/system.ai.databricks-gemini-3-1-flash-image": [
+  "6.2503e-07",
+  "3.74997e-06",
+  "131072"
+ ],
+ "databricks/system.ai.databricks-gemini-3-pro-image": [
+  "2.49998e-06",
+  "1.500002e-05",
+  "65536"
+ ],
+ "databricks/system.ai.databricks-gemini-4-argon": [
+  "5.00003e-06",
+  "2.500001e-05",
+  "1048576"
+ ],
+ "databricks/system.ai.databricks-gemini-nano-banana-2-1": [
+  "1.87502e-06",
+  "9.37503e-06",
+  "131072"
  ]
 }
