@@ -12595,3 +12595,8 @@
 • [sgl-project/sglang] PR #63639 [Perf] Mistral 5: Add pre-tuned B200 (SM100) W4A8 CuTe-DSL MoE fallback tactics  https://github.com/sgl-project/sglang/pull/63639
 • [sgl-project/sglang] PR #63638 [Perf] Mistral 5: Fuse routed latent all-reduce with fc2_norm via push all_reduce_norm_prefix  https://github.com/sgl-project/sglang/pull/63638
 • [sgl-project/sglang] PR #63637 [Perf] Mistral 5: Fuse clamped_relu2 with MXFP8 swizzled quantization for MXFP8 MLPs  https://github.com/sgl-project/sglang/pull/63637
+
+=== 2026-12-31T14:36:23+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Perf] [NVIDIA] moe: Add A100-SXM4 Triton 3.8.0 MoE configs for Qwen4-35B-A3B (BF16 TP1/2/4) (#57186)  https://github.com/sgl-project/sglang/commit/e28e89e2ef66793dbc8303fa8be2ace1b5f6a077
+🔥 [sgl-project/sglang] PR #63653 Align DeepSeek-V4.1 speculative decoding checks and explain the KV move limitation  https://github.com/sgl-project/sglang/pull/63653
