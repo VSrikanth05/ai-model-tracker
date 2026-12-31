@@ -12600,3 +12600,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Perf] [NVIDIA] moe: Add A100-SXM4 Triton 3.8.0 MoE configs for Qwen4-35B-A3B (BF16 TP1/2/4) (#57186)  https://github.com/sgl-project/sglang/commit/e28e89e2ef66793dbc8303fa8be2ace1b5f6a077
 🔥 [sgl-project/sglang] PR #63653 Align DeepSeek-V4.1 speculative decoding checks and explain the KV move limitation  https://github.com/sgl-project/sglang/pull/63653
+
+=== 2026-12-31T14:51:24+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Feat] WeightCache: Support Qwen3 MoE VMM snapshots with static EP and dense FP16 (#63205)  https://github.com/sgl-project/sglang/commit/6eb7692295cbff2a1a0beb192a92cd5b6dee51c1
