@@ -12379,3 +12379,14 @@
 🔥 [sgl-project/sglang] PR #63453 [Fix] HiCache: Report DeepSeek-V4 host pool size per token across all layers  https://github.com/sgl-project/sglang/pull/63453
 🔥 [sgl-project/sglang] PR #63451 [Fix] hisparse: Check the logical pools for DeepSeek-V4 decode capacity  https://github.com/sgl-project/sglang/pull/63451
 🔥 [sgl-project/sglang] PR #63450 [Fix] sglang-processor: Drop undeclared and disabled DeepSeek-V4 / V4.1 tool calls  https://github.com/sgl-project/sglang/pull/63450
+
+=== 2026-12-31T05:20:54+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.107/M → in $0.076/M; out $0.18/M → out $0.127/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T05:21:24+00:00
+🛰 GitHub model commits — 3 new
+🔥 [openclaw/openclaw] fix(together): default GLM-5.2 model lists a quarter of its real context window (#236407)  https://github.com/openclaw/openclaw/commit/6c98bb4dd00d71ef9704fb827ff6a3c71c3b8764
+🔥 [BerriAI/litellm] PR #62781 fix(responses): a stored chat moved from Claude 4.6 to 5.6 returns 200 when the spend log cut one of its reasoning items  https://github.com/BerriAI/litellm/pull/62781
+• [sgl-project/sglang] PR #63455 [Fix] function_call: Keep a GLM-4.7 tool call that follows a quoted <tool_call> tag  https://github.com/sgl-project/sglang/pull/63455
