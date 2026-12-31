@@ -12406,3 +12406,14 @@
 • [vllm-project/vllm] PR #79268 [ROCm][Model] Fuse four-slot GDP decode for Mistral 5 Nano on CDNA 4  https://github.com/vllm-project/vllm/pull/79268
 • [vllm-project/vllm] PR #79267 [ROCm][Perf] Tune MXFP4 expert tiles for Mistral 5 Nano on gfx950  https://github.com/vllm-project/vllm/pull/79267
 • [vllm-project/vllm] PR #79266 [ROCm][Perf] Reuse FP8 group scales in Mistral 5 sparse attention  https://github.com/vllm-project/vllm/pull/79266
+
+=== 2026-12-31T06:20:55+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.3/M; out $0.6/M → out $1.2/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.3/M; out $0.6/M → out $1.2/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.03288/M → in $0.0455/M; out $0.1206/M → out $0.221/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2026-12-31T06:21:20+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #79273 [ReplaySSM] Use per-request replay buffers for GLM-5.3-Flash  https://github.com/vllm-project/vllm/pull/79273
