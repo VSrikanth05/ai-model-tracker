@@ -12950,3 +12950,7 @@
 === 2027-01-01T04:21:33+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #63741 [Fix] models/qwen2: Cast hidden_states to bfloat16 under rl_on_policy_target  https://github.com/sgl-project/sglang/pull/63741
+
+=== 2027-01-01T04:36:18+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #63745 [Perf] qwen3: Run the last layer's prefill MLP on last tokens only  https://github.com/sgl-project/sglang/pull/63745
