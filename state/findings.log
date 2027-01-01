@@ -13124,3 +13124,7 @@
 • river/river-1-base — River: River-1 Base  [in $1/M, out $5/M, 1.05M ctx]
 • 💲 google/gemma-4-31b-it: in $0.059/M → in $0.041/M; out $0.098/M → out $0.069/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T15:36:16+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] PR #62990 test(e2e): move the Claude Code matrix to GPT-6.3 Astra on Bedrock Mantle  https://github.com/BerriAI/litellm/pull/62990
