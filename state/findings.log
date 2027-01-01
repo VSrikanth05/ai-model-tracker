@@ -13158,3 +13158,7 @@
 === 2027-01-01T17:06:22+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #63944 [Perf] [NPU] deepseek-v4.1: Skip low-ratio indexer scoring for short contexts  https://github.com/sgl-project/sglang/pull/63944
+
+=== 2027-01-01T17:36:24+00:00
+🛰 GitHub model commits — 1 new
+• [BerriAI/litellm] PR #63005 fix(cost-map): let OpenCode agents read images on Perplexity Orchestrator DeepSeek V4.1 Flash and Hydra 1 Flash  https://github.com/BerriAI/litellm/pull/63005
