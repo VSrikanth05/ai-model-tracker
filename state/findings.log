@@ -12986,3 +12986,18 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #79516 [Bugfix][XPU] Support normalized RoPE parameters for DeepSeek-V4.1  https://github.com/vllm-project/vllm/pull/79516
 • [vllm-project/vllm] PR #79517 [XPU][CI] Deselect GLM-4.1V E-only ViT CUDA graph test on XPU  https://github.com/vllm-project/vllm/pull/79517
+
+=== 2027-01-01T08:05:53+00:00
+🛰 OpenRouter models — 6 new
+🔥 💲 google/gemini-3.8-flash: in $0.825/M → in $1.65/M; out $4.125/M → out $8.25/M
+🔥 💲 google/gemini-3.8-flash:batch: in $0.375/M → in $0.75/M; out $1.875/M → out $3.75/M
+🔥 💲 google/gemini-3.7-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 google/gemini-3.7-flash:batch: in $0.375/M → in $0.75/M; out $1.875/M → out $3.75/M
+🔥 💲 google/gemini-3.6-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 google/gemini-3.6-flash:batch: in $0.375/M → in $0.75/M; out $1.875/M → out $3.75/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T08:06:14+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] [Perf] paged-experts: Use HC-aware pre-copy for Qwen4 single-row decode (#59402)  https://github.com/sgl-project/sglang/commit/39bb1ac0f5b1913081d27a2d7933e8956ef0ec52
+🔥 [sgl-project/sglang] [Perf] [NVIDIA] qwen4: Run the SM120 small-batch kernels for up to 16 rows (#62891)  https://github.com/sgl-project/sglang/commit/8750c536915154e8a2543ef097d935b0324594d0
