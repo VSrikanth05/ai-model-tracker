@@ -13219,3 +13219,13 @@
 === 2027-01-01T20:51:33+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [CI] [AMD] test: Drop internal dashboard references from GLM-5.3 test docstrings (#59186)  https://github.com/sgl-project/sglang/commit/a9df6c50db348d5564cda63d2ec51cfb296c83e7
+
+=== 2027-01-01T21:05:51+00:00
+🛰 Vercel AI Gateway models — 1 new
+• 💲 river/river-1-base: in $1/M → in $0.5/M; out $5/M → out $2.5/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2027-01-01T21:06:27+00:00
+🛰 GitHub model commits — 2 new
+• [ggml-org/llama.cpp] PR #36538 llama : enable prism.hadamard for gemma4 and inkling2_loop  https://github.com/ggml-org/llama.cpp/pull/36538
+• [BerriAI/litellm] test(integration): expect the post promo Gemini 3.8 Flash prices in the Responses cost fixtures (#63031)  https://github.com/BerriAI/litellm/commit/a3c154b964614651874acb144348f32527f8fec1
