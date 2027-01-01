@@ -13181,3 +13181,7 @@
 🔥 💲 deepseek/deepseek-v4.1-flash: in $0.05/M → in $0.13/M; out $0.24/M → out $0.59/M
 • 💲 google/gemma-4-31b-it: in $0.059/M → in $0.079/M; out $0.098/M → out $0.132/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T19:21:36+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #63963 [Perf] [SM120] dsv4: Enable adaptive TP row sharding for DeepSeek-V4.1 verify indexers  https://github.com/sgl-project/sglang/pull/63963
