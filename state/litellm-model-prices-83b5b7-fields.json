@@ -37820,8 +37820,8 @@
   "1048576"
  ],
  "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot": [
-  "7.5e-08",
-  "3e-07",
+  "9e-08",
+  "3.6e-07",
   "1048576"
  ],
  "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast": [
@@ -40233,5 +40233,10 @@
   "1e-06",
   "3e-06",
   "576000"
+ ],
+ "together_ai/moonshotai/Kimi-K3.1-Pro-spot": [
+  "1e-06",
+  "5e-06",
+  "1048576"
  ]
 }
