@@ -13185,3 +13185,8 @@
 === 2027-01-01T19:21:36+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #63963 [Perf] [SM120] dsv4: Enable adaptive TP row sharding for DeepSeek-V4.1 verify indexers  https://github.com/sgl-project/sglang/pull/63963
+
+=== 2027-01-01T19:50:50+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.079/M → in $0.041/M; out $0.132/M → out $0.069/M
+↗ https://openrouter.ai/models?order=newest
