@@ -13148,3 +13148,13 @@
 🔥 [BerriAI/litellm] PR #62995 fix(cost-map): apply 2027-01-01 scheduled pricing to gemini/gemini-3.7-flash  https://github.com/BerriAI/litellm/pull/62995
 🔥 [BerriAI/litellm] PR #62994 fix(cost-map): apply 2027-01-01 scheduled pricing to gemini/gemini-3.7-flash  https://github.com/BerriAI/litellm/pull/62994
 • [BerriAI/litellm] PR #62992 fix(azure): give EU and US GPT-5 aliases the capabilities of their snapshots  https://github.com/BerriAI/litellm/pull/62992
+
+=== 2027-01-01T17:05:52+00:00
+🛰 OpenRouter models — 2 new
+• 💲 mistralai/mistral-5-flash: in $0.084/M → in $0.168/M; out $0.24/M → out $0.48/M
+• 💲 mistralai/mistral-5-nano: in $0.042/M → in $0.084/M; out $0.12/M → out $0.24/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T17:06:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] PR #63944 [Perf] [NPU] deepseek-v4.1: Skip low-ratio indexer scoring for short contexts  https://github.com/sgl-project/sglang/pull/63944
