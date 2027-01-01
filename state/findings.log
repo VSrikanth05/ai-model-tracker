@@ -13001,3 +13001,13 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] [Perf] paged-experts: Use HC-aware pre-copy for Qwen4 single-row decode (#59402)  https://github.com/sgl-project/sglang/commit/39bb1ac0f5b1913081d27a2d7933e8956ef0ec52
 🔥 [sgl-project/sglang] [Perf] [NVIDIA] qwen4: Run the SM120 small-batch kernels for up to 16 rows (#62891)  https://github.com/sgl-project/sglang/commit/8750c536915154e8a2543ef097d935b0324594d0
+
+=== 2027-01-01T08:20:52+00:00
+🛰 OpenRouter models — 2 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.03288/M → in $0.0455/M; out $0.1206/M → out $0.221/M
+• 💲 google/gemma-4-31b-it: in $0.079/M → in $0.059/M; out $0.132/M → out $0.098/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T08:21:14+00:00
+🛰 GitHub model commits — 1 new
+• [BerriAI/litellm] fix(cost-map): move databricks Gemini 3.7 Flash, Gemini 3.8 Flash, and Jev 1.16 to their regular prices now that the promotions ended (#62921)  https://github.com/BerriAI/litellm/commit/46a35b548e1cd3959d878753709cbe95f04a875b
