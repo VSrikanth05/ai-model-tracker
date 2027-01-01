@@ -13118,3 +13118,9 @@
 === 2027-01-01T15:06:13+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #63910 [Fix] function_call: Keep </tool_call> quoted in GLM-4.7 arguments from ending the call  https://github.com/sgl-project/sglang/pull/63910
+
+=== 2027-01-01T15:20:52+00:00
+🛰 OpenRouter models — 2 new
+• river/river-1-base — River: River-1 Base  [in $1/M, out $5/M, 1.05M ctx]
+• 💲 google/gemma-4-31b-it: in $0.059/M → in $0.041/M; out $0.098/M → out $0.069/M
+↗ https://openrouter.ai/models?order=newest
