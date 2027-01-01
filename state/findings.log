@@ -12960,3 +12960,8 @@
 🔥 [sgl-project/sglang] [Perf] [NPU] deepseek-v4.1: Shard prefill indexer rows across TP on Ascend A2 (#58800)  https://github.com/sgl-project/sglang/commit/1fac03e1959d81da17559f92f9417d9afb7be441
 🔥 [BerriAI/litellm] PR #62933 test(integration): update azure gpt-5.6-sol responses cost expectation to the new price  https://github.com/BerriAI/litellm/pull/62933
 • [sgl-project/sglang] PR #63746 [Test] gemma4: Cover array arguments with a missing delimiter or an extra bracket  https://github.com/sgl-project/sglang/pull/63746
+
+=== 2027-01-01T05:36:32+00:00
+🛰 GitHub model commits — 2 new
+🔥 [openclaw/openclaw] docs: show how to select GPT-6.3 Astra and check Codex compatibility (#233315)  https://github.com/openclaw/openclaw/commit/12359d1ab4dd1d7bb2549bffe8c0e93cfd936d8d
+🔥 [BerriAI/litellm] test: update azure gpt-5.6-sol responses cost expectation to the new price map (#62933)  https://github.com/BerriAI/litellm/commit/c496900a6841c558ae7d09ccbab1ef8ff8fbe979
