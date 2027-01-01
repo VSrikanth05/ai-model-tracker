@@ -13243,3 +13243,8 @@
 === 2027-01-01T23:06:11+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Doc] [AMD] cookbook: Add DeepSeek-V4.1-Flash release PD on MI355X (#54695)  https://github.com/sgl-project/sglang/commit/67ca0a75c9b9ecdf4d5c13d109115f55c6701be9
+
+=== 2027-01-01T23:35:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.0455/M → in $0.03288/M; out $0.221/M → out $0.1206/M
+↗ https://openrouter.ai/models?order=newest
