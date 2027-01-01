@@ -8245,18 +8245,18 @@
   "1048576"
  ],
  "vertex_ai/gemini-3.6-flash": [
-  "7.5e-07",
-  "3.75e-06",
+  "1.5e-06",
+  "7.5e-06",
   "1048576"
  ],
  "vertex_ai/gemini-3.7-flash": [
-  "7.5e-07",
-  "3.75e-06",
+  "1.5e-06",
+  "7.5e-06",
   "1048576"
  ],
  "vertex_ai/gemini-3.8-flash": [
-  "7.5e-07",
-  "3.75e-06",
+  "1.5e-06",
+  "7.5e-06",
   "1048576"
  ],
  "vertex_ai/gemini-3.8-flash-cyber": [
@@ -8500,18 +8500,18 @@
   "1048576"
  ],
  "gemini-3.6-flash": [
-  "7.5e-07",
-  "3.75e-06",
+  "1.5e-06",
+  "7.5e-06",
   "1048576"
  ],
  "gemini-3.7-flash": [
-  "7.5e-07",
-  "3.75e-06",
+  "1.5e-06",
+  "7.5e-06",
   "1048576"
  ],
  "gemini-3.8-flash": [
-  "7.5e-07",
-  "3.75e-06",
+  "1.5e-06",
+  "7.5e-06",
   "1048576"
  ],
  "gemini-3.8-flash-cyber": [
@@ -23830,13 +23830,13 @@
   "1000000"
  ],
  "vertex_ai/gemini-3.8-flash-tts": [
-  "5e-07",
-  "9e-06",
+  "1e-06",
+  "1.8e-05",
   "8192"
  ],
  "vertex_ai/gemini-3.8-flash-lite-tts": [
-  "5e-07",
-  "6e-06",
+  "1e-06",
+  "1.2e-05",
   "8192"
  ],
  "vertex_ai/xai/grok-4.7": [
@@ -24105,13 +24105,13 @@
   null
  ],
  "vertex_ai/gemini-robotics-er-2-preview": [
-  "1e-06",
-  "5e-06",
+  "2e-06",
+  "1e-05",
   "131072"
  ],
  "gemini-robotics-er-2-preview": [
-  "1e-06",
-  "5e-06",
+  "2e-06",
+  "1e-05",
   "131072"
  ],
  "gemini/gemini-4-argon": [
@@ -37255,8 +37255,8 @@
   null
  ],
  "vertex_ai/gemini-robotics-er-2-streaming-preview": [
-  "1e-06",
-  "5e-06",
+  "2e-06",
+  "1e-05",
   "131072"
  ],
  "gemini-nano-banana-3": [

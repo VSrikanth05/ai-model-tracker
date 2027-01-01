@@ -13045,3 +13045,23 @@
 • 💲 gemini/gemini-flash-latest: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
 • 💲 gemini-flash-latest: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
 ↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2027-01-01T09:20:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 meta-llama/llama-3.1-8b-instruct: in $0.05/M → in $0.02/M; out $0.08/M → out $0.04/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T09:20:53+00:00
+🛰 LiteLLM model prices — 11 new
+🔥 💲 vertex_ai/gemini-3.6-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 vertex_ai/gemini-3.7-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 vertex_ai/gemini-3.8-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 gemini-3.6-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 gemini-3.7-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 gemini-3.8-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 vertex_ai/gemini-3.8-flash-tts: in $0.5/M → in $1/M; out $9/M → out $18/M
+🔥 💲 vertex_ai/gemini-3.8-flash-lite-tts: in $0.5/M → in $1/M; out $6/M → out $12/M
+🔥 💲 vertex_ai/gemini-robotics-er-2-preview: in $1/M → in $2/M; out $5/M → out $10/M
+🔥 💲 gemini-robotics-er-2-preview: in $1/M → in $2/M; out $5/M → out $10/M
+🔥 💲 vertex_ai/gemini-robotics-er-2-streaming-preview: in $1/M → in $2/M; out $5/M → out $10/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
