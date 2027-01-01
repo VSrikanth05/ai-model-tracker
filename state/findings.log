@@ -12975,3 +12975,9 @@
 === 2027-01-01T06:51:31+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Fix] [AMD] attention: Decode DeepSeek-V4 with the Triton kernel on gfx1250 (#62299)  https://github.com/sgl-project/sglang/commit/ca0a11b986558268b9de1c47a43e243f98b7e969
+
+=== 2027-01-01T07:20:50+00:00
+🛰 OpenRouter models — 2 new
+🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.03/M; out $0.6/M → out $0.12/M
+• 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.03/M; out $0.6/M → out $0.12/M
+↗ https://openrouter.ai/models?order=newest
