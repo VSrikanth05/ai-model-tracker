@@ -12941,3 +12941,12 @@
 === 2027-01-01T03:21:19+00:00
 🛰 GitHub model commits — 1 new
 🔥 [BerriAI/litellm] fix(cost-map): give xai/grok-5-beta explicit batch rates and drop its image token rate (#62928)  https://github.com/BerriAI/litellm/commit/391486c0fa3b7fba3b5db50919d82f7023859519
+
+=== 2027-01-01T04:20:51+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.03288/M → in $0.0455/M; out $0.1206/M → out $0.221/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T04:21:33+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #63741 [Fix] models/qwen2: Cast hidden_states to bfloat16 under rl_on_policy_target  https://github.com/sgl-project/sglang/pull/63741
