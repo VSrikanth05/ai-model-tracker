@@ -13079,3 +13079,7 @@
 === 2027-01-01T10:51:19+00:00
 🛰 GitHub model commits — 1 new
 🔥 [anomalyco/opencode] PR #77959 fix(core): ask to sign in again when Google ends an AI Ultra sign-in  https://github.com/anomalyco/opencode/pull/77959
+
+=== 2027-01-01T11:06:21+00:00
+🛰 GitHub model commits — 1 new
+• [BerriAI/litellm] fix(azure_ai): accept the sampling params a gpt-5 base_model offers on a gpt-5 named custom Foundry deployment (#62951)  https://github.com/BerriAI/litellm/commit/ea4972736fac36fbafa0da831d45bce34ae81cb1
