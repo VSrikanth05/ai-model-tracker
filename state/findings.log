@@ -12954,3 +12954,9 @@
 === 2027-01-01T04:36:18+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #63745 [Perf] qwen3: Run the last layer's prefill MLP on last tokens only  https://github.com/sgl-project/sglang/pull/63745
+
+=== 2027-01-01T05:06:16+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] [Perf] [NPU] deepseek-v4.1: Shard prefill indexer rows across TP on Ascend A2 (#58800)  https://github.com/sgl-project/sglang/commit/1fac03e1959d81da17559f92f9417d9afb7be441
+🔥 [BerriAI/litellm] PR #62933 test(integration): update azure gpt-5.6-sol responses cost expectation to the new price  https://github.com/BerriAI/litellm/pull/62933
+• [sgl-project/sglang] PR #63746 [Test] gemma4: Cover array arguments with a missing delimiter or an extra bracket  https://github.com/sgl-project/sglang/pull/63746
