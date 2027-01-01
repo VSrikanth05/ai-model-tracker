@@ -13166,3 +13166,12 @@
 === 2027-01-01T18:00:42+00:00
 🛰 GitHub model commits — 1 new
 • [BerriAI/litellm] PR #63014 fix(cost-map): let OpenCode agents read images on Perplexity Orchestrator DeepSeek V4.1 Flash and Hydra 1 Flash  https://github.com/BerriAI/litellm/pull/63014
+
+=== 2027-01-01T18:05:50+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.041/M → in $0.059/M; out $0.069/M → out $0.098/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T18:06:12+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Fix] qwen3.5: Honor --speculative-token-map in tied MTP drafts (#57719)  https://github.com/sgl-project/sglang/commit/cfd06d93bfb9a1445ac811b571ca9893134fc563
