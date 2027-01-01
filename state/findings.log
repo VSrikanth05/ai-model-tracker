@@ -12816,3 +12816,33 @@
 🛰 OpenRouter models — 1 new
 • 💲 google/gemma-4-26b-a4b-it: in $0.0455/M → in $0.031/M; out $0.221/M → out $0.113/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T00:05:51+00:00
+🛰 OpenRouter models — 5 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.13/M → in $0.05/M; out $0.59/M → out $0.24/M
+• 💲 qwen/qwen3.6-27b: in $0.45/M → in $0.32/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.031/M → in $0.0455/M; out $0.113/M → out $0.221/M
+• 💲 google/gemma-3-4b-it: in $0.05/M → in $0.04/M; out $0.1/M → out $0.05/M
+• 💲 meta-llama/llama-3.1-8b-instruct: in $0.02/M → in $0.05/M; out $0.04/M → out $0.08/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T00:05:54+00:00
+🛰 Vercel AI Gateway models — 2 new
+🔥 💲 langchain/raven-1: in FREE → in $0.0018/M
+• 💲 typesafe-ai/jev-1.16.0: in $0.021/M → in $0.042/M
+↗ https://vercel.com/ai-gateway/models
+
+=== 2027-01-01T00:05:59+00:00
+🛰 Hugging Face new repos — 1 new
+• nvidia/ASTER  https://huggingface.co/nvidia/ASTER
+
+=== 2027-01-01T00:06:21+00:00
+🛰 GitHub model commits — 2 new
+• [sgl-project/sglang] PR #63717 [Fix] [AMD] gfx115x: enable Mistral 5 ROCm execution path  https://github.com/sgl-project/sglang/pull/63717
+• [sgl-project/sglang] PR #63716 [Perf] mistral5: add Triton kernels for GDP, MXFP4 MoE and W8 decode  https://github.com/sgl-project/sglang/pull/63716
+
+=== 2027-01-01T00:06:24+00:00
+🛰 Anthropic news — 2 new
+• January 1, 2027
+• © 2027 Anthropic PBC
+↗ https://www.anthropic.com/news
