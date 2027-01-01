@@ -12965,3 +12965,9 @@
 🛰 GitHub model commits — 2 new
 🔥 [openclaw/openclaw] docs: show how to select GPT-6.3 Astra and check Codex compatibility (#233315)  https://github.com/openclaw/openclaw/commit/12359d1ab4dd1d7bb2549bffe8c0e93cfd936d8d
 🔥 [BerriAI/litellm] test: update azure gpt-5.6-sol responses cost expectation to the new price map (#62933)  https://github.com/BerriAI/litellm/commit/c496900a6841c558ae7d09ccbab1ef8ff8fbe979
+
+=== 2027-01-01T06:20:51+00:00
+🛰 OpenRouter models — 2 new
+• 💲 google/gemma-4-26b-a4b-it: in $0.0455/M → in $0.03288/M; out $0.221/M → out $0.1206/M
+• 💲 openai/gpt-oss-safeguard-20b: in $0.17/M → in $0.07/M; out $0.36/M → out $0.2/M
+↗ https://openrouter.ai/models?order=newest
