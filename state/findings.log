@@ -13210,3 +13210,12 @@
 === 2027-01-01T20:36:31+00:00
 🛰 GitHub model commits — 1 new
 • [BerriAI/litellm] PR #63031 test(integration): expect the post promo Gemini 3.8 Flash prices in the Responses cost fixtures  https://github.com/BerriAI/litellm/pull/63031
+
+=== 2027-01-01T20:51:05+00:00
+🛰 Vercel AI Gateway models — 1 new
+• river/river-1-base — River-1-Base  [in $1/M, out $5/M, 1.05M ctx]
+↗ https://vercel.com/ai-gateway/models
+
+=== 2027-01-01T20:51:33+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [CI] [AMD] test: Drop internal dashboard references from GLM-5.3 test docstrings (#59186)  https://github.com/sgl-project/sglang/commit/a9df6c50db348d5564cda63d2ec51cfb296c83e7
