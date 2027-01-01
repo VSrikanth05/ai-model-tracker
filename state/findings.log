@@ -12898,3 +12898,11 @@
 === 2027-01-01T01:51:13+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] [Fix] [AMD] deepseek_v4: Serve DeepSeek-V4.1-Flash on gfx1250 (#63442)  https://github.com/sgl-project/sglang/commit/5f7ea8fef5ffa742cdc1cf4dbe923c8c4ec6a769
+
+=== 2027-01-01T02:06:02+00:00
+🛰 npm CLI packages — 1 new
+• @google/gemini-cli nightly → 0.76.0-nightly.20270101.g4b0312ccb  https://www.npmjs.com/package/@google/gemini-cli/v/0.76.0-nightly.20270101.g4b0312ccb
+
+=== 2027-01-01T02:06:41+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #63721 [Perf] [NVIDIA] gemma4: Default to fa3 prefill attention on SM90  https://github.com/sgl-project/sglang/pull/63721
