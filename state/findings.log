@@ -12851,3 +12851,11 @@
 🛰 OpenRouter models — 1 new
 • 💲 google/gemma-4-31b-it: in $0.059/M → in $0.079/M; out $0.098/M → out $0.132/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T00:36:25+00:00
+🛰 GitHub model commits — 5 new
+🔥 [BerriAI/litellm] PR #62924 test(azure): expect the prompt cache breakpoint on Azure GPT-5.6 chat requests  https://github.com/BerriAI/litellm/pull/62924
+🔥 [BerriAI/litellm] PR #62923 fix(cost-map): give two Bedrock Claude Haiku 5.5 rows the Haiku 4.5 token counter  https://github.com/BerriAI/litellm/pull/62923
+🔥 [BerriAI/litellm] PR #62922 feat(cost-map): add together_ai Kimi-K3.1-Pro-spot and raise DeepSeek-V4.1-Flash-1214-spot to Together's API prices  https://github.com/BerriAI/litellm/pull/62922
+🔥 [BerriAI/litellm] PR #62918 feat(cost-map): add xai grok-5-beta row at beta promotional prices  https://github.com/BerriAI/litellm/pull/62918
+• [BerriAI/litellm] PR #62921 fix(cost-map): move databricks Gemini 3.7 Flash, Gemini 3.8 Flash, and Jev 1.16 to their regular prices now that the promotions ended  https://github.com/BerriAI/litellm/pull/62921
