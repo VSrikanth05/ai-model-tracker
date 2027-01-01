@@ -5140,13 +5140,13 @@
   "1048576"
  ],
  "databricks/databricks-gemini-3-8-flash": [
-  "7.4998e-07",
-  "3.74997e-06",
+  "1.49996e-06",
+  "7.49994e-06",
   "1048576"
  ],
  "databricks/databricks-gemini-3-7-flash": [
-  "7.4998e-07",
-  "3.74997e-06",
+  "1.49996e-06",
+  "7.49994e-06",
   "1048576"
  ],
  "databricks/databricks-gemini-3-6-flash": [
@@ -38005,7 +38005,7 @@
   "1048576"
  ],
  "databricks/system.ai.typesafeai-jev-1-16-0": [
-  "2.1e-08",
+  "4.2e-08",
   "0.0",
   null
  ],
@@ -40035,13 +40035,13 @@
   "1048576"
  ],
  "databricks/system.ai.gemini-3-7-flash": [
-  "7.4998e-07",
-  "3.74997e-06",
+  "1.49996e-06",
+  "7.49994e-06",
   "1048576"
  ],
  "databricks/system.ai.gemini-3-8-flash": [
-  "7.4998e-07",
-  "3.74997e-06",
+  "1.49996e-06",
+  "7.49994e-06",
   "1048576"
  ],
  "databricks/system.ai.gemini-3-flash": [
