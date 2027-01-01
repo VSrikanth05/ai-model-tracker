@@ -13229,3 +13229,8 @@
 🛰 GitHub model commits — 2 new
 • [ggml-org/llama.cpp] PR #36538 llama : enable prism.hadamard for gemma4 and inkling2_loop  https://github.com/ggml-org/llama.cpp/pull/36538
 • [BerriAI/litellm] test(integration): expect the post promo Gemini 3.8 Flash prices in the Responses cost fixtures (#63031)  https://github.com/BerriAI/litellm/commit/a3c154b964614651874acb144348f32527f8fec1
+
+=== 2027-01-01T21:20:49+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.029/M → in $0.059/M; out $0.049/M → out $0.098/M
+↗ https://openrouter.ai/models?order=newest
