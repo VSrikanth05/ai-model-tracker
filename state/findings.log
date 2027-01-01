@@ -12981,3 +12981,8 @@
 🔥 💲 deepseek/deepseek-v4.1-flash-1214: in $0.15/M → in $0.03/M; out $0.6/M → out $0.12/M
 • 💲 ~deepseek/deepseek-flash-latest: in $0.15/M → in $0.03/M; out $0.6/M → out $0.12/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T07:51:10+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #79516 [Bugfix][XPU] Support normalized RoPE parameters for DeepSeek-V4.1  https://github.com/vllm-project/vllm/pull/79516
+• [vllm-project/vllm] PR #79517 [XPU][CI] Deselect GLM-4.1V E-only ViT CUDA graph test on XPU  https://github.com/vllm-project/vllm/pull/79517
