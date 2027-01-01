@@ -13071,3 +13071,7 @@
 🔥 [BerriAI/litellm] fix(openai): send a global max_completion_tokens under that name to GPT-5 and GPT-6 on custom_openai (#62946)  https://github.com/BerriAI/litellm/commit/be1ff73864d719060adb92ab4705c30dc4bfe0e3
 • [vllm-project/vllm] PR #79537 [Perf][MoE] Tune batch-invariant Qwen3-30B BF16 on Ampere  https://github.com/vllm-project/vllm/pull/79537
 • [sgl-project/sglang] PR #63821 [Fix] qwen2: Avoid double-deleting tied weights in set_embed_and_head  https://github.com/sgl-project/sglang/pull/63821
+
+=== 2027-01-01T10:36:17+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #79546 [Bugfix][Model] Build Gemma 3n vision and audio towers in the engine dtype  https://github.com/vllm-project/vllm/pull/79546
