@@ -12894,3 +12894,7 @@
 🔥 together_ai/moonshotai/Kimi-K3.1-Pro-spot  [in $1/M, out $5/M, 1.05M ctx]
 🔥 💲 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot: in $0.075/M → in $0.09/M; out $0.3/M → out $0.36/M
 ↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2027-01-01T01:51:13+00:00
+🛰 GitHub model commits — 1 new
+🔥 [sgl-project/sglang] [Fix] [AMD] deepseek_v4: Serve DeepSeek-V4.1-Flash on gfx1250 (#63442)  https://github.com/sgl-project/sglang/commit/5f7ea8fef5ffa742cdc1cf4dbe923c8c4ec6a769
