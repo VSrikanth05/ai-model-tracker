@@ -13136,3 +13136,15 @@
 === 2027-01-01T16:06:13+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #79580 [Perf][MoE] Tune batch-invariant Qwen3.6-35B-A3B-FP8 on SM120  https://github.com/vllm-project/vllm/pull/79580
+
+=== 2027-01-01T16:50:53+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.13/M → in $0.05/M; out $0.59/M → out $0.24/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T16:51:16+00:00
+🛰 GitHub model commits — 4 new
+🔥 [BerriAI/litellm] test(e2e): move the Claude Code Bedrock Mantle Astra cells to GPT-6.3 Astra (#62990)  https://github.com/BerriAI/litellm/commit/9bc9cbea507126fc0149f95a5ae12c7c81b82392
+🔥 [BerriAI/litellm] PR #62995 fix(cost-map): apply 2027-01-01 scheduled pricing to gemini/gemini-3.7-flash  https://github.com/BerriAI/litellm/pull/62995
+🔥 [BerriAI/litellm] PR #62994 fix(cost-map): apply 2027-01-01 scheduled pricing to gemini/gemini-3.7-flash  https://github.com/BerriAI/litellm/pull/62994
+• [BerriAI/litellm] PR #62992 fix(azure): give EU and US GPT-5 aliases the capabilities of their snapshots  https://github.com/BerriAI/litellm/pull/62992
