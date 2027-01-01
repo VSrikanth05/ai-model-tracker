@@ -12906,3 +12906,21 @@
 === 2027-01-01T02:06:41+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #63721 [Perf] [NVIDIA] gemma4: Default to fa3 prefill attention on SM90  https://github.com/sgl-project/sglang/pull/63721
+
+=== 2027-01-01T02:20:51+00:00
+🛰 LiteLLM model prices — 10 new
+🔥 💲 azure_ai/gpt-5.6-sol: in $4/M → in $5/M; out $20/M → out $30/M
+🔥 💲 azure_ai/gpt-5.6-sol-2026-07-09: in $4/M → in $5/M; out $20/M → out $30/M
+🔥 💲 azure/gpt-5.6: in $4/M → in $5/M; out $20/M → out $30/M
+🔥 💲 azure/gpt-5.6-sol: in $4/M → in $5/M; out $20/M → out $30/M
+🔥 💲 azure/gpt-5.6-sol-2026-07-09: in $4/M → in $5/M; out $20/M → out $30/M
+🔥 💲 azure/us/gpt-5.6: in $4.4/M → in $5.5/M; out $22/M → out $33/M
+🔥 💲 azure/us/gpt-5.6-sol: in $4.4/M → in $5.5/M; out $22/M → out $33/M
+🔥 💲 azure/eu/gpt-5.6: in $4.4/M → in $5.5/M; out $22/M → out $33/M
+🔥 💲 azure/eu/gpt-5.6-sol: in $4.4/M → in $5.5/M; out $22/M → out $33/M
+🔥 💲 azure/us-gov/gpt-5.6-sol: in $5.5/M → in $6.875/M; out $27.5/M → out $41.25/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2027-01-01T02:21:22+00:00
+🛰 GitHub model commits — 1 new
+🔥 [BerriAI/litellm] fix(cost-map): raise azure gpt-5.6-sol prices to the 2027-01-01 rates (#62374)  https://github.com/BerriAI/litellm/commit/6b347d9b78663a808aee861001d786a87813e898
