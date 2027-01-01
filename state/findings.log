@@ -12884,12 +12884,12 @@
 🔥 [BerriAI/litellm] feat(cost-map): add together_ai Kimi-K3.1-Pro-spot and raise DeepSeek-V4.1-Flash-1214-spot to Together's API prices (#62922)  https://github.com/BerriAI/litellm/commit/a67dcdddfe57ffc650d2b64f534044221d6bc17c
 • [openclaw/openclaw] PR #238076 chore: prevent new model profile debt during lint  https://github.com/openclaw/openclaw/pull/238076
 
-=== 2027-01-01T01:20:51+00:00
+=== 2027-01-01T01:22:15+00:00
 🛰 OpenRouter models — 1 new
 • 💲 qwen/qwen3.5-27b: in $0.26/M → in $0.195/M; out $2.6/M → out $1.56/M
 ↗ https://openrouter.ai/models?order=newest
 
-=== 2027-01-01T01:20:54+00:00
+=== 2027-01-01T01:22:17+00:00
 🛰 LiteLLM model prices — 2 new
 🔥 together_ai/moonshotai/Kimi-K3.1-Pro-spot  [in $1/M, out $5/M, 1.05M ctx]
 🔥 💲 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot: in $0.075/M → in $0.09/M; out $0.3/M → out $0.36/M
