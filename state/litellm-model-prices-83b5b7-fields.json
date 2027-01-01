@@ -8290,8 +8290,8 @@
   "1048576"
  ],
  "gemini/gemini-robotics-er-2-preview": [
-  "1e-06",
-  "5e-06",
+  "2e-06",
+  "1e-05",
   "131072"
  ],
  "gemini-2.5-computer-use-preview-10-2025": [
@@ -8410,8 +8410,8 @@
   "1048576"
  ],
  "gemini/gemini-flash-latest": [
-  "7.5e-07",
-  "3.75e-06",
+  "1.5e-06",
+  "7.5e-06",
   "1048576"
  ],
  "gemini/gemini-flash-lite-latest": [
@@ -8455,8 +8455,8 @@
   "1048576"
  ],
  "gemini/gemini-3.6-flash": [
-  "7.5e-07",
-  "3.75e-06",
+  "1.5e-06",
+  "7.5e-06",
   "1048576"
  ],
  "gemini/gemini-3.7-flash": [
@@ -8465,8 +8465,8 @@
   "1048576"
  ],
  "gemini/gemini-3.8-flash": [
-  "7.5e-07",
-  "3.75e-06",
+  "1.5e-06",
+  "7.5e-06",
   "1048576"
  ],
  "gemini/gemini-omni-flash-preview": [
@@ -18550,13 +18550,13 @@
   "8192"
  ],
  "gemini/gemini-3.8-flash-tts": [
-  "5e-07",
-  "9e-06",
+  "1e-06",
+  "1.8e-05",
   "8192"
  ],
  "gemini/gemini-3.8-flash-lite-tts": [
-  "5e-07",
-  "6e-06",
+  "1e-06",
+  "1.2e-05",
   "8192"
  ],
  "gemini-2.5-flash-preview-tts": [
@@ -18565,8 +18565,8 @@
   "8192"
  ],
  "gemini-flash-latest": [
-  "7.5e-07",
-  "3.75e-06",
+  "1.5e-06",
+  "7.5e-06",
   "1048576"
  ],
  "gemini-flash-lite-latest": [
@@ -19675,8 +19675,8 @@
   "1000000"
  ],
  "gemini/gemini-robotics-er-2-streaming-preview": [
-  "1e-06",
-  "5e-06",
+  "2e-06",
+  "1e-05",
   "131072"
  ],
  "mistral/mistral-small-2603": [

@@ -13033,3 +13033,15 @@
 • [sgl-project/sglang] [Perf] [AMD] qwen3_5: One wavefront per head and an in-place gate for the fused Q/K norm + RoPE + gate kernel (#47779)  https://github.com/sgl-project/sglang/commit/d701c8d986b9ae9981e9c55534a82df1302777ce
 • [sgl-project/sglang] [Doc] [AMD] cookbook: Add an MI355X MXFP4 recipe for Qwen3.8-27B (#44728)  https://github.com/sgl-project/sglang/commit/25062e73d97d2350621d4ed3a4e074312ee0cb01
 • [BerriAI/litellm] PR #62951 fix(azure_ai): answer 200 again to top_p and logprobs on a gpt-5 named custom Foundry deployment  https://github.com/BerriAI/litellm/pull/62951
+
+=== 2027-01-01T08:50:55+00:00
+🛰 LiteLLM model prices — 8 new
+🔥 💲 gemini/gemini-robotics-er-2-preview: in $1/M → in $2/M; out $5/M → out $10/M
+🔥 💲 gemini/gemini-3.6-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 gemini/gemini-3.8-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 gemini/gemini-3.8-flash-tts: in $0.5/M → in $1/M; out $9/M → out $18/M
+🔥 💲 gemini/gemini-3.8-flash-lite-tts: in $0.5/M → in $1/M; out $6/M → out $12/M
+🔥 💲 gemini/gemini-robotics-er-2-streaming-preview: in $1/M → in $2/M; out $5/M → out $10/M
+• 💲 gemini/gemini-flash-latest: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+• 💲 gemini-flash-latest: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
