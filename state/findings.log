@@ -12872,3 +12872,14 @@
 🛰 GitHub model commits — 2 new
 🔥 [BerriAI/litellm] test(azure): expect the prompt cache breakpoint on Azure GPT-5.6 chat requests (#62924)  https://github.com/BerriAI/litellm/commit/2a90842d9328e8456f91c8076a1b417efab41b9f
 🔥 [BerriAI/litellm] feat(cost-map): add xai grok-5-beta row at beta promotional prices (#62918)  https://github.com/BerriAI/litellm/commit/fbe28526b9b2f7b9ebc18eab5d5d8133fc10c719
+
+=== 2027-01-01T01:05:50+00:00
+🛰 OpenRouter models — 2 new
+• 💲 minimax/minimax-m3.1-flash: in $0.075/M → in $0.15/M; out $0.3/M → out $0.6/M
+• 💲 google/gemma-4-26b-a4b-it: in $0.0455/M → in $0.03288/M; out $0.221/M → out $0.1206/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-01T01:06:13+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] feat(cost-map): add together_ai Kimi-K3.1-Pro-spot and raise DeepSeek-V4.1-Flash-1214-spot to Together's API prices (#62922)  https://github.com/BerriAI/litellm/commit/a67dcdddfe57ffc650d2b64f534044221d6bc17c
+• [openclaw/openclaw] PR #238076 chore: prevent new model profile debt during lint  https://github.com/openclaw/openclaw/pull/238076
