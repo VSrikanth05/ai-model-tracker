@@ -13206,3 +13206,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #63970 [Feat] qwen4: Support multi-branch NGRAM tree contexts for PLE verification  https://github.com/sgl-project/sglang/pull/63970
 🔥 [sgl-project/sglang] PR #63969 [Perf] [SM120] dsv4: Direct FP4 sparse MQA candidate scoring for DeepSeek-V4.1 prefill  https://github.com/sgl-project/sglang/pull/63969
+
+=== 2027-01-01T20:36:31+00:00
+🛰 GitHub model commits — 1 new
+• [BerriAI/litellm] PR #63031 test(integration): expect the post promo Gemini 3.8 Flash prices in the Responses cost fixtures  https://github.com/BerriAI/litellm/pull/63031
