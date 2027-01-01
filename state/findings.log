@@ -12859,3 +12859,16 @@
 🔥 [BerriAI/litellm] PR #62922 feat(cost-map): add together_ai Kimi-K3.1-Pro-spot and raise DeepSeek-V4.1-Flash-1214-spot to Together's API prices  https://github.com/BerriAI/litellm/pull/62922
 🔥 [BerriAI/litellm] PR #62918 feat(cost-map): add xai grok-5-beta row at beta promotional prices  https://github.com/BerriAI/litellm/pull/62918
 • [BerriAI/litellm] PR #62921 fix(cost-map): move databricks Gemini 3.7 Flash, Gemini 3.8 Flash, and Jev 1.16 to their regular prices now that the promotions ended  https://github.com/BerriAI/litellm/pull/62921
+
+=== 2027-01-01T00:51:10+00:00
+🛰 LiteLLM model prices — 4 new
+🔥 xai/grok-5-beta  [in $1/M, out $3/M, 576K ctx]
+🔥 💲 typesafe/jev-preview: in $0.021/M → in $0.042/M
+• 💲 vercel_ai_gateway/typesafe-ai/jev-1.16.0: in $0.021/M → in $0.042/M
+• 💲 typesafe/jev-1.16.0: in $0.021/M → in $0.042/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2027-01-01T00:51:40+00:00
+🛰 GitHub model commits — 2 new
+🔥 [BerriAI/litellm] test(azure): expect the prompt cache breakpoint on Azure GPT-5.6 chat requests (#62924)  https://github.com/BerriAI/litellm/commit/2a90842d9328e8456f91c8076a1b417efab41b9f
+🔥 [BerriAI/litellm] feat(cost-map): add xai grok-5-beta row at beta promotional prices (#62918)  https://github.com/BerriAI/litellm/commit/fbe28526b9b2f7b9ebc18eab5d5d8133fc10c719
