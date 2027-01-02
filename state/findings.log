@@ -13485,3 +13485,7 @@
 === 2027-01-02T17:39:59+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] PR #239560 refactor(models): share the Qwen 3.8 Flash and Max recipes  https://github.com/openclaw/openclaw/pull/239560
+
+=== 2027-01-02T18:04:06+00:00
+🛰 GitHub model commits — 1 new
+• [openclaw/openclaw] refactor(models): share the Qwen 3.8 Flash and Max recipes (#239560)  https://github.com/openclaw/openclaw/commit/d34eea9d515558b3943dece2af933ed2cdd9e8da
