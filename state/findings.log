@@ -13348,3 +13348,8 @@
 === 2027-01-02T04:36:10+00:00
 🛰 GitHub model commits — 1 new
 🔥 [sgl-project/sglang] PR #64056 [Perf][Blackwell] Fuse DeepSeek-V4.1 candidate_scores into single zero-SMEM vt0=4 kernel (up to 5.74x, 33.5x less VRAM on B200)  https://github.com/sgl-project/sglang/pull/64056
+
+=== 2027-01-02T04:51:19+00:00
+🛰 GitHub model commits — 2 new
+• [sgl-project/sglang] PR #64058 [Perf] [AMD] qwen3.8-flash-next: Add tuned gfx942 BF16 GEMM rows for TP4  https://github.com/sgl-project/sglang/pull/64058
+• [sgl-project/sglang] PR #64057 [Perf] [AMD] qwen3.8-flash-next: Add tuned gfx942 BF16 GEMM rows for TP2  https://github.com/sgl-project/sglang/pull/64057
