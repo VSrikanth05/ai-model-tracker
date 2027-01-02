@@ -13489,3 +13489,8 @@
 === 2027-01-02T18:04:06+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] refactor(models): share the Qwen 3.8 Flash and Max recipes (#239560)  https://github.com/openclaw/openclaw/commit/d34eea9d515558b3943dece2af933ed2cdd9e8da
+
+=== 2027-01-02T18:17:12+00:00
+🛰 OpenRouter models — 1 new
+• 💲 meta-llama/llama-3.1-8b-instruct: in $0.05/M → in $0.02/M; out $0.08/M → out $0.04/M
+↗ https://openrouter.ai/models?order=newest
