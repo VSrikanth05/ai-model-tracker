@@ -13462,7 +13462,7 @@
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] refactor(models): share the Gemini 3 Flash profile recipe (#239547)  https://github.com/openclaw/openclaw/commit/addeca05a19f18522a6f1d0b5ebdc718b1e45db2
 
-=== 2027-01-02T17:38:21+00:00
+=== 2027-01-02T17:39:30+00:00
 🛰 LiteLLM model prices — 20 new
 🔥 💲 databricks/databricks-gemini-3-1-flash-lite: in $0.3125/M → in $0.25/M; out $1.875/M → out $1.5/M
 🔥 💲 databricks/databricks-gemini-3-1-flash-image: in $0.625/M → in $0.5/M; out $3.75/M → out $3/M
@@ -13482,6 +13482,6 @@
 …and 5 more
 ↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
 
-=== 2027-01-02T17:38:44+00:00
+=== 2027-01-02T17:39:59+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] PR #239560 refactor(models): share the Qwen 3.8 Flash and Max recipes  https://github.com/openclaw/openclaw/pull/239560
