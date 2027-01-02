@@ -13448,3 +13448,7 @@
 === 2027-01-02T15:51:21+00:00
 🛰 GitHub model commits — 1 new
 🔥 [openclaw/openclaw] refactor(model-profiles): share Claude 5 reasoning defaults (#239511)  https://github.com/openclaw/openclaw/commit/9390d2042433c5843cc20972b20ed169282cab9d
+
+=== 2027-01-02T16:51:15+00:00
+🛰 GitHub model commits — 1 new
+• [openclaw/openclaw] PR #239547 refactor(models): share the Gemini 3 Flash profile recipe  https://github.com/openclaw/openclaw/pull/239547
