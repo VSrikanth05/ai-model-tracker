@@ -13399,3 +13399,7 @@
 🛰 OpenRouter models — 1 new
 • 💲 google/gemma-4-31b-it: in $0.059/M → in $0.079/M; out $0.098/M → out $0.132/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-02T10:13:10+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Fix] [AMD] qwen3_5: Pass the input width to the GDN FP8 preshuffle check (#64047)  https://github.com/sgl-project/sglang/commit/3493c665a9ddd00a1acd813c12734f2d845f4ee9
