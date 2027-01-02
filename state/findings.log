@@ -13425,3 +13425,7 @@
 === 2027-01-02T13:51:16+00:00
 🛰 GitHub model commits — 1 new
 🔥 [vllm-project/vllm] PR #79728 [CI][Bugfix] Fix DSpark Elastic EP and GLM-5.3 encoder profile tests on CPU  https://github.com/vllm-project/vllm/pull/79728
+
+=== 2027-01-02T14:38:25+00:00
+🛰 GitHub model commits — 1 new
+• [ggml-org/llama.cpp] deepseek41 : rebuild the small-batch mask when the window mask changes (#34914)  https://github.com/ggml-org/llama.cpp/commit/a63d4d3e823728c6f4da4a38a1ec4c0d828e6e99
