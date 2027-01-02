@@ -13386,3 +13386,7 @@
 === 2027-01-02T08:36:31+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #64112 [Perf] [NVIDIA] fused_moe: Add A100-SXM4-80GB Triton 3.9.0 configs for Qwen3-30B-A3B (E=128, N=768)  https://github.com/sgl-project/sglang/pull/64112
+
+=== 2027-01-02T08:51:12+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] feat(xai): support Grok 5 Beta and its reasoning levels (#238918)  https://github.com/openclaw/openclaw/commit/42434374bb710f3a4e374f7f3b40c4118646bb38
