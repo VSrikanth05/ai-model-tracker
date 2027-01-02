@@ -13310,3 +13310,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [sgl-project/sglang] PR #64015 [Fix] hicache: Store Qwen4 Mamba side states in Mooncake L3  https://github.com/sgl-project/sglang/pull/64015
 • [huggingface/transformers] PR #52549 Use unit_colwise/unit_rowwise TP plan for Qwen3-VL & Qwen3-VL-MoE  https://github.com/huggingface/transformers/pull/52549
+
+=== 2027-01-02T02:36:20+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] [Fix] gemma4: Keep brackets inside strings in nested tool-call arrays (#48965)  https://github.com/sgl-project/sglang/commit/73ad8addd7c986266241e8a619a2de88d91b2194
