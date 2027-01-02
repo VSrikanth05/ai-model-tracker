@@ -13403,3 +13403,7 @@
 === 2027-01-02T10:13:10+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Fix] [AMD] qwen3_5: Pass the input width to the GDN FP8 preshuffle check (#64047)  https://github.com/sgl-project/sglang/commit/3493c665a9ddd00a1acd813c12734f2d845f4ee9
+
+=== 2027-01-02T11:21:29+00:00
+🛰 GitHub model commits — 1 new
+• [vllm-project/vllm] PR #79715 [Perf][MoE] Add tuned Triton FusedMoE config for Gemma 4 26B-A4B (E=128, N=704) on A100 80GB PCIe  https://github.com/vllm-project/vllm/pull/79715
