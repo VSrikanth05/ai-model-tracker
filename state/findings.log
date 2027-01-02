@@ -13252,3 +13252,20 @@
 === 2027-01-01T23:51:21+00:00
 🛰 GitHub model commits — 1 new
 • [huggingface/transformers] PR #52546 Fix Qwen2 eager attention fp16 NaN on fully masked left-padding rows (#51079)  https://github.com/huggingface/transformers/pull/52546
+
+=== 2027-01-02T00:05:54+00:00
+🛰 OpenRouter models — 3 new
+🔥 💲 z-ai/glm-5.1: in $1.95/M → in $1.19/M; out $6.2/M → out $3.74/M
+• 💲 qwen/qwen3-coder-30b-a3b-instruct: in $0.07/M → in $0.15/M; out $0.28/M → out $0.6/M
+• 💲 meta-llama/llama-3.1-8b-instruct: in $0.02/M → in $0.05/M; out $0.04/M → out $0.08/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-02T00:06:34+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #79635 [Perf][Spec Decode] Enable local argmax reduction for Mistral 5 MTP  https://github.com/vllm-project/vllm/pull/79635
+• [sgl-project/sglang] PR #64003 [Perf] gemma3: Fuse strided Q/K Gemma3RMSNorm and NeoX RoPE  https://github.com/sgl-project/sglang/pull/64003
+
+=== 2027-01-02T00:06:37+00:00
+🛰 Anthropic news — 1 new
+• January 2, 2027
+↗ https://www.anthropic.com/news
