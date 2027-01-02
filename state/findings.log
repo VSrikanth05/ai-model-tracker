@@ -13318,3 +13318,13 @@
 === 2027-01-02T03:21:10+00:00
 🛰 GitHub model commits — 1 new
 🔥 [openclaw/openclaw] PR #238918 feat(xai): support Grok 5 Beta and its reasoning levels  https://github.com/openclaw/openclaw/pull/238918
+
+=== 2027-01-02T03:35:55+00:00
+🛰 LiteLLM model prices — 6 new
+🔥 💲 gemini/gemini-3.7-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 opencode/gemini-3.6-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 opencode/gemini-3.7-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 opencode/gemini-3.8-flash: in $0.75/M → in $1.5/M; out $3.75/M → out $7.5/M
+🔥 💲 opencode/gemini-3.8-flash-lite-tts: in $0.5/M → in $1/M; out $6/M → out $12/M
+🔥 💲 opencode/gemini-3.8-flash-tts: in $0.5/M → in $1/M; out $9/M → out $18/M
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
