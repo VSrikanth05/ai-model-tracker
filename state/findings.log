@@ -13429,3 +13429,14 @@
 === 2027-01-02T14:38:25+00:00
 🛰 GitHub model commits — 1 new
 • [ggml-org/llama.cpp] deepseek41 : rebuild the small-batch mask when the window mask changes (#34914)  https://github.com/ggml-org/llama.cpp/commit/a63d4d3e823728c6f4da4a38a1ec4c0d828e6e99
+
+=== 2027-01-02T15:06:12+00:00
+🛰 OpenRouter models — 1 new
+• 💲 minimax/minimax-m3.1-flash: in $0.15/M → in $0.075/M; out $0.6/M → out $0.3/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-02T15:06:55+00:00
+🛰 GitHub model commits — 3 new
+🔥 [vllm-project/vllm] [CI][Bugfix] Fix DSpark Elastic EP and GLM-5.3 encoder profile tests on CPU (#79728)  https://github.com/vllm-project/vllm/commit/aa7f84ef5b918de7672c12fbad65de1cb1ef8917
+🔥 [BerriAI/litellm] PR #63086 test(translation): add vertex_ai claude-haiku-5-5 cross-model coverage  https://github.com/BerriAI/litellm/pull/63086
+• [sgl-project/sglang] PR #64187 [Perf] [AMD] qwen3_5: Quantize block-FP8 output gates in one launch  https://github.com/sgl-project/sglang/pull/64187
