@@ -13416,3 +13416,12 @@
 🛰 GitHub model commits — 2 new
 • [vllm-project/vllm] PR #79724 fix(parser): handle malformed ASCII quotes and '=' in Gemma4 tool call keys  https://github.com/vllm-project/vllm/pull/79724
 • [ggml-org/llama.cpp] llama : enable prism.hadamard for gemma4 and inkling2_loop (#36538)  https://github.com/ggml-org/llama.cpp/commit/236835ddbce2ee3daa0f5c48729d91ab38f44777
+
+=== 2027-01-02T13:50:53+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 deepseek/deepseek-v4.1-flash: in $0.13/M → in $0.05/M; out $0.59/M → out $0.24/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-02T13:51:16+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #79728 [CI][Bugfix] Fix DSpark Elastic EP and GLM-5.3 encoder profile tests on CPU  https://github.com/vllm-project/vllm/pull/79728
