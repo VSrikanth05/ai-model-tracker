@@ -13300,3 +13300,13 @@
 🔥 [sgl-project/sglang] [Test] [AMD] deepseek-v4: Publish the CP rank in the prefill order test (#62303)  https://github.com/sgl-project/sglang/commit/0844e6ca0e44658d87c91018fccd21de21003645
 • [huggingface/transformers] PR #52548 Fix Qwen2.5-Omni & Qwen3-Omni audio-in-video RoPE mismatch after bf16 cast  https://github.com/huggingface/transformers/pull/52548
 • [sgl-project/sglang] [Perf] [NVIDIA] qwen3_5: Fuse GDN RMSNormGated and attention sigmoid_mul with blockwise FP8 quant (#52047)  https://github.com/sgl-project/sglang/commit/e3cdf9a88d57cf274654d36b10022c842a05a248
+
+=== 2027-01-02T02:20:53+00:00
+🛰 OpenRouter models — 1 new
+• 💲 google/gemma-4-31b-it: in $0.079/M → in $0.059/M; out $0.132/M → out $0.098/M
+↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-02T02:21:30+00:00
+🛰 GitHub model commits — 2 new
+🔥 [sgl-project/sglang] PR #64015 [Fix] hicache: Store Qwen4 Mamba side states in Mooncake L3  https://github.com/sgl-project/sglang/pull/64015
+• [huggingface/transformers] PR #52549 Use unit_colwise/unit_rowwise TP plan for Qwen3-VL & Qwen3-VL-MoE  https://github.com/huggingface/transformers/pull/52549
