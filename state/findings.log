@@ -13314,3 +13314,7 @@
 === 2027-01-02T02:36:20+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] [Fix] gemma4: Keep brackets inside strings in nested tool-call arrays (#48965)  https://github.com/sgl-project/sglang/commit/73ad8addd7c986266241e8a619a2de88d91b2194
+
+=== 2027-01-02T03:21:10+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] PR #238918 feat(xai): support Grok 5 Beta and its reasoning levels  https://github.com/openclaw/openclaw/pull/238918
