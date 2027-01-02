@@ -5110,28 +5110,28 @@
   "1048576"
  ],
  "databricks/databricks-gemini-3-1-flash-lite": [
-  "3.1248e-07",
-  "1.87502e-06",
+  "2.4998e-07",
+  "1.50002e-06",
   "1048576"
  ],
  "databricks/databricks-gemini-3-1-flash-image": [
-  "6.2503e-07",
-  "3.74997e-06",
+  "5.0002e-07",
+  "2.99998e-06",
   "131072"
  ],
  "databricks/databricks-gemini-3-pro-image": [
-  "2.49998e-06",
-  "1.500002e-05",
+  "1.99998e-06",
+  "1.200002e-05",
   "65536"
  ],
  "databricks/databricks-gemini-3-1-pro": [
-  "2.49998e-06",
-  "1.500002e-05",
+  "1.99998e-06",
+  "1.200002e-05",
   "1048576"
  ],
  "databricks/databricks-gemini-3-flash": [
-  "6.2503e-07",
-  "3.74997e-06",
+  "5.0002e-07",
+  "2.99998e-06",
   "1048576"
  ],
  "databricks/databricks-gemini-3-pro": [
@@ -5155,13 +5155,13 @@
   "1048576"
  ],
  "databricks/databricks-gemini-3-5-flash": [
-  "1.87502e-06",
-  "1.124998e-05",
+  "1.50002e-06",
+  "8.99998e-06",
   "1048576"
  ],
  "databricks/databricks-gemini-3-5-flash-lite": [
-  "3.7499e-07",
-  "3.12501e-06",
+  "2.9999e-07",
+  "2.50001e-06",
   "1048576"
  ],
  "databricks/databricks-gemma-3-12b": [
@@ -25125,13 +25125,13 @@
   "1000000"
  ],
  "databricks/databricks-gemini-2-5-flash-lite": [
-  "1.2502e-07",
-  "5.0001e-07",
+  "1.0002e-07",
+  "4.0001e-07",
   "1048576"
  ],
  "databricks/databricks-gemini-3-1-flash-lite-image": [
-  "3.1248e-07",
-  "1.87502e-06",
+  "2.4998e-07",
+  "1.50002e-06",
   "65536"
  ],
  "databricks/databricks-gemini-4-argon": [
@@ -31765,13 +31765,13 @@
   null
  ],
  "databricks/databricks-gemini-4-carbon": [
-  "5.00003e-06",
-  "2.500001e-05",
+  "4.00002e-06",
+  "2.000001e-05",
   "1048576"
  ],
  "databricks/system.ai.gemini-4-carbon": [
-  "5.00003e-06",
-  "2.500001e-05",
+  "4.00002e-06",
+  "2.000001e-05",
   "1048576"
  ],
  "runwayml/kling2.5_turbo_pro": [
@@ -32245,8 +32245,8 @@
   "1000000"
  ],
  "databricks/system.ai.gemini-4-hydrogen": [
-  "1.87502e-06",
-  "9.37503e-06",
+  "1.50002e-06",
+  "7.50002e-06",
   "1048576"
  ],
  "gpt-6.2-astra": [
@@ -36585,8 +36585,8 @@
   "131072"
  ],
  "databricks/system.ai.gemini-4-neon": [
-  "3.74997e-06",
-  "1.874999e-05",
+  "2.99998e-06",
+  "1.499999e-05",
   "1048576"
  ],
  "databricks/databricks-kimi-k3-1-pro-fast": [
@@ -40015,23 +40015,23 @@
   "1048576"
  ],
  "databricks/system.ai.gemini-3-1-flash-lite": [
-  "3.1248e-07",
-  "1.87502e-06",
+  "2.4998e-07",
+  "1.50002e-06",
   "1048576"
  ],
  "databricks/system.ai.gemini-3-1-pro": [
-  "2.49998e-06",
-  "1.500002e-05",
+  "1.99998e-06",
+  "1.200002e-05",
   "1048576"
  ],
  "databricks/system.ai.gemini-3-5-flash": [
-  "1.87502e-06",
-  "1.124998e-05",
+  "1.50002e-06",
+  "8.99998e-06",
   "1048576"
  ],
  "databricks/system.ai.gemini-3-5-flash-lite": [
-  "3.7499e-07",
-  "3.12501e-06",
+  "2.9999e-07",
+  "2.50001e-06",
   "1048576"
  ],
  "databricks/system.ai.gemini-3-7-flash": [
@@ -40045,8 +40045,8 @@
   "1048576"
  ],
  "databricks/system.ai.gemini-3-flash": [
-  "6.2503e-07",
-  "3.74997e-06",
+  "5.0002e-07",
+  "2.99998e-06",
   "1048576"
  ],
  "databricks/system.ai.gemma-3-12b": [
@@ -40200,13 +40200,13 @@
   null
  ],
  "databricks/system.ai.databricks-gemini-3-1-flash-image": [
-  "6.2503e-07",
-  "3.74997e-06",
+  "5.0002e-07",
+  "2.99998e-06",
   "131072"
  ],
  "databricks/system.ai.databricks-gemini-3-pro-image": [
-  "2.49998e-06",
-  "1.500002e-05",
+  "1.99998e-06",
+  "1.200002e-05",
   "65536"
  ],
  "databricks/system.ai.databricks-gemini-4-argon": [

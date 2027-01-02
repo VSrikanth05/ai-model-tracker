@@ -13461,3 +13461,27 @@
 === 2027-01-02T17:06:58+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] refactor(models): share the Gemini 3 Flash profile recipe (#239547)  https://github.com/openclaw/openclaw/commit/addeca05a19f18522a6f1d0b5ebdc718b1e45db2
+
+=== 2027-01-02T17:38:21+00:00
+🛰 LiteLLM model prices — 20 new
+🔥 💲 databricks/databricks-gemini-3-1-flash-lite: in $0.3125/M → in $0.25/M; out $1.875/M → out $1.5/M
+🔥 💲 databricks/databricks-gemini-3-1-flash-image: in $0.625/M → in $0.5/M; out $3.75/M → out $3/M
+🔥 💲 databricks/databricks-gemini-3-pro-image: in $2.5/M → in $2/M; out $15/M → out $12/M
+🔥 💲 databricks/databricks-gemini-3-1-pro: in $2.5/M → in $2/M; out $15/M → out $12/M
+🔥 💲 databricks/databricks-gemini-3-flash: in $0.625/M → in $0.5/M; out $3.75/M → out $3/M
+🔥 💲 databricks/databricks-gemini-3-5-flash: in $1.875/M → in $1.5/M; out $11.25/M → out $9/M
+🔥 💲 databricks/databricks-gemini-3-5-flash-lite: in $0.375/M → in $0.3/M; out $3.125/M → out $2.5/M
+🔥 💲 databricks/databricks-gemini-3-1-flash-lite-image: in $0.3125/M → in $0.25/M; out $1.875/M → out $1.5/M
+🔥 💲 databricks/databricks-gemini-4-carbon: in $5/M → in $4/M; out $25/M → out $20/M
+🔥 💲 databricks/system.ai.gemini-4-carbon: in $5/M → in $4/M; out $25/M → out $20/M
+🔥 💲 databricks/system.ai.gemini-4-hydrogen: in $1.875/M → in $1.5/M; out $9.375/M → out $7.5/M
+🔥 💲 databricks/system.ai.gemini-4-neon: in $3.75/M → in $3/M; out $18.75/M → out $15/M
+🔥 💲 databricks/system.ai.gemini-3-1-flash-lite: in $0.3125/M → in $0.25/M; out $1.875/M → out $1.5/M
+🔥 💲 databricks/system.ai.gemini-3-1-pro: in $2.5/M → in $2/M; out $15/M → out $12/M
+🔥 💲 databricks/system.ai.gemini-3-5-flash: in $1.875/M → in $1.5/M; out $11.25/M → out $9/M
+…and 5 more
+↗ https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json
+
+=== 2027-01-02T17:38:44+00:00
+🛰 GitHub model commits — 1 new
+• [openclaw/openclaw] PR #239560 refactor(models): share the Qwen 3.8 Flash and Max recipes  https://github.com/openclaw/openclaw/pull/239560
