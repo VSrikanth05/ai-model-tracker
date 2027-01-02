@@ -13411,3 +13411,8 @@
 === 2027-01-02T12:06:31+00:00
 🛰 GitHub model commits — 1 new
 🔥 [google-gemini/gemini-cli] PR #31244 fix(core,cli): preserve explicit gemini-3.1-flash-lite selection  https://github.com/google-gemini/gemini-cli/pull/31244
+
+=== 2027-01-02T13:21:21+00:00
+🛰 GitHub model commits — 2 new
+• [vllm-project/vllm] PR #79724 fix(parser): handle malformed ASCII quotes and '=' in Gemma4 tool call keys  https://github.com/vllm-project/vllm/pull/79724
+• [ggml-org/llama.cpp] llama : enable prism.hadamard for gemma4 and inkling2_loop (#36538)  https://github.com/ggml-org/llama.cpp/commit/236835ddbce2ee3daa0f5c48729d91ab38f44777
