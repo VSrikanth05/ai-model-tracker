@@ -13452,3 +13452,8 @@
 === 2027-01-02T16:51:15+00:00
 🛰 GitHub model commits — 1 new
 • [openclaw/openclaw] PR #239547 refactor(models): share the Gemini 3 Flash profile recipe  https://github.com/openclaw/openclaw/pull/239547
+
+=== 2027-01-02T16:58:09+00:00
+🛰 OpenRouter models — 1 new
+🔥 💲 z-ai/glm-5.2: in $0.065/M → in $0.0845/M; out $5.2/M → out $4.68/M
+↗ https://openrouter.ai/models?order=newest
