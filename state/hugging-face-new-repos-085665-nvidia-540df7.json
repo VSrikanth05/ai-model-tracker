@@ -52,5 +52,6 @@
  "nvidia/asenavln-4b",
  "nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec",
  "nvidia/failure-gen-yam-bimanual-inference",
+ "nvidia/gr00t2-robodojo",
  "nvidia/scenefields"
 ]
