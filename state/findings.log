@@ -13407,3 +13407,7 @@
 === 2027-01-02T11:21:29+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #79715 [Perf][MoE] Add tuned Triton FusedMoE config for Gemma 4 26B-A4B (E=128, N=704) on A100 80GB PCIe  https://github.com/vllm-project/vllm/pull/79715
+
+=== 2027-01-02T12:06:31+00:00
+🛰 GitHub model commits — 1 new
+🔥 [google-gemini/gemini-cli] PR #31244 fix(core,cli): preserve explicit gemini-3.1-flash-lite selection  https://github.com/google-gemini/gemini-cli/pull/31244
