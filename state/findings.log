@@ -13353,3 +13353,9 @@
 🛰 GitHub model commits — 2 new
 • [sgl-project/sglang] PR #64058 [Perf] [AMD] qwen3.8-flash-next: Add tuned gfx942 BF16 GEMM rows for TP4  https://github.com/sgl-project/sglang/pull/64058
 • [sgl-project/sglang] PR #64057 [Perf] [AMD] qwen3.8-flash-next: Add tuned gfx942 BF16 GEMM rows for TP2  https://github.com/sgl-project/sglang/pull/64057
+
+=== 2027-01-02T05:06:21+00:00
+🛰 GitHub model commits — 3 new
+🔥 [sgl-project/sglang] PR #64073 [Perf][Blackwell] Add SM100 native PTX paged KV dequant and fused FP8 gather-requant for DeepSeek-V4/V4.1 (up to 4.80x on B200)  https://github.com/sgl-project/sglang/pull/64073
+• [huggingface/transformers] PR #52551 Add Gemma2 to the GGUF loading path  https://github.com/huggingface/transformers/pull/52551
+• [openclaw/openclaw] chore: prevent new model profile debt during lint (#238076)  https://github.com/openclaw/openclaw/commit/141bce153d058b3c43176b163a4b12882ede05eb
