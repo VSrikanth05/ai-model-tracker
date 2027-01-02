@@ -13377,3 +13377,8 @@
 === 2027-01-02T08:06:20+00:00
 🛰 GitHub model commits — 1 new
 • [sgl-project/sglang] PR #64095 [Fix] [CPU] qwen3: Use head_v instead of head_qk for v/z offsets and copy lengths  https://github.com/sgl-project/sglang/pull/64095
+
+=== 2027-01-02T08:21:24+00:00
+🛰 GitHub model commits — 2 new
+🔥 [vllm-project/vllm] PR #79680 [Perf][MoE] Add RTX 4090 FP8 fused MoE configs for Qwen4-35B-A3B (TP2/TP4)  https://github.com/vllm-project/vllm/pull/79680
+• [vllm-project/vllm] PR #79681 Delay Gemma4 tool parsing while a reasoning channel is open  https://github.com/vllm-project/vllm/pull/79681
