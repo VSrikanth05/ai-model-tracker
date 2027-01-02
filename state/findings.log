@@ -13369,3 +13369,7 @@
 🛰 OpenRouter models — 1 new
 🔥 💲 deepseek/deepseek-v4.1-flash: in $0.05/M → in $0.13/M; out $0.24/M → out $0.59/M
 ↗ https://openrouter.ai/models?order=newest
+
+=== 2027-01-02T06:36:29+00:00
+🛰 GitHub model commits — 1 new
+🔥 [vllm-project/vllm] PR #79665 [Perf][GLM-5.3-Flash] Share compiled decode kernels across layers  https://github.com/vllm-project/vllm/pull/79665
