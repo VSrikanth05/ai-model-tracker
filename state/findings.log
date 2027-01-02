@@ -13440,3 +13440,7 @@
 🔥 [vllm-project/vllm] [CI][Bugfix] Fix DSpark Elastic EP and GLM-5.3 encoder profile tests on CPU (#79728)  https://github.com/vllm-project/vllm/commit/aa7f84ef5b918de7672c12fbad65de1cb1ef8917
 🔥 [BerriAI/litellm] PR #63086 test(translation): add vertex_ai claude-haiku-5-5 cross-model coverage  https://github.com/BerriAI/litellm/pull/63086
 • [sgl-project/sglang] PR #64187 [Perf] [AMD] qwen3_5: Quantize block-FP8 output gates in one launch  https://github.com/sgl-project/sglang/pull/64187
+
+=== 2027-01-02T15:36:11+00:00
+🛰 GitHub model commits — 1 new
+🔥 [openclaw/openclaw] PR #239511 refactor(model-profiles): share Claude 5 reasoning defaults  https://github.com/openclaw/openclaw/pull/239511
