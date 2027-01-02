@@ -13382,3 +13382,7 @@
 🛰 GitHub model commits — 2 new
 🔥 [vllm-project/vllm] PR #79680 [Perf][MoE] Add RTX 4090 FP8 fused MoE configs for Qwen4-35B-A3B (TP2/TP4)  https://github.com/vllm-project/vllm/pull/79680
 • [vllm-project/vllm] PR #79681 Delay Gemma4 tool parsing while a reasoning channel is open  https://github.com/vllm-project/vllm/pull/79681
+
+=== 2027-01-02T08:36:31+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #64112 [Perf] [NVIDIA] fused_moe: Add A100-SXM4-80GB Triton 3.9.0 configs for Qwen3-30B-A3B (E=128, N=768)  https://github.com/sgl-project/sglang/pull/64112
