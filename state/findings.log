@@ -13340,3 +13340,7 @@
 === 2027-01-02T04:06:18+00:00
 🛰 GitHub model commits — 1 new
 • [vllm-project/vllm] PR #79650 [Perf][Batch Invariance] Tune Qwen3-8B BF16 matmul on Ampere  https://github.com/vllm-project/vllm/pull/79650
+
+=== 2027-01-02T04:21:30+00:00
+🛰 GitHub model commits — 1 new
+• [sgl-project/sglang] PR #64047 [Fix] [AMD] qwen3_5: Pass the input width to the GDN FP8 preshuffle check  https://github.com/sgl-project/sglang/pull/64047
